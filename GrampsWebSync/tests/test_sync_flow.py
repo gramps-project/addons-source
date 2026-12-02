@@ -200,6 +200,52 @@ class SyncModeTest(SyncFlowTestCase):
         self.assertIs(result.final_state, State.FAILED)
 
 
+class ClashingIdTest(SyncFlowTestCase):
+    """Both sides added a different object under the same Gramps ID."""
+
+    def clashing(self) -> SyncScenario:
+        """Return a scenario where each side added its own I9001."""
+        scenario = self.make_scenario()
+        scenario.local.add_person("I9001", surname="LocalNew", changed_at=T2)
+        scenario.remote.add_person("I9001", surname="RemoteNew", changed_at=T3)
+        return scenario
+
+    @staticmethod
+    def people(side) -> dict[str, str]:
+        """Map each person's Gramps ID to its surname, failing on duplicates."""
+        people: dict[str, str] = {}
+        for handle in side.db.get_person_handles():
+            person = side.db.get_person_from_handle(handle)
+            assert person.gramps_id not in people, f"duplicate {person.gramps_id}"
+            people[person.gramps_id] = person.get_primary_name().get_surname()
+        return people
+
+    def test_both_trees_end_up_identical_without_duplicates(self) -> None:
+        scenario = self.clashing()
+        scenario.run()
+        self.assertEqual(self.people(scenario.local), self.people(scenario.remote))
+        self.assertEqual(len(self.people(scenario.local)), 4)
+
+    def test_the_remote_object_keeps_its_id(self) -> None:
+        scenario = self.clashing()
+        scenario.run()
+        people = self.people(scenario.local)
+        self.assertEqual(people["I9001"], "RemoteNew")
+        self.assertIn("LocalNew", people.values())
+
+    def test_a_second_sync_finds_nothing_to_do(self) -> None:
+        scenario = self.clashing()
+        scenario.run()
+        result = scenario.run()
+        self.assertEqual(result.session.changes, [])
+
+    def test_reset_to_local_leaves_the_local_tree_alone(self) -> None:
+        scenario = self.clashing()
+        scenario.run(mode=MODE_RESET_TO_LOCAL)
+        self.assertEqual(self.people(scenario.local)["I9001"], "LocalNew")
+        self.assertEqual(self.people(scenario.remote), self.people(scenario.local))
+
+
 class MediaFileTest(SyncFlowTestCase):
     """Media files, which sync separately from object data."""
 

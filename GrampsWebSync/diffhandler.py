@@ -22,6 +22,7 @@
 from __future__ import annotations
 
 import logging
+from collections import Counter
 from copy import deepcopy
 from datetime import datetime
 
@@ -314,6 +315,79 @@ class WebApiSyncDiffHandler:
         """Commit several actions into local and remote transaction objects."""
         for action in actions:
             self.commit_action(action, trans1, trans2)
+
+    def renumber_clashing_ids(self, actions: Actions) -> Actions:
+        """Give added objects whose Gramps ID is already taken a fresh one.
+
+        Only meaningful for bidirectional sync, where both trees end up with
+        the union of their objects. An object added on one side may carry the
+        same Gramps ID as a different object on the other side; applied as is,
+        both trees would hold a duplicate. Objects added locally are renumbered
+        first, so the remote tree keeps its IDs where possible.
+
+        :param actions: The bidirectional actions about to be committed.
+        :returns: The actions with each clashing addition carrying its new ID,
+            plus an update writing that ID to the side the object came from.
+        """
+        final_ids = self._final_gramps_ids(actions)
+        result = list(actions)
+        extra: Actions = []
+        for add_type in (A_ADD_REM, A_ADD_LOC):
+            for index, action in enumerate(result):
+                typ, handle, obj_type, obj1, obj2 = action
+                if typ != add_type:
+                    continue
+                obj = obj1 if typ == A_ADD_REM else obj2
+                old_id = getattr(obj, "gramps_id", None)
+                if not old_id or final_ids[obj_type][old_id] < 2:
+                    continue
+                renamed = deepcopy(obj)
+                renamed.gramps_id = self._free_gramps_id(obj_type, final_ids[obj_type])
+                final_ids[obj_type][old_id] -= 1
+                final_ids[obj_type][renamed.gramps_id] += 1
+                LOG.info(
+                    "Renumbering %s %s to %s: the ID is taken on the other side",
+                    obj_type,
+                    old_id,
+                    renamed.gramps_id,
+                )
+                if typ == A_ADD_REM:
+                    result[index] = (A_ADD_REM, handle, obj_type, renamed, None)
+                    extra.append((A_UPD_LOC, handle, obj_type, obj, renamed))
+                else:
+                    result[index] = (A_ADD_LOC, handle, obj_type, None, renamed)
+                    extra.append((A_UPD_REM, handle, obj_type, renamed, obj))
+        return result + extra
+
+    def _final_gramps_ids(self, actions: Actions) -> dict[str, Counter[str]]:
+        """Count the Gramps IDs per type both trees will hold after a sync.
+
+        Starts from the remote tree and applies what the actions change there;
+        after a bidirectional sync the local tree holds the same objects.
+        """
+        counts: dict[str, Counter[str]] = {}
+        for obj_type in OBJ_LST:
+            ids_func = self.db2.method("get_%s_gramps_ids", obj_type)
+            if ids_func is not None:
+                counts[obj_type] = Counter(ids_func())
+        for typ, _handle, obj_type, obj1, obj2 in actions:
+            ids = counts.get(obj_type)
+            if ids is None:
+                continue
+            if typ in (A_DEL_REM, A_UPD_REM):
+                ids[obj2.gramps_id] -= 1
+            if typ in (A_ADD_REM, A_UPD_REM):
+                ids[obj1.gramps_id] += 1
+        return counts
+
+    def _free_gramps_id(self, obj_type: str, taken: Counter[str]) -> str:
+        """Return a Gramps ID unused in either tree and not yet handed out."""
+        find_next = self.db1.method("find_next_%s_gramps_id", obj_type)
+        assert find_next  # for type checker
+        while True:
+            candidate = find_next()
+            if taken[candidate] == 0:
+                return candidate
 
 
 def changes_to_actions(changes, sync_mode: int) -> Actions:

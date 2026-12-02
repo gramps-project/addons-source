@@ -1026,6 +1026,10 @@ class SyncSession:
             return
 
         self._assert_local_unchanged()
+        if self.sync_mode == MODE_BIDIRECTIONAL:
+            # after the staleness check: it compares against the compared
+            # snapshots, and renumbering adds updates of objects it never saw
+            self.actions = self.sync.renumber_clashing_ids(self.actions)
 
         LOG.info("Committing %s actions.", len(self.actions))
         try:
