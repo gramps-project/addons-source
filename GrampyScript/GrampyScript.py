@@ -62,6 +62,7 @@ from goql_support import GOQLUnavailableError, make_iterator
 from script_descriptions import SCRIPT_DESCRIPTIONS
 from script_utils import get_columns, extract_header_comment, SCRIPTS_DIR
 from namespace_builder import build_namespace
+from script_db import ScriptDb
 from completion_popup import CompletionController
 
 _ = glocale.translation.gettext
@@ -282,12 +283,14 @@ class GrampyScript(Gramplet):
             "filtered",
             "custom_filter",
             "delete",
+            "get_selected",
         ]
         self.constants = [
             "True",
             "False",
             "None",
             "today",
+            "db",
             "active_note",
             "active_media",
             "active_person",
@@ -786,24 +789,72 @@ for person in people():
                 row = list(model[treeiter])
                 self.edit_object(row[-2], row[-1])
                 return True
+            if event.type == Gdk.EventType.BUTTON_PRESS and event.button == 3:
+                # Right-click: select the row under the pointer (a plain
+                # right-click doesn't), then offer what can be done with
+                # the record that row is about.
+                path_info = treeview.get_path_at_pos(int(event.x), int(event.y))
+                if path_info is None:
+                    return False
+                path = path_info[0]
+                treeview.get_selection().select_path(path)
+                row = list(treeview.get_model()[path])
+                menu = self.build_row_menu(row[-2], row[-1])
+                if menu is None:
+                    return False
+                # Keep a reference so the menu isn't garbage collected
+                # while it's open.
+                self.row_menu = menu
+                menu.popup_at_pointer(event)
+                return True
         except Exception:
             traceback.print_exc()
         return False
 
+    def build_row_menu(self, table_name, handle):
+        """
+        The right-click menu for a table row about a record of
+        table_name, or None when the row isn't about a record (for
+        example a row of plain values).
+        """
+        if not table_name or not handle or table_name not in self.EDITORS:
+            return None
+        menu = Gtk.Menu()
+        make_active = Gtk.MenuItem(label=_("Make Active"))
+        make_active.connect(
+            "activate", lambda item: self.make_active(table_name, handle)
+        )
+        menu.append(make_active)
+        edit = Gtk.MenuItem(label=_("Edit..."))
+        edit.connect("activate", lambda item: self.edit_object(table_name, handle))
+        menu.append(edit)
+        menu.show_all()
+        return menu
+
+    def make_active(self, table_name, handle):
+        """
+        Make the record the active one of its type, as clicking it in
+        its own list view would.
+        """
+        self.uistate.set_active(handle, table_name)
+
+    # The record types a table row can be opened in an editor for, or
+    # made active.
+    EDITORS = {
+        "Person": EditPerson,
+        "Family": EditFamily,
+        "Note": EditNote,
+        "Event": EditEvent,
+        "Place": EditPlace,
+        "Repository": EditRepository,
+        "Source": EditSource,
+        "Citation": EditCitation,
+        "Media": EditMedia,
+    }
+
     def edit_object(self, table_name, handle):
-        map = {
-            "Person": EditPerson,
-            "Family": EditFamily,
-            "Note": EditNote,
-            "Event": EditEvent,
-            "Place": EditPlace,
-            "Repository": EditRepository,
-            "Source": EditSource,
-            "Citation": EditCitation,
-            "Media": EditMedia,
-        }
-        if table_name in map:
-            editfunc = map[table_name]
+        if table_name in self.EDITORS:
+            editfunc = self.EDITORS[table_name]
             obj = self.db._get_table_func(table_name, "handle_func")(handle)
             editfunc(self.dbstate, self.uistate, [], obj)
 
@@ -1134,8 +1185,28 @@ for person in people():
     def get_active_data(self, table_name):
         handle = self.get_active(table_name)
         if handle:
-            method = self.db._get_table_func(table_name, "raw_func")
-            data = method(handle)
+            return self.get_active_data_for(table_name, handle)
+
+    def get_selected_data(self):
+        """
+        get_selected() in a script: the active record of the view the
+        script is run from (the active family in the Families view, the
+        active person in the People view, ...), or None from a view with
+        no active record of its own, such as the Dashboard.
+        """
+        page = self.uistate.viewmanager.active_page
+        if page is None or not hasattr(page, "navigation_type"):
+            return None
+        nav_type = page.navigation_type()
+        handle = self.uistate.get_active(nav_type, getattr(page, "nav_group", 0))
+        if not handle:
+            return None
+        return self.get_active_data_for(nav_type, handle)
+
+    def get_active_data_for(self, table_name, handle):
+        method = self.db._get_table_func(table_name, "raw_func")
+        data = method(handle)
+        if data is not None:
             return DataDict2(dict(data), callback=self.callback)
 
     def callback(self, action, data):
@@ -1423,6 +1494,11 @@ for person in people():
             del_func(obj["handle"], self.TRANSACTION)
 
         database = self.db
+        # db and get_selected(): the same names a Gramps Connect Gramplet
+        # has, so a script written there runs here unchanged.
+        db = ScriptDb(self.db, lambda data: DataDict2(data, callback=self.callback))
+
+        get_selected = self.get_selected_data
 
         today = Date(
             datetime.datetime.today().year,

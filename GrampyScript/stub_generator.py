@@ -291,6 +291,13 @@ def render_stub_source(
             )
     for func_name, params in void_functions.items():
         lines.append("def %s(%s) -> None: ..." % (func_name, ", ".join(params)))
+    if generator_row_types:
+        # get_selected(): the active record of the script's view, of
+        # whichever type that view shows.
+        lines.append(
+            "def get_selected() -> Union[%s]: ..."
+            % ", ".join(sorted(set(generator_row_types.values())))
+        )
     lines.append("")
     for var_name, row_type in active_variables.items():
         lines.append("%s: %s" % (var_name, row_type))

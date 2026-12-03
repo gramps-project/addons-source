@@ -55,5 +55,9 @@ def build_namespace(database=None):
         "counter": lambda: defaultdict(int),
     }
     if database is not None:
+        from script_db import ScriptDb
+
         namespace["database"] = database
+        # Only listed for completion (dir()), never called here.
+        namespace["db"] = ScriptDb(database, wrap=None)
     return namespace
