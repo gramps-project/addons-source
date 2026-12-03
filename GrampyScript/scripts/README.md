@@ -19,6 +19,7 @@ numbered files below are examples; anything else you save here is yours.
 | `11_import_example.gram.py` | Counts births per decade using `decade()`, imported from `script_helpers.py`. |
 | `12_custom_filter_example.gram.py` | Runs one of your own custom filters by name via `custom_filter()`. |
 | `13_delete_unused_repositories.gram.py` | Delete example: removes Repository records nothing refers to (rarely any). |
+| `14_immediate_families.gram.py` | From the Families view: the families next to the active family, written to also run in Gramps Connect. |
 
 Each script's title and description are also shown as a preview when you
 highlight it in the Open dialog.
