@@ -148,4 +148,15 @@ SCRIPT_DESCRIPTIONS = {
             "begin_changes()/end_changes() as a single undoable transaction."
         ),
     ),
+    "14_immediate_families.gram.py": (
+        _("Immediate Families"),
+        _(
+            "From the Families view: the families next to the active family -- "
+            "the children's own families, the parents' other families, and the "
+            "families the parents grew up in. Right-click a row and choose "
+            "Make Active to move to that family. Written with "
+            "db.get_raw_..._data() and get_selected(), so the same script also "
+            "runs as a Gramplet in Gramps Connect."
+        ),
+    ),
 }
