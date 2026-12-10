@@ -20,9 +20,6 @@
 
 """Typst document generators: Typst source, and PDF compiled by Typst."""
 
-import importlib.util
-import shutil
-
 # register() does not accept docclass (it is not a declared PluginData
 # property), so it is set on the returned plugin. make.py's register()
 # returns None.
@@ -49,24 +46,23 @@ plugin = register(
 if plugin is not None:
     plugin.docclass = "TypstSourceDoc"
 
-# PDF output needs the typst Python package or the typst program
-if importlib.util.find_spec("typst") is not None or shutil.which("typst"):
-    plugin = register(
-        DOCGEN,
-        id="typstpdfdoc",
-        name=_("PDF document (Typst)"),
-        description=_("Generates documents in PDF format (.pdf), typeset by Typst."),
-        version="1.0.0",
-        gramps_target_version="6.0",
-        status=UNSTABLE,
-        fname="TypstDoc.py",
-        optionclass=None,
-        paper=True,
-        style=True,
-        extension="typpdf",
-        authors=["David Straub"],
-        authors_email=["straub@protonmail.com"],
-        help_url="Addon:TypstDoc",
-    )
-    if plugin is not None:
-        plugin.docclass = "TypstPdfDoc"
+plugin = register(
+    DOCGEN,
+    id="typstpdfdoc",
+    name=_("PDF document (Typst)"),
+    description=_("Generates documents in PDF format (.pdf), typeset by Typst."),
+    version="1.0.0",
+    gramps_target_version="6.0",
+    status=UNSTABLE,
+    fname="TypstDoc.py",
+    optionclass=None,
+    paper=True,
+    style=True,
+    extension="typpdf",
+    requires_exe=["typst"],
+    authors=["David Straub"],
+    authors_email=["straub@protonmail.com"],
+    help_url="Addon:TypstDoc",
+)
+if plugin is not None:
+    plugin.docclass = "TypstPdfDoc"
