@@ -9,10 +9,14 @@
 // gramps-cell-styles to be defined before it.
 // ---------------------------------------------------------------------------
 
+// Typst warns about each font in a list that is not installed, so the lists
+// are short. Libertinus Serif and DejaVu Sans Mono are built into Typst;
+// Arial comes with macOS and Windows, Liberation Sans and DejaVu Sans with
+// most Linux systems. Typst finds fonts for other scripts by itself.
 #let gramps-fonts = (
-  serif: ("Libertinus Serif", "Noto Serif", "DejaVu Serif", "Noto Serif CJK SC"),
-  sans: ("Noto Sans", "DejaVu Sans", "Liberation Sans", "Noto Sans CJK SC"),
-  mono: ("DejaVu Sans Mono", "Noto Sans Mono", "Liberation Mono"),
+  serif: ("Libertinus Serif",),
+  sans: ("Arial", "Liberation Sans", "DejaVu Sans"),
+  mono: ("DejaVu Sans Mono",),
 )
 
 #let gramps-no-borders = (top: false, bottom: false, left: false, right: false)
