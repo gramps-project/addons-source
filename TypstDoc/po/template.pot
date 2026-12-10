@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-09 10:23+0100\n"
+"POT-Creation-Date: 2026-12-10 08:49+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -17,33 +17,33 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
-#: TypstDoc/TypstDoc.py:835 TypstDoc/TypstDoc.py:900
+#: TypstDoc/TypstDoc.py:835 TypstDoc/TypstDoc.py:877
 #, python-format
 msgid "Could not create %s"
 msgstr ""
 
-#: TypstDoc/TypstDoc.py:864 TypstDoc/TypstDoc.py:873 TypstDoc/TypstDoc.py:883
+#: TypstDoc/TypstDoc.py:848 TypstDoc/TypstDoc.py:860
 msgid "Could not compile the Typst document"
 msgstr ""
 
-#: TypstDoc/TypstDoc.py:874
-msgid "Neither the typst Python package nor the typst program is installed."
+#: TypstDoc/TypstDoc.py:849
+msgid "The typst program was not found."
 msgstr ""
 
-#: TypstDoc/TypstDoc.gpr.py:32
+#: TypstDoc/TypstDoc.gpr.py:29
 msgid "Typst source"
 msgstr ""
 
-#: TypstDoc/TypstDoc.gpr.py:34
+#: TypstDoc/TypstDoc.gpr.py:31
 msgid ""
 "Generates documents as Typst source (.typ), with images in a folder next to "
 "it. Compile them with Typst to get a PDF."
 msgstr ""
 
-#: TypstDoc/TypstDoc.gpr.py:57
+#: TypstDoc/TypstDoc.gpr.py:52
 msgid "PDF document (Typst)"
 msgstr ""
 
-#: TypstDoc/TypstDoc.gpr.py:58
+#: TypstDoc/TypstDoc.gpr.py:53
 msgid "Generates documents in PDF format (.pdf), typeset by Typst."
 msgstr ""

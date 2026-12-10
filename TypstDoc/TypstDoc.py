@@ -840,43 +840,20 @@ class TypstSourceDoc(TypstDoc):
 # TypstPdfDoc
 #
 # -------------------------------------------------------------------------
-def typst_available():
-    """True if Typst documents can be compiled to PDF."""
-    try:
-        import typst  # pylint: disable=unused-import,import-outside-toplevel
-
-        return True
-    except ImportError:
-        return shutil.which("typst") is not None
-
-
 def compile_typst(main_file, root, output):
     """Compile main_file to the PDF output, with root as the project root."""
-    try:
-        import typst  # pylint: disable=import-outside-toplevel
-    except ImportError:
-        typst = None
-    if typst is not None:
-        try:
-            pdf = typst.compile(main_file, root=root, format="pdf")
-        except Exception as err:  # typst.TypstError
-            raise ReportError(
-                _("Could not compile the Typst document"),
-                getattr(err, "diagnostic", None) or str(err),
-            )
-        with open(output, "wb") as handle:
-            handle.write(pdf)
-        return
     executable = shutil.which("typst")
     if executable is None:
         raise ReportError(
             _("Could not compile the Typst document"),
-            _("Neither the typst Python package nor the typst program is installed."),
+            _("The typst program was not found."),
         )
     result = subprocess.run(
-        [executable, "compile", "--root", root, main_file, output],
+        [executable, "compile", "--format", "pdf", "--root", root, main_file, output],
         capture_output=True,
         text=True,
+        encoding="utf-8",
+        errors="replace",
         check=False,
     )
     if result.returncode != 0:

@@ -28,7 +28,9 @@
 import importlib.util
 import json
 import os
+import shutil
 import struct
+import subprocess
 import tempfile
 import unittest
 import zlib
@@ -65,10 +67,7 @@ _SPEC = importlib.util.spec_from_file_location(
 typstdoc = importlib.util.module_from_spec(_SPEC)
 _SPEC.loader.exec_module(typstdoc)
 
-try:
-    import typst
-except ImportError:
-    typst = None
+TYPST = shutil.which("typst")
 
 # text that would run code or break the document if it were markup
 HOSTILE_TEXTS = [
@@ -233,23 +232,35 @@ def write_all_features(doc, image):
     doc.insert_index()
 
 
-def query(source_file, selector):
-    return json.loads(
-        typst.query(source_file, selector, root=os.path.dirname(source_file))
+def run_typst(*args):
+    """Run the typst program and return its output."""
+    result = subprocess.run(
+        [TYPST, *args], capture_output=True, text=True, encoding="utf-8", check=False
     )
+    if result.returncode != 0:
+        raise AssertionError(result.stderr)
+    return result.stdout
+
+
+def query(source_file, selector, *args):
+    root = os.path.dirname(source_file)
+    return json.loads(run_typst("query", "--root", root, source_file, selector, *args))
 
 
 class TypstStringTest(unittest.TestCase):
     """Text becomes a Typst string with the same value."""
 
-    @unittest.skipIf(typst is None, "typst Python package not installed")
+    @unittest.skipIf(TYPST is None, "typst program not installed")
     def test_string_round_trip(self):
-        for text in HOSTILE_TEXTS:
-            source = "#metadata(%s) <value>" % typstdoc.typst_string(text)
-            value = json.loads(
-                typst.query(source.encode("utf-8"), "<value>", field="value")
-            )
-            self.assertEqual(value, [text])
+        source_file = os.path.join(tempfile.mkdtemp(), "strings.typ")
+        with open(source_file, "w", encoding="utf-8") as handle:
+            for number, text in enumerate(HOSTILE_TEXTS):
+                handle.write(
+                    "#metadata((%d, %s)) <value>\n"
+                    % (number, typstdoc.typst_string(text))
+                )
+        values = query(source_file, "<value>", "--field", "value")
+        self.assertEqual([text for _number, text in values], HOSTILE_TEXTS)
 
     def test_color(self):
         self.assertEqual(typstdoc.typst_color("#A0b1C2"), 'rgb("#A0b1C2")')
@@ -287,7 +298,7 @@ class StyledNoteTest(unittest.TestCase):
         self.assertEqual(doc.get_source().count('#gramps-par("T-Entry")'), 2)
 
 
-@unittest.skipUnless(typstdoc.typst_available(), "Typst is not installed")
+@unittest.skipIf(TYPST is None, "typst program not installed")
 class CompileTest(unittest.TestCase):
     """Documents using all features compile."""
 
@@ -318,7 +329,6 @@ class CompileTest(unittest.TestCase):
         doc.close()
         self.assertTrue(os.path.getsize(os.path.join(self.dir, "rtl.pdf")) > 0)
 
-    @unittest.skipIf(typst is None, "typst Python package not installed")
     def test_source_is_self_contained(self):
         out_dir = os.path.join(self.dir, "out")
         os.makedirs(out_dir)
@@ -330,7 +340,7 @@ class CompileTest(unittest.TestCase):
         self.assertTrue(os.path.isfile(os.path.join(out_dir, "report-media", "1.png")))
         self.assertFalse(os.path.exists(os.path.join(out_dir, "report-media", "2.png")))
         # the source compiles where it was written
-        typst.compile(source_file, root=out_dir, format="pdf")
+        run_typst("compile", source_file)
         # marks: one TOC entry, an index entry per hostile text and the citation
         self.assertEqual(len(query(source_file, "<gramps-toc>")), 1)
         index = [mark["value"] for mark in query(source_file, "<gramps-index>")]
