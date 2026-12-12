@@ -9,13 +9,14 @@
 # Tian Shixiong <tiansworld@fedoraproject.org>, 2025, 2026.
 # reducedradius <feixiang512@outlook.com>, 2026.
 # Zizhuo JIa <jzz0313@outlook.com>, 2026.
+# Peilun Gao <peilungao@users.noreply.hosted.weblate.org>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: GRAMPS VERSION 3.1\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-14 11:59-0800\n"
-"PO-Revision-Date: 2026-06-28 22:01+0000\n"
-"Last-Translator: Tian Shixiong <tiansworld@fedoraproject.org>\n"
+"PO-Revision-Date: 2026-11-29 05:10+0000\n"
+"Last-Translator: Peilun Gao <peilungao@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Chinese (Simplified Han script) <https://hosted.weblate.org/"
 "projects/gramps-project/addons/zh_Hans/>\n"
 "Language: zh_CN\n"
@@ -23,7 +24,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 2026.7.dev0\n"
+"X-Generator: Weblate 2026.12.dev0\n"
 "Generated-By: pygettext.py 1.4\n"
 "X-Poedit-Language: Chinese\n"
 "X-Poedit-Country: CHINA\n"
@@ -15898,10 +15899,8 @@ msgstr "添加死亡事件"
 
 #: GWizardFileMerge/gwizardgedcom.py:351
 #: GWizardFileMerge/gwizardmergedialog.py:745
-#, fuzzy
-#| msgid "Checking Place Titles"
 msgid "Given Name"
-msgstr "检查地点名称"
+msgstr "名"
 
 #: GWizardFileMerge/gwizardgedcom.py:377
 #: GWizardFileMerge/gwizardmergedialog.py:761

@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: Gramps 5.2.0 – mediamerge\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-14 11:59-0800\n"
-"PO-Revision-Date: 2026-10-29 15:51+0000\n"
+"PO-Revision-Date: 2026-12-11 12:51+0000\n"
 "Last-Translator: Avi Markovitz <avma@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Hebrew <https://hosted.weblate.org/projects/gramps-project/"
 "addons/he/>\n"
@@ -20,7 +20,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=4; plural=(n == 1) ? 0 : ((n == 2) ? 1 : ((n > 10 && "
 "n % 10 == 0) ? 2 : 3));\n"
-"X-Generator: Weblate 2026.11.dev0\n"
+"X-Generator: Weblate 2026.12.2.dev0\n"
 
 #: AllNamesQuickview/AllNames.gpr.py:4 AllNamesQuickview/AllNames.py:51
 msgid "All Names of All People"
@@ -2365,16 +2365,12 @@ msgid "sibling"
 msgstr "אחאי"
 
 #: DeepConnectionsGramplet/DeepConnectionsGramplet.py:74
-#, fuzzy
-#| msgid "Add parents"
 msgid "parent"
-msgstr "הוספת שותפים"
+msgstr "הורה"
 
 #: DeepConnectionsGramplet/DeepConnectionsGramplet.py:75
-#, fuzzy
-#| msgid "House"
 msgid "spouse"
-msgstr "בית"
+msgstr "זוגאי"
 
 #: DeepConnectionsGramplet/DeepConnectionsGramplet.py:76
 msgid "mentioned in note"
@@ -2430,10 +2426,8 @@ msgstr ""
 "עומק חיפוש: {depth} | אנשים שעובדו: {processed} | גודל תור: {queue_size}"
 
 #: DeepConnectionsGramplet/DeepConnectionsGramplet.py:273
-#, fuzzy
-#| msgid "Reading file list..."
 msgid "Loading family links..."
-msgstr "מתבצעת קריאת רשימת קבצים..."
+msgstr "מתבצעת טעינת קישורי משפחה..."
 
 #: DeepConnectionsGramplet/DeepConnectionsGramplet.py:330
 #, python-format
@@ -5761,7 +5755,7 @@ msgstr "לזהות פנים חדשות"
 #: FamilioPrepTool/FamilioPrepTool.gpr.py:22
 #: FamilioPrepTool/FamilioPrepTool.py:148
 msgid "Prepare for Familio export"
-msgstr ""
+msgstr "הכנה לייציא Familio"
 
 #: FamilioPrepTool/FamilioPrepTool.gpr.py:24
 msgid ""
@@ -5772,108 +5766,93 @@ msgstr ""
 
 #: FamilioPrepTool/FamilioPrepTool.py:101
 #: FamilioPrepTool/FamilioPrepTool.py:151
-#, fuzzy
-#| msgid "Set Attribute"
 msgid "_UID attribute"
-msgstr "הגדרה מאפיין"
+msgstr "מאפיין _UID"
 
 #: FamilioPrepTool/FamilioPrepTool.py:103
 msgid "Add _UID attribute to persons who don't have one"
-msgstr ""
+msgstr "הוספת מאפיין _UID לאדפ שחסר מאפיין זה"
 
 #: FamilioPrepTool/FamilioPrepTool.py:104
 msgid "Existing _UID attributes are never modified or overwritten"
-msgstr ""
+msgstr "מאפיני _UID קיימים לעולם לא מוסגלים או נכתבים על"
 
 #: FamilioPrepTool/FamilioPrepTool.py:107
-#, fuzzy
-#| msgid "Attribute updated"
 msgid "Attribute type"
-msgstr "מאפיין עודכן"
+msgstr "סוג מאפיין"
 
 #: FamilioPrepTool/FamilioPrepTool.py:108
-#, fuzzy
-#| msgid "Attribute type to add or edit"
 msgid "Name of the attribute type to add"
-msgstr "סוג מאפיין להוספה או לעריכה"
+msgstr "שם סוג מאפיין להוספה"
 
 #: FamilioPrepTool/FamilioPrepTool.py:111
-#, fuzzy
-#| msgid "Value of real estate"
 msgid "Value template"
-msgstr "ערך מקרקעין"
+msgstr "תבנית ערכים"
 
 #: FamilioPrepTool/FamilioPrepTool.py:113
 #, python-brace-format
 msgid ""
 "Supported macros: ${GUID} - a new random GUID, ${NAME} - the person's name"
-msgstr ""
+msgstr "מאקרואים נתמכים: ‪${GUID}‬ - מזהה GUID אקראי חדש, ‪${NAME}‬ - שם האדם"
 
 #: FamilioPrepTool/FamilioPrepTool.py:119
-#, fuzzy
-#| msgid "Marriage act:"
 msgid "Marriage events"
-msgstr "שטר נישואין:"
+msgstr "אירועי נישואין"
 
 #: FamilioPrepTool/FamilioPrepTool.py:121
-#, fuzzy
-#| msgid "Add missing partner using the Edit Family dialog."
 msgid "Add missing 'Marriage' events to families"
-msgstr "הוספת זוגאי חסר באמצעות דו־שיח עריכת משפחה."
+msgstr "הוספת אירועי 'נישואין' חסרים למשפחות."
 
 #: FamilioPrepTool/FamilioPrepTool.py:123
 msgid ""
 "Gramps only writes the required MARR tags on GEDCOM export if the family has "
 "an explicit 'Marriage' event"
 msgstr ""
+"‏גרמפס כותב את תג ה־MARR הנדרש בייצוא GEDCOM רק אם קיים למשפחה אירוע "
+"'נישואים' מפורש"
 
 #: FamilioPrepTool/FamilioPrepTool.py:128
 msgid "Fallback for unknown status (Unknown)"
-msgstr ""
+msgstr "ערך חלופי למצב לא ידוע (לא ידוע)"
 
 #: FamilioPrepTool/FamilioPrepTool.py:129
 msgid "marriage (legally married)"
-msgstr ""
+msgstr "נישואים (לא חוקיים)"
 
 #: FamilioPrepTool/FamilioPrepTool.py:130
 msgid "not married (unmarried)"
-msgstr ""
+msgstr "לא נשואים"
 
 #: FamilioPrepTool/FamilioPrepTool.py:131
 msgid "civil (civil union)"
-msgstr ""
+msgstr "אזרחי (נישואים אזרחיים)"
 
 #: FamilioPrepTool/FamilioPrepTool.py:132
-#, fuzzy
-#| msgid "unknown version"
 msgid "unknown (unknown)"
-msgstr "גרסה לא ידועה"
+msgstr "לא ידוע (לא ידוע)"
 
 #: FamilioPrepTool/FamilioPrepTool.py:134
 msgid ""
 "This value is written to MARR.TYPE when the family's relationship status in "
 "Gramps is 'Unknown'"
-msgstr ""
+msgstr "ערך זה נרשם ל־MARR.TYPE כאשר מצב קשר־קרבה משפחתי בגרמפס הוא 'לא ידוע'"
 
 #: FamilioPrepTool/FamilioPrepTool.py:189
 msgid "Prepare Familio export"
-msgstr ""
+msgstr "הכנת ייצוא Familio"
 
 #: FamilioPrepTool/FamilioPrepTool.py:194
 msgid "No attribute type set for _UID, skipping this step.\n"
-msgstr ""
+msgstr "לא הוגדר סוג מאפיין עבור _UID, צעד זה ידולג.\n"
 
 #: FamilioPrepTool/FamilioPrepTool.py:203
-#, fuzzy, python-format
-#| msgid "Setting attributes..."
+#, python-format
 msgid "Adding attribute '%s'...\n"
-msgstr "מתבצעת הגדרת מאפיינים..."
+msgstr "הוספת מאפיין '%s'...\n"
 
 #: FamilioPrepTool/FamilioPrepTool.py:204
-#, fuzzy
-#| msgid "Processing...\n"
 msgid "Processing people..."
-msgstr "מתבצע עיבוד...\n"
+msgstr "מתבצע עיבוד אנשים..."
 
 #: FamilioPrepTool/FamilioPrepTool.py:235
 #, python-format
@@ -5881,18 +5860,16 @@ msgid ""
 "Added '%(attr_type)s' attributes: %(count)d\n"
 "\n"
 msgstr ""
+"מאפייני '%(attr_type)s' שנוספו: %(count)d\n"
+"\n"
 
 #: FamilioPrepTool/FamilioPrepTool.py:251
-#, fuzzy
-#| msgid "Adding events '%s'..."
 msgid "Adding 'Marriage' events...\n"
-msgstr "מתבצעת הוספת '%s' אירועים..."
+msgstr "מתבצעת הוספת אירועי נישואין...\n"
 
 #: FamilioPrepTool/FamilioPrepTool.py:252
-#, fuzzy
-#| msgid "Parsing file..."
 msgid "Processing families..."
-msgstr "מתבצע ניתוח קובץ..."
+msgstr "מתבצע עיבוד משפחות..."
 
 #: FamilioPrepTool/FamilioPrepTool.py:289
 #, python-format
@@ -15980,36 +15957,28 @@ msgstr ""
 
 #: GWizardFileMerge/gwizardcompare.py:208
 #: GWizardFileMerge/gwizardmergedialog.py:586
-#, fuzzy
-#| msgid "Importing GEDCOM..."
 msgid "Incoming GEDCOM"
-msgstr "מייבא GEDCOM..."
+msgstr "GEDCOM נכנס"
 
 #: GWizardFileMerge/gwizardcompare.py:213
 #: GWizardFileMerge/gwizardmergedialog.py:593
-#, fuzzy, python-format
-#| msgid "Importing GEDCOM..."
+#, python-format
 msgid "Incoming GEDCOM: %s"
-msgstr "מייבא GEDCOM..."
+msgstr "GEDCOM נכנס: %s"
 
 #: GWizardFileMerge/gwizardcompare.py:215
 #: GWizardFileMerge/gwizardmergedialog.py:597
-#, fuzzy, python-format
-#| msgid "Error creating Family Tree: %s"
+#, python-format
 msgid "Current Family Tree: %s"
-msgstr "שגיאה ביצרת אילן־יוחסין: %s"
+msgstr "אילן־יוחסין נוכחי: %s"
 
 #: GWizardFileMerge/gwizardcompare.py:426
-#, fuzzy
-#| msgid "Populated"
 msgid "Populate Failed"
-msgstr "אכלוס"
+msgstr "אכלוס כשל"
 
 #: GWizardFileMerge/gwizardcompare.py:876
-#, fuzzy
-#| msgid "Merge"
 msgid "Merge..."
-msgstr "מיזוג"
+msgstr "מיזוג..."
 
 #: GWizardFileMerge/gwizardcompare.py:878
 msgid "Open the field-by-field merge dialog for the selected pair"
@@ -16017,10 +15986,8 @@ msgstr ""
 
 #: GWizardFileMerge/gwizardcompare.py:883
 #: GWizardFileMerge/gwizardcompare.py:1224
-#, fuzzy
-#| msgid "Add as a Wife"
 msgid "Add as New..."
-msgstr "הוספה כרעיה"
+msgstr "הוספה כחדש"
 
 #: GWizardFileMerge/gwizardcompare.py:885
 #: GWizardFileMerge/gwizardcompare.py:1226
@@ -16028,10 +15995,8 @@ msgid "Add the selected incoming person as a new person"
 msgstr ""
 
 #: GWizardFileMerge/gwizardcompare.py:926
-#, fuzzy
-#| msgid "All Records"
 msgid "Record"
-msgstr "כל הרשומות"
+msgstr "רשומות"
 
 #: GWizardFileMerge/gwizardcompare.py:932
 msgid "Born"
@@ -16043,17 +16008,13 @@ msgstr ""
 
 #: GWizardFileMerge/gwizardcompare.py:975
 #: GWizardFileMerge/gwizardmergedialog.py:740
-#, fuzzy
-#| msgid "Individual"
 msgid "Individual Details"
-msgstr "פרט"
+msgstr "פרטי יחיד"
 
 #: GWizardFileMerge/gwizardcompare.py:976
 #: GWizardFileMerge/gwizardmergedialog.py:813
-#, fuzzy
-#| msgid "Family Relation Types"
 msgid "Family Relations"
-msgstr "משפחה יוחסה סוג"
+msgstr "קשרים משפחתיים"
 
 #: GWizardFileMerge/gwizardcompare.py:978
 #: GWizardFileMerge/gwizardmergedialog.py:859
@@ -16061,14 +16022,8 @@ msgid "Events & Other Records"
 msgstr ""
 
 #: GWizardFileMerge/gwizardcompare.py:1216
-#, fuzzy
-#| msgid ""
-#| "No\n"
-#| "Matches"
 msgid "Not a Match"
-msgstr ""
-"לא נמצאו\n"
-"התאמות"
+msgstr "לא התאמה"
 
 #: GWizardFileMerge/gwizardcompare.py:1219
 msgid ""
@@ -16077,103 +16032,78 @@ msgid ""
 msgstr ""
 
 #: GWizardFileMerge/gwizardcompare.py:1232
-#, fuzzy, python-format
-#| msgid "Differences"
+#, python-format
 msgid "Differences: %d of %d"
-msgstr "הבדלים"
+msgstr "שונויות: %d מתוך %d"
 
 #: GWizardFileMerge/gwizardcompare.py:1484
-#, fuzzy
-#| msgid "none"
 msgid "(none)"
-msgstr "אין"
+msgstr "(אין)"
 
 #: GWizardFileMerge/gwizardcompare.py:1648
-#, fuzzy, python-format
-#| msgid "found: %s"
+#, python-format
 msgid "Gender: %s"
-msgstr "נמצא: %s"
+msgstr "מגדר: %s"
 
 #: GWizardFileMerge/gwizardcompare.py:1650
-#, fuzzy, python-format
-#| msgid "   N-ID: %s"
+#, python-format
 msgid "ID: %s"
-msgstr "   N-ID: %s"
+msgstr "מזהה: %s"
 
 #: GWizardFileMerge/gwizardcompare.py:1677
-#, fuzzy, python-format
-#| msgid "FamilySearch.org"
+#, python-format
 msgid "FamilySearch: %s"
-msgstr "FamilySearch.org"
+msgstr "FamilySearch: %s"
 
 #: GWizardFileMerge/gwizardcompare.py:1751
 #: GWizardFileMerge/gwizardcompare.py:1768
 #: GWizardFileMerge/gwizardmergedialog.py:451 HistContext/HistContext.py:407
-#, fuzzy, python-format
-#| msgid "Added %s: %s "
+#, python-format
 msgid "%s: %s"
-msgstr "נוסף %s: %s "
+msgstr "%s: %s"
 
 #: GWizardFileMerge/gwizardcompare.py:2008
-#, fuzzy
-#| msgid "Add as a Child"
 msgid "Add as New failed"
-msgstr "הוספת כצאצא"
+msgstr "הוספה כחדש כשלה"
 
 #: GWizardFileMerge/gwizardgedcom.py:351
 #: GWizardFileMerge/gwizardmergedialog.py:745
-#, fuzzy
-#| msgid "Rename Given Names"
 msgid "Given Name"
-msgstr "שינוי שמות פרטיים"
+msgstr "שם פרטי"
 
 #: GWizardFileMerge/gwizardgedcom.py:377
 #: GWizardFileMerge/gwizardmergedialog.py:761
-#, fuzzy
-#| msgid "Surnames Index"
 msgid "Surname Prefix"
-msgstr "מפתח שם משפחה"
+msgstr "קדומת שם משפחה"
 
 #: GWizardFileMerge/gwizardgedcom.py:1068
 msgid "GWizard Data Merge"
 msgstr ""
 
 #: GWizardFileMerge/gwizardlauncher.py:113
-#, fuzzy
-#| msgid "Genealogy Online"
 msgid "Genealogy files"
-msgstr "Genealogy Online"
+msgstr "קובצי חקר־יוחסין"
 
 #: GWizardFileMerge/gwizardlauncher.py:129
-#, fuzzy
-#| msgid "Select filter to restrict people"
 msgid "Select File to Compare"
-msgstr "בחירת מסנן להגבלת האנשים"
+msgstr "בחירת קובץ לשהוואה"
 
 #: GWizardFileMerge/gwizardlauncher.py:158
-#, fuzzy
-#| msgid "The selected file is a directory, not a file."
 msgid "The selected file is missing."
-msgstr "הקובץ שנבחר הוא 'מחיצה', לא 'קובץ'."
+msgstr "הקובץ שנבחר חסר."
 
 #: GWizardFileMerge/gwizardlauncher.py:161
-#, fuzzy
-#| msgid "Could not reach the server: check the Server URL. (%s)"
 msgid "Could not read the selected file."
-msgstr "השרת לא נגיש: נא לבדוק את כתובת ה־URL של השרת. (%s)"
+msgstr "לא ניתן לקרוא את הקובץ שנבחר."
 
 #: GWizardFileMerge/gwizardlauncher.py:201
-#, fuzzy
-#| msgid "Loading the data"
 msgid "Loading Data Merge"
-msgstr "טעינת הנתונים"
+msgstr "טעינת נתוני מיזוג"
 
 #: GWizardFileMerge/gwizardlauncher.py:202
 #: GWizardFileMerge/gwizardlauncher.py:206
-#, fuzzy
-#| msgid "Reading file list..."
 msgid "Reading the selected file..."
-msgstr "מתבצעת קריאת רשימת קבצים..."
+msgstr "מתבצעת קריאת הקבצים שנחרו..."
 
 #: GWizardFileMerge/gwizardlauncher.py:214
 msgid "Load Failed"
@@ -16184,16 +16114,13 @@ msgid "Building the comparison window..."
 msgstr ""
 
 #: GWizardFileMerge/gwizardmergedialog.py:256
-#, fuzzy
-#| msgid "Untitled"
 msgid "Untitled source"
-msgstr "ללא כותרת"
+msgstr "מקור ללא כותרת"
 
 #: GWizardFileMerge/gwizardmergedialog.py:265
-#, fuzzy, python-format
-#| msgid ", page %s"
+#, python-format
 msgid "page %s"
-msgstr ", עמוד %s"
+msgstr "עמוד %s"
 
 #: GWizardFileMerge/gwizardmergedialog.py:287
 #, python-format
@@ -16207,22 +16134,17 @@ msgid "none"
 msgstr "אין"
 
 #: GWizardFileMerge/gwizardmergedialog.py:327
-#, fuzzy, python-format
-#| msgid "Sources?"
+#, python-format
 msgid "Sources: %s"
-msgstr "מקורות?"
+msgstr "מקורות: %s"
 
 #: GWizardFileMerge/gwizardmergedialog.py:377
-#, fuzzy
-#| msgid "Media Merge"
 msgid "GWizard Merge"
-msgstr "מיזוג מדיה"
+msgstr "מיזוג GWizard"
 
 #: GWizardFileMerge/gwizardmergedialog.py:385
-#, fuzzy
-#| msgid "No data available in table"
 msgid "No source database available for merge"
-msgstr "אין נתונים זמין בטבלה"
+msgstr "אין מסד־נתונים מקור זמין למיזוג"
 
 #: GWizardFileMerge/gwizardmergedialog.py:394
 #, fuzzy, python-format

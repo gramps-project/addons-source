@@ -4,13 +4,15 @@
 # Mindaugas Baranauskas <opensuse.lietuviu.kalba@gmail.com>, 2013.
 # Tadas Masiulionis <tadzikaz@gmail.com>, 2025.
 # openSUSE Lietuviškai <opensuse.lietuviu.kalba@gmail.com>, 2026.
+# Tadas Masiulionis <tadasmasiulionis@users.noreply.hosted.weblate.org>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: lt\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-14 11:59-0800\n"
-"PO-Revision-Date: 2026-01-04 20:01+0000\n"
-"Last-Translator: openSUSE Lietuviškai <opensuse.lietuviu.kalba@gmail.com>\n"
+"PO-Revision-Date: 2026-12-12 12:54+0000\n"
+"Last-Translator: Tadas Masiulionis "
+"<tadasmasiulionis@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Lithuanian <https://hosted.weblate.org/projects/gramps-"
 "project/addons/lt/>\n"
 "Language: lt\n"
@@ -19,14 +21,14 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
 "(n%100<10 || n%100>=20) ? 1 : 2);\n"
-"X-Generator: Weblate 5.15.1\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 "Generated-By: pygettext.py 1.4\n"
 "X-Poedit-Language: Lithuanian\n"
 "X-Poedit-Country: LITHUANIA\n"
 
 #: AllNamesQuickview/AllNames.gpr.py:4 AllNamesQuickview/AllNames.py:51
 msgid "All Names of All People"
-msgstr ""
+msgstr "Visų asmenų vardai"
 
 #: AllNamesQuickview/AllNames.gpr.py:5
 msgid "Display all names of all people"
@@ -43,16 +45,16 @@ msgstr "Iš viso vardų %d"
 
 #: AncestorFill/AncestorFill.gpr.py:9
 msgid "AncestorFill"
-msgstr ""
+msgstr "Protėvių užpildymas"
 
 #: AncestorFill/AncestorFill.gpr.py:10
 msgid "Report on the filling of the tree"
-msgstr ""
+msgstr "Giminės medžio užpildymo ataskaita"
 
 #: AncestorFill/AncestorFill.py:189
 #, python-format
 msgid "AncestorFill for %s"
-msgstr ""
+msgstr "Protėvių medžio užpildymas: %s"
 
 #: AncestorFill/AncestorFill.py:205
 msgid "Generation "
@@ -60,31 +62,31 @@ msgstr "Karta "
 
 #: AncestorFill/AncestorFill.py:206
 msgid "Number of Ancestors found "
-msgstr ""
+msgstr "Rastų protėvių skaičius "
 
 #: AncestorFill/AncestorFill.py:207
 msgid "Percent of Ancestors found "
-msgstr ""
+msgstr "Rastų protėvių procentinė dalis "
 
 #: AncestorFill/AncestorFill.py:208
 msgid "Number of unique Ancestors found "
-msgstr ""
+msgstr "Rastų unikalių protėvių skaičius "
 
 #: AncestorFill/AncestorFill.py:209
 msgid "Number of theoretical Ancestors "
-msgstr ""
+msgstr "Teorinių protėvių skaičius "
 
 #: AncestorFill/AncestorFill.py:210
 msgid "Pedigree Collapse "
-msgstr ""
+msgstr "Diagramos sutraukimas "
 
 #: AncestorFill/AncestorFill.py:253
 msgid "Total Number of Ancestors found "
-msgstr ""
+msgstr "Bendras rastų protėvių skaičius "
 
 #: AncestorFill/AncestorFill.py:255
 msgid "Total Number of unique Ancestors found "
-msgstr ""
+msgstr "Bendras rastų unikalių protėvių skaičius "
 
 #: AncestorFill/AncestorFill.py:259
 msgid ""
@@ -93,6 +95,10 @@ msgid ""
 "Note: This report only counts ancestors with a parent-child relationship of "
 "birth."
 msgstr ""
+"\n"
+"\n"
+"Pastaba: į šią ataskaitą įtraukiami tik tie protėviai, su kuriais sieja "
+"biologinio tėvystės ar motinystės ryšys."
 
 #: AncestorFill/AncestorFill.py:305
 msgid "Filled digit"
@@ -136,282 +142,232 @@ msgstr "Stilius, naudojamas puslapio antraštei."
 
 #: AncestryTableReport/AncestryTableReport.gpr.py:3
 msgid "Ancestry Table"
-msgstr ""
+msgstr "Protėvių lentelė"
 
 #: AncestryTableReport/AncestryTableReport.gpr.py:4
-#, fuzzy
-#| msgid "Produces descendants lines of a person"
 msgid "Produces a table of ancestry about a person"
-msgstr "Sukuria asmens palikuonių linijas"
+msgstr "Sudaro asmens protėvių lentelę"
 
 #: AncestryTableReport/AncestryTableReport.py:133
 #, python-format
 msgid "Person %(name)s is not in the Database"
-msgstr ""
+msgstr "Asmens %(name)s duombazėje nėra"
 
 #: AncestryTableReport/AncestryTableReport.py:277
-#, fuzzy, python-format
-#| msgid "The style used for names"
+#, python-format
 msgid "Ancestry Table Report for %(name)s"
-msgstr "Vardams naudojamas stilius"
+msgstr "Protėvių lentelės ataskaita: %(name)s"
 
 #: AncestryTableReport/AncestryTableReport.py:311
-#, fuzzy, python-format
-#| msgid "Generation "
+#, python-format
 msgid "Generation %(gen_number)d"
-msgstr "Karta "
+msgstr "Karta %(gen_number)d"
 
 #: AncestryTableReport/AncestryTableReport.py:360
-#, fuzzy, python-format
-#| msgid "Number of Persons: %s"
+#, python-format
 msgid "Number of Ancestors for %(name)s"
-msgstr "Asmenų skaičius: %s"
+msgstr "%(name)s protėvių skaičius"
 
 #: AncestryTableReport/AncestryTableReport.py:370
 #: NumberOfAncestorsQuickview/NumberOfAncestorsQuickview.py:54
 #: NumberOfDescendantsQuickview/NumberOfDescendantsQuickview.py:87
 #: NumberOfDescendantsQuickview/NumberOfDescendantsQuickview.py:94
-#, fuzzy
 msgid "Generation"
-msgstr "Paprastas"
+msgstr "Karta"
 
 #: AncestryTableReport/AncestryTableReport.py:472
 msgid "To start a new page after each generation."
-msgstr ""
+msgstr "Pradėti naują puslapį po kiekvienos kartos."
 
 #: AncestryTableReport/AncestryTableReport.py:475
-#, fuzzy
-#| msgid "Ancestor generations"
 msgid "Number of ancestors per generation"
-msgstr "Protėvių kartos"
+msgstr "Protėvių skaičius kiekvienoje kartoje"
 
 #: AncestryTableReport/AncestryTableReport.py:476
-#, fuzzy
-#| msgid "Whether to display the theoretical number of ancestor by generation"
 msgid "Add a page with tne number of ancestors per generation."
-msgstr "Ar rodyti teorinį protėvių skaičių pagal kartas"
+msgstr "Pridėti puslapį su protėvių skaičiumi kiekvienoje kartoje."
 
 #: AncestryTableReport/AncestryTableReport.py:495
 msgid "Mask the name of the calendar in the dates"
-msgstr ""
+msgstr "Paslėpti kalendoriaus pavadinimą datose"
 
 #: AncestryTableReport/AncestryTableReport.py:496
 msgid ""
 "By default, except for gregorian dates, Gramps shows the name of the "
 "calendar in the dates."
 msgstr ""
+"Pagal numatytuosius nustatymus, išskyrus Grigaliaus kalendoriaus datas, "
+"Gramps prie datų nurodo kalendoriaus pavadinimą."
 
 #: AncestryTableReport/AncestryTableReport.py:519
 #: RepositoriesReport/RepositoriesReport.py:175
 #: RepositoriesReport/RepositoriesReportAlt.py:509
 #: SourcesCitationsReport/SourcesCitationsReport.py:480
-#, fuzzy
-#| msgid "The style used for the title of the page."
 msgid "The style used for the title of the report."
-msgstr "Stilius, naudojamas puslapio antraštei."
+msgstr "Ataskaitos pavadinimo stilius."
 
 #: AncestryTableReport/AncestryTableReport.py:541
-#, fuzzy
-#| msgid "The style used for the title of the page."
 msgid "The style used for the Sosa number of the paternal branch."
-msgstr "Stilius, naudojamas puslapio antraštei."
+msgstr "Tėvinės giminės šakos Sosa numerio atvaizdavimo stilius."
 
 #: AncestryTableReport/AncestryTableReport.py:552
-#, fuzzy
-#| msgid "The style used for the title of the page."
 msgid "The style used for the Sosa number of the maternal branch."
-msgstr "Stilius, naudojamas puslapio antraštei."
+msgstr "Motininės giminės šakos Sosa numerio atvaizdavimo stilius."
 
 #: AncestryTableReport/AncestryTableReport.py:562
-#, fuzzy
-#| msgid "The style used for the title of the page."
 msgid "The style used for the data of the males."
-msgstr "Stilius, naudojamas puslapio antraštei."
+msgstr "Vyrų duomenų atvaizdavimo stilius."
 
 #: AncestryTableReport/AncestryTableReport.py:572
-#, fuzzy
-#| msgid "The style used for the title of the page."
 msgid "The style used for the data of the females."
-msgstr "Stilius, naudojamas puslapio antraštei."
+msgstr "Moterų duomenų atvaizdavimo stilius."
 
 #: AncestryTableReport/AncestryTableReport.py:583
-#, fuzzy
-#| msgid "The style used for names."
 msgid "The style used for the marriage."
-msgstr "Vardams naudojamas stilius."
+msgstr "Stilius taikomas santuokai."
 
 #: AncestryTableReport/AncestryTableReport.py:593
 msgid ""
 "The style used for an empty row.\n"
 "To enlarge the height of the empty row, just increse the size of the police."
 msgstr ""
+"Tuščiai eilutei naudojamas stilius.\n"
+"Norėdami padidinti tuščios eilutės aukštį, tiesiog padidinkite šrifto dydį."
 
 #: AncestryTableReport/AncestryTableReport.py:632
-#, fuzzy
-#| msgid "The style used for the title of the page."
 msgid ""
 "The style used for the header table of the number of ancestors per "
 "generation."
-msgstr "Stilius, naudojamas puslapio antraštei."
+msgstr "Protėvių skaičiaus pagal kartas antraštės lentelės stilius."
 
 #: AncestryTableReport/AncestryTableReport.py:643
-#, fuzzy
-#| msgid "The style used for the title of the page."
 msgid "The style used for the number of ancestors per generation."
-msgstr "Stilius, naudojamas puslapio antraštei."
+msgstr "Protėvių skaičiaus pagal kartas stilius."
 
 #: AncestryTableReport/AncestryTableReport.py:654
-#, fuzzy
-#| msgid "The style used for the title of the page."
 msgid ""
 "The style used for the total line of the number of ancestors per generation."
-msgstr "Stilius, naudojamas puslapio antraštei."
+msgstr "Kiekvienos kartos bendro protėvių skaičiaus eilutės stilius."
 
 #: AnniversariesGramplet/AnniversariesGramplet.gpr.py:24
 #: AnniversariesGramplet/AnniversariesGramplet.gpr.py:32
-#, fuzzy
-#| msgid "Inverse"
 msgid "Anniversaries"
-msgstr "Atvirkštinis"
+msgstr "Metinės"
 
 #: AnniversariesGramplet/AnniversariesGramplet.gpr.py:25
-#, fuzzy
-#| msgid "a gramplet that displays the birthdays of the living people"
 msgid "A gramplet that displays the anniversaries of events"
-msgstr "grampletas, rodanti gyvų žmonių gimtadienius"
+msgstr "Grampletas, rodantis įvykių metines"
 
 #: AnniversariesGramplet/AnniversariesGramplet.py:52
 msgid "Double-click on a row to edit the event."
-msgstr ""
+msgstr "Norėdami taisyti įvykį, dukart spustelėkite eilutę."
 
 #: AnniversariesGramplet/AnniversariesGramplet.py:59
-#, fuzzy
-#| msgid "Other participants"
 msgid "Participant"
-msgstr "Kiti dalyviai"
+msgstr "Dalyvis"
 
 #: ArchiveAssist/ArchiveAssist.gpr.py:22
 msgid ""
 "Parses strings from Riksarkivet and ArkivDigital to create sources and "
 "citations."
 msgstr ""
+"Apdoroja Riksarkivet ir ArkivDigital duomenis, kad sukurtų šaltinius ir jų "
+"citatas."
 
 #: ArchiveAssist/ArchiveAssist.gpr.py:26
-#, fuzzy
-#| msgid "Archive file"
 msgid "Archive Assist"
-msgstr "Archyvo rinkmena"
+msgstr "Archyvavimo pagalba"
 
 #: AssociationsTool/associationstool.gpr.py:43
 msgid "Check Associations data"
-msgstr ""
+msgstr "Patikrinti sąsajų duomenis"
 
 #: AssociationsTool/associationstool.gpr.py:44
 msgid "Display all person Associations in a sortable, hotlinked table"
 msgstr ""
+"Rodyti visas asmenų sąsajas surūšiuojamoje lentelėje su aktyviosiomis "
+"nuorodomis"
 
 #: AssociationsTool/associationstool.py:130
 msgid "Associations state tool"
-msgstr ""
+msgstr "Susiejimų būsenos įrankis"
 
 #: AssociationsTool/associationstool.py:181
-#, fuzzy, python-format
-#| msgid "Error creating note"
+#, python-format
 msgid "Error initializing data: %s"
-msgstr "Klaida sukuriant pastabą"
+msgstr "Klaida įkeliant duomenis: %s"
 
 #: AssociationsTool/associationstool.py:222
-#, fuzzy, python-format
-#| msgid "Error creating note"
+#, python-format
 msgid "Error processing person %s: %s"
-msgstr "Klaida sukuriant pastabą"
+msgstr "Klaida apdorojant asmenį %s: %s"
 
 #: AssociationsTool/associationstool.py:252
-#, fuzzy
-#| msgid "Process relationships..."
 msgid "Processing associations..."
-msgstr "Apdorojami ryšiai..."
+msgstr "Apdorojami susiejimai…"
 
 #: AssociationsTool/associationstool.py:257
-#, fuzzy, python-format
-#| msgid "Failed to copy web files : %s"
+#, python-format
 msgid "Could not create progress dialog: %s"
-msgstr "Nepavyko nukopijuoti tinklapio rinkmenas : %s"
+msgstr "Nepavyko sukurti eigos dialogo lango: %s"
 
 #: AssociationsTool/associationstool.py:281
-#, fuzzy, python-format
-#| msgid "Produces descendants lines of a person"
+#, python-format
 msgid "Processing %d of %d persons"
-msgstr "Sukuria asmens palikuonių linijas"
+msgstr "Apdorojama %d iš %d asmenų"
 
 #: AssociationsTool/associationstool.py:347
 #, python-format
 msgid "Error displaying associations: %s"
-msgstr ""
+msgstr "Klaida rodant sąsajas: %s"
 
 #: AssociationsTool/associationstool.py:365
 #: AssociationsTool/associationstool.py:448
-#, fuzzy
-#| msgid "First name:"
 msgid "Starting Name"
-msgstr "Vardas:"
+msgstr "Pradinis vardas"
 
 #: AssociationsTool/associationstool.py:368
 #: AssociationsTool/associationstool.py:451
 msgid "Associate"
-msgstr ""
+msgstr "Susijęs asmuo"
 
 #: AssociationsTool/associationstool.py:427
 #: AssociationsTool/associationstool.py:459
 #, python-format
 msgid "Total associations found: %d"
-msgstr ""
+msgstr "Iš viso rasta sąsajų: %d"
 
 #: AssociationsTool/associationstool.py:553
-#, fuzzy
-#| msgid "Edit tags"
 msgid "Edit Starting Person"
-msgstr "Keisti gaires"
+msgstr "Taisyti pradinį vardą"
 
 #: AssociationsTool/associationstool.py:554
 msgid "Edit Associate Person"
-msgstr ""
+msgstr "Taisyti susietą asmenį"
 
 #: AssociationsTool/associationstool.py:555
-#, fuzzy
-#| msgid "Edit selection"
 msgid "Edit Association"
-msgstr "Keisti pasirinkimą"
+msgstr "Taisyti sąsają"
 
 #: AssociationsTool/associationstool.py:557
-#, fuzzy
-#| msgid "Copy link to clipboard"
 msgid "Copy row to clipboard"
-msgstr "Kopijuoti nuorodą į iškarpinę"
+msgstr "Kopijuoti eilutę į iškarpinę"
 
 #: AssociationsTool/associationstool.py:558
-#, fuzzy
-#| msgid "Estimated date"
 msgid "Create Note from row"
-msgstr "Įvertinta data"
+msgstr "Sukurti pastabą iš eilutės"
 
 #: AssociationsTool/associationstool.py:672
-#, fuzzy
-#| msgid "Animation"
 msgid "Association:"
-msgstr "Animavimas"
+msgstr "Sąsaja:"
 
 #: AssociationsTool/associationstool.py:673
-#, fuzzy
-#| msgid "Set as Active person"
 msgid "Starting Person"
-msgstr "Nustatyti aktyvų asmenį"
+msgstr "Pradinis asmuo"
 
 #: AssociationsTool/associationstool.py:675
-#, fuzzy
-#| msgid "Lines type"
 msgid "Link type"
-msgstr "Linijos rūšis"
+msgstr "Nuorodos rūšis"
 
 #: AttachSourceTool/AttachSourceTool.gpr.py:26
 #: AttachSourceTool/AttachSourceTool.py:137
@@ -421,7 +377,7 @@ msgstr "Pridėti šaltinį"
 
 #: AttachSourceTool/AttachSourceTool.gpr.py:27
 msgid "Attaches a shared source to multiple objects."
-msgstr ""
+msgstr "Priskiria bendrą šaltinį keliems objektams."
 
 #: AttachSourceTool/AttachSourceTool.py:70
 #: AvatarGenerator/AvatarGenerator.py:86
@@ -505,11 +461,11 @@ msgstr "Atvaizdas asmenims su nežinoma lytimi."
 
 #: AvatarGenerator/AvatarGenerator.py:78
 msgid "Image for males."
-msgstr "Atvaizdas vyrams"
+msgstr "Vyrų atvaizdas."
 
 #: AvatarGenerator/AvatarGenerator.py:82
 msgid "Image for females"
-msgstr "Atvaizdas moterims"
+msgstr "Moterų atvaizdas"
 
 #: AvatarGenerator/AvatarGenerator.py:95
 msgid "Remove images from people"
@@ -538,11 +494,11 @@ msgstr "Pašalinti personažo atvaizdus..."
 #: MediaReport/media_report.py:112 MediaReport/media_report.py:119
 #: MediaReport/media_report.py:125 RemoveTagTool/RemoveTagTool.py:271
 msgid "INFO"
-msgstr ""
+msgstr "INFO"
 
 #: AvatarGenerator/AvatarGenerator.py:211
 msgid "No media was removed."
-msgstr ""
+msgstr "Nė viena nuotrauka nebuvo pašalinta."
 
 #: AvatarGenerator/AvatarGenerator.py:213
 #, python-brace-format
@@ -566,7 +522,7 @@ msgstr "Pridėti personažo atvaizdus..."
 #: AvatarGenerator/AvatarGenerator.py:314
 #, python-brace-format
 msgid "{} avatar images were sucessfully added."
-msgstr "{} personažo atvaizdai buvo sėkmingai pridėti."
+msgstr "{} personažo atvaizdai sėkmingai pridėti."
 
 #: AvatarGenerator/AvatarGenerator.py:318
 msgid "There was no avatar image to add. "
@@ -629,37 +585,43 @@ msgstr ""
 #: Betawhatsnext/Betawhatsnext.py:55
 msgid "Create and load an empty new tree to import a backup (or"
 msgstr ""
+"Sukurkite ir atverkite naują tuščią giminės medį, į kurį galėsite įkelti "
+"atsarginę kopiją (arba"
 
 #: Betawhatsnext/Betawhatsnext.py:56
 msgid ""
 " GEDCOM file) from another genealogical tool.\n"
 "\n"
 msgstr ""
+" GEDCOM rinkmeną) iš kitos genealoginės programos.\n"
+"\n"
 
 #: Betawhatsnext/Betawhatsnext.py:70
 msgid ""
 "Use the \"Configure\" in the \"View\" menu to change the Gramplet options."
 msgstr ""
+"Norėdami pakeisti Gramplet parinktis, pasirinkite „Rodinys“ meniu komandą „"
+"Nustatyti“."
 
 #: Betawhatsnext/Betawhatsnext.py:86
 msgid "Search Quota "
-msgstr ""
+msgstr "Paieškų skaičiaus apribojimas "
 
 #: Betawhatsnext/Betawhatsnext.py:92
 msgid "Depth per loop"
-msgstr ""
+msgstr "Gylis per ciklą"
 
 #: Betawhatsnext/Betawhatsnext.py:98
 msgid "Pause search expansion"
-msgstr ""
+msgstr "Pristabdyti paieškos plėtimą"
 
 #: Betawhatsnext/Betawhatsnext.py:105
 msgid "Completed Person"
-msgstr ""
+msgstr "Apdorotas asmuo"
 
 #: Betawhatsnext/Betawhatsnext.py:112
 msgid " Completed offspring Families"
-msgstr ""
+msgstr " Apdorotos palikuonių šeimos"
 
 #: Betawhatsnext/Betawhatsnext.py:118
 msgid "Ignore Person or Family"
@@ -715,7 +677,7 @@ msgstr "Trūksta gimimo įvykio."
 
 #: Betawhatsnext/Betawhatsnext.py:505
 msgid "Add via the Events tab of the Edit Person dialog."
-msgstr ""
+msgstr "Pridėti per asmens taisymo lango skirtuką Įvykiai."
 
 #: Betawhatsnext/Betawhatsnext.py:582
 msgid "relationship type unknown"
@@ -723,32 +685,32 @@ msgstr "ryšio rūšis nežinoma"
 
 #: Betawhatsnext/Betawhatsnext.py:592
 msgid "Add via the Events tab of the Edit Family dialog."
-msgstr ""
+msgstr "Pridėti per šeimos taisymo lango skirtuką Įvykiai."
 
 #: Betawhatsnext/Betawhatsnext.py:621
 msgid "591 family not complete"
-msgstr ""
+msgstr "591 neapdorota šeima"
 
 #: Betawhatsnext/Betawhatsnext.py:642
 msgid "place unknown for the Event"
-msgstr ""
+msgstr "Įvykio vieta nežinoma"
 
 #: Betawhatsnext/Betawhatsnext.py:655
 msgid "A partner relationship exists but the spouse is missing"
-msgstr ""
+msgstr "Nurodytas partnerystės ryšys, tačiau sutuoktinis neįvestas"
 
 #: Betawhatsnext/Betawhatsnext.py:657 Betawhatsnext/Betawhatsnext.py:661
 #: Betawhatsnext/Betawhatsnext.py:665
 msgid "Add missing partner using the Edit Family dialog."
-msgstr ""
+msgstr "Pridėkite trūkstamą partnerį naudojant šeimos taisymo langą."
 
 #: Betawhatsnext/Betawhatsnext.py:660
 msgid "Father missing from the parent family"
-msgstr ""
+msgstr "Tėvas nenurodytas tėvų šeimoje"
 
 #: Betawhatsnext/Betawhatsnext.py:664
 msgid "Mother missing from the parent family"
-msgstr ""
+msgstr "Motina nenurodyta tėvų šeimoje"
 
 #: Betawhatsnext/Betawhatsnext.py:668
 msgid "Parent family is unknown."
@@ -818,11 +780,11 @@ msgstr "Paspaudus šį mygtuką, išeisite be pakeitimų šeimoje."
 
 #: BirthOrder/birthorder.glade:256
 msgid "Current sort"
-msgstr "Dabartinis rūšiavimas"
+msgstr "Dabartinis rikiavimas"
 
 #: BirthOrder/birthorder.glade:267
 msgid "Proposed sort"
-msgstr "Siūlomas rūšiavimas"
+msgstr "Siūlomas rikiavimas"
 
 #: BirthOrder/birthorder.glade:333
 msgid ""
@@ -877,20 +839,18 @@ msgid "a gramplet that displays the birthdays of the living people"
 msgstr "grampletas, rodanti gyvų žmonių gimtadienius"
 
 #: BirthdaysGramplet/BirthdaysGramplet.py:47
-#, fuzzy
-#| msgid "Sort by "
 msgid "Sort birthdays by"
-msgstr "Rikiuoti pagal "
+msgstr "Rikiuoti gimtadienius pagal"
 
 #: BirthdaysGramplet/BirthdaysGramplet.py:49
 #: DateOfDeathGramplet/DateOfDeathGramplet.py:42
 msgid "Proximity to current date"
-msgstr ""
+msgstr "Laiko artumas dabartinei datai"
 
 #: BirthdaysGramplet/BirthdaysGramplet.py:50
 #: DateOfDeathGramplet/DateOfDeathGramplet.py:43
 msgid "Month and day"
-msgstr ""
+msgstr "Mėnuo ir diena"
 
 #: BirthdaysGramplet/BirthdaysGramplet.py:53
 msgid "Ignore birthdays with tag"
@@ -1028,16 +988,15 @@ msgstr "Pridėkite Pasirinktus Įvykius"
 #: CalculateEstimatedDates/CalculateEstimatedDates.py:212
 msgid "Remove Events, Notes, and Source and Reselect Data"
 msgstr ""
-"Pašalinti Įvykius, Pastabas ir Šaltinius, bei  pakartotinai  Pažymėti "
-"Duomenis"
+"Pašalinti įvykius, pastabas ir šaltinius bei pasirinkti duomenis iš naujo"
 
 #: CalculateEstimatedDates/CalculateEstimatedDates.py:213
 msgid ""
 "Are you sure you want to remove previous events, notes, and source and "
 "reselect data?"
 msgstr ""
-"Ar įsitikinę, kad norite pašalinti  prieš tai buvusius įvykius, pastabas ir "
-"šaltinius, bei pakartotinai pažymėti duomenis?"
+"Ar tikrai norite pašalinti ankstesnius įvykius, pastabas ir šaltinius bei iš "
+"naujo pasirinkti duomenis?"
 
 #: CalculateEstimatedDates/CalculateEstimatedDates.py:214
 msgid "Remove and Run Select Again"
@@ -1104,7 +1063,7 @@ msgstr "Pridėti mirties įvykį"
 
 #: CalculateEstimatedDates/CalculateEstimatedDates.py:445
 msgid "No events to be added."
-msgstr "Nebuvo pridėta jokio  įvykio."
+msgstr "Nėra pridėtinų įvykių."
 
 #: CalculateEstimatedDates/CalculateEstimatedDates.py:489
 msgid "Selecting... "
@@ -1118,12 +1077,12 @@ msgstr "Pridedami įvykiai '%s'..."
 #: CalculateEstimatedDates/CalculateEstimatedDates.py:516
 #, python-format
 msgid "Added birth event based on %(evidence)s, from %(name)s"
-msgstr "Pridėtas gimimo įvykis remiantis %(evidence)s,  iš %(name)s"
+msgstr "Pridėtas gimimo įvykis remiantis %(evidence)s iš %(name)s"
 
 #: CalculateEstimatedDates/CalculateEstimatedDates.py:519
 #, python-format
 msgid "Added birth event based on %s"
-msgstr "pridėtas gimimo įvykis remiantis  %s"
+msgstr "Pridėtas gimimo įvykis remiantis %s"
 
 #: CalculateEstimatedDates/CalculateEstimatedDates.py:521
 msgid "Estimated birth date"
@@ -1137,7 +1096,7 @@ msgstr "Pridėtas mirties įvykis remiantis  %(evidence)s, iš %(person)s"
 #: CalculateEstimatedDates/CalculateEstimatedDates.py:534
 #, python-format
 msgid "Added death event based on %s"
-msgstr "Pridėta mirties įvykis remiantis  %s"
+msgstr "Pridėtas mirties įvykis remiantis %s"
 
 #: CalculateEstimatedDates/CalculateEstimatedDates.py:536
 msgid "Estimated death date"
@@ -1145,7 +1104,7 @@ msgstr "Įvertinta mirties data"
 
 #: CalculateEstimatedDates/CalculateEstimatedDates.py:553
 msgid " Done! Committing..."
-msgstr "Baigta! Siunčiama..."
+msgstr " Atlikta! Išsaugomi pakeitimai..."
 
 #: CalculateEstimatedDates/CalculateEstimatedDates.py:559
 #, python-format
@@ -1163,27 +1122,27 @@ msgstr "Įvertinta data"
 
 #: ChangeGivenNames/ChangeGivenNames.gpr.py:37
 msgid "Fix Capitalization of Given Names"
-msgstr ""
+msgstr "Pataisyti vardų rašybą didžiosiomis ir mažosiomis raidėmis"
 
 #: ChangeGivenNames/ChangeGivenNames.gpr.py:39
 msgid ""
 "Searches the entire database and attempts to fix capitalization of the given "
 "names."
 msgstr ""
+"Atliekama visos duombazės paieška ir bandoma pataisyti vardų rašybą "
+"didžiosiomis ir mažosiomis raidėmis."
 
 #: ChangeGivenNames/ChangeGivenNames.py:66
 msgid "manual|Fix_Capitalization_of_Given_Names..."
 msgstr ""
 
 #: ChangeGivenNames/ChangeGivenNames.py:105
-#, fuzzy
-#| msgid "Checking Place Titles"
 msgid "Checking Given Names"
-msgstr "Tikrinti vietovių antraštes"
+msgstr "Tikrinami vardai"
 
 #: ChangeGivenNames/ChangeGivenNames.py:107
 msgid "Searching given names"
-msgstr ""
+msgstr "Ieškomi vardai"
 
 #: ChangeGivenNames/ChangeGivenNames.py:204
 msgid "Affected Names"
@@ -1215,12 +1174,12 @@ msgstr ""
 
 #: ChatWithTree/ChatWithTree.py:149
 msgid "Type a message..."
-msgstr ""
+msgstr "Parašyti pranešimą..."
 
 #: ChatWithTree/ChatWithTree.py:153 GrampsAssistant/grampsassistant.py:223
 #: GrampsAssistant/grampsassistant.py:931
 msgid "Send"
-msgstr ""
+msgstr "Siųsti"
 
 #: ChatWithTree/ChatWithTree.py:163
 msgid "Chat with Tree initialized.                 Type /help for help."
@@ -1234,48 +1193,48 @@ msgstr ""
 
 #: ChatWithTree/ChatWithTree.py:472
 msgid "The chatbot is currently processing a query. Please wait."
-msgstr ""
+msgstr "Pokalbių robotas šiuo metu apdoroja užklausą. Palaukite."
 
 #: ChatWithTree/ChatWithTree.py:499
 msgid "An error occurred while processing your query."
-msgstr ""
+msgstr "Apdorojant jūsų užklausą įvyko klaida."
 
 #: ChatWithTree/chatwithllm.py:119
 #, python-brace-format
 msgid "Tree: '{}'"
-msgstr ""
+msgstr "Medis: '{}'"
 
 #: CheckPlaceTitles/checkplacetitles.glade:56
 msgid "Remove content of place title field if it does not match"
-msgstr ""
+msgstr "Pašalinti vietovės pavadinimo lauko turinį, jei jo turinys neatitinka"
 
 #: CheckPlaceTitles/checkplacetitles.glade:74
 msgid "Copy content of place title field to a new note."
-msgstr ""
+msgstr "Nukopijuoti vietovės pavadinimo lauko turinį į naują pastabą."
 
 #: CheckPlaceTitles/checkplacetitles.glade:91
 msgid "Attach a tag on selected places."
-msgstr ""
+msgstr "Priskirti gairę pasirinktoms vietovėms."
 
 #: CheckPlaceTitles/checkplacetitles.glade:177
 msgid "column"
-msgstr ""
+msgstr "stulpelis"
 
 #: CheckPlaceTitles/checkplacetitles.gpr.py:29
 msgid "Check Place Titles"
-msgstr ""
+msgstr "Tikrinti Vietovių Pavadinimus"
 
 #: CheckPlaceTitles/checkplacetitles.gpr.py:30
 msgid "Check place titles"
-msgstr ""
+msgstr "Tikrinti vietovių pavadinimus"
 
 #: CheckPlaceTitles/checkplacetitles.py:71
 msgid "Check Place title"
-msgstr ""
+msgstr "Tikrinti vietos pavadinimą"
 
 #: CheckPlaceTitles/checkplacetitles.py:86 ExtractCity/extractcity.py:454
 msgid "Checking Place Titles"
-msgstr "Tikrinti vietovių antraštes"
+msgstr "Tikrinti Vietovių Pavadinimus"
 
 #: CheckPlaceTitles/checkplacetitles.py:88 ExtractCity/extractcity.py:456
 msgid "Looking for place fields"
@@ -1287,11 +1246,11 @@ msgstr "Skirtumai"
 
 #: CheckPlaceTitles/checkplacetitles.py:112
 msgid "No need modifications"
-msgstr ""
+msgstr "Pakeitimų atlikti nereikia"
 
 #: CheckPlaceTitles/checkplacetitles.py:113
 msgid "No changes need."
-msgstr ""
+msgstr "Pakeitimų nereikia."
 
 #: CheckPlaceTitles/checkplacetitles.py:187
 msgid "Legacy place"
@@ -1303,34 +1262,38 @@ msgstr ""
 
 #: CheckPlaceTitles/checkplacetitles.py:224
 msgid "Place titles"
-msgstr ""
+msgstr "Vietų pavadinimai"
 
 #: CiteEnhanced/citeenhanced.gpr.py:33
 msgid "Enhanced"
-msgstr ""
+msgstr "Išplėstinis"
 
 #: CiteEnhanced/citeenhanced.gpr.py:35
 msgid ""
 "An enhanced citation formatter that adds a repository and call number to the "
 "standard functionality."
 msgstr ""
+"Išplėstinis citatų formatavimo įrankis, papildantis standartines funkcijas "
+"saugyklos ir šifro numerio įtraukimu."
 
 #: CliMerge/CliMerge.gpr.py:9
 msgid "Command Line Merge"
-msgstr ""
+msgstr "Sujungimas komandų eilutėje"
 
 #: CliMerge/CliMerge.gpr.py:19
 msgid "Merge primary objects via the command line."
-msgstr ""
+msgstr "Sujungti pagrindinius objektus naudojant komandų eilutę."
 
 #: ClipboardGramplet/ClipboardGramplet.gpr.py:10
 #: ClipboardGramplet/ClipboardGramplet.gpr.py:18
 msgid "Collections Clipboard"
-msgstr ""
+msgstr "Rinkinių iškarpinė"
 
 #: ClipboardGramplet/ClipboardGramplet.gpr.py:11
 msgid "Gramplet for grouping collections of items to aid in data entry."
 msgstr ""
+"Gramplet, skirtas elementų rinkiniams grupuoti ir palengvinti duomenų "
+"įvedimą."
 
 #: ClockGramplet/ClockGramplet.gpr.py:4 ClockGramplet/ClockGramplet.gpr.py:9
 msgid "Clock"
@@ -1338,12 +1301,12 @@ msgstr "Laikrodis"
 
 #: ClockGramplet/ClockGramplet.gpr.py:5
 msgid "Gramplet for demonstrating Cairo graphics"
-msgstr ""
+msgstr "Gramplet, skirtas Cairo grafikos galimybėms demonstruoti"
 
 #: CombinedView/basepage.py:493
 #, python-format
 msgid "%(abbrev)s %(date)s in %(place)s"
-msgstr ""
+msgstr "%(abbrev)s %(date)s vietovėje %(place)s"
 
 #: CombinedView/basepage.py:495
 #, python-format
@@ -1352,17 +1315,15 @@ msgstr ""
 
 #: CombinedView/combinedview.gpr.py:24 CombinedView/combinedview.py:86
 msgid "Combined"
-msgstr ""
+msgstr "Sujungta"
 
 #: CombinedView/combinedview.gpr.py:25
 msgid "A view showing relationships and events for a person"
-msgstr ""
+msgstr "Rodinys, kuriame pateikiami asmens ryšiai ir įvykiai"
 
 #: CombinedView/combinedview.py:537
-#, fuzzy
-#| msgid "Add death event"
 msgid "Edit the active event"
-msgstr "Pridėti mirties įvykį"
+msgstr "Keisti pasirinktą įvykį"
 
 #: CombinedView/combinedview.py:595
 msgid "Show Tags"
@@ -1404,7 +1365,7 @@ msgstr ""
 
 #: CombinedView/personpage.py:684 CombinedView/personpage.py:897
 msgid "Click to make this event active"
-msgstr ""
+msgstr "Spustelėkite, kad šis įvykis taptų aktyviu"
 
 #: CombinedView/personpage.py:743
 msgid "Click to visit this link"
@@ -1480,32 +1441,28 @@ msgid "Details in each box"
 msgstr ""
 
 #: ContextView/ContextView.py:1617
-#, fuzzy
-#| msgid "Name Type"
 msgid "Name only"
-msgstr "Vardo rūšis"
+msgstr "Tik vardas"
 
 #: ContextView/ContextView.py:1618
-#, fuzzy
-#| msgid "No matching surname."
 msgid "Name and dates"
-msgstr "Nėra sutampančių pavardžių."
+msgstr "Vardas ir datos"
 
 #: ContextView/ContextView.py:1619
-#, fuzzy
-#| msgid "Full date and place"
 msgid "Name, dates and places"
-msgstr "Visa data ir vietovė"
+msgstr "Vardas, datos ir vietos"
 
 #: D3Charts/AncestralCollapsibleTree.gpr.py:23
 msgid "Ancestral Collapsible Tree"
-msgstr ""
+msgstr "Suskleidžiamas protėvių medis"
 
 #: D3Charts/AncestralCollapsibleTree.gpr.py:33
 msgid ""
 "Generates a web page with a graphical representation of ancestors (SVG) "
 "represented as a Collapsible Tree Layout from the D3.js JavaScript library."
 msgstr ""
+"Sukuria tinklalapį su grafiniu protėvių medžio atvaizdu (SVG), kuriame "
+"naudojamas suskleidžiamo medžio išdėstymas iš D3.js JavaScript bibliotekos."
 
 #: D3Charts/AncestralCollapsibleTree.py:327
 #: D3Charts/AncestralCollapsibleTree.py:772
@@ -1519,19 +1476,19 @@ msgstr ""
 #: DenominoViso/DenominoViso.py:412 DenominoViso/DenominoViso.py:2504
 #, python-brace-format
 msgid "Failure writing {target_path}: {message}"
-msgstr ""
+msgstr "Nepavyko rašant {target_path}: {message}"
 
 #: D3Charts/AncestralCollapsibleTree.py:346 D3Charts/AncestralFanChart.py:421
 #: D3Charts/DescendantIndentedTree.py:1523
 #, python-format
 msgid "Failed to create directory structure : %s"
-msgstr ""
+msgstr "Nepavyko sukurti katalogų struktūros: %s"
 
 #: D3Charts/AncestralCollapsibleTree.py:369 D3Charts/AncestralFanChart.py:444
 #: D3Charts/DescendantIndentedTree.py:1559
 #, python-format
 msgid "Failed to copy web files : %s"
-msgstr "Nepavyko nukopijuoti tinklapio rinkmenas : %s"
+msgstr "Nepavyko nukopijuoti tinklapio rinkmenas: %s"
 
 #: D3Charts/AncestralCollapsibleTree.py:817
 msgid "Ancestral Collapsible Tree Options"
@@ -1549,7 +1506,7 @@ msgstr "Vyriška fono spalva"
 
 #: D3Charts/AncestralCollapsibleTree.py:848 NetworkChart/NetworkChart.py:1009
 msgid "RGB-color for male box background."
-msgstr ""
+msgstr "RGB spalva vyrų laukelio fonui."
 
 #: D3Charts/AncestralCollapsibleTree.py:851
 msgid "Male Expandable Background Color"
@@ -1599,23 +1556,23 @@ msgstr ""
 
 #: D3Charts/AncestralFanChart.py:708
 msgid "Ancestral Fan Chart Options"
-msgstr ""
+msgstr "Protėvių vėduoklinės diagramos parinktys"
 
 #: D3Charts/AncestralFanChart.py:730
 msgid "Paternal Background Color"
-msgstr ""
+msgstr "Tėvo giminės šakos fono spalva"
 
 #: D3Charts/AncestralFanChart.py:731
 msgid "RGB-color for paternal box background."
-msgstr ""
+msgstr "RGB spalva tėvo giminės šakos laukelio fonui."
 
 #: D3Charts/AncestralFanChart.py:734
 msgid "Maternal Background"
-msgstr ""
+msgstr "Motinos giminės šakos fono spalva"
 
 #: D3Charts/AncestralFanChart.py:735
 msgid "RGB-color for maternal box background."
-msgstr ""
+msgstr "RGB spalva motinos giminės šakos laukelio fonui."
 
 #: D3Charts/DescendantIndentedTree.gpr.py:23
 #: D3Charts/DescendantIndentedTree.py:914
@@ -1848,11 +1805,11 @@ msgstr ""
 
 #: D3Charts/DescendantIndentedTree.py:1969
 msgid "Exclude center person"
-msgstr ""
+msgstr "Neįtraukti pagrindinio asmens"
 
 #: D3Charts/DescendantIndentedTree.py:1970
 msgid "Whether or not to generate links for center person."
-msgstr ""
+msgstr "Ar generuoti nuorodas į pagrindinį asmenį."
 
 #: D3Charts/DescendantIndentedTree.py:1975
 msgid "Exclude Spouses"
@@ -1943,11 +1900,11 @@ msgstr ""
 
 #: DEWebConnectPack/DEWebPack.py:47
 msgid "German digital library"
-msgstr ""
+msgstr "Vokietijos skaitmeninė biblioteka"
 
 #: DNA/dnasegmentmap.gpr.py:26 DNA/dnasegmentmap.gpr.py:35
 msgid "DNA Segment Map"
-msgstr ""
+msgstr "DNR segmentų žemėlapis"
 
 #: DNA/dnasegmentmap.gpr.py:29
 msgid "Gramplet showing a matching DNA segment map"
@@ -2009,11 +1966,13 @@ msgid ""
 "\n"
 "Relationship: {0} "
 msgstr ""
+"\n"
+"Ryšis: {0} "
 
 #: DNA/dnasegmentmap.py:1091
 #, python-brace-format
 msgid " Ancestor: {0}"
-msgstr ""
+msgstr " Protėvis: {0}"
 
 #: DNA/dnasegmentmap.py:1115
 msgid ""
@@ -2063,11 +2022,11 @@ msgstr ""
 
 #: DNAMatches/dnamatches.py:158
 msgid "Largest Segment"
-msgstr ""
+msgstr "Didžiausias segmentas"
 
 #: DNAMatches/dnamatches.py:159
 msgid "Source(s)"
-msgstr ""
+msgstr "Šaltinis (-iai)"
 
 #: DNAMatches/dnamatches.py:194
 msgid "Double-click on a row to navigate to the matched person."
@@ -2096,11 +2055,11 @@ msgstr ""
 
 #: DataEntryGramplet/DataEntryGramplet.gpr.py:9
 msgid "Data Entry Gramplet"
-msgstr ""
+msgstr "Duomenų įvedimo Grampletas"
 
 #: DataEntryGramplet/DataEntryGramplet.gpr.py:10
 msgid "Gramplet for quick data entry"
-msgstr ""
+msgstr "Grampletas, skirtas greitam duomenų įvedimui"
 
 #: DataEntryGramplet/DataEntryGramplet.py:71 FilterRules/activepersonrule.py:56
 #: NoteGramplet/NoteGramplet.py:65
@@ -2118,7 +2077,7 @@ msgstr "Šaltiniai?"
 #: DataEntryGramplet/DataEntryGramplet.py:76
 #: DataEntryGramplet/DataEntryGramplet.py:109
 msgid "Surname, Given"
-msgstr ""
+msgstr "Pavardė, vardas"
 
 #: DataEntryGramplet/DataEntryGramplet.py:89 GrampyScript/GrampyScript.py:155
 #: GrampyScript/GrampyScript.py:175 GrampyScript/GrampyScript.py:337
@@ -2129,7 +2088,7 @@ msgstr "Išsaugoti"
 
 #: DataEntryGramplet/DataEntryGramplet.py:92 NoteGramplet/NoteGramplet.py:114
 msgid "Abandon"
-msgstr ""
+msgstr "Atsisakyti"
 
 #: DataEntryGramplet/DataEntryGramplet.py:97
 #: GWizardFileMerge/gwizardmergedialog.py:537
@@ -2189,24 +2148,22 @@ msgstr ""
 
 #: DataEntryGramplet/DataEntryGramplet.py:428
 #: DataEntryGramplet/DataEntryGramplet.py:507
-#, fuzzy
-#| msgid "Family Tree file"
 msgid "No Family Tree is open."
-msgstr "Šeimos medžio rinkmena"
+msgstr "Neatvertas joks giminės medis."
 
 #: DataEntryGramplet/DataEntryGramplet.py:429
 msgid "Please open a Family Tree to edit data."
-msgstr ""
+msgstr "Norėdami taisyti duomenis, atverkite giminės medį."
 
 #: DataEntryGramplet/DataEntryGramplet.py:446
 #: DataEntryGramplet/DataEntryGramplet.py:578
 #, python-format
 msgid "Gramplet Data Edit: %s"
-msgstr ""
+msgstr "Gramplet duomenų taisymas: %s"
 
 #: DataEntryGramplet/DataEntryGramplet.py:508
 msgid "Please open a Family Tree before adding a person."
-msgstr ""
+msgstr "Prieš pridėdami asmenį, atverkite giminės medį."
 
 #: DataEntryGramplet/DataEntryGramplet.py:524
 msgid "Can't add new person."
@@ -2214,7 +2171,7 @@ msgstr "Neįmanoma pridėti naujo asmens."
 
 #: DataEntryGramplet/DataEntryGramplet.py:524
 msgid "Please provide a name."
-msgstr ""
+msgstr "Įveskite vardą."
 
 #: DataEntryGramplet/DataEntryGramplet.py:532
 #: DataEntryGramplet/DataEntryGramplet.py:535
@@ -2230,7 +2187,7 @@ msgstr "Negalima pridėti naujo asmens kaip vieno iš tėvų."
 #: DataEntryGramplet/DataEntryGramplet.py:569
 #: DataEntryGramplet/DataEntryGramplet.py:574
 msgid "Please set an active person."
-msgstr ""
+msgstr "Pasirinkite aktyvų asmenį."
 
 #: DataEntryGramplet/DataEntryGramplet.py:535
 #: DataEntryGramplet/DataEntryGramplet.py:554
@@ -2365,36 +2322,34 @@ msgid "a gramplet that displays death dates in sorted order"
 msgstr "grampletas, rodanti gyvų žmonių gimtadienius"
 
 #: DateOfDeathGramplet/DateOfDeathGramplet.py:40
-#, fuzzy
-#| msgid "Date of Death"
 msgid "Sort dates of death by"
-msgstr "Mirimo data"
+msgstr "Rikiuoti mirties datas pagal"
 
 #: DeepConnectionsGramplet/DeepConnectionsGramplet.gpr.py:4
 msgid "Deep Connections Gramplet"
-msgstr ""
+msgstr "Giliųjų ryšių Grampletas"
 
 #: DeepConnectionsGramplet/DeepConnectionsGramplet.gpr.py:6
 msgid "Gramplet showing a deep relationship between active and home people"
 msgstr ""
+"Grampletas, rodantis glaudų giminystės ryšį tarp aktyvaus ir pagrindinio "
+"asmens"
 
 #: DeepConnectionsGramplet/DeepConnectionsGramplet.gpr.py:13
 msgid "Deep Connections"
-msgstr ""
+msgstr "Glaudūs ryšiai"
 
 #: DeepConnectionsGramplet/DeepConnectionsGramplet.py:73
 msgid "sibling"
-msgstr ""
+msgstr "brolis arba sesuo"
 
 #: DeepConnectionsGramplet/DeepConnectionsGramplet.py:74
-#, fuzzy
-#| msgid "Add parents"
 msgid "parent"
-msgstr "Pridėti tėvus"
+msgstr "vienas iš tėvų"
 
 #: DeepConnectionsGramplet/DeepConnectionsGramplet.py:75
 msgid "spouse"
-msgstr ""
+msgstr "sutuoktinis"
 
 #: DeepConnectionsGramplet/DeepConnectionsGramplet.py:76
 msgid "mentioned in note"
@@ -2406,46 +2361,40 @@ msgid "%s (association)"
 msgstr ""
 
 #: DeepConnectionsGramplet/DeepConnectionsGramplet.py:162
-#, fuzzy
-#| msgid "Pause"
 msgid "⏸ Pause"
-msgstr "Pristabdyti"
+msgstr "⏸ Pristabdyti"
 
 #: DeepConnectionsGramplet/DeepConnectionsGramplet.py:164
 msgid "Pause the current search"
-msgstr ""
+msgstr "Pristabdyti dabartinę paiešką"
 
 #: DeepConnectionsGramplet/DeepConnectionsGramplet.py:167
 msgid "▶ Continue"
-msgstr ""
+msgstr "▶ Tęsti"
 
 #: DeepConnectionsGramplet/DeepConnectionsGramplet.py:170
 msgid "Continue searching for more relations"
-msgstr ""
+msgstr "Tęsti kitų giminystės ryšių paiešką"
 
 #: DeepConnectionsGramplet/DeepConnectionsGramplet.py:174
-#, fuzzy
-#| msgid "Copy"
 msgid "📋 Copy"
-msgstr "Kopijuoti"
+msgstr "📋 Kopijuoti"
 
 #: DeepConnectionsGramplet/DeepConnectionsGramplet.py:176
-#, fuzzy
-#| msgid "Copy link to clipboard"
 msgid "Copy selected people to clipboard"
-msgstr "Kopijuoti nuorodą į iškarpinę"
+msgstr "Kopijuoti pasirinktus asmenis į iškarpinę"
 
 #: DeepConnectionsGramplet/DeepConnectionsGramplet.py:184
 msgid "🗑 Clear"
-msgstr ""
+msgstr "🗑 Išvalyti"
 
 #: DeepConnectionsGramplet/DeepConnectionsGramplet.py:185
 msgid "Clear all results and reset"
-msgstr ""
+msgstr "Išvalyti visus rezultatus ir atkurti pradinę būseną"
 
 #: DeepConnectionsGramplet/DeepConnectionsGramplet.py:214
 msgid "Ready to search"
-msgstr ""
+msgstr "Paruošta paieškai"
 
 #: DeepConnectionsGramplet/DeepConnectionsGramplet.py:241
 #, python-brace-format
@@ -2453,10 +2402,11 @@ msgid ""
 "Search Depth: {depth} | People Processed: {processed} | Queue Size: "
 "{queue_size}"
 msgstr ""
+"Paieškos gylis: {depth} | Apdorota asmenų: {processed} | Eilėje: {queue_size}"
 
 #: DeepConnectionsGramplet/DeepConnectionsGramplet.py:273
 msgid "Loading family links..."
-msgstr ""
+msgstr "Įkeliami giminystės ryšiai..."
 
 #: DeepConnectionsGramplet/DeepConnectionsGramplet.py:330
 #, python-format
@@ -4346,7 +4296,7 @@ msgstr ""
 
 #: DynamicWeb/dynamicweb.py:2956
 msgid "Click on the map to show it full-screen"
-msgstr ""
+msgstr "Spustelėkite žemėlapį, kad atvertumėte jį per visą ekraną"
 
 #: DynamicWeb/dynamicweb.py:2960
 msgid "Configure"
@@ -4656,12 +4606,12 @@ msgstr "Nėra pavadinimo"
 #: DynamicWeb/dynamicweb.py:3165 GraphView/graphview.py:1088
 #: LifeLineChartView/lifelinechartview.py:508
 msgid "Zoom in"
-msgstr "ARTINTI"
+msgstr "Artinti"
 
 #: DynamicWeb/dynamicweb.py:3166 GraphView/graphview.py:1095
 #: LifeLineChartView/lifelinechartview.py:518
 msgid "Zoom out"
-msgstr "TOLINTI"
+msgstr "Tolinti"
 
 #: DynamicWeb/dynamicweb.py:3167
 msgid "all"
@@ -4705,7 +4655,7 @@ msgstr ""
 #: DynamicWeb/dynamicweb.py:3826
 #, python-format
 msgid "DynamicWebReport ignoring link type '%(class)s'"
-msgstr ""
+msgstr "DynamicWebReport nepaiso nuorodos rūšies '%(class)s'"
 
 #: DynamicWeb/dynamicweb.py:4257
 #, python-format
@@ -5264,6 +5214,8 @@ msgid ""
 "Your image has been converted and the original file has been deleted, and "
 "the full path has been updated!"
 msgstr ""
+"Jūsų nuotrauka buvo konvertuota, pirminė rinkmena – ištrinta, o visas kelias "
+"– atnaujintas!"
 
 #: EditExifMetadata/editexifmetadata.py:816
 msgid ""
@@ -6696,11 +6648,11 @@ msgstr ""
 
 #: FixCoords/fixcoords.py:53
 msgid "Fix Coordinates"
-msgstr ""
+msgstr "Pataisyti koordinates"
 
 #: FixCoords/fixcoords.py:58
 msgid "Looking for possible coords with \",\" characters"
-msgstr ""
+msgstr "Ieškoma galimų koordinačių, kuriose yra kablelių"
 
 #: FixCoords/fixcoords.py:60
 msgid "Fix coords"
@@ -6734,7 +6686,7 @@ msgstr ""
 #: Form/editform.py:192
 #, python-format
 msgid "Form: %s"
-msgstr ""
+msgstr "Forma: %s"
 
 #: Form/editform.py:194
 msgid "New Form"
@@ -6784,7 +6736,7 @@ msgstr "Neteisingas paskirties aplankas"
 #: Form/form_ca.xml.h:661 Form/form_ca.xml.h:754 Form/form_ca.xml.h:794
 #: Form/form_us.xml.h:1633 Form/form_us.xml.h:1648
 msgid "Schedule"
-msgstr ""
+msgstr "Tvarkaraštis"
 
 #: Form/form_ca.xml.h:2 Form/form_ca.xml.h:93 Form/form_ca.xml.h:211
 #: Form/form_ca.xml.h:798
@@ -6818,65 +6770,65 @@ msgstr ""
 
 #: Form/form_ca.xml.h:13
 msgid "2. Profession, Trade or Occupation"
-msgstr ""
+msgstr "2. Profesija, amatas arba užsiėmimas"
 
 #: Form/form_ca.xml.h:14 Form/form_ca.xml.h:220 Form/form_ca.xml.h:316
 #: Form/form_ca.xml.h:370 Form/form_ca.xml.h:419 Form/form_ca.xml.h:480
 #: Form/form_ca.xml.h:636 Form/form_ca.xml.h:691 Form/form_ca.xml.h:777
 #: Form/form_ca.xml.h:828
 msgid "BirthPlace"
-msgstr ""
+msgstr "GimimoVieta"
 
 #: Form/form_ca.xml.h:15 Form/form_ca.xml.h:221
 msgid "3. Place of Birth"
-msgstr ""
+msgstr "3. Gimimo vieta"
 
 #: Form/form_ca.xml.h:17
 msgid "4. Religion"
-msgstr ""
+msgstr "4. Religija"
 
 #: Form/form_ca.xml.h:19
 msgid "5. Residence if Outside of Limits"
-msgstr ""
+msgstr "5. Gyvenamoji vieta, jei yra už nustatytų ribų"
 
 #: Form/form_ca.xml.h:21
 msgid "6. Age at Next Birthday"
-msgstr ""
+msgstr "6. Amžius per sekantį gimtadienį"
 
 #: Form/form_ca.xml.h:22 Form/form_ca.xml.h:230
 msgid "SexMale"
-msgstr ""
+msgstr "LytisVyras"
 
 #: Form/form_ca.xml.h:23
 msgid "7. Sex: Male"
-msgstr ""
+msgstr "7. Lytis: vyras"
 
 #: Form/form_ca.xml.h:24
 msgid "SexFemale"
-msgstr ""
+msgstr "LytisMoteris"
 
 #: Form/form_ca.xml.h:25
 msgid "8. Sex: Female"
-msgstr ""
+msgstr "8. Lytis: moteris"
 
 #: Form/form_ca.xml.h:26 Form/form_ca.xml.h:234 Form/form_ca.xml.h:324
 #: Form/form_ca.xml.h:378 Form/form_ca.xml.h:415 Form/form_ca.xml.h:472
 #: Form/form_ca.xml.h:632 Form/form_ca.xml.h:683 Form/form_ca.xml.h:771
 #: Form/form_ca.xml.h:824
 msgid "MaritalStatus"
-msgstr ""
+msgstr "ŠeiminėPadėtis"
 
 #: Form/form_ca.xml.h:27
 msgid "9. Married or Single"
-msgstr ""
+msgstr "9. Susituokęs (-usi) arba vienišas (-a)"
 
 #: Form/form_ca.xml.h:28 Form/form_ca.xml.h:240
 msgid "Coloured"
-msgstr ""
+msgstr "Spalvotas"
 
 #: Form/form_ca.xml.h:29
 msgid "10. Coloured Persons - Negroes"
-msgstr ""
+msgstr "10. Spalvotieji asmenys – juodaodžiai"
 
 #: Form/form_ca.xml.h:30
 msgid "Indians"
@@ -6952,19 +6904,19 @@ msgstr ""
 
 #: Form/form_ca.xml.h:48
 msgid "BlindMale"
-msgstr ""
+msgstr "AklasVyras"
 
 #: Form/form_ca.xml.h:49
 msgid "20. Blind: Male"
-msgstr ""
+msgstr "20. Aklas: vyras"
 
 #: Form/form_ca.xml.h:50
 msgid "BlindFemale"
-msgstr ""
+msgstr "AklaMoteris"
 
 #: Form/form_ca.xml.h:51
 msgid "21. Blind: Female"
-msgstr ""
+msgstr "21. Akla: moteris"
 
 #: Form/form_ca.xml.h:52
 msgid "LunaticMale"
@@ -15052,23 +15004,23 @@ msgstr ""
 
 #: Form/form_us.xml.h:2281 Form/form_us.xml.h:2310
 msgid "Nativity - France"
-msgstr ""
+msgstr "Gimimo vieta – Prancūzija"
 
 #: Form/form_us.xml.h:2282 Form/form_us.xml.h:2311
 msgid "Nativity - British America"
-msgstr ""
+msgstr "Gimimo vieta – Britų Amerika"
 
 #: Form/form_us.xml.h:2283 Form/form_us.xml.h:2312
 msgid "Nativity - Scandinavian"
-msgstr ""
+msgstr "Gimimo vieta – Skandinavija"
 
 #: Form/form_us.xml.h:2284 Form/form_us.xml.h:2313
 msgid "Nativity - Holland"
-msgstr ""
+msgstr "Gimimo vieta – Olandija"
 
 #: Form/form_us.xml.h:2285 Form/form_us.xml.h:2314
 msgid "Nativity - All other countries"
-msgstr ""
+msgstr "Gimimo vieta – Visos kitos šalys"
 
 #: Form/form_us.xml.h:2287 Form/form_us.xml.h:2316
 msgid "Residing in the"
@@ -15080,53 +15032,53 @@ msgstr ""
 
 #: Form/form_us.xml.h:2293 Form/form_us.xml.h:2322
 msgid "Reg't."
-msgstr ""
+msgstr "Plk."
 
 #: Form/form_us.xml.h:2294 Form/form_us.xml.h:2323
 msgid "State or Vessel"
-msgstr ""
+msgstr "Valstija arba laivas"
 
 #: Form/form_us.xml.h:2337
 msgid "Parents place of birth"
-msgstr ""
+msgstr "Tėvų gimimo vieta"
 
 #: Form/form_us.xml.h:2340
 msgid "Owned/Rented"
-msgstr ""
+msgstr "Nuosavybė / nuoma"
 
 #: Form/form_us.xml.h:2341
 msgid "Free/Mortgaged"
-msgstr ""
+msgstr "Neįkeistas / įkeistas"
 
 #: Form/form_us.xml.h:2342
 msgid "Farm/House"
-msgstr ""
+msgstr "Ūkis / namas"
 
 #: Form/form_us.xml.h:2349
 msgid "Twin, triplet or other"
-msgstr ""
+msgstr "Dvynys, trynys ar kita"
 
 #: Form/form_us.xml.h:2350
 msgid "No. in order of birth"
-msgstr ""
+msgstr "Gimimo eilės nr."
 
 #: Form/form_us.xml.h:2351
 msgid "Legitimate"
-msgstr ""
+msgstr "Gimęs santuokoje"
 
 #: Form/form_us.xml.h:2369 Form/form_us.xml.h:2390 Form/form_us.xml.h:2483
 #: Form/form_us.xml.h:2592
 msgid "Place of Record"
-msgstr ""
+msgstr "Įrašo vieta"
 
 #: Form/form_us.xml.h:2370 Form/form_us.xml.h:2391 Form/form_us.xml.h:2484
 #: Form/form_us.xml.h:2593
 msgid "Book/Volume"
-msgstr ""
+msgstr "Knyga / tomas"
 
 #: Form/form_us.xml.h:2377 Form/form_us.xml.h:2493
 msgid "Race/Color"
-msgstr ""
+msgstr "Rasė / spalva"
 
 #: Form/form_us.xml.h:2380
 msgid ""
@@ -15139,19 +15091,19 @@ msgstr ""
 
 #: Form/form_us.xml.h:2382
 msgid "Residence of Parents"
-msgstr ""
+msgstr "Tėvų gyvenamoji vieta"
 
 #: Form/form_us.xml.h:2383
 msgid "By Whom Reported"
-msgstr ""
+msgstr "Kas pranešė"
 
 #: Form/form_us.xml.h:2384 Form/form_us.xml.h:2501
 msgid "Date Recorded"
-msgstr ""
+msgstr "Įrašo data"
 
 #: Form/form_us.xml.h:2393
 msgid "License No."
-msgstr ""
+msgstr "Licencijos nr."
 
 #: Form/form_us.xml.h:2395
 msgid "Date of Marriage"
@@ -15183,31 +15135,31 @@ msgstr ""
 
 #: Form/form_us.xml.h:2440
 msgid "Birth date of deceased"
-msgstr ""
+msgstr "Mirusiojo gimimo data"
 
 #: Form/form_us.xml.h:2443
 msgid "Industry or Business"
-msgstr ""
+msgstr "Pramonė arba verslas"
 
 #: Form/form_us.xml.h:2444
 msgid "Name of employer"
-msgstr ""
+msgstr "Darbdavio pavadinimas"
 
 #: Form/form_us.xml.h:2445
 msgid "Date last worked"
-msgstr ""
+msgstr "Paskutinė darbo data"
 
 #: Form/form_us.xml.h:2446
 msgid "Years in this occupation"
-msgstr ""
+msgstr "Metai šioje profesijoje"
 
 #: Form/form_us.xml.h:2447
 msgid "Education Level"
-msgstr ""
+msgstr "Išsilavinimo lygis"
 
 #: Form/form_us.xml.h:2453
 msgid "Social Security No."
-msgstr ""
+msgstr "Socialinio draudimo nr."
 
 #: Form/form_us.xml.h:2457
 msgid "Place of Burial"
@@ -15222,13 +15174,12 @@ msgid "Residence Place"
 msgstr "Gyvenamoji vieta"
 
 #: Form/form_us.xml.h:2480
-#, fuzzy
 msgid "Burial Date"
-msgstr "Paprastas"
+msgstr "Laidojimo data"
 
 #: Form/form_us.xml.h:2481
 msgid "Burial Place"
-msgstr ""
+msgstr "Laidojimo vieta"
 
 #: Form/form_us.xml.h:2503
 msgid "Congressional District"
@@ -15244,43 +15195,43 @@ msgstr ""
 
 #: Form/form_us.xml.h:2510
 msgid "Age 1 July 1863"
-msgstr ""
+msgstr "Amžius 1863-07-01"
 
 #: Form/form_us.xml.h:2511
 msgid "White or Colored"
-msgstr ""
+msgstr "Baltasis arba spalvotasis"
 
 #: Form/form_us.xml.h:2514
 msgid "Former Military Service"
-msgstr ""
+msgstr "Ankstesnė karo tarnyba"
 
 #: Form/form_us.xml.h:2516
 msgid "Station Headquarters"
-msgstr ""
+msgstr "Stoties štabas"
 
 #: Form/form_us.xml.h:2517
 msgid "Congr. Dist. of"
-msgstr ""
+msgstr "Kongreso apygarda"
 
 #: Form/form_us.xml.h:2519
 msgid "Card (A, B, or C)"
-msgstr ""
+msgstr "Kortelė (A, B arba C)"
 
 #: Form/form_us.xml.h:2521
 msgid "Serial No."
-msgstr ""
+msgstr "Serijos nr."
 
 #: Form/form_us.xml.h:2522
 msgid "Registration No."
-msgstr ""
+msgstr "Registracijos nr."
 
 #: Form/form_us.xml.h:2523
 msgid "Order No."
-msgstr ""
+msgstr "Eilės nr."
 
 #: Form/form_us.xml.h:2525
 msgid "Age in yrs."
-msgstr ""
+msgstr "Amžius, m."
 
 #: Form/form_us.xml.h:2526
 msgid "Home Address"
@@ -15304,21 +15255,26 @@ msgstr "Artimiausi giminaičiai"
 
 #: Form/form_us.xml.h:2535
 msgid "Dependants & Address"
-msgstr ""
+msgstr "Išlaikomi asmenys ir adresas"
 
 #: Form/form_us.xml.h:2536
 msgid ""
 "Have you a father, mother, wife, child under 12, or a sister or brother "
 "under 12, solely dependent on your support (specify which)?"
 msgstr ""
+"Ar turite tėvą, motiną, žmoną, jaunesnį nei 12 metų vaiką arba jaunesnę nei "
+"12 metų seserį ar brolį, kurie yra visiškai priklausomi nuo jūsų finansinės "
+"paramos (nurodykite, kas)?"
 
 #: Form/form_us.xml.h:2538
 msgid "What military service have you had? (Branch, Years, Nation or State)"
 msgstr ""
+"Kokią karinę tarnybą esate atlikęs? (kariuomenės rūšis, tarnybos metai, "
+"valstybė arba valstija)"
 
 #: Form/form_us.xml.h:2539
 msgid "Do you claim exemption from draft (specify grounds)"
-msgstr ""
+msgstr "Ar prašote atleisti nuo šaukimo į karinę tarnybą (nurodykite pagrindą)"
 
 #: Form/form_us.xml.h:2540
 msgid "Race "
@@ -15338,23 +15294,23 @@ msgstr "Plikas"
 
 #: Form/form_us.xml.h:2547 Form/form_us.xml.h:2591
 msgid "Place of Registration"
-msgstr ""
+msgstr "Registracijos vieta"
 
 #: Form/form_us.xml.h:2548 Form/form_us.xml.h:2590
 msgid "Date of Registration"
-msgstr ""
+msgstr "Registracijos data"
 
 #: Form/form_us.xml.h:2549
 msgid "Serial Number"
-msgstr ""
+msgstr "Serijos numeris"
 
 #: Form/form_us.xml.h:2550
 msgid "Order Number"
-msgstr ""
+msgstr "Eilės numeris"
 
 #: Form/form_us.xml.h:2551
 msgid "Registration Card"
-msgstr ""
+msgstr "Registracijos kortelė"
 
 #: Form/form_us.xml.h:2552
 msgid ""
@@ -15373,10 +15329,24 @@ msgid ""
 "        (Men who turned 18 since\n"
 "         previous registration)"
 msgstr ""
+"Nurodyta apatiniame kairiajame kampe\n"
+"      D.S.S. forma nr. 1\n"
+"      (vyrai nuo 21 iki 31 metų)\n"
+"      D.S.S. forma nr. 1 (red. 1941-06-09)\n"
+"      (vyrai, kuriems po pirmosios registracijos sukako 21 metai)\n"
+"      D.S.S. forma nr. 1 (red. 1942-01-01)\n"
+"      (vyrai, gimę nuo 1897 m. vasario 17 d. iki 1921 m. gruodžio 31 d.)\n"
+"      D.S.S. forma nr. 1 (red. 1942-04-01)\n"
+"      (vyrai nuo 45 iki 64 metų)\n"
+"      D.S.S. forma nr. 1 (red. 1942-06-01)\n"
+"      (vyrai nuo 18 iki 20 metų)\n"
+"      D.S.S. forma nr. 1 (red. 1942-11-16)\n"
+"      (vyrai, kuriems po ankstesnės\n"
+"      registracijos sukako 18 metų)"
 
 #: Form/form_us.xml.h:2554
 msgid "(1) First, Middle, Last"
-msgstr ""
+msgstr "(1) Vardas, antrasis vardas, pavardė"
 
 #: Form/form_us.xml.h:2555
 msgid "Place of Residence"
@@ -15387,16 +15357,21 @@ msgid ""
 "(2) Address or Place of Residence\n"
 " No. and street or R.F.D. No., Town, County, State"
 msgstr ""
+"(2) Adresas arba gyvenamoji vieta\n"
+" Namo numeris ir gatvė arba kaimo pašto maršruto numeris (R.F.D. nr.), "
+"miestas, apygarda, valstija"
 
 #: Form/form_us.xml.h:2557
 msgid "Mailing Address"
-msgstr ""
+msgstr "Pašto adresas"
 
 #: Form/form_us.xml.h:2558
 msgid ""
 " Not used on D.S.S. Form 1\n"
 " (3) Used on all other forms"
 msgstr ""
+" Nenaudojama D.S.S. formoje nr. 1\n"
+" (3) Naudojama visose kitose formose"
 
 #: Form/form_us.xml.h:2559
 msgid "Telephone"
@@ -15407,12 +15382,16 @@ msgid ""
 "(3) On D.S.S. Form 1\n"
 "(4) On all other forms"
 msgstr ""
+"(3) D.S.S. formoje nr. 1\n"
+"(4) Visose kitose formose"
 
 #: Form/form_us.xml.h:2562
 msgid ""
 "(4) On D.S.S. Form 1\n"
 "(5) On all other forms"
 msgstr ""
+"(4) D.S.S. formoje nr. 1\n"
+"(5) Visose kitose formose"
 
 #: Form/form_us.xml.h:2564
 msgid "(Below Age in Years)"
@@ -15423,20 +15402,24 @@ msgid ""
 "(5) On D.S.S. Form 1\n"
 "(6) On all other forms"
 msgstr ""
+"(5) D.S.S. formoje nr. 1\n"
+"(6) Visose kitose formose"
 
 #: Form/form_us.xml.h:2567
 msgid "Country of Citizenship"
-msgstr ""
+msgstr "Pilietybė"
 
 #: Form/form_us.xml.h:2568
 msgid ""
 "(6) On D.S.S. Form 1\n"
 "Not used on other forms"
 msgstr ""
+"(6) D.S.S. formoje nr. 1\n"
+"Kitose formose nenaudojama"
 
 #: Form/form_us.xml.h:2569
 msgid "Who will always know your address (Name & Address)"
-msgstr ""
+msgstr "Asmuo, kuris visada žinos jūsų adresą (vardas ir adresas)"
 
 #: Form/form_us.xml.h:2570
 msgid ""
@@ -15446,24 +15429,20 @@ msgid ""
 msgstr ""
 
 #: Form/form_us.xml.h:2571
-#, fuzzy
-#| msgid "Relation type"
 msgid "Relationship "
-msgstr "Ryšio rūšis"
+msgstr "Ryšys "
 
 #: Form/form_us.xml.h:2572
 msgid "(8) Only on D.S.S. Form 1"
-msgstr ""
+msgstr "(8) Tik D.S.S. formoje nr. 1"
 
 #: Form/form_us.xml.h:2573
-#, fuzzy
-#| msgid "Occupation:"
 msgid "Occupation "
-msgstr "Profesija:"
+msgstr "Profesija "
 
 #: Form/form_us.xml.h:2574
 msgid "(7) Only on D.S.S. Form 1 (Rev. 6-9-41)"
-msgstr ""
+msgstr "(7) Tik D.S.S. formoje nr. 1 (red. 1941-06-09)"
 
 #: Form/form_us.xml.h:2576
 msgid ""
@@ -15471,10 +15450,13 @@ msgid ""
 "(9) On D.S.S. Form 1 (Rev. 6-9-41)\n"
 "(8) on all others forms"
 msgstr ""
+"(10) D.S.S. formoje nr. 1\n"
+"(9) D.S.S. formoje nr. 1 (red. 1941-06-09)\n"
+"(8) Visose kitose formose"
 
 #: Form/form_us.xml.h:2577
 msgid "Place of employment or business"
-msgstr ""
+msgstr "Darbovietės arba įmonės adresas"
 
 #: Form/form_us.xml.h:2578
 msgid ""
@@ -15482,6 +15464,9 @@ msgid ""
 "(10) On D.S.S. Form 1 (Rev. 6-9-41)\n"
 "(9) on all others forms"
 msgstr ""
+"(11) D.S.S. formoje nr. 1\n"
+"(10) D.S.S. formoje nr. 1 (red. 1941-06-09)\n"
+"(9) visose kitose formose"
 
 #: Form/form_us.xml.h:2580
 msgid ""
@@ -15491,10 +15476,15 @@ msgid ""
 "Indian\n"
 "Filipino"
 msgstr ""
+"Baltasis\n"
+"Juodaodis\n"
+"Azijietis\n"
+"Indėnas\n"
+"Filipinietis"
 
 #: Form/form_us.xml.h:2583 Form/form_us.xml.h:2604
 msgid "Complexion"
-msgstr ""
+msgstr "Odos spalva"
 
 #: Form/form_us.xml.h:2584
 msgid ""
@@ -15507,6 +15497,14 @@ msgid ""
 "Dark brown\n"
 "Black"
 msgstr ""
+"Gelsva\n"
+"Šviesi\n"
+"Rausva\n"
+"Tamsi\n"
+"Strazdanota\n"
+"Šviesiai ruda\n"
+"Tamsiai ruda\n"
+"Juoda"
 
 #: Form/form_us.xml.h:2585
 msgid "Eyes"
@@ -15520,6 +15518,11 @@ msgid ""
 "Brown\n"
 "Black"
 msgstr ""
+"Mėlynos\n"
+"Pilkos\n"
+"Gintarinės (rusvai žalsvos)\n"
+"Rudos\n"
+"Juodos"
 
 #: Form/form_us.xml.h:2587
 msgid "Hair"
@@ -15534,6 +15537,12 @@ msgid ""
 "Gray\n"
 "Bald"
 msgstr ""
+"Šviesūs\n"
+"Rausvi\n"
+"Rudi\n"
+"Juodi\n"
+"Žili\n"
+"Pliki"
 
 #: Form/form_us.xml.h:2589
 msgid "Other characteristics"
@@ -15549,7 +15558,7 @@ msgstr ""
 
 #: Form/form_us.xml.h:2598
 msgid "Term of enlistment"
-msgstr ""
+msgstr "Tarnybos trukmė"
 
 #: Form/form_us.xml.h:2602
 msgid "Eye color"
@@ -15561,7 +15570,7 @@ msgstr "Plaukų spalva"
 
 #: Form/form_us.xml.h:2606
 msgid "Rank in"
-msgstr ""
+msgstr "Laipsnis tarnybos pradžioje"
 
 #: Form/form_us.xml.h:2607
 msgid "Branch"
@@ -15569,35 +15578,35 @@ msgstr "Šaka"
 
 #: Form/form_us.xml.h:2608
 msgid "Regiment/Unit/Ship"
-msgstr ""
+msgstr "Pulkas / dalinys / laivas"
 
 #: Form/form_us.xml.h:2610
 msgid "Service Number"
-msgstr ""
+msgstr "Tarnybos numeris"
 
 #: Form/form_us.xml.h:2611
 msgid "No. of enlistment"
-msgstr ""
+msgstr "Šaukimo numeris"
 
 #: Form/form_us.xml.h:2612
 msgid "Date discharged"
-msgstr ""
+msgstr "Pabaigos data"
 
 #: Form/form_us.xml.h:2613
 msgid "Place discharged"
-msgstr ""
+msgstr "Pabaigos vieta"
 
 #: Form/form_us.xml.h:2614
 msgid "Rank out"
-msgstr ""
+msgstr "Laipsnis baigiant tarnybą"
 
 #: Form/form_us.xml.h:2619
 msgid "Industry/Employer"
-msgstr ""
+msgstr "Veiklos sritis / darbdavys"
 
 #: Form/form_us.xml.h:2622
 msgid "Residents Status"
-msgstr ""
+msgstr "Gyventojų statusas"
 
 #: Form/formgramplet.gpr.py:31
 msgid "Form Gramplet"
@@ -15605,7 +15614,7 @@ msgstr "Forma Gramplet"
 
 #: Form/formgramplet.gpr.py:32
 msgid "Gramplet interface for Forms"
-msgstr ""
+msgstr "Gramplet formų sąsaja"
 
 #: Form/formgramplet.gpr.py:43
 msgid "Forms"
@@ -15616,10 +15625,8 @@ msgid "Select Form"
 msgstr "Pasirinkite formą"
 
 #: GOQLFilter/goql.gpr.py:31
-#, fuzzy
-#| msgid "Relation type"
 msgid "Person GOQL Filter"
-msgstr "Ryšio rūšis"
+msgstr "Asmens GOQL filtras"
 
 #: GOQLFilter/goql.gpr.py:32
 msgid "Gramplet providing a gramps-object-query-language person filter"
@@ -15630,16 +15637,12 @@ msgstr ""
 #: GOQLFilter/goql.gpr.py:117 GOQLFilter/goql.gpr.py:136
 #: GOQLFilter/goql.gpr.py:155 GOQLFilter/goql.gpr.py:174
 #: GOQLFilter/goql.gpr.py:193
-#, fuzzy
-#| msgid "Filtering"
 msgid "GOQL Filter"
-msgstr "Filtravimas"
+msgstr "GOQL filtras"
 
 #: GOQLFilter/goql.gpr.py:50
-#, fuzzy
-#| msgid "Family Tree file"
 msgid "Family GOQL Filter"
-msgstr "Šeimos medžio rinkmena"
+msgstr "Šeimos GOQL filtras"
 
 #: GOQLFilter/goql.gpr.py:51
 msgid "Gramplet providing a gramps-object-query-language family filter"
@@ -15647,66 +15650,55 @@ msgstr ""
 
 #: GOQLFilter/goql.gpr.py:69
 msgid "Event GOQL Filter"
-msgstr ""
+msgstr "Įvykio GOQL filtras"
 
 #: GOQLFilter/goql.gpr.py:70
 msgid "Gramplet providing a gramps-object-query-language event filter"
 msgstr ""
 
 #: GOQLFilter/goql.gpr.py:88
-#, fuzzy
-#| msgid "Place _filter:"
 msgid "Place GOQL Filter"
-msgstr "Vietovės _filtras:"
+msgstr "Vietos GOQL filtras"
 
 #: GOQLFilter/goql.gpr.py:89
 msgid "Gramplet providing a gramps-object-query-language place filter"
 msgstr ""
 
 #: GOQLFilter/goql.gpr.py:107
-#, fuzzy
-#| msgid "Repository type"
 msgid "Repository GOQL Filter"
-msgstr "Saugyklos rūšis"
+msgstr "Saugyklos GOQL filtras"
 
 #: GOQLFilter/goql.gpr.py:109
 msgid "Gramplet providing a gramps-object-query-language repository filter"
 msgstr ""
 
 #: GOQLFilter/goql.gpr.py:128
-#, fuzzy
-#| msgid "Source type"
 msgid "Source GOQL Filter"
-msgstr "Šaltinio rūšis"
+msgstr "Šaltinio GOQL filtras"
 
 #: GOQLFilter/goql.gpr.py:129
 msgid "Gramplet providing a gramps-object-query-language source filter"
 msgstr ""
 
 #: GOQLFilter/goql.gpr.py:147
-#, fuzzy
-#| msgid "Relation type"
 msgid "Citation GOQL Filter"
-msgstr "Ryšio rūšis"
+msgstr "Citatos GOQL filtras"
 
 #: GOQLFilter/goql.gpr.py:148
 msgid "Gramplet providing a gramps-object-query-language citation filter"
 msgstr ""
 
 #: GOQLFilter/goql.gpr.py:166
-#, fuzzy
 msgid "Media GOQL Filter"
-msgstr "Audio/Video Bylų Filtrai"
+msgstr "Media GOQL filtras"
 
 #: GOQLFilter/goql.gpr.py:167
 msgid "Gramplet providing a gramps-object-query-language media filter"
 msgstr ""
 
 #: GOQLFilter/goql.gpr.py:185
-#, fuzzy
-#| msgid "Note on Family"
 msgid "Note GOQL Filter"
-msgstr "Pastaba šeimoje"
+msgstr "Pastabos GOQL filtras"
 
 #: GOQLFilter/goql.gpr.py:186
 msgid "Gramplet providing a gramps-object-query-language note filter"
@@ -15729,26 +15721,27 @@ msgid "Tab always completes -- it never inserts a tab character."
 msgstr ""
 
 #: GOQLFilter/goql.py:213
-#, fuzzy, python-format
-#| msgid "Use filter "
+#, python-format
 msgid "%s filter"
-msgstr "Naudoti filtrą "
+msgstr "%s filtras"
 
 #: GOQLFilter/goql.py:233
 msgid "This resets the filter parameters to empty state."
-msgstr ""
+msgstr "Taip išvalo visus filtravimo parametrus."
 
 #: GOQLFilter/goql.py:239
 msgid "This opens a dialog to save the current expression as a named filter."
 msgstr ""
+"Atveriamas dialogo langas, kuriame dabartinę išraišką galima išsaugoti kaip "
+"pavadintą filtrą."
 
 #: GOQLFilter/goql.py:244
 msgid "Open this gramplet's help page in a browser."
-msgstr ""
+msgstr "Atverti šio Gramplet pagalbos puslapį naršyklėje."
 
 #: GOQLFilter/goql.py:402
 msgid "SQL"
-msgstr ""
+msgstr "SQL"
 
 #: GOQLFilter/goql.py:403
 msgid "Python evaluation"
@@ -15757,7 +15750,7 @@ msgstr ""
 #: GOQLFilter/goql.py:523
 #, python-format
 msgid "Error applying filter: %s"
-msgstr ""
+msgstr "Klaida taikant filtrą: %s"
 
 #: GOQLFilter/goql.py:526
 #, python-format
@@ -15765,14 +15758,13 @@ msgid "Showing %(shown)d of %(total)d (%(method)s)"
 msgstr ""
 
 #: GOQLFilter/goql.py:541
-#, fuzzy, python-format
-#| msgid "Error creating note"
+#, python-format
 msgid "Error resetting filter: %s"
-msgstr "Klaida sukuriant pastabą"
+msgstr "Klaida atkuriant filtro pradinę būseną: %s"
 
 #: GOQLFilter/goql.py:548
 msgid "Enter an expression first"
-msgstr ""
+msgstr "Pirmiausia įveskite išraišką"
 
 #: GOQLFilter/goql.py:560
 #, python-brace-format
@@ -16872,7 +16864,7 @@ msgstr ""
 
 #: GrampsWebApiDb/grampswebapidb.py:1228
 msgid "Clear local mirror before full resync"
-msgstr ""
+msgstr "Išvalyti vietinę kopiją prieš visišką pakartotinį sinchronizavimą"
 
 #: GrampsWebApiDb/mintapikeytool.gpr.py:23 GrampsWebApiDb/mintapikeytool.py:129
 msgid "Generate Gramps Web API key"
@@ -17778,7 +17770,7 @@ msgstr "Paryškinti pradinį asmenį"
 
 #: GraphView/graphview.py:757 GraphView/graphview.py:3747
 msgid "Show full dates"
-msgstr ""
+msgstr "Rodyti visą datą"
 
 #: GraphView/graphview.py:761 GraphView/graphview.py:3755
 msgid "Show places"
@@ -17801,10 +17793,8 @@ msgid "Vertical: Top to Bottom"
 msgstr ""
 
 #: GraphView/graphview.py:779
-#, fuzzy
-#| msgid "Toggle Selection"
 msgid "Time Direction"
-msgstr "Pasirinkimo inversija"
+msgstr "Laiko kryptis"
 
 #: GraphView/graphview.py:784
 msgid "Limit number of people displayed (use 0 for unlimited)"
@@ -17922,11 +17912,11 @@ msgstr "Pasirinkite Nieko"
 
 #: GraphView/graphview.py:1102 LifeLineChartView/lifelinechartview.py:527
 msgid "Zoom to original"
-msgstr ""
+msgstr "Priartinti iki pradinio dydžio"
 
 #: GraphView/graphview.py:1109 LifeLineChartView/lifelinechartview.py:534
 msgid "Zoom to best fit"
-msgstr ""
+msgstr "Pritaikyti mastelį"
 
 #: GraphView/graphview.py:1116
 msgid "Go to active person"
@@ -17962,17 +17952,19 @@ msgstr "Metų vidurkis tarp dviejų kartų"
 
 #: GraphView/graphview.py:1181
 msgid "Spacings"
-msgstr ""
+msgstr "Tarpai"
 
 #: GraphView/graphview.py:1186
 msgid "All connected"
-msgstr ""
+msgstr "Visi sujungti"
 
 #: GraphView/graphview.py:1188
 msgid ""
 "Show all connected persons limited by generation restrictions.\n"
 "Works slow, so don't set large generation values."
 msgstr ""
+"Rodyti visus susijusius asmenis, taikant kartų skaičiaus apribojimus.\n"
+"Veikia lėtai, todėl nenustatykite didelių kartų skaičiaus reikšmių."
 
 #: GraphView/graphview.py:1330
 msgid "Add active person"
@@ -18029,10 +18021,13 @@ msgid ""
 "{people_missing} people won't be shown. You can change this limit in the "
 "view configuration."
 msgstr ""
+"Šioje diagramoje būtų bent {people_count} asmenų – tai viršija "
+"{people_limit} asmenų apribojimą. Dėl našumo sumetimų bent {people_missing} "
+"asmenų nebus rodoma. Šį apribojimą galite pakeisti rodinio konfigūracijoje."
 
 #: GraphView/graphview.py:2671
 msgid "Incomplete graph"
-msgstr ""
+msgstr "Neužbaigta diagrama"
 
 #: GraphView/graphview.py:3040
 msgid "Image on right side"
@@ -18399,7 +18394,7 @@ msgstr ""
 
 #: HistContext/HistContext.py:135
 msgid "Use full dates"
-msgstr ""
+msgstr "Naudoti visos datos formatą"
 
 #: HistContext/HistContext.py:138
 msgid "Foreground color items in lifespan"
@@ -19874,7 +19869,7 @@ msgstr ""
 
 #: NameSuite/name_processor/views/gramplet.py:64
 msgid "Patronymic applied successfully!"
-msgstr ""
+msgstr "Tėvavardis sėkmingai pritaikytas!"
 
 #: NameSuite/name_processor/views/gramplet.py:90
 #, fuzzy
@@ -22449,6 +22444,7 @@ msgstr ""
 #: PostgreSQLEnhanced/postgresqlenhanced.py:1207
 msgid "Full-text search requires JSONB support or search capabilities"
 msgstr ""
+"Viso teksto paieškai reikalingas JSONB palaikymas arba paieškos galimybės"
 
 #: PostgreSQLEnhanced/queries.py:364
 msgid "pg_trgm extension required for duplicate detection"
@@ -24050,11 +24046,11 @@ msgstr ""
 #: SourceIndex/census.glade:904 SourceIndex/death.glade:217
 #: SourceIndex/marriage.glade:1296
 msgid "Volume:"
-msgstr ""
+msgstr "Tomas:"
 
 #: SourceIndex/census.glade:1046
 msgid "order, person, surname, given, age, status, occupation, etc ..."
-msgstr ""
+msgstr "eilės numeris, asmuo, pavardė, vardas, amžius, būsena, profesija ir kt."
 
 #: SourceIndex/death.glade:165
 msgid "Death act:"
@@ -24143,15 +24139,15 @@ msgstr "Mirtys / Palaidojimai"
 
 #: SourceIndex/index.glade:253
 msgid "Display only censuses"
-msgstr ""
+msgstr "Rodyti tik gyventojų surašymus"
 
 #: SourceIndex/index.glade:254
 msgid "Censuses"
-msgstr ""
+msgstr "Gyventojų surašymai"
 
 #: SourceIndex/index.glade:278
 msgid "About this utility."
-msgstr ""
+msgstr "Apie šią priemonę."
 
 #: SourceIndex/index.glade:279
 msgid "About dialog"
@@ -24162,36 +24158,32 @@ msgid "New birth or baptism"
 msgstr ""
 
 #: SourceIndex/index.glade:341
-#, fuzzy
-#| msgid "Add birth event"
 msgid "add birth act"
-msgstr "Pridėti gimimo įvykį"
+msgstr "pridėti gimimo liudijimą"
 
 #: SourceIndex/index.glade:373
 msgid "New marriage"
-msgstr ""
+msgstr "Nauja santuoka"
 
 #: SourceIndex/index.glade:402
 msgid "add marriage act"
-msgstr ""
+msgstr "pridėti santuokos liudijimą"
 
 #: SourceIndex/index.glade:434
 msgid "New death or burial"
-msgstr ""
+msgstr "Naujas mirties arba palaidojimo įrašas"
 
 #: SourceIndex/index.glade:463
-#, fuzzy
-#| msgid "Add death event"
 msgid "add death act"
-msgstr "Pridėti mirties įvykį"
+msgstr "Pridėti mirties liudijimą"
 
 #: SourceIndex/index.glade:495
 msgid "New census"
-msgstr ""
+msgstr "Naujas gyventojų surašymas"
 
 #: SourceIndex/index.glade:524
 msgid "add census"
-msgstr ""
+msgstr "Pridėti gyventojų surašymą"
 
 #: SourceIndex/index.glade:556
 msgid "Select a birth source"
@@ -24240,7 +24232,7 @@ msgstr ""
 
 #: SourceIndex/marriage.glade:49
 msgid "Marriage act:"
-msgstr ""
+msgstr "Santuokos liudijimas:"
 
 #: SourceIndex/marriage.glade:81
 msgid "m. date:"
@@ -24332,7 +24324,7 @@ msgstr "Nurodykite bylos aprašymą."
 #: SourcesCitationsReport/SourcesCitationsReport.py:272
 #, python-format
 msgid "Key: %s"
-msgstr ""
+msgstr "Raktas: %s"
 
 #: SourcesCitationsReport/SourcesCitationsReport.py:277
 msgid "Citations:"
@@ -24385,7 +24377,7 @@ msgstr ""
 
 #: SourcesCitationsReport/SourcesCitationsReport.py:333
 msgid "   Spouses: "
-msgstr ""
+msgstr "   Sutuoktiniai: "
 
 #: SourcesCitationsReport/SourcesCitationsReport.py:338
 #, python-format
@@ -24419,7 +24411,7 @@ msgstr "tyrėjo vardas"
 
 #: SourcesCitationsReport/SourcesCitationsReport.py:436
 msgid "Select sources using a filter"
-msgstr ""
+msgstr "Atrinkti šaltinius naudojant filtrą"
 
 #: SourcesCitationsReport/SourcesCitationsReport.py:443
 msgid "Show persons"
@@ -24589,16 +24581,13 @@ msgid "Generate the story of:"
 msgstr "Paprastas"
 
 #: StoryExport/StoryExport.py:185
-#, fuzzy, python-format
-#| msgid "Family:"
+#, python-format
 msgid "Family: %s"
-msgstr "Šeima:"
+msgstr "Šeima: %s"
 
 #: StoryExport/StoryExport.py:195
-#, fuzzy
-#| msgid "Include siblings"
 msgid "Include families"
-msgstr "Įtraukti brolius ir seseris"
+msgstr "Įtraukti šeimas"
 
 #: StoryExport/StoryExport.py:198
 msgid ""
@@ -25185,7 +25174,7 @@ msgstr ""
 
 #: ThisDayInFamilyHistory/ThisDayInFamilyHistory.py:112
 msgid "Show these events"
-msgstr ""
+msgstr "Rodyti šiuos įvykius"
 
 #: ThisDayInFamilyHistory/ThisDayInFamilyHistory.py:113
 msgid "Sort by "
@@ -25686,7 +25675,7 @@ msgstr ""
 
 #: TimePedigreeHTML/TimePedigreeHtml.gpr.py:47
 msgid "Timeline Pedigree Report"
-msgstr ""
+msgstr "Chronologinė protėvių ataskaita"
 
 #: TimePedigreeHTML/TimePedigreeHtml.gpr.py:49
 msgid ""
@@ -25696,15 +25685,17 @@ msgstr ""
 
 #: TimePedigreeHTML/TimePedigreeHtml.py:167
 msgid "Failed writing "
-msgstr ""
+msgstr "Nepavyko įrašyti "
 
 #: TimePedigreeHTML/TimePedigreeHtml.py:860
 msgid "Year of Birth of Center Person"
-msgstr ""
+msgstr "Pagrindinio asmens gimimo metai"
 
 #: TimePedigreeHTML/TimePedigreeHtml.py:863
 msgid "The year of birth of the center person. Estimate a year if unknown"
 msgstr ""
+"Pagrindinio asmens gimimo metai. Jei jie nežinomi, nurodykite apytikslius "
+"metus"
 
 #: TimePedigreeHTML/TimePedigreeHtml.py:868
 msgid "Destination directory"
@@ -25712,7 +25703,7 @@ msgstr "Paskirtasis aplankas"
 
 #: TimePedigreeHTML/TimePedigreeHtml.py:871
 msgid "Path for generated files"
-msgstr ""
+msgstr "Kuriamų rinkmenų kelias"
 
 #: TimePedigreeHTML/TimePedigreeHtml.py:879
 msgid "Default Age"
@@ -25720,7 +25711,7 @@ msgstr "Numatytasis amžius"
 
 #: TimePedigreeHTML/TimePedigreeHtml.py:880
 msgid "Default age of parent when child is born with unknown year of birth"
-msgstr ""
+msgstr "Numatytasis tėvų amžius vaiko gimimo metu, kai gimimo metai nežinomi"
 
 #: TimePedigreeHTML/TimePedigreeHtml.py:889
 msgid "What to show"
@@ -25732,7 +25723,7 @@ msgstr "Rodyti GrampsID"
 
 #: TimePedigreeHTML/TimePedigreeHtml.py:892
 msgid "Show GrampsID on top right of the box"
-msgstr ""
+msgstr "Rodyti GrampsID laukelio viršutiniame dešiniajame kampe"
 
 #: TimePedigreeHTML/TimePedigreeHtml.py:895
 msgid "Optimize"
@@ -25740,35 +25731,35 @@ msgstr "Optimizuoti"
 
 #: TimePedigreeHTML/TimePedigreeHtml.py:896
 msgid "Use as little space in horizontal direction as possible"
-msgstr ""
+msgstr "Užimti kuo mažiau vietos horizontalia kryptimi"
 
 #: TimePedigreeHTML/TimePedigreeHtml.py:904
 msgid "Male Box Color"
-msgstr ""
+msgstr "Vyrų laukelio spalva"
 
 #: TimePedigreeHTML/TimePedigreeHtml.py:905
 msgid "Box background color for male person"
-msgstr ""
+msgstr "Vyrų laukelio fono spalva"
 
 #: TimePedigreeHTML/TimePedigreeHtml.py:908
 msgid "Female Box Color"
-msgstr ""
+msgstr "Šeimos laukelio spalva"
 
 #: TimePedigreeHTML/TimePedigreeHtml.py:909
 msgid "Box background color for female person"
-msgstr ""
+msgstr "Moterų asmenų laukelio fono spalva"
 
 #: TimePedigreeHTML/TimePedigreeHtml.py:915
 msgid "Number of pixel per year"
-msgstr ""
+msgstr "Taškų skaičius vieniems metams"
 
 #: TimePedigreeHTML/TimePedigreeHtml.py:916
 msgid "How many pixel height is one year?"
-msgstr ""
+msgstr "Kiek taškų sudaro vienų metų aukštis?"
 
 #: TimePedigreeHTML/TimePedigreeHtml.py:921
 msgid "Offset X Coordinate"
-msgstr ""
+msgstr "X koordinatės poslinkis"
 
 #: TimePedigreeHTML/TimePedigreeHtml.py:923
 msgid "How many pixel are unused besides the most left and most right boxes?"
@@ -25776,23 +25767,23 @@ msgstr ""
 
 #: TimePedigreeHTML/TimePedigreeHtml.py:928
 msgid "Offset Y Coordinate"
-msgstr ""
+msgstr "Y koordinatės poslinkis"
 
 #: TimePedigreeHTML/TimePedigreeHtml.py:929
 msgid "How many pixel are unused above first box?"
-msgstr ""
+msgstr "Kiek pikselių lieka nepanaudota virš pirmojo laukelio?"
 
 #: TimePedigreeHTML/TimePedigreeHtml.py:932
 msgid "Width of a box in pixel"
-msgstr ""
+msgstr "Laukelio plotis taškais"
 
 #: TimePedigreeHTML/TimePedigreeHtml.py:933
 msgid "Width of the box of a person in pixel"
-msgstr ""
+msgstr "Asmens laukelio plotis taškais"
 
 #: TimePedigreeHTML/TimePedigreeHtml.py:936
 msgid "Horizontal space between boxes in pixel"
-msgstr ""
+msgstr "Horizontalus atstumas tarp laukelių taškais"
 
 #: TimePedigreeHTML/TimePedigreeHtml.py:939
 msgid "Minimum horizontal space between 2 boxes in pixel"
@@ -25800,7 +25791,7 @@ msgstr ""
 
 #: TimePedigreeHTML/TimePedigreeHtml.py:945
 msgid "Length of vertical part of a line in pixel"
-msgstr ""
+msgstr "Vertikalios linijos dalies ilgis taškais"
 
 #: TimePedigreeHTML/TimePedigreeHtml.py:947
 msgid ""
@@ -25816,21 +25807,23 @@ msgstr ""
 #: TimelinePedigreeView/TimelinePedigreeView.gpr.py:33
 #: TimelinePedigreeView/TimelinePedigreeView.gpr.py:46
 msgid "Timeline Pedigree"
-msgstr ""
+msgstr "Chronologinis giminės medis"
 
 #: TimelinePedigreeView/TimelinePedigreeView.gpr.py:36
 msgid ""
 "The view shows a timeline pedigree with ancestors and descendants of the "
 "selected person"
 msgstr ""
+"Rodinyje pateikiamas pasirinkto asmens protėvių ir palikuonių medis laiko "
+"juostoje"
 
 #: TimelinePedigreeView/TimelinePedigreeView.py:339
 msgid "Timeline pedigree"
-msgstr ""
+msgstr "Chronologinis genealogijos medis"
 
 #: TimelinePedigreeView/TimelinePedigreeView.py:1437
 msgid "Order by timeline"
-msgstr ""
+msgstr "Rikiuoti chronologiškai"
 
 #: TimelinePedigreeView/TimelinePedigreeView.py:1439
 msgid "Show lifespan"
@@ -25847,11 +25840,11 @@ msgstr[2] "%d kartų"
 
 #: TimelinePedigreeView/TimelinePedigreeView.py:1504
 msgid "About Timeline Pedigree View"
-msgstr ""
+msgstr "Apie chronologinį giminės medį"
 
 #: TimelineQuickview/TimelineQuickview.gpr.py:11
 msgid "Display a person's events on a timeline"
-msgstr ""
+msgstr "Rodyti asmens gyvenimo įvykius laiko juostoje"
 
 #: TimelineQuickview/TimelineQuickview.py:48
 msgid "Inlaw Parents"
@@ -25863,7 +25856,7 @@ msgstr "Seneliai"
 
 #: TimelineQuickview/TimelineQuickview.py:53
 msgid "Inlaw Grandparents"
-msgstr ""
+msgstr "Sutuoktinio seneliai"
 
 #: TimelineQuickview/TimelineQuickview.py:56
 msgid "Great grandparents"
@@ -25871,7 +25864,7 @@ msgstr "Proseneliai"
 
 #: TimelineQuickview/TimelineQuickview.py:58
 msgid "Inlaw Great grandparents"
-msgstr ""
+msgstr "Sutuoktinio proseneliai"
 
 #: TimelineQuickview/TimelineQuickview.py:61
 msgid "Great, "
@@ -25880,7 +25873,7 @@ msgstr ""
 #: TimelineQuickview/TimelineQuickview.py:61
 #: TimelineQuickview/TimelineQuickview.py:63
 msgid "great grandparents"
-msgstr ""
+msgstr "proseneliai"
 
 #: TimelineQuickview/TimelineQuickview.py:61
 #: TimelineQuickview/TimelineQuickview.py:63
@@ -25893,28 +25886,28 @@ msgstr ""
 
 #: TimelineQuickview/TimelineQuickview.py:102
 msgid "Partner's spouse"
-msgstr ""
+msgstr "Partnerio sutuoktinis"
 
 #: TimelineQuickview/TimelineQuickview.py:156
 #, python-format
 msgid "Timeline for %s"
-msgstr ""
+msgstr "%s laiko juosta"
 
 #: TimelineQuickview/TimelineQuickview.py:163
 msgid "People involved"
-msgstr ""
+msgstr "Susiję asmenys"
 
 #: ToDoReport/TodoReport.gpr.py:25
 msgid "Todo Report"
-msgstr "Norėdami atlikti ataskaitą"
+msgstr "Neužbaigtų darbų ataskaita"
 
 #: ToDoReport/TodoReport.gpr.py:27
 msgid ""
 "Produces a list of all the notes with a given tag along with the records "
 "that it references, the Person, Family, Event, etc."
 msgstr ""
-"Sudaro visų užrašų su duota etikete sąrašą kartu su įrašais, kuriais jis "
-"remiasi, asmeniu, šeima, įvykiu ir kt."
+"Pateikia visų pastabų su nurodyta gaire sąrašą ir įrašus, į kuriuos jos "
+"nurodo, pavyzdžiui, asmenis, šeimas, įvykius ir kt."
 
 #: ToDoReport/TodoReport.py:107 ToDoReport/TodoReport.py:904
 msgid "TR-Title"
@@ -26049,7 +26042,7 @@ msgstr ""
 
 #: TypeCleanup/type_cleanup.py:101
 msgid "Event Roles"
-msgstr ""
+msgstr "Įvykio vaidmuo"
 
 #: TypeCleanup/type_cleanup.py:102
 msgid "Event Types"
@@ -26095,7 +26088,7 @@ msgstr ""
 
 #: TypeCleanup/type_cleanup.py:124
 msgid "Types Cleanup Tool"
-msgstr ""
+msgstr "Rūšių valymo įrankis"
 
 #: TypeCleanup/type_cleanup.py:166
 msgid ""
@@ -26108,31 +26101,33 @@ msgid ""
 "Select a new name for the current type, prior to renaming the type in the "
 "referenced objects."
 msgstr ""
+"Prieš pervadindami rūšį susietuose objektuose, pasirinkite naują dabartinės "
+"rūšies pavadinimą."
 
 #: TypeCleanup/type_cleanup.py:182
 msgid "Rename"
-msgstr ""
+msgstr "Pervadinti"
 
 #: TypeCleanup/type_cleanup.py:185
 msgid "Rename the selected type in all referenced objects."
-msgstr ""
+msgstr "Pervadinti pasirinktą rūšį visuose su juo susietuose objektuose."
 
 #: TypeCleanup/type_cleanup.py:189
 msgid "Close the Type Cleanup Tool"
-msgstr ""
+msgstr "Užverti rūšių tvarkymo įrankį"
 
 #: TypeCleanup/type_cleanup.py:195
 msgid "Types"
-msgstr ""
+msgstr "Rūšys"
 
 #: TypeCleanup/type_cleanup.py:242
 msgid "Type Cleanup Tool"
-msgstr ""
+msgstr "Rūšių tvarkymo įrankis"
 
 #: TypeCleanup/type_cleanup.py:387
 #, python-format
 msgid "Changing type from %(old_type)s to %(new_type)s."
-msgstr ""
+msgstr "Keičiama rūšis iš %(old_type)s į %(new_type)s."
 
 #: TypeCleanup/type_cleanup.py:432
 msgid ""
@@ -26154,19 +26149,19 @@ msgstr ""
 
 #: UAWebConnectPack/UAWebPack.py:39
 msgid "Forum: ukrgenealogy.com.ua"
-msgstr ""
+msgstr "Forumas: ukrgenealogy.com.ua"
 
 #: UAWebConnectPack/UAWebPack.py:40
 msgid "Forum: genoua.name"
-msgstr ""
+msgstr "Forumas: genoua.name"
 
 #: UAWebConnectPack/UAWebPack.py:43
 msgid "Encyclopedia: esu.com.ua"
-msgstr ""
+msgstr "Enciklopedija: esu.com.ua"
 
 #: UAWebConnectPack/UAWebPack.py:44
 msgid "Wikipedia: uk.wikipedia.org"
-msgstr ""
+msgstr "Vikipedija: uk.wikipedia.org"
 
 #: UAWebConnectPack/UAWebPack.py:47
 msgid "Repressed DB: reabit.org.ua"
@@ -26248,19 +26243,19 @@ msgstr ""
 
 #: WebSearch/WebSearch.py:618
 msgid "AI provider is disabled"
-msgstr ""
+msgstr "DI teikėjas išjungtas"
 
 #: WebSearch/WebSearch.py:622
 msgid "No AI API key provided"
-msgstr ""
+msgstr "Nenurodytas DI API raktas"
 
 #: WebSearch/WebSearch.py:628
 msgid "AI-generated historical place data is currently disabled"
-msgstr ""
+msgstr "DI kuriami istoriniai vietovių duomenys šiuo metu išjungti"
 
 #: WebSearch/WebSearch.py:638
 msgid "AI provider is unknown. Please check your AI provider settings."
-msgstr ""
+msgstr "Nežinomas DI teikėjas. Patikrinkite DI teikėjo nustatymus."
 
 #: WebSearch/WebSearch.py:666
 msgid "⏳ Generating historical place data, please wait..."
@@ -26272,15 +26267,15 @@ msgstr "Raktai"
 
 #: WebSearch/WebSearch.py:1632
 msgid "Website URL"
-msgstr ""
+msgstr "Tinklapio URL"
 
 #: WebSearch/WebSearch.py:1635
 msgid "Add link to note"
-msgstr ""
+msgstr "Pridėti nuorodą į pastabą"
 
 #: WebSearch/WebSearch.py:1637
 msgid "Add link to attribute"
-msgstr ""
+msgstr "Pridėti nuorodą į požymį"
 
 #: WebSearch/WebSearch.py:1639
 msgid "Show QR-code"
@@ -26314,7 +26309,7 @@ msgstr "Keisti pasirinkimą"
 
 #: WebSearch/WebSearch.py:1661
 msgid "🔍 AI Suggestions"
-msgstr "🔍 AI pasiūlymai"
+msgstr "🔍 DI pasiūlymai"
 
 #: WebSearch/WebSearch.py:1915
 msgid "Attribute no longer matches this WebSearch row"
@@ -26326,11 +26321,11 @@ msgstr ""
 
 #: WebSearch/WebSearch.py:1983
 msgid "Note no longer exists"
-msgstr ""
+msgstr "Pastaba nebeegzistuoja"
 
 #: WebSearch/WebSearch.py:2005
 msgid "Note no longer exists. The extra icon is removed"
-msgstr ""
+msgstr "Pastaba nebeegzistuoja. Papildoma piktograma pašalinta"
 
 #: WebSearch/WebSearch.py:2057
 msgid "Internet link no longer matches this WebSearch row"
@@ -26367,7 +26362,7 @@ msgstr ""
 
 #: WebSearch/WebSearch.py:2428
 msgid "Attribute has been successfully added"
-msgstr ""
+msgstr "Požymis sėkmingai pridėtas"
 
 #: WebSearch/WebSearch.py:2460
 #, python-brace-format
@@ -26631,7 +26626,7 @@ msgstr ""
 
 #: WebSearch/info_panel.py:195
 msgid "#### CSV File Paths"
-msgstr ""
+msgstr "#### CSV rinkmenos kelias"
 
 #: WebSearch/info_panel.py:197
 #, python-format
@@ -26693,7 +26688,7 @@ msgstr ""
 
 #: WebSearch/info_panel.py:249
 msgid "GitHub Issues"
-msgstr ""
+msgstr "GitHub problemos"
 
 #: WebSearch/info_panel.py:252
 msgid "Gramps Bug Tracker"
@@ -26780,9 +26775,8 @@ msgid "Leave alone"
 msgstr ""
 
 #: WebSearch/settings_ui_manager.py:118
-#, fuzzy
 msgid "Separate"
-msgstr "Paprastas"
+msgstr "Atskirti"
 
 #: WebSearch/settings_ui_manager.py:128
 msgid "URL Compactness Level"
@@ -26810,7 +26804,7 @@ msgstr ""
 
 #: WebSearch/settings_ui_manager.py:157
 msgid "AI Provider"
-msgstr "AI teikėjas"
+msgstr "DI teikėjas"
 
 #: WebSearch/settings_ui_manager.py:162
 msgid "(Disabled)"
@@ -26822,11 +26816,11 @@ msgstr "OpenAI"
 
 #: WebSearch/settings_ui_manager.py:164
 msgid "Mistral AI"
-msgstr "Mistral AI"
+msgstr "Mistral DI"
 
 #: WebSearch/settings_ui_manager.py:171
 msgid "OpenAI API Key"
-msgstr ""
+msgstr "OpenAI API raktas"
 
 #: WebSearch/settings_ui_manager.py:176
 msgid "OpenAI Model"
@@ -26882,21 +26876,19 @@ msgstr ""
 
 #: WordClouds/WordClouds.gpr.py:40 WordClouds/WordClouds.gpr.py:48
 msgid "Surname Word Cloud"
-msgstr ""
+msgstr "Pavardžių žodžių debesis"
 
 #: WordClouds/WordClouds.gpr.py:41
 msgid "Gramplet showing all surnames as a word cloud"
-msgstr ""
+msgstr "Grampletas, kuriame visos pavardės pateikiamos kaip žodžių debesis"
 
 #: WordClouds/WordClouds.gpr.py:56 WordClouds/WordClouds.gpr.py:64
-#, fuzzy
-#| msgid "Place history loaded"
 msgid "Place Word Cloud"
-msgstr "Vietovės istorija įkelta"
+msgstr "Vietovių žodžių debesis"
 
 #: WordClouds/WordClouds.gpr.py:57
 msgid "Gramplet showing all places as a word cloud"
-msgstr ""
+msgstr "Grampletas, kuriame visos vietovės pateikiamos kaip žodžių debesis"
 
 #: WordClouds/cloudgramplet.py:147 WordClouds/cloudgramplet.py:225
 #, fuzzy, python-format
@@ -27035,52 +27027,40 @@ msgid ""
 msgstr ""
 
 #: lxml/etreeGramplet.py:557
-#, fuzzy, python-format
-#| msgid ""
-#| "Number of tags : \n"
-#| "\t\t\t%s\t|\t(%s)*\n"
+#, python-format
 msgid ""
 "Number of tags : \n"
 "\t\t\t%06s\t|\t(%06s)*\n"
 msgstr ""
 "Gairių skaičius: \n"
-"\t\t\t%s\t|\t(%s)*\n"
+"\t\t\t%06s\t|\t(%06s)*\n"
 
 #: lxml/etreeGramplet.py:559
-#, fuzzy, python-format
-#| msgid ""
-#| "Number of tags : \n"
-#| "\t\t\t%s\n"
+#, python-format
 msgid ""
 "Number of tags : \n"
 "\t\t\t%06s\n"
 msgstr ""
 "Gairių skaičius: \n"
-"\t\t\t%s\n"
+"\t\t\t%06s\n"
 
 #: lxml/etreeGramplet.py:561
-#, fuzzy, python-format
-#| msgid ""
-#| "Number of  events : \n"
-#| "\t\t\t%s\t|\t(%s)*\n"
+#, python-format
 msgid ""
 "Number of  events : \n"
 "\t\t\t%06s\t|\t(%06s)*\n"
 msgstr ""
 "Įvykių skaičius: \n"
-"\t\t\t%s\t|\t(%s)*\n"
+"\t\t\t%06s\t|\t(%06s)*\n"
 
 #: lxml/etreeGramplet.py:564
-#, fuzzy, python-format
-#| msgid ""
-#| "Number of persons : \n"
-#| "\t\t\t%s\t|\t(%s) and (%s)* surnames\n"
+#, python-format
 msgid ""
 "Number of persons : \n"
 "\t\t\t%06s\t|\t(%06s) and (%06s)* surnames\n"
 msgstr ""
 "Asmenų skaičius: \n"
-"\t\t\t%s\t|\t(%s) ir (%s)* pavardės\n"
+"\t\t\t%06s\t|\t(%06s) ir (%06s)* pavardės\n"
 
 #: lxml/etreeGramplet.py:566
 #, fuzzy, python-format
@@ -27206,7 +27186,7 @@ msgstr ""
 
 #: lxml/lxmlGramplet.py:144
 msgid "Where is gzip?"
-msgstr ""
+msgstr "Kur yra gzip?"
 
 #: lxml/lxmlGramplet.py:146
 msgid "Missing python3 lxml"
@@ -27252,7 +27232,7 @@ msgstr ""
 
 #: lxml/lxmlGramplet.py:431
 msgid "Please try to fix \"test.xml\""
-msgstr ""
+msgstr "Pabandykite pataisyti „test.xml“"
 
 #: lxml/lxmlGramplet.py:440
 #, python-format
@@ -27301,7 +27281,7 @@ msgstr ""
 #: lxml/lxmlGramplet.py:630 lxml/lxmlGramplet.py:635 lxml/lxmlGramplet.py:640
 #: lxml/lxmlGramplet.py:645
 msgid "0"
-msgstr ""
+msgstr "0"
 
 #: lxml/lxmlGramplet.py:660
 msgid "File parsed with"
@@ -27361,7 +27341,7 @@ msgstr[2] "Naujas šaltinis"
 
 #: lxml/lxmlGramplet.py:702 lxml/lxmlGramplet.py:927
 msgid "Gallery.html"
-msgstr ""
+msgstr "Galerija.html"
 
 #: lxml/lxmlGramplet.py:703
 #, python-format
@@ -27390,7 +27370,7 @@ msgstr ""
 
 #: lxml/lxmlGramplet.py:799
 msgid "List of sources"
-msgstr ""
+msgstr "Šaltinių sąrašas"
 
 #: lxml/lxmlGramplet.py:818
 msgid "Australia"
