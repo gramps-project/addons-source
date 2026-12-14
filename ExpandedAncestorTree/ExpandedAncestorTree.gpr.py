@@ -19,7 +19,7 @@
 # You should have received a copy of the GNU General Public License
 # along with this program; if not, see <https://www.gnu.org/licenses/>.
 
-from gramps.version import major_version, VERSION_TUPLE
+from gramps.version import VERSION_TUPLE
 
 if (5, 2, 0) <= VERSION_TUPLE <= (6, 2, 0):
     register(
@@ -28,7 +28,7 @@ if (5, 2, 0) <= VERSION_TUPLE <= (6, 2, 0):
         name=_("Ancestor Tree Expanded"),
         description=_("Expanded Ancestor Graph showing direct ancestors, siblings, cousins and spouses."),
         version = '1.0.5',
-        gramps_target_version=major_version,
+        gramps_target_version="6.1",
         status=STABLE,
         fname="ExpandedAncestorTree.py",
         category=CATEGORY_DRAW,
