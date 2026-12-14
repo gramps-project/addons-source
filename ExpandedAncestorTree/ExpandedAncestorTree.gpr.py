@@ -21,21 +21,22 @@
 
 from gramps.version import VERSION_TUPLE
 
-if (5, 2, 0) <= VERSION_TUPLE <= (6, 2, 0):
-    register(
-        REPORT,
-        id="ExpandedAncestorTree",
-        name=_("Ancestor Tree Expanded"),
-        description=_("Expanded Ancestor Graph showing direct ancestors, siblings, cousins and spouses."),
-        version = '1.0.5',
-        gramps_target_version="6.1",
-        status=STABLE,
-        fname="ExpandedAncestorTree.py",
-        category=CATEGORY_DRAW,
-        authors=["Bartok Szabolcs"],
-        authors_email=["bartokszabi2005@gmail.com"],
-        reportclass="ExpandedAncestorTree",
-        optionclass="ExpandedAncestorTreeOptions",
-        report_modes=[REPORT_MODE_GUI, REPORT_MODE_CLI, REPORT_MODE_BKI],
-        help_url="https://gramps.discourse.group/t/9891",
-    )
+register(
+    REPORT,
+    id="ExpandedAncestorTree",
+    name=_("Ancestor Tree Expanded"),
+    description=_(
+        "Expanded Ancestor Graph showing direct ancestors, siblings, cousins and spouses."
+    ),
+    version="1.0.5",
+    gramps_target_version="6.1",
+    status=STABLE,
+    fname="ExpandedAncestorTree.py",
+    category=CATEGORY_DRAW,
+    authors=["Bartok Szabolcs"],
+    authors_email=["bartokszabi2005@gmail.com"],
+    reportclass="ExpandedAncestorTree",
+    optionclass="ExpandedAncestorTreeOptions",
+    report_modes=[REPORT_MODE_GUI, REPORT_MODE_CLI, REPORT_MODE_BKI],
+    help_url="https://gramps.discourse.group/t/9891",
+)
