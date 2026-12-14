@@ -40,13 +40,15 @@ import os
 import shutil
 import tempfile
 from dataclasses import dataclass
+from pathlib import Path
 from typing import Any
 
 from const import AUTH_PASSWORD, MODE_BIDIRECTIONAL
 from gramps.cli.user import User
 from gramps.gen.db import DbTxn
-from gramps.gen.db.utils import import_as_dict, make_database
+from gramps.gen.db.utils import make_database
 from gramps.gen.lib import Media, Name, Person, Surname, Tag
+from remotetree import load_tree
 from session import State, SyncSession
 
 from .fakes import (
@@ -56,6 +58,7 @@ from .fakes import (
     InlineTaskRunner,
     MemoryCredentialStore,
     RecordingListener,
+    export_json_lines,
 )
 
 #: The server a scenario authenticates against unless told otherwise. Named so
@@ -313,14 +316,9 @@ class SyncScenario:
         :param last_synced: Value to record as the last successful sync time.
             Pass ``None`` to simulate a first-ever sync.
         """
-        export_path = os.path.join(self._tmpdir, "seed.gramps")
-        from gramps.plugins.export.exportxml import export_data
-
-        if not export_data(self.db1, export_path, self.user):
-            raise RuntimeError("Failed to export the seed tree")
-        remote_db = import_as_dict(export_path, self.user)
-        if remote_db is None:
-            raise RuntimeError("Failed to import the seed tree")
+        export_path = os.path.join(self._tmpdir, "seed.jsonl")
+        export_json_lines(self.db1, export_path)
+        remote_db = load_tree(Path(export_path), self.user)
 
         kwargs: dict[str, Any] = {"db": remote_db}
         if self._permissions is not None:
