@@ -19,23 +19,24 @@
 # You should have received a copy of the GNU General Public License
 # along with this program; if not, see <https://www.gnu.org/licenses/>.
 
-from gramps.version import major_version, VERSION_TUPLE
+from gramps.version import VERSION_TUPLE
 
-if (5, 2, 0) <= VERSION_TUPLE <= (6, 2, 0):
-    register(
-        REPORT,
-        id="ExpandedAncestorTree",
-        name=_("Ancestor Tree Expanded"),
-        description=_("Expanded Ancestor Graph showing direct ancestors, siblings, cousins and spouses."),
-        version = '1.0.4',
-        gramps_target_version=major_version,
-        status=STABLE,
-        fname="ExpandedAncestorTree.py",
-        category=CATEGORY_DRAW,
-        authors=["Bartok Szabolcs"],
-        authors_email=["bartokszabi2005@gmail.com"],
-        reportclass="ExpandedAncestorTree",
-        optionclass="ExpandedAncestorTreeOptions",
-        report_modes=[REPORT_MODE_GUI, REPORT_MODE_CLI, REPORT_MODE_BKI],
-        help_url="https://gramps.discourse.group/t/9891",
-    )
+register(
+    REPORT,
+    id="ExpandedAncestorTree",
+    name=_("Ancestor Tree Expanded"),
+    description=_(
+        "Expanded Ancestor Graph showing direct ancestors, siblings, cousins and spouses."
+    ),
+    version="1.0.5",
+    gramps_target_version="6.0",
+    status=STABLE,
+    fname="ExpandedAncestorTree.py",
+    category=CATEGORY_DRAW,
+    authors=["Bartok Szabolcs"],
+    authors_email=["bartokszabi2005@gmail.com"],
+    reportclass="ExpandedAncestorTree",
+    optionclass="ExpandedAncestorTreeOptions",
+    report_modes=[REPORT_MODE_GUI, REPORT_MODE_CLI, REPORT_MODE_BKI],
+    help_url="https://gramps.discourse.group/t/9891",
+)
