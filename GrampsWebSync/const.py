@@ -61,6 +61,13 @@ OBJ_LST = [
     "Tag",
 ]
 
+#: Extension of the JSON Lines export: one object per line, as the database
+#: stores it. It comes from the JSON addon, which a server may lack.
+JSON_EXTENSION = "jsonl"
+
+#: Extension of the Gramps XML export, used if the server has no JSON exporter.
+XML_EXTENSION = "gramps"
+
 # sync modes
 MODE_BIDIRECTIONAL = 0
 MODE_RESET_TO_LOCAL = 1

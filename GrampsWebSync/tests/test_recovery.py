@@ -103,11 +103,11 @@ class RetryTest(RecoveryTestCase):
         session.confirm(MODE_BIDIRECTIONAL)
         session.retry()
 
-        self.assertEqual(scenario.server.calls.count("download_xml"), 1)
+        self.assertEqual(scenario.server.calls.count("download_tree"), 1)
 
     def test_a_failed_download_is_retried_from_the_start(self) -> None:
         scenario = self.make_scenario()
-        scenario.server.fail_next("download_xml", http_error(500))
+        scenario.server.fail_next("download_tree", http_error(500))
         session = scenario.make_session()
         session.submit_credentials(URL, USERNAME, "secret")
 
@@ -117,7 +117,7 @@ class RetryTest(RecoveryTestCase):
         session.retry()
 
         self.assertIsNone(session.error)
-        self.assertEqual(scenario.server.calls.count("download_xml"), 2)
+        self.assertEqual(scenario.server.calls.count("download_tree"), 2)
 
     def test_a_failed_transfer_resumes_with_the_remaining_files(self) -> None:
         """Files already moved are not sent twice."""
@@ -234,7 +234,7 @@ class StaleComparisonTest(RecoveryTestCase):
 
         session.retry()
 
-        self.assertEqual(scenario.server.calls.count("download_xml"), 2)
+        self.assertEqual(scenario.server.calls.count("download_tree"), 2)
         self.assertIsNone(session.error)
 
     def test_an_untouched_tree_commits_normally(self) -> None:
@@ -282,7 +282,7 @@ class AbandonTest(RecoveryTestCase):
 
     def test_a_previous_failure_is_cleared(self) -> None:
         scenario = self.make_scenario()
-        scenario.server.fail_next("download_xml", http_error(500))
+        scenario.server.fail_next("download_tree", http_error(500))
         session = scenario.make_session()
         session.submit_credentials(URL, USERNAME, "secret")
         self.assertIs(session.state, State.FAILED)

@@ -19,7 +19,8 @@
 """In-process test doubles for the :mod:`session` ports.
 
 :class:`FakeGrampsWebServer` implements :class:`session.Backend` over a real
-Gramps database, exporting Gramps XML and applying transaction payloads;
+Gramps database, exporting JSON Lines or Gramps XML and applying transaction
+payloads;
 :meth:`~FakeGrampsWebServer.fail_next` and
 :meth:`~FakeGrampsWebServer.fail_always` inject faults.
 
@@ -42,7 +43,7 @@ from const import AUTH_PASSWORD, MIN_API_VERSION_TEXT
 from gramps.cli.user import User
 from gramps.gen.db import DbTxn
 from gramps.gen.db.utils import make_database
-from gramps.gen.lib.json_utils import data_to_object
+from gramps.gen.lib.json_utils import data_to_object, object_to_string
 from gramps.plugins.export.exportxml import export_data
 from webapihandler import SyncTokensUnsupported
 
@@ -51,6 +52,28 @@ DEFAULT_PERMISSIONS = frozenset({"ViewPrivate", "EditObject", "AddObject"})
 
 #: A Gramps Web API version new enough to pass :data:`const.MIN_API_VERSION`.
 DEFAULT_API_VERSION = f"{MIN_API_VERSION_TEXT}.0"
+
+
+def export_json_lines(db, path: str) -> None:
+    """Write every object of ``db`` to ``path``, one per line.
+
+    The same format as the JSON addon's exporter, which Gramps Web uses.
+    """
+    with open(path, "w", encoding="utf-8") as file:
+        for iterate in (
+            db.iter_notes,
+            db.iter_events,
+            db.iter_people,
+            db.iter_families,
+            db.iter_repositories,
+            db.iter_places,
+            db.iter_media,
+            db.iter_citations,
+            db.iter_sources,
+            db.iter_tags,
+        ):
+            for obj in iterate():
+                file.write(object_to_string(obj) + "\n")
 
 
 def http_error(code: int, url: str = "https://example.org/api/") -> HTTPError:
@@ -81,6 +104,8 @@ class FakeGrampsWebServer:
     :param task_queue: Whether the server reports a background task queue.
     :param tree_name: What the server calls the tree it serves.
     :param sync_tokens: Whether the server can create per-device sync tokens.
+    :param json_export: Whether the server has the JSON exporter. Without it,
+        the tree is downloaded as Gramps XML.
     """
 
     def __init__(
@@ -92,6 +117,7 @@ class FakeGrampsWebServer:
         task_queue: bool = True,
         tree_name: str = "Family Tree",
         sync_tokens: bool = True,
+        json_export: bool = True,
     ) -> None:
         if db is None:
             db = make_database("sqlite")
@@ -103,6 +129,7 @@ class FakeGrampsWebServer:
         self.task_queue = task_queue
         self.tree_name = tree_name
         self.sync_tokens = sync_tokens
+        self.json_export = json_export
         #: Labels of the sync tokens created, in order.
         self.token_labels: list[str] = []
         #: Ids of the sync tokens revoked, in order.
@@ -127,7 +154,7 @@ class FakeGrampsWebServer:
     def fail_next(self, method: str, exc: BaseException) -> None:
         """Make the next call to ``method`` raise ``exc``.
 
-        :param method: Name of the backend method, e.g. ``"download_xml"``.
+        :param method: Name of the backend method, e.g. ``"download_tree"``.
         :param exc: The exception to raise.
         """
         self._fail_once[method] = exc
@@ -171,19 +198,23 @@ class FakeGrampsWebServer:
         self._enter("get_lang")
         return self.lang
 
-    def download_xml(self, progress_callback: Callable | None = None) -> Path:
-        """Export the served database to a Gramps XML file.
+    def download_tree(self, progress_callback: Callable | None = None) -> Path:
+        """Export the served database as JSON Lines, or Gramps XML without
+        the JSON exporter.
 
         The caller owns the file and is expected to unlink it.
 
-        :returns: Path to the exported ``.gramps`` file.
+        :returns: Path to the exported ``.jsonl`` or ``.gramps`` file.
         """
-        self._enter("download_xml")
-        handle, name = tempfile.mkstemp(suffix=".gramps", prefix="fakeweb_")
+        self._enter("download_tree")
+        suffix = ".jsonl" if self.json_export else ".gramps"
+        handle, name = tempfile.mkstemp(suffix=suffix, prefix="fakeweb_")
         os.close(handle)
         path = Path(name)
         self._tempfiles.append(path)
-        if not export_data(self.db, str(path), self.user):
+        if self.json_export:
+            export_json_lines(self.db, name)
+        elif not export_data(self.db, name, self.user):
             raise ValueError("Fake server failed to export XML")
         return path
 
