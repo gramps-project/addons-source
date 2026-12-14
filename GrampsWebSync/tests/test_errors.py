@@ -78,7 +78,7 @@ class ApiVersionTest(unittest.TestCase):
         scenario = self.make_scenario()
         scenario.server.api_version = "1.0.0"
         scenario.run()
-        self.assertNotIn("download_xml", scenario.server.calls)
+        self.assertNotIn("download_tree", scenario.server.calls)
 
     def test_a_server_from_the_future_is_refused_too(self) -> None:
         """And pointed at Gramps, since a later API pairs with a later Gramps
@@ -90,7 +90,7 @@ class ApiVersionTest(unittest.TestCase):
 
         self.assertIs(result.final_state, State.CONNECT)
         self.assertIs(result.login_error.kind, ErrorKind.SERVER_TOO_NEW)
-        self.assertNotIn("download_xml", scenario.server.calls)
+        self.assertNotIn("download_tree", scenario.server.calls)
 
     def test_a_rejected_server_leaves_its_version_on_screen(self) -> None:
         """The message names that version, so the footer showing it agrees."""
@@ -151,7 +151,7 @@ class TaskQueueTest(unittest.TestCase):
 
         scenario.run()
 
-        self.assertNotIn("download_xml", scenario.server.calls)
+        self.assertNotIn("download_tree", scenario.server.calls)
 
     def test_the_version_is_reported_first_when_both_are_wrong(self) -> None:
         """An outdated server is the more actionable of the two, and may not
@@ -310,7 +310,7 @@ class MidSyncFailureTest(unittest.TestCase):
 
     def test_export_download_failure_fails_the_run(self) -> None:
         scenario = self.make_scenario()
-        scenario.server.fail_always("download_xml", http_error(500))
+        scenario.server.fail_always("download_tree", http_error(500))
         result = scenario.run()
         self.assertIs(result.final_state, State.FAILED)
         self.assertIs(result.error.kind, ErrorKind.SERVER_ERROR)
@@ -372,9 +372,9 @@ class CancellationTest(unittest.TestCase):
         session = scenario.make_session()
         session.cancel()
 
-        session._fetch_xml()
+        session._fetch_tree()
 
-        self.assertNotIn("download_xml", scenario.server.calls)
+        self.assertNotIn("download_tree", scenario.server.calls)
 
     def test_cancel_before_apply_sends_nothing(self) -> None:
         """``cancel`` releases the diff handler, so applying must not proceed."""

@@ -61,8 +61,8 @@ from diffhandler import (
     has_remote_actions,
 )
 from gramps.gen.db import DbTxn
-from gramps.gen.db.utils import import_as_dict
 from gramps.gen.errors import HandleError
+from remotetree import load_tree
 from webapihandler import (
     ExportFailed,
     ServerTaskFailed,
@@ -131,8 +131,8 @@ class Step(Enum):
     correct rather than ending the run, so there is nothing to resume.
     """
 
-    FETCH = auto()  # download the remote XML (network)
-    DIFF = auto()  # import it and compare (database)
+    FETCH = auto()  # download the remote tree (network)
+    DIFF = auto()  # load it and compare (database)
     SCAN_MEDIA = auto()  # ask which files the server lacks (network)
     APPLY_LOCAL = auto()  # write the local half (database)
     PUSH_REMOTE = auto()  # send the remote half (network)
@@ -157,7 +157,7 @@ class ErrorKind(Enum):
     SERVER_TOO_OLD = auto()
     SERVER_TOO_NEW = auto()
     SERVER_NO_TASK_QUEUE = auto()
-    XML_IMPORT_FAILED = auto()
+    TREE_IMPORT_FAILED = auto()
     APPLY_FAILED = auto()
     STALE_LOCAL_DATA = auto()
     UNEXPECTED = auto()
@@ -175,8 +175,8 @@ class SyncError:
     detail: str = ""
 
 
-class XmlImportFailed(Exception):
-    """The downloaded Gramps XML could not be imported."""
+class TreeImportFailed(Exception):
+    """The downloaded export of the remote tree could not be read."""
 
 
 class ApplyFailed(Exception):
@@ -260,7 +260,7 @@ class Backend(Protocol):
 
     def get_lang(self) -> str | None: ...
 
-    def download_xml(self, progress_callback: Callable | None = None) -> Path: ...
+    def download_tree(self, progress_callback: Callable | None = None) -> Path: ...
 
     def commit(
         self,
@@ -621,8 +621,8 @@ class SyncSession:
         # Imported here so the module stays importable without urllib present.
         from urllib.error import HTTPError, URLError
 
-        if isinstance(exc, XmlImportFailed):
-            return SyncError(ErrorKind.XML_IMPORT_FAILED)
+        if isinstance(exc, TreeImportFailed):
+            return SyncError(ErrorKind.TREE_IMPORT_FAILED)
         if isinstance(exc, StaleLocalData):
             return SyncError(ErrorKind.STALE_LOCAL_DATA)
         if isinstance(exc, ExportFailed):
@@ -753,7 +753,7 @@ class SyncSession:
             self._scan_origin if step is Step.SCAN_MEDIA else STATE_FOR_STEP[step]
         )
         if step is Step.FETCH:
-            self._run(Step.FETCH, self._fetch_xml, self._on_fetched)
+            self._run(Step.FETCH, self._fetch_tree, self._on_fetched)
         elif step is Step.DIFF:
             self._start_compare()
         elif step is Step.APPLY_LOCAL:
@@ -944,22 +944,21 @@ class SyncSession:
     def _start_compare(self) -> None:
         """Enter the comparison stage and fetch the remote tree."""
         self._goto(State.COMPARING)
-        self._run(Step.FETCH, self._fetch_xml, self._on_fetched)
+        self._run(Step.FETCH, self._fetch_tree, self._on_fetched)
 
-    def _fetch_xml(self) -> Path | None:
-        """Download the remote tree as Gramps XML. Network only.
+    def _fetch_tree(self) -> Path | None:
+        """Download an export of the remote tree. Network only.
 
         :returns: Where the export was written, for the next step.
         """
         if self._closing:
             return None
         assert self.backend is not None
-        LOG.info("Downloading Gramps XML file.")
+        LOG.info("Downloading the remote tree.")
         self._status_from_worker(STATUS_FETCHING)
-        path = self.backend.download_xml(
+        path = self.backend.download_tree(
             lambda fraction: self._progress_from_worker("export", fraction)
         )
-        LOG.debug("Downloaded XML to %s", path)
         return path
 
     def _on_fetched(self, path: Path | None) -> None:
@@ -971,23 +970,24 @@ class SyncSession:
         )
 
     def _import_and_diff(self, path: Path) -> None:
-        """Import the downloaded XML and diff it against the local tree.
+        """Load the downloaded tree and diff it against the local tree.
 
-        Runs on the main loop: ``import_as_dict`` builds an in-memory sqlite
+        Runs on the main loop: ``load_tree`` builds an in-memory sqlite
         database on the calling thread, and ``diff_dbs`` reads the local one,
         which belongs to the main thread.
 
-        :param path: The export downloaded by :meth:`_fetch_xml`. It is
+        :param path: The export downloaded by :meth:`_fetch_tree`. It is
             consumed here, which is why retrying this step downloads again.
         """
         if self._closing:
             return
         try:
-            db2 = import_as_dict(str(path), self._user)
+            db2 = load_tree(path, self._user)
+        except Exception as exc:
+            LOG.warning("Could not read the downloaded tree", exc_info=True)
+            raise TreeImportFailed() from exc
         finally:
             path.unlink(missing_ok=True)
-        if db2 is None:
-            raise XmlImportFailed()
         self._release_remote()
         self.db2 = db2
 
@@ -1087,9 +1087,10 @@ class SyncSession:
         if not self._payload:
             return
         self._status_from_worker(STATUS_PUSHING)
-        # Always force: the server compares against the XML-round-tripped
-        # object, which differs from the live one through serialization
-        # artifacts alone, yielding spurious 409s.
+        # Always force: the server compares each object's old version with
+        # its own. Downloaded as XML, that version can differ from the
+        # server's through serialization artifacts alone, yielding
+        # spurious 409s.
         self.backend.commit(
             self._payload,
             True,

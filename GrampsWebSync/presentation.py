@@ -258,7 +258,7 @@ def error_message(kind: ErrorKind, detail: str = "", auth: str = AUTH_PASSWORD) 
         ErrorKind.INSUFFICIENT_PERMISSIONS: _(
             "Your user does not have sufficient server permissions to use sync."
         ),
-        ErrorKind.XML_IMPORT_FAILED: _("Failed importing downloaded XML file."),
+        ErrorKind.TREE_IMPORT_FAILED: _("Failed reading the downloaded family tree."),
         ErrorKind.CONFLICT: _(
             "Unable to synchronize changes to server: objects have been modified."
         ),

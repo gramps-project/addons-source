@@ -27,6 +27,7 @@ import json
 import logging
 import os
 import platform
+import shutil
 import socket
 import ssl
 import subprocess
@@ -42,15 +43,21 @@ from urllib.request import Request, urlopen
 from const import (
     AUTH_PASSWORD,
     AUTH_SYNC_TOKEN,
+    JSON_EXTENSION,
     SYNC_TOKEN_LABEL,
     SYNC_TOKEN_LABEL_MAX_LENGTH,
     SYNC_TOKEN_MAX_PER_USER,
+    XML_EXTENSION,
 )
 from gramps.gen.lib.json_utils import remove_object
 from gramps.gen.db import KEY_TO_CLASS_MAP, DbTxn
 from gramps.gen.db.dbconst import TXNADD, TXNDEL, TXNUPD
 
 LOG = logging.getLogger("grampswebsync")
+
+#: The first bytes of a gzip file. The XML export is compressed, the JSON one
+#: is not.
+GZIP_MAGIC = b"\x1f\x8b"
 
 #: Seconds before a request that has produced nothing is abandoned. Without
 #: this, ``urlopen`` waits forever and an unreachable-but-listening server
@@ -399,8 +406,13 @@ class WebApiHandler:
         """Whether the server runs transactions on a background task queue."""
         return bool((self.metadata.get("server") or {}).get("task_queue"))
 
-    def download_xml(self, progress_callback: Callable | None = None) -> Path:
-        """Download an XML export and return the path of the temp file.
+    def download_tree(self, progress_callback: Callable | None = None) -> Path:
+        """Download an export of the tree and return the path of the temp file.
+
+        The JSON Lines export holds every object exactly as the server stores
+        it. A server without the JSON exporter, which comes from the JSON
+        addon, sends Gramps XML instead. The file's extension says which
+        it is.
 
         The server builds the export as a background task, so a large tree
         does not keep one of its web workers busy while it is written.
@@ -408,7 +420,15 @@ class WebApiHandler:
         :param progress_callback: Called with the export's progress as a
             fraction, or -1 while the server reports none.
         """
-        reply = self._call("POST", "exporters/gramps/file")
+        extension = JSON_EXTENSION
+        try:
+            reply = self._call("POST", f"exporters/{extension}/file")
+        except HTTPError as exc:
+            if exc.code != 404:
+                raise
+            LOG.info("The server has no JSON exporter, falling back to Gramps XML")
+            extension = XML_EXTENSION
+            reply = self._call("POST", f"exporters/{extension}/file")
         if "task" in reply:
             try:
                 result = self.monitor_task_status(reply, progress_callback)
@@ -416,18 +436,27 @@ class WebApiHandler:
                 raise ExportFailed(str(exc)) from exc
         else:
             result = reply  # the server ran the export straight away
-        url = f"{self.url}/exporters/gramps/file/processed/{result['file_name']}"
+        url = f"{self.url}/exporters/{extension}/file/processed/{result['file_name']}"
         temp = NamedTemporaryFile(delete=False)
         try:
             self._download_file(url=url, fobj=temp)
         finally:
             temp.close()
-        unzipped_name = f"{temp.name}.gramps"
-        with open(unzipped_name, "wb") as fu:
-            with gzip.open(temp.name) as fz:
-                fu.write(fz.read())
-        os.remove(temp.name)
-        return Path(unzipped_name)
+        path = Path(f"{temp.name}.{extension}")
+        with open(temp.name, "rb") as downloaded:
+            compressed = downloaded.read(2) == GZIP_MAGIC
+        if compressed:
+            with gzip.open(temp.name) as source, open(path, "wb") as target:
+                shutil.copyfileobj(source, target)
+            os.remove(temp.name)
+        else:
+            os.replace(temp.name, path)
+        LOG.debug(
+            "Downloaded the remote tree as %s to %s",
+            "JSON Lines" if extension == JSON_EXTENSION else "Gramps XML",
+            path,
+        )
+        return path
 
     def commit(
         self,
