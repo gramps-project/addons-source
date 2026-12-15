@@ -50,12 +50,16 @@ from gramps.gui.display import display_url
 from gramps.gui.managedwindow import ManagedWindow
 from gramps.gui.plug.tool import BatchTool, ToolOptions
 from presentation import (
+    ObjectRow,
     ReviewModel,
     build_review,
     deletion_warning,
     destination_label,
     error_message,
     context_lines,
+    differences_text,
+    field_differences,
+    FieldDifference,
     format_last_synced,
     insecure_warning,
     is_insecure,
@@ -158,6 +162,13 @@ NAME_COLUMN = 1
 
 #: How narrow the name column may get before the tree scrolls instead.
 NAME_MIN_WIDTH = 180
+
+#: Hidden column of the review tree: the row's index in ``ReviewPane._rows``,
+#: or -1 for a heading.
+ROW_COLUMN = 3
+
+#: Height of the pane listing the selected object's differing fields.
+DETAILS_HEIGHT = 140
 
 #: How wide the progress bar is allowed to get. Left to fill the pane it
 #: stretches the width of the window and reads as a divider rather than a bar.
@@ -1022,8 +1033,10 @@ class ReviewPane(Gtk.Box):
     """The one screen that matters: what will happen, and to which tree.
 
     The list is regenerated from the selected mode, so it shows the *actions*
-    that mode produces rather than the raw differences. Media transfers are a
-    checkbox here rather than a second confirmation page of their own.
+    that mode produces rather than the raw differences. Selecting an object
+    both trees have lists the fields its two versions differ in. Media
+    transfers are a checkbox here rather than a second confirmation page of
+    their own.
 
     """
 
@@ -1060,8 +1073,10 @@ class ReviewPane(Gtk.Box):
         self.warning_label.hide()
         self.pack_start(self.warning_label, False, False, 0)
 
-        self.store = Gtk.TreeStore(str, str, str)
+        self._rows: list[ObjectRow] = []
+        self.store = Gtk.TreeStore(str, str, str, int)
         self.tree_view = Gtk.TreeView(model=self.store)
+        self.tree_view.get_selection().connect("changed", self._on_row_selected)
         for index, title in enumerate(
             (_("Change"), _("Name"), _("ID"))
         ):
@@ -1083,7 +1098,43 @@ class ReviewPane(Gtk.Box):
         self.scrolled.set_shadow_type(Gtk.ShadowType.IN)
         self.scrolled.add(self.tree_view)
         _hide_until_needed(self.scrolled)
-        self.pack_start(self.scrolled, True, True, 0)
+        self.split = Gtk.Paned(orientation=Gtk.Orientation.VERTICAL)
+        self.split.pack1(self.scrolled, True, False)
+        self.pack_start(self.split, True, True, 0)
+
+        self._selected: ObjectRow | None = None
+        self._differences: list[FieldDifference] = []
+        self.details_store = Gtk.ListStore(str, str, str)
+        details_view = Gtk.TreeView(model=self.details_store)
+        for index, title in enumerate(
+            (_("Field"), _("On this computer"), _("On the server"))
+        ):
+            renderer = Gtk.CellRendererText()
+            column = Gtk.TreeViewColumn(title, renderer, text=index)
+            column.set_resizable(True)
+            if index > 0:
+                # the values share what the field path leaves
+                renderer.set_property("ellipsize", Pango.EllipsizeMode.END)
+                column.set_expand(True)
+            details_view.append_column(column)
+        details_scrolled = Gtk.ScrolledWindow()
+        details_scrolled.set_policy(
+            Gtk.PolicyType.AUTOMATIC, Gtk.PolicyType.AUTOMATIC
+        )
+        details_scrolled.set_shadow_type(Gtk.ShadowType.IN)
+        details_scrolled.set_size_request(-1, DETAILS_HEIGHT)
+        details_scrolled.add(details_view)
+        copy_button = Gtk.Button(label=_("Copy differences"))
+        copy_button.set_halign(Gtk.Align.START)
+        copy_button.set_tooltip_text(
+            _("Copy the whole values, for reading in an editor or sharing.")
+        )
+        copy_button.connect("clicked", self._on_copy_differences)
+        self.details = Gtk.Box(orientation=Gtk.Orientation.VERTICAL, spacing=6)
+        self.details.pack_start(details_scrolled, True, True, 0)
+        self.details.pack_start(copy_button, False, False, 0)
+        _hide_until_needed(self.details)
+        self.split.pack2(self.details, False, False)
 
         self.media_check = Gtk.CheckButton(label="")
         self.media_check.set_active(True)
@@ -1121,6 +1172,8 @@ class ReviewPane(Gtk.Box):
     def _render_changes(self) -> None:
         """Rebuild the tree from the actions the selected mode produces."""
         self.store.clear()
+        self._rows = []
+        self.details.hide()
         self.description_label.set_text(mode_description(self.sync_mode))
         session = self._session
         if session is None or not session.changes:
@@ -1135,15 +1188,46 @@ class ReviewPane(Gtk.Box):
         """Write ``model`` into the tree store and expand the headings."""
         for destination in model.destinations:
             parent = self.store.append(
-                None, [destination_label(destination.where, destination.count), "", ""]
+                None,
+                [destination_label(destination.where, destination.count), "", "", -1],
             )
             for group in destination.groups:
                 node = self.store.append(
-                    parent, [verb_label(group.verb, group.count), "", ""]
+                    parent, [verb_label(group.verb, group.count), "", "", -1]
                 )
                 for row in group.rows:
-                    self.store.append(node, [row.type_label, row.name, row.gramps_id])
+                    self.store.append(
+                        node,
+                        [row.type_label, row.name, row.gramps_id, len(self._rows)],
+                    )
+                    self._rows.append(row)
         self.tree_view.expand_all()
+
+    def _on_row_selected(self, selection: Gtk.TreeSelection) -> None:
+        """List the fields the selected object differs in, if it is on both sides."""
+        self.details_store.clear()
+        model, tree_iter = selection.get_selected()
+        index = model[tree_iter][ROW_COLUMN] if tree_iter is not None else -1
+        row = self._rows[index] if index >= 0 else None
+        if row is None or row.versions is None:
+            self.details.hide()
+            return
+        self._selected = row
+        self._differences = field_differences(*row.versions)
+        for difference in self._differences:
+            self.details_store.append(
+                [difference.path, difference.local, difference.remote]
+            )
+        self.details.show()
+
+    def _on_copy_differences(self, _button) -> None:
+        """Put the selected object's differences on the clipboard, in full."""
+        from gi.repository import Gdk
+
+        clipboard = Gtk.Clipboard.get(Gdk.SELECTION_CLIPBOARD)
+        if self._selected is None:
+            return
+        clipboard.set_text(differences_text(self._selected, self._differences), -1)
 
     def _render_warning(self, model: ReviewModel) -> None:
         """Show what will be deleted, if anything will be."""

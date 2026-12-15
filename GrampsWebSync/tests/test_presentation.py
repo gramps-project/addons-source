@@ -37,18 +37,23 @@ from const import (
     A_UPD_REM,
     MIN_API_VERSION_TEXT,
 )
-from gramps.gen.lib import Name, Person, Surname, Tag
+from gramps.gen.lib import Date, Event, Name, Note, Person, Surname, Tag
 from presentation import (
+    ABSENT,
     LOCAL,
     REMOTE,
     VERB_ADD,
     VERB_MERGE,
     VERB_UPDATE,
+    FieldDifference,
+    ObjectRow,
     build_review,
     context_lines,
     deletion_warning,
     describe_object,
+    differences_text,
     error_message,
+    field_differences,
     format_last_synced,
     is_insecure,
     keyring_message,
@@ -251,6 +256,87 @@ class ReviewModelTest(unittest.TestCase):
         model = build_review([])
         self.assertEqual(model.destinations, ())
         self.assertFalse(model.deletes)
+
+    def test_only_rows_on_both_sides_carry_both_versions(self) -> None:
+        local, remote = person("I0001"), person("I0001")
+        model = build_review(
+            [
+                action(A_UPD_REM, obj=local, obj2=remote),
+                action(A_ADD_REM, obj=person("I0002")),
+            ]
+        )
+        rows = model.destinations[0].groups
+        self.assertEqual(rows[0].rows[0].versions, None)
+        self.assertEqual(rows[1].rows[0].versions, (local, remote))
+
+
+def note(text: str, gramps_id: str = "N00001", change: int = 0) -> Note:
+    """Build a note with a fixed handle, so two versions are comparable."""
+    obj = Note(text)
+    obj.set_handle("note")
+    obj.set_gramps_id(gramps_id)
+    obj.change = change
+    return obj
+
+
+class FieldDifferencesTest(unittest.TestCase):
+    """The fields two versions of an object differ in, as the sync sees them."""
+
+    def test_versions_differing_only_in_change_time_have_none(self) -> None:
+        self.assertEqual(
+            field_differences(note("a", change=1), note("a", change=2)), []
+        )
+
+    def test_a_differing_id_is_named(self) -> None:
+        self.assertEqual(
+            field_differences(note("a", "N0850"), note("a", "N00850")),
+            [FieldDifference("gramps_id", '"N0850"', '"N00850"')],
+        )
+
+    def test_invisible_characters_are_shown_escaped(self) -> None:
+        (difference,) = field_differences(note("a\r\nb"), note("a\nb"))
+        self.assertEqual(difference.path, "text.string")
+        self.assertEqual(difference.local, r'"a\r\nb"')
+        self.assertEqual(difference.remote, r'"a\nb"')
+
+    def test_a_long_text_is_shown_around_its_first_difference(self) -> None:
+        start = "x" * 200
+        (difference,) = field_differences(note(start + "LOCAL"), note(start + "REMOTE"))
+        self.assertTrue(difference.local.startswith("…"))
+        self.assertIn("LOCAL", difference.local)
+        self.assertIn("REMOTE", difference.remote)
+
+    def test_a_list_item_only_one_side_has_is_reported_alone(self) -> None:
+        local, remote = person("I0001"), person("I0001")
+        local.add_citation("c1")
+        remote.add_citation("c1")
+        remote.add_citation("c2")
+        self.assertEqual(
+            field_differences(local, remote),
+            [FieldDifference("citation_list[1]", ABSENT, '"c2"')],
+        )
+
+    def test_the_copied_text_holds_the_whole_values(self) -> None:
+        """Long text is copied in full, line breaks kept, ``\\r`` marked."""
+        start = "line\n" * 50
+        differences = field_differences(note(start + "a\r\n"), note(start + "a\n"))
+        row = ObjectRow("Note", "line line", "N00428")
+        self.assertEqual(
+            differences_text(row, differences),
+            "Note N00428: line line\n\n"
+            "text.string\n"
+            f"--- On this computer ---\n{start}a␍\n\n"
+            f"--- On the server ---\n{start}a\n\n",
+        )
+
+    def test_dates_the_sync_deems_equal_are_skipped(self) -> None:
+        """Same as ``diff_dates``: the same date value with another text."""
+        local, remote = Event(), Event()
+        for event in (local, remote):
+            event.set_handle("event")
+            event.set_date_object(Date(1870, 1, 16))
+        remote.get_date_object().text = "16. januar 1870"
+        self.assertEqual(field_differences(local, remote), [])
 
 
 class DeletionWarningTest(unittest.TestCase):
