@@ -32,12 +32,13 @@ takes actions instead, grouped by the database they will change.
 
 from __future__ import annotations
 
+import json
 import logging
 import os
 import time
 from collections import defaultdict
-from dataclasses import dataclass
-from typing import TYPE_CHECKING
+from dataclasses import dataclass, field
+from typing import TYPE_CHECKING, Any
 from urllib.parse import urlparse
 
 from const import (
@@ -59,6 +60,8 @@ from const import (
     Actions,
 )
 from gramps.gen.const import GRAMPS_LOCALE as glocale
+from gramps.gen.lib.json_utils import object_to_dict
+from gramps.gen.merge.diff import diff_dates
 from session import (
     STATUS_COMPARING,
     STATUS_CONNECTING,
@@ -95,6 +98,12 @@ PLUGIN_ID = "gramps_web_sync"
 
 #: How long a note excerpt may get before it is cut short.
 NOTE_EXCERPT = 60
+
+#: How much of a differing value is shown, around its first difference.
+VALUE_EXCERPT = 80
+
+#: Shown for a value one side does not have.
+ABSENT = "—"
 
 
 # ------------------------------------------------------------
@@ -479,11 +488,14 @@ class ObjectRow:
     :param type_label: The localized class name, e.g. "Person".
     :param name: What the object is called, or ``""`` if it has no name.
     :param gramps_id: Its Gramps ID, or ``""`` for a tag.
+    :param versions: The local and the remote version, for an object both
+        trees have, or ``None``. :func:`field_differences` compares them.
     """
 
     type_label: str
     name: str
     gramps_id: str
+    versions: tuple[Any, Any] | None = field(default=None, compare=False)
 
 
 @dataclass(frozen=True)
@@ -566,6 +578,7 @@ def build_review(actions: Actions, db1=None, db2=None) -> ReviewModel:
             type_label=object_type_label(obj_type),
             name=describe_object(obj, obj_type, db),
             gramps_id=object_id(obj, obj_type) if obj is not None else "",
+            versions=(obj1, obj2) if obj1 is not None and obj2 is not None else None,
         )
         for where, verb in effects:
             buckets[(where, verb)].append(row)
@@ -586,6 +599,135 @@ def build_review(actions: Actions, db1=None, db2=None) -> ReviewModel:
         destinations=tuple(destinations),
         local_deletions=deletions[LOCAL],
         remote_deletions=deletions[REMOTE],
+    )
+
+
+# ------------------------------------------------------------
+#
+# Field differences
+#
+# ------------------------------------------------------------
+@dataclass(frozen=True)
+class FieldDifference:
+    """One field in which the two versions of an object differ.
+
+    :param path: Where the field is, e.g. ``event_ref_list[2].role.value``.
+    :param local: The local value, cut short to fit one line, or :data:`ABSENT`.
+    :param remote: The remote value, cut short to fit one line, or :data:`ABSENT`.
+    :param local_full: The whole local value, for reading at length.
+    :param remote_full: The whole remote value.
+    """
+
+    path: str
+    local: str
+    remote: str
+    local_full: str = field(default="", compare=False)
+    remote_full: str = field(default="", compare=False)
+
+
+_MISSING = object()
+
+
+def field_differences(obj1, obj2) -> list[FieldDifference]:
+    """Return the fields in which two versions of an object differ.
+
+    Compares what the sync compares: change times are skipped, and dates
+    that :func:`~gramps.gen.merge.diff.diff_dates` deems equal are too.
+    A list item only one side has is reported on its own.
+    """
+    found: list[FieldDifference] = []
+    _walk("", object_to_dict(obj1), object_to_dict(obj2), found)
+    return found
+
+
+def _walk(path: str, value1, value2, found: list[FieldDifference]) -> None:
+    """Add the differences below ``path`` to ``found``."""
+    if value1 == value2:
+        return
+    if isinstance(value1, dict) and isinstance(value2, dict):
+        for key in list(value1) + [key for key in value2 if key not in value1]:
+            if key == "change":
+                continue
+            child1 = value1.get(key, _MISSING)
+            child2 = value2.get(key, _MISSING)
+            if key == "date" and not diff_dates(child1, child2):
+                continue
+            _walk(f"{path}.{key}" if path else key, child1, child2, found)
+    elif isinstance(value1, list) and isinstance(value2, list):
+        for index in range(max(len(value1), len(value2))):
+            child1 = value1[index] if index < len(value1) else _MISSING
+            child2 = value2[index] if index < len(value2) else _MISSING
+            _walk(f"{path}[{index}]", child1, child2, found)
+    else:
+        local, remote = _format_pair(value1, value2)
+        found.append(
+            FieldDifference(
+                path, local, remote, _full_text(value1), _full_text(value2)
+            )
+        )
+
+
+def _format_pair(value1, value2) -> tuple[str, str]:
+    """Format two differing values, showing two strings near where they differ.
+
+    Strings are shown escaped, so a stray carriage return or tab is visible.
+    """
+    text1 = ABSENT if value1 is _MISSING else _to_text(value1)
+    text2 = ABSENT if value2 is _MISSING else _to_text(value2)
+    if len(text1) <= VALUE_EXCERPT and len(text2) <= VALUE_EXCERPT:
+        return text1, text2
+    start = 0
+    for start, (char1, char2) in enumerate(zip(text1, text2)):
+        if char1 != char2:
+            break
+    start = max(start - VALUE_EXCERPT // 4, 0)
+    return _excerpt(text1, start), _excerpt(text2, start)
+
+
+def differences_text(row: ObjectRow, differences: list[FieldDifference]) -> str:
+    """Return an object's differences as plain text, with the whole values.
+
+    :param row: The object, as listed in the review.
+    :param differences: What :func:`field_differences` found for it.
+    """
+    heading = " ".join(part for part in (row.type_label, row.gramps_id) if part)
+    if row.name:
+        heading += f": {row.name}"
+    parts = [heading]
+    for difference in differences:
+        parts.append(
+            f"{difference.path}\n"
+            f"--- {_('On this computer')} ---\n{difference.local_full}\n"
+            f"--- {_('On the server')} ---\n{difference.remote_full}"
+        )
+    return "\n\n".join(parts) + "\n"
+
+
+def _full_text(value) -> str:
+    """Return ``value`` laid out for reading.
+
+    A string keeps its line breaks, with carriage returns and tabs marked so
+    they stay visible. Anything else is indented JSON.
+    """
+    if value is _MISSING:
+        return ABSENT
+    if isinstance(value, str):
+        return value.replace("\r", "␍").replace("\t", "⇥\t")
+    return json.dumps(value, ensure_ascii=False, indent=2)
+
+
+def _to_text(value) -> str:
+    """Return ``value`` as compact JSON."""
+    return json.dumps(value, ensure_ascii=False, separators=(", ", ": "))
+
+
+def _excerpt(text: str, start: int) -> str:
+    """Return :data:`VALUE_EXCERPT` characters of ``text`` from ``start``."""
+    if text == ABSENT:
+        return text
+    end = start + VALUE_EXCERPT
+    return (
+        ("…" if start else "") + text[start:end] + ("…" if end < len(text) else "")
     )
 
 
