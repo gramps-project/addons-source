@@ -27,7 +27,7 @@ register(
         "Matches recorded descendants of a filter result "
         "following mitochondrial inheritance patterns."
     ),
-    version = '1.0.16',
+    version = '1.0.17',
     authors=["Matthias Kemmer"],
     authors_email=["matt.familienforschung@gmail.com"],
     gramps_target_version="6.1",

@@ -10,7 +10,7 @@ register(
     name="libwebconnect",
     description=_("Library for web site collections"),
     status=STABLE,  # not yet tested with python 3
-    version = '1.0.41',
+    version = '1.0.42',
     gramps_target_version="6.1",
     fname="libwebconnect.py",
     load_on_reg=True,

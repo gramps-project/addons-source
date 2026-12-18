@@ -9,7 +9,7 @@ register(
     id="biographyquickview",
     name=_("Biography"),
     description=_("Display a text biography"),
-    version = '1.0.21',
+    version = '1.0.22',
     gramps_target_version="6.1",
     status=STABLE,
     fname="BiographyQuickview.py",

@@ -6,7 +6,7 @@ register(
     id="MatchParentOfFilterFamily",
     name=_("Parents of family filter"),
     description=_("Matches parent of family filter"),
-    version = '0.0.5',
+    version = '0.0.6',
     authors=["jjdup"],
     authors_email=["jeremi+gramps@dupin.fdn.fr"],
     gramps_target_version="6.1",

@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-09-08 13:30-0700\n"
+"POT-Creation-Date: 2026-12-18 13:17-0800\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -42,108 +42,110 @@ msgstr ""
 #: GrampyScript/script_descriptions.py:53
 msgid ""
 "List only the people whose surname matches a given value — a starting point "
-"for narrowing any report down by a condition."
-msgstr ""
-
-#: GrampyScript/script_descriptions.py:58
-msgid "Family Overview"
+"for narrowing any report down by a condition. The condition is a where= "
+"query, so the database finds the matches instead of the script checking "
+"every person."
 msgstr ""
 
 #: GrampyScript/script_descriptions.py:60
+msgid "Family Overview"
+msgstr ""
+
+#: GrampyScript/script_descriptions.py:62
 msgid ""
 "List every family together with the father, the mother, and how many "
 "children they have — a quick way to spot families that look incomplete."
 msgstr ""
 
-#: GrampyScript/script_descriptions.py:66
+#: GrampyScript/script_descriptions.py:68
 msgid "Gender Breakdown (Pie Chart)"
 msgstr ""
 
-#: GrampyScript/script_descriptions.py:68
+#: GrampyScript/script_descriptions.py:70
 msgid ""
 "Count how many people are male, female, or of unknown gender, then draw a "
 "pie chart of the totals. Check the Chart tab after running."
 msgstr ""
 
-#: GrampyScript/script_descriptions.py:74
+#: GrampyScript/script_descriptions.py:76
 msgid "Age At Death Histogram"
 msgstr ""
 
-#: GrampyScript/script_descriptions.py:76
+#: GrampyScript/script_descriptions.py:78
 msgid ""
 "For everyone with both a birth and a death event recorded, compute their age "
 "in whole years and draw a histogram of the distribution. Check the Chart tab "
 "after running."
 msgstr ""
 
-#: GrampyScript/script_descriptions.py:82
+#: GrampyScript/script_descriptions.py:84
 msgid "Mark Unsourced People As Private"
 msgstr ""
 
-#: GrampyScript/script_descriptions.py:84
+#: GrampyScript/script_descriptions.py:86
 msgid ""
 "Batch-edit example: find every person who has no citations attached and flag "
 "them as private, wrapped in begin_changes()/end_changes() so the edits "
 "happen inside a single, undoable transaction."
 msgstr ""
 
-#: GrampyScript/script_descriptions.py:91
+#: GrampyScript/script_descriptions.py:93
 msgid "CSV-Ready People Report"
 msgstr ""
 
-#: GrampyScript/script_descriptions.py:93
+#: GrampyScript/script_descriptions.py:95
 msgid ""
 "Build a simple tabular report — ID, name, gender, birth year — for every "
 "person. Once it runs, use Data > Save as CSV or Copy to clipboard to export "
 "the Table tab's contents."
 msgstr ""
 
-#: GrampyScript/script_descriptions.py:99
+#: GrampyScript/script_descriptions.py:101
 msgid "Active Person Summary"
 msgstr ""
 
-#: GrampyScript/script_descriptions.py:101
+#: GrampyScript/script_descriptions.py:103
 msgid ""
 "Show a compact family summary for the currently active person: their record, "
 "parents, spouse, and children."
 msgstr ""
 
-#: GrampyScript/script_descriptions.py:106
+#: GrampyScript/script_descriptions.py:108
 msgid "Report On Selected People"
 msgstr ""
 
-#: GrampyScript/script_descriptions.py:108
+#: GrampyScript/script_descriptions.py:110
 msgid ""
 "List just the people currently selected (highlighted) in the People view. "
 "Select some rows in the People view before running this script."
 msgstr ""
 
-#: GrampyScript/script_descriptions.py:114
+#: GrampyScript/script_descriptions.py:116
 msgid "Find People Missing A Birth Date"
 msgstr ""
 
-#: GrampyScript/script_descriptions.py:116
+#: GrampyScript/script_descriptions.py:118
 msgid ""
 "Data-quality check: list every person who has no recorded birth event, so "
 "you can prioritize research on those records."
 msgstr ""
 
-#: GrampyScript/script_descriptions.py:121
+#: GrampyScript/script_descriptions.py:123
 msgid "Births Per Decade (Import Example)"
 msgstr ""
 
-#: GrampyScript/script_descriptions.py:123
+#: GrampyScript/script_descriptions.py:125
 msgid ""
 "Counts births by decade, using a decade() function imported from "
 "script_helpers.py in this same folder — a template for sharing helper code "
 "between your own scripts with a plain 'import' statement."
 msgstr ""
 
-#: GrampyScript/script_descriptions.py:130
+#: GrampyScript/script_descriptions.py:132
 msgid "Custom Filter Example"
 msgstr ""
 
-#: GrampyScript/script_descriptions.py:132
+#: GrampyScript/script_descriptions.py:134
 msgid ""
 "Runs one of your own custom filters (from the Filters gramplet/editor) by "
 "name using custom_filter(). Change 'example filter' to the name of a filter "
@@ -151,11 +153,11 @@ msgid ""
 "the Output tab instead."
 msgstr ""
 
-#: GrampyScript/script_descriptions.py:140
+#: GrampyScript/script_descriptions.py:142
 msgid "Delete Unused Repositories (Delete Example)"
 msgstr ""
 
-#: GrampyScript/script_descriptions.py:142
+#: GrampyScript/script_descriptions.py:144
 msgid ""
 "Demonstrates delete(): removes any Repository record that nothing else in "
 "the tree refers to. Most trees have no unused repositories, so this is "
@@ -163,102 +165,129 @@ msgid ""
 "wrapped in begin_changes()/end_changes() as a single undoable transaction."
 msgstr ""
 
-#: GrampyScript/GrampyScript.py:88
+#: GrampyScript/script_descriptions.py:152
+msgid "Immediate Families"
+msgstr ""
+
+#: GrampyScript/script_descriptions.py:154
+msgid ""
+"From the Families view: the families next to the active family -- the "
+"children's own families, the parents' other families, and the families the "
+"parents grew up in. Right-click a row and choose Make Active to move to that "
+"family. Written with db.get_raw_..._data() and get_selected(), so the same "
+"script also runs as a Gramplet in Gramps Connect."
+msgstr ""
+
+#: GrampyScript/goql_support.py:77
+msgid ""
+"where= and order= need the Python module gramps_object_query_language (pip "
+"install gramps-object-query-language)."
+msgstr ""
+
+#: GrampyScript/GrampyScript.py:90
 msgid "Load query from a .script file"
 msgstr ""
 
-#: GrampyScript/GrampyScript.py:94 GrampyScript/GrampyScript.py:155
-#: GrampyScript/GrampyScript.py:175
+#: GrampyScript/GrampyScript.py:96 GrampyScript/GrampyScript.py:157
+#: GrampyScript/GrampyScript.py:177
 msgid "_Cancel"
 msgstr ""
 
-#: GrampyScript/GrampyScript.py:94
+#: GrampyScript/GrampyScript.py:96
 msgid "Load"
 msgstr ""
 
-#: GrampyScript/GrampyScript.py:149
+#: GrampyScript/GrampyScript.py:151
 msgid "Save query to a .script file"
 msgstr ""
 
-#: GrampyScript/GrampyScript.py:155 GrampyScript/GrampyScript.py:175
-#: GrampyScript/GrampyScript.py:337
+#: GrampyScript/GrampyScript.py:157 GrampyScript/GrampyScript.py:177
+#: GrampyScript/GrampyScript.py:342
 msgid "Save"
 msgstr ""
 
-#: GrampyScript/GrampyScript.py:169
+#: GrampyScript/GrampyScript.py:171
 msgid "Download results as a CSV file"
 msgstr ""
 
-#: GrampyScript/GrampyScript.py:333
+#: GrampyScript/GrampyScript.py:338
 msgid "Script"
 msgstr ""
 
-#: GrampyScript/GrampyScript.py:335
+#: GrampyScript/GrampyScript.py:340
 msgid "New"
 msgstr ""
 
-#: GrampyScript/GrampyScript.py:336
+#: GrampyScript/GrampyScript.py:341
 msgid "Open..."
 msgstr ""
 
-#: GrampyScript/GrampyScript.py:338
+#: GrampyScript/GrampyScript.py:343
 msgid "Save as..."
 msgstr ""
 
-#: GrampyScript/GrampyScript.py:339
+#: GrampyScript/GrampyScript.py:344
 msgid "Help"
 msgstr ""
 
-#: GrampyScript/GrampyScript.py:354
+#: GrampyScript/GrampyScript.py:359
 msgid "Data"
 msgstr ""
 
-#: GrampyScript/GrampyScript.py:356
+#: GrampyScript/GrampyScript.py:361
 msgid "Save as CSV"
 msgstr ""
 
-#: GrampyScript/GrampyScript.py:357
+#: GrampyScript/GrampyScript.py:362
 msgid "Copy to clipboard"
 msgstr ""
 
-#: GrampyScript/GrampyScript.py:424
+#: GrampyScript/GrampyScript.py:429
 msgid "Execute <Alt+Enter>"
 msgstr ""
 
-#: GrampyScript/GrampyScript.py:426
+#: GrampyScript/GrampyScript.py:431
 msgid "Execute the script"
 msgstr ""
 
-#: GrampyScript/GrampyScript.py:443
+#: GrampyScript/GrampyScript.py:448
 msgid "Table"
 msgstr ""
 
-#: GrampyScript/GrampyScript.py:447
+#: GrampyScript/GrampyScript.py:452
 msgid "Output"
 msgstr ""
 
-#: GrampyScript/GrampyScript.py:456
+#: GrampyScript/GrampyScript.py:461
 msgid "Chart"
 msgstr ""
 
-#: GrampyScript/GrampyScript.py:480 GrampyScript/GrampyScript.py:551
+#: GrampyScript/GrampyScript.py:485 GrampyScript/GrampyScript.py:556
 msgid "Ready... (Tab for completions)"
 msgstr ""
 
-#: GrampyScript/GrampyScript.py:505
+#: GrampyScript/GrampyScript.py:510
 msgid "Untitled"
 msgstr ""
 
-#: GrampyScript/GrampyScript.py:532
+#: GrampyScript/GrampyScript.py:537
 msgid "Save Changes?"
 msgstr ""
 
-#: GrampyScript/GrampyScript.py:534
+#: GrampyScript/GrampyScript.py:539
 msgid ""
 "If you continue without saving, the changes you have made to this script "
 "will be lost."
 msgstr ""
 
-#: GrampyScript/GrampyScript.py:1332
+#: GrampyScript/GrampyScript.py:823
+msgid "Make Active"
+msgstr ""
+
+#: GrampyScript/GrampyScript.py:828
+msgid "Edit..."
+msgstr ""
+
+#: GrampyScript/GrampyScript.py:1405
 msgid "Gram.py Script Edited Data"
 msgstr ""

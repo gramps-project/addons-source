@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-09-08 13:30-0700\n"
+"POT-Creation-Date: 2026-12-18 13:17-0800\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -18,8 +18,8 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
 
-#: GrampsWebSync/grampswebsync.gpr.py:29 GrampsWebSync/grampswebsync.py:230
-#: GrampsWebSync/grampswebsync.py:295
+#: GrampsWebSync/grampswebsync.gpr.py:29 GrampsWebSync/grampswebsync.py:246
+#: GrampsWebSync/grampswebsync.py:311
 msgid "Gramps Web Sync"
 msgstr ""
 
@@ -27,84 +27,94 @@ msgstr ""
 msgid "Synchronizes a local database with a Gramps Web instance."
 msgstr ""
 
-#: GrampsWebSync/grampswebsync.py:272
+#: GrampsWebSync/grampswebsync.py:288
 msgid "_Cancel"
 msgstr ""
 
-#: GrampsWebSync/grampswebsync.py:274
+#: GrampsWebSync/grampswebsync.py:290
 msgid "_Close"
 msgstr ""
 
-#: GrampsWebSync/grampswebsync.py:275
+#: GrampsWebSync/grampswebsync.py:291
 msgid "_Try again"
 msgstr ""
 
-#: GrampsWebSync/grampswebsync.py:276
+#: GrampsWebSync/grampswebsync.py:292
 msgid "C_onnect"
 msgstr ""
 
-#: GrampsWebSync/grampswebsync.py:277
+#: GrampsWebSync/grampswebsync.py:293
 msgid "_Apply"
 msgstr ""
 
-#: GrampsWebSync/grampswebsync.py:371
-msgid "Forget this server?"
-msgstr ""
-
-#: GrampsWebSync/grampswebsync.py:373
+#: GrampsWebSync/grampswebsync.py:392
 msgid ""
 "The address, user name and password stored for this server will be removed, "
 "along with the record of when this family tree last synchronized with it. "
 "The next synchronization will compare the two trees from scratch."
 msgstr ""
 
-#: GrampsWebSync/grampswebsync.py:378
+#: GrampsWebSync/grampswebsync.py:400
+msgid ""
+"The address and user name stored for this server will be removed, along with "
+"the record of when this family tree last synchronized with it. The next "
+"synchronization will compare the two trees from scratch.\n"
+"\n"
+"This computer stays signed in to Gramps Web until you remove it there, under "
+"Settings, Access tokens, Desktop sync."
+msgstr ""
+
+#: GrampsWebSync/grampswebsync.py:408
+msgid "Forget this server?"
+msgstr ""
+
+#: GrampsWebSync/grampswebsync.py:410
 msgid "Forget"
 msgstr ""
 
-#: GrampsWebSync/grampswebsync.py:379
+#: GrampsWebSync/grampswebsync.py:411
 msgid "Cancel"
 msgstr ""
 
-#: GrampsWebSync/grampswebsync.py:508
+#: GrampsWebSync/grampswebsync.py:572
 msgid ""
 "These credentials were last used with a different family tree. Check the "
 "server before continuing."
 msgstr ""
 
-#: GrampsWebSync/grampswebsync.py:585
+#: GrampsWebSync/grampswebsync.py:653
 msgid "Change server…"
 msgstr ""
 
-#: GrampsWebSync/grampswebsync.py:620
+#: GrampsWebSync/grampswebsync.py:694
 msgid "Server URL:"
 msgstr ""
 
-#: GrampsWebSync/grampswebsync.py:622
+#: GrampsWebSync/grampswebsync.py:696
 msgid "Username:"
 msgstr ""
 
-#: GrampsWebSync/grampswebsync.py:623
+#: GrampsWebSync/grampswebsync.py:697
 msgid "Password:"
 msgstr ""
 
-#: GrampsWebSync/grampswebsync.py:627
-msgid "Remember password"
+#: GrampsWebSync/grampswebsync.py:701
+msgid "Stay signed in"
 msgstr ""
 
-#: GrampsWebSync/grampswebsync.py:639
+#: GrampsWebSync/grampswebsync.py:715
 msgid "Forget this server"
 msgstr ""
 
-#: GrampsWebSync/grampswebsync.py:670
+#: GrampsWebSync/grampswebsync.py:746
 msgid "About this tool"
 msgstr ""
 
-#: GrampsWebSync/grampswebsync.py:674
+#: GrampsWebSync/grampswebsync.py:750
 msgid "Open the online manual"
 msgstr ""
 
-#: GrampsWebSync/grampswebsync.py:687
+#: GrampsWebSync/grampswebsync.py:763
 msgid ""
 "This tool allows to synchronize the currently opened family tree with a "
 "remote family tree served by Gramps Web.\n"
@@ -120,144 +130,170 @@ msgid ""
 "option to make manual modifications, use the Import Merge Tool instead."
 msgstr ""
 
-#: GrampsWebSync/grampswebsync.py:758
+#: GrampsWebSync/grampswebsync.py:822
+msgid "Saved on this computer"
+msgstr ""
+
+#: GrampsWebSync/grampswebsync.py:842
 msgid "Error:"
 msgstr ""
 
-#: GrampsWebSync/grampswebsync.py:785 GrampsWebSync/grampswebsync.py:1065
+#: GrampsWebSync/grampswebsync.py:869 GrampsWebSync/grampswebsync.py:1155
 msgid "Warning:"
 msgstr ""
 
-#: GrampsWebSync/grampswebsync.py:947
+#: GrampsWebSync/grampswebsync.py:1037
 msgid "Sync mode:"
 msgstr ""
 
-#: GrampsWebSync/grampswebsync.py:976
+#: GrampsWebSync/grampswebsync.py:1066
 msgid "Change"
 msgstr ""
 
-#: GrampsWebSync/grampswebsync.py:976
+#: GrampsWebSync/grampswebsync.py:1066
 msgid "Name"
 msgstr ""
 
-#: GrampsWebSync/grampswebsync.py:976
+#: GrampsWebSync/grampswebsync.py:1066
 msgid "ID"
 msgstr ""
 
-#: GrampsWebSync/grampswebsync.py:1109
+#: GrampsWebSync/grampswebsync.py:1199
 msgid "Details"
 msgstr ""
 
-#: GrampsWebSync/grampswebsync.py:1114
+#: GrampsWebSync/grampswebsync.py:1204
 msgid "Copy"
 msgstr ""
 
-#: GrampsWebSync/grampswebsync.py:1129
+#: GrampsWebSync/grampswebsync.py:1219
 msgid "Synchronization complete"
 msgstr ""
 
-#: GrampsWebSync/grampswebsync.py:1136
+#: GrampsWebSync/grampswebsync.py:1226
 msgid "Synchronization failed"
 msgstr ""
 
-#: GrampsWebSync/presentation.py:126
+#: GrampsWebSync/presentation.py:129
 msgid "unknown"
 msgstr ""
 
-#: GrampsWebSync/presentation.py:128
+#: GrampsWebSync/presentation.py:131
 #, python-format
 msgid "Gramps Web Sync %(addon)s, Web API %(api)s"
 msgstr ""
 
-#: GrampsWebSync/presentation.py:132
+#: GrampsWebSync/presentation.py:135
 #, python-format
 msgid "Gramps Web Sync %s"
 msgstr ""
 
-#: GrampsWebSync/presentation.py:164
+#: GrampsWebSync/presentation.py:167
 msgid ""
 "This URL uses http, so your password will be sent in clear text. Use only "
 "for local testing."
 msgstr ""
 
-#: GrampsWebSync/presentation.py:182
+#: GrampsWebSync/presentation.py:185
+msgid ""
+"Couldn't keep you signed in: too many devices. Remove one in Gramps Web "
+"under Settings, Access tokens, Desktop sync."
+msgstr ""
+
+#: GrampsWebSync/presentation.py:189
+msgid ""
+"Couldn't keep you signed in on this computer, so the password will be asked "
+"for next time. Details are in the log."
+msgstr ""
+
+#: GrampsWebSync/presentation.py:202
 #, python-format
 msgid ""
 "The system keyring could not be used. Snap confinement blocks access until "
 "you run: %s"
 msgstr ""
 
-#: GrampsWebSync/presentation.py:186
+#: GrampsWebSync/presentation.py:206
 msgid ""
 "The system keyring could not be used. You will need to enter your password "
 "each time."
 msgstr ""
 
-#: GrampsWebSync/presentation.py:203
+#: GrampsWebSync/presentation.py:225
+msgid ""
+"The saved sign-in for this server is no longer valid, for example because it "
+"was revoked in Gramps Web. Please enter your password."
+msgstr ""
+
+#: GrampsWebSync/presentation.py:230
+msgid "Access forbidden. The account may be disabled."
+msgstr ""
+
+#: GrampsWebSync/presentation.py:233
 msgid "Authentication failed. Please check your username and password."
 msgstr ""
 
-#: GrampsWebSync/presentation.py:206
+#: GrampsWebSync/presentation.py:236
 msgid "Access forbidden. Please check username and password."
 msgstr ""
 
-#: GrampsWebSync/presentation.py:208
+#: GrampsWebSync/presentation.py:238
 msgid "GrampsWeb service not found. Please check the URL."
 msgstr ""
 
-#: GrampsWebSync/presentation.py:210
+#: GrampsWebSync/presentation.py:240
 msgid "Too many requests, please try again in a few seconds."
 msgstr ""
 
-#: GrampsWebSync/presentation.py:212
+#: GrampsWebSync/presentation.py:242
 msgid "GrampsWeb tree is disabled."
 msgstr ""
 
-#: GrampsWebSync/presentation.py:214
+#: GrampsWebSync/presentation.py:244
 msgid "Connection failed. Please check the URL and your internet connection."
 msgstr ""
 
-#: GrampsWebSync/presentation.py:217
+#: GrampsWebSync/presentation.py:247
 msgid "Invalid server response. Please check the URL."
 msgstr ""
 
-#: GrampsWebSync/presentation.py:220
+#: GrampsWebSync/presentation.py:250
 msgid "Your user does not have sufficient server permissions to use sync."
 msgstr ""
 
-#: GrampsWebSync/presentation.py:222
+#: GrampsWebSync/presentation.py:252
 msgid "Failed importing downloaded XML file."
 msgstr ""
 
-#: GrampsWebSync/presentation.py:224
+#: GrampsWebSync/presentation.py:254
 msgid "Unable to synchronize changes to server: objects have been modified."
 msgstr ""
 
-#: GrampsWebSync/presentation.py:226
+#: GrampsWebSync/presentation.py:256
 msgid "Unexpected error while applying changes."
 msgstr ""
 
-#: GrampsWebSync/presentation.py:228
+#: GrampsWebSync/presentation.py:258
 msgid ""
 "The family tree was modified while the changes were being reviewed. Nothing "
 "has been applied. Please compare again."
 msgstr ""
 
-#: GrampsWebSync/presentation.py:235
+#: GrampsWebSync/presentation.py:265
 #, python-format
 msgid ""
 "This server runs Gramps Web API %(found)s, but synchronization needs "
 "%(needed)s or newer. Please update the server."
 msgstr ""
 
-#: GrampsWebSync/presentation.py:239
+#: GrampsWebSync/presentation.py:269
 #, python-format
 msgid ""
 "This server did not report a Gramps Web API version, so it is too old to "
 "synchronize with. Version %s or newer is needed."
 msgstr ""
 
-#: GrampsWebSync/presentation.py:244
+#: GrampsWebSync/presentation.py:274
 #, python-format
 msgid ""
 "This server runs Gramps Web API %(found)s. This version of Gramps works with "
@@ -265,175 +301,180 @@ msgid ""
 "version of Gramps."
 msgstr ""
 
-#: GrampsWebSync/presentation.py:250
+#: GrampsWebSync/presentation.py:280
 msgid ""
 "This server is not configured to use a background task queue. "
 "Synchronization needs one: without it, applying changes times out before the "
 "server has finished. Please enable it on the server."
 msgstr ""
 
-#: GrampsWebSync/presentation.py:256
+#: GrampsWebSync/presentation.py:286
 #, python-format
 msgid "The server could not apply the changes: %s"
 msgstr ""
 
-#: GrampsWebSync/presentation.py:258
+#: GrampsWebSync/presentation.py:288
+#, python-format
+msgid "The server could not export the family tree: %s"
+msgstr ""
+
+#: GrampsWebSync/presentation.py:290
 #, python-format
 msgid "Server error %s. Please check your connection."
 msgstr ""
 
-#: GrampsWebSync/presentation.py:260 GrampsWebSync/presentation.py:261
+#: GrampsWebSync/presentation.py:292 GrampsWebSync/presentation.py:293
 #, python-format
 msgid "Unexpected error: %s"
 msgstr ""
 
-#: GrampsWebSync/presentation.py:267
+#: GrampsWebSync/presentation.py:299
 msgid "Signing in…"
 msgstr ""
 
-#: GrampsWebSync/presentation.py:268
+#: GrampsWebSync/presentation.py:300
 msgid "Downloading the remote family tree…"
 msgstr ""
 
-#: GrampsWebSync/presentation.py:269
+#: GrampsWebSync/presentation.py:301
 msgid "Comparing the two family trees…"
 msgstr ""
 
-#: GrampsWebSync/presentation.py:270
+#: GrampsWebSync/presentation.py:302
 msgid "Checking which media files are missing…"
 msgstr ""
 
-#: GrampsWebSync/presentation.py:271
+#: GrampsWebSync/presentation.py:303
 msgid "Applied the changes to this computer."
 msgstr ""
 
-#: GrampsWebSync/presentation.py:272
+#: GrampsWebSync/presentation.py:304
 msgid "Sending the changes to the server…"
 msgstr ""
 
-#: GrampsWebSync/presentation.py:284
+#: GrampsWebSync/presentation.py:316
 msgid "Downloading media files…"
 msgstr ""
 
-#: GrampsWebSync/presentation.py:285
+#: GrampsWebSync/presentation.py:317
 msgid "Uploading media files…"
 msgstr ""
 
-#: GrampsWebSync/presentation.py:293
+#: GrampsWebSync/presentation.py:325
 msgid "Connect"
 msgstr ""
 
-#: GrampsWebSync/presentation.py:294
+#: GrampsWebSync/presentation.py:326
 msgid "Compare"
 msgstr ""
 
-#: GrampsWebSync/presentation.py:295
+#: GrampsWebSync/presentation.py:327
 msgid "Apply changes"
 msgstr ""
 
-#: GrampsWebSync/presentation.py:296
+#: GrampsWebSync/presentation.py:328
 msgid "Transfer media files"
 msgstr ""
 
-#: GrampsWebSync/presentation.py:304
+#: GrampsWebSync/presentation.py:336
 msgid "Bidirectional synchronization"
 msgstr ""
 
-#: GrampsWebSync/presentation.py:305
+#: GrampsWebSync/presentation.py:337
 msgid "Reset the server to match this computer"
 msgstr ""
 
-#: GrampsWebSync/presentation.py:306
+#: GrampsWebSync/presentation.py:338
 msgid "Reset this computer to match the server"
 msgstr ""
 
-#: GrampsWebSync/presentation.py:319
+#: GrampsWebSync/presentation.py:351
 msgid ""
 "Changes from both sides are combined. Objects edited in both places are "
 "merged."
 msgstr ""
 
-#: GrampsWebSync/presentation.py:323
+#: GrampsWebSync/presentation.py:355
 msgid ""
 "The server is made to match this computer. Anything changed only on the "
 "server is discarded."
 msgstr ""
 
-#: GrampsWebSync/presentation.py:327
+#: GrampsWebSync/presentation.py:359
 msgid ""
 "This computer is made to match the server. Anything changed only here is "
 "discarded."
 msgstr ""
 
-#: GrampsWebSync/presentation.py:574
+#: GrampsWebSync/presentation.py:606
 #, python-format
 msgid "Will change on this computer (%s object)"
 msgid_plural "Will change on this computer (%s objects)"
 msgstr[0] ""
 msgstr[1] ""
 
-#: GrampsWebSync/presentation.py:582
+#: GrampsWebSync/presentation.py:614
 #, python-format
 msgid "Will change on the server (%s object)"
 msgid_plural "Will change on the server (%s objects)"
 msgstr[0] ""
 msgstr[1] ""
 
-#: GrampsWebSync/presentation.py:593
+#: GrampsWebSync/presentation.py:625
 #, python-format
 msgid "Add %s object"
 msgid_plural "Add %s objects"
 msgstr[0] ""
 msgstr[1] ""
 
-#: GrampsWebSync/presentation.py:594
+#: GrampsWebSync/presentation.py:626
 #, python-format
 msgid "Update %s object"
 msgid_plural "Update %s objects"
 msgstr[0] ""
 msgstr[1] ""
 
-#: GrampsWebSync/presentation.py:595
+#: GrampsWebSync/presentation.py:627
 #, python-format
 msgid "Merge %s object"
 msgid_plural "Merge %s objects"
 msgstr[0] ""
 msgstr[1] ""
 
-#: GrampsWebSync/presentation.py:596
+#: GrampsWebSync/presentation.py:628
 #, python-format
 msgid "Delete %s object"
 msgid_plural "Delete %s objects"
 msgstr[0] ""
 msgstr[1] ""
 
-#: GrampsWebSync/presentation.py:615
+#: GrampsWebSync/presentation.py:647
 #, python-format
 msgid "%s object will be deleted on this computer."
 msgid_plural "%s objects will be deleted on this computer."
 msgstr[0] ""
 msgstr[1] ""
 
-#: GrampsWebSync/presentation.py:624
+#: GrampsWebSync/presentation.py:656
 #, python-format
 msgid "%s object will be deleted on the server."
 msgid_plural "%s objects will be deleted on the server."
 msgstr[0] ""
 msgstr[1] ""
 
-#: GrampsWebSync/presentation.py:636
+#: GrampsWebSync/presentation.py:668
 #, python-format
 msgid "%(down)s to download, %(up)s to upload"
 msgstr ""
 
-#: GrampsWebSync/presentation.py:642
+#: GrampsWebSync/presentation.py:674
 #, python-format
 msgid "Also transfer %(total)s media file (%(counts)s)"
 msgid_plural "Also transfer %(total)s media files (%(counts)s)"
 msgstr[0] ""
 msgstr[1] ""
 
-#: GrampsWebSync/presentation.py:658
+#: GrampsWebSync/presentation.py:690
 #, python-format
 msgid "%s media file is missing on both sides and cannot be transferred."
 msgid_plural ""
@@ -441,93 +482,93 @@ msgid_plural ""
 msgstr[0] ""
 msgstr[1] ""
 
-#: GrampsWebSync/presentation.py:681
+#: GrampsWebSync/presentation.py:713
 #, python-format
 msgid "Applied %s change."
 msgid_plural "Applied %s changes."
 msgstr[0] ""
 msgstr[1] ""
 
-#: GrampsWebSync/presentation.py:684
+#: GrampsWebSync/presentation.py:716
 msgid "Both trees are already in sync."
 msgstr ""
 
-#: GrampsWebSync/presentation.py:689
+#: GrampsWebSync/presentation.py:721
 msgid "Media files are in sync."
 msgstr ""
 
-#: GrampsWebSync/presentation.py:708
+#: GrampsWebSync/presentation.py:740
 #, python-format
 msgid "Successfully downloaded %s media file."
 msgid_plural "Successfully downloaded %s media files."
 msgstr[0] ""
 msgstr[1] ""
 
-#: GrampsWebSync/presentation.py:717
+#: GrampsWebSync/presentation.py:749
 #, python-format
 msgid "Encountered %s error during download."
 msgid_plural "Encountered %s errors during download."
 msgstr[0] ""
 msgstr[1] ""
 
-#: GrampsWebSync/presentation.py:727
+#: GrampsWebSync/presentation.py:759
 #, python-format
 msgid "Successfully uploaded %s media file."
 msgid_plural "Successfully uploaded %s media files."
 msgstr[0] ""
 msgstr[1] ""
 
-#: GrampsWebSync/presentation.py:736
+#: GrampsWebSync/presentation.py:768
 #, python-format
 msgid "Encountered %s error during upload."
 msgid_plural "Encountered %s errors during upload."
 msgstr[0] ""
 msgstr[1] ""
 
-#: GrampsWebSync/presentation.py:768
+#: GrampsWebSync/presentation.py:800
 msgid "No server configured"
 msgstr ""
 
-#: GrampsWebSync/presentation.py:769
+#: GrampsWebSync/presentation.py:801
 #, python-format
 msgid "%(user)s on %(server)s"
 msgstr ""
 
-#: GrampsWebSync/presentation.py:774
+#: GrampsWebSync/presentation.py:806
 #, python-format
 msgid "%(where)s — %(synced)s"
 msgstr ""
 
-#: GrampsWebSync/presentation.py:788
+#: GrampsWebSync/presentation.py:820
 msgid "Never synced"
 msgstr ""
 
-#: GrampsWebSync/presentation.py:792
+#: GrampsWebSync/presentation.py:824
 msgid "Last synced just now"
 msgstr ""
 
-#: GrampsWebSync/presentation.py:795
+#: GrampsWebSync/presentation.py:827
 #, python-format
 msgid "Last synced %s minute ago"
 msgid_plural "Last synced %s minutes ago"
 msgstr[0] ""
 msgstr[1] ""
 
-#: GrampsWebSync/presentation.py:801
+#: GrampsWebSync/presentation.py:833
 #, python-format
 msgid "Last synced %s hour ago"
 msgid_plural "Last synced %s hours ago"
 msgstr[0] ""
 msgstr[1] ""
 
-#: GrampsWebSync/presentation.py:806
+#: GrampsWebSync/presentation.py:838
 #, python-format
 msgid "Last synced %s day ago"
 msgid_plural "Last synced %s days ago"
 msgstr[0] ""
 msgstr[1] ""
 
-#: GrampsWebSync/presentation.py:807
+#: GrampsWebSync/presentation.py:839
 #, python-format
 msgid "Last synced on %s"
 msgstr ""

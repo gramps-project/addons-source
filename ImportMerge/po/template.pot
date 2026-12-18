@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-06-02 12:49-0700\n"
+"POT-Creation-Date: 2026-12-18 13:17-0800\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -17,8 +17,8 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
-#: ImportMerge/importmerge.gpr.py:31 ImportMerge/importmerge.py:329
-#: ImportMerge/importmerge.py:708
+#: ImportMerge/importmerge.gpr.py:31 ImportMerge/importmerge.py:334
+#: ImportMerge/importmerge.py:713
 msgid "Import and Merge tool"
 msgstr ""
 
@@ -28,200 +28,200 @@ msgid ""
 "the differences."
 msgstr ""
 
-#: ImportMerge/importmerge.py:81
+#: ImportMerge/importmerge.py:82
 msgid "Import and merge a Gramps XML"
 msgstr ""
 
-#: ImportMerge/importmerge.py:90
+#: ImportMerge/importmerge.py:91
 msgid "Missing"
 msgstr ""
 
-#: ImportMerge/importmerge.py:92
+#: ImportMerge/importmerge.py:93
 msgid "Added"
 msgstr ""
 
-#: ImportMerge/importmerge.py:94
+#: ImportMerge/importmerge.py:95
 msgid "Different"
 msgstr ""
 
-#: ImportMerge/importmerge.py:109
+#: ImportMerge/importmerge.py:110
 msgid "Delete original"
 msgstr ""
 
-#: ImportMerge/importmerge.py:110 ImportMerge/importmerge.glade:334
+#: ImportMerge/importmerge.py:111 ImportMerge/importmerge.glade:334
 msgid "Ignore"
 msgstr ""
 
-#: ImportMerge/importmerge.py:111
+#: ImportMerge/importmerge.py:112
 msgid "Add Import"
 msgstr ""
 
-#: ImportMerge/importmerge.py:112
+#: ImportMerge/importmerge.py:113
 msgid "Merge into original"
 msgstr ""
 
-#: ImportMerge/importmerge.py:113
+#: ImportMerge/importmerge.py:114
 msgid "Merge into import"
 msgstr ""
 
-#: ImportMerge/importmerge.py:114
+#: ImportMerge/importmerge.py:115
 msgid "Replace with import"
 msgstr ""
 
-#: ImportMerge/importmerge.py:115
+#: ImportMerge/importmerge.py:116
 msgid "Keep original"
 msgstr ""
 
-#: ImportMerge/importmerge.py:116 ImportMerge/importmerge.glade:293
+#: ImportMerge/importmerge.py:117 ImportMerge/importmerge.glade:293
 msgid ""
 "Use buttons below to set the 'Action' for each difference.  No changes will "
 "be made to your tree until you press 'Done' and confirm."
 msgstr ""
 
-#: ImportMerge/importmerge.py:119
+#: ImportMerge/importmerge.py:120
 msgid ""
 "This item will be deleted from your tree.  Any referenced items were also "
 "marked for deletion."
 msgstr ""
 
-#: ImportMerge/importmerge.py:121
+#: ImportMerge/importmerge.py:122
 msgid ""
 "This item will not be changed in your tree.  Any referenced items were also "
 "marked for Ignore."
 msgstr ""
 
-#: ImportMerge/importmerge.py:123
+#: ImportMerge/importmerge.py:124
 msgid ""
 "This item will be added to your tree.  Any referenced items were also marked "
 "for adding."
 msgstr ""
 
-#: ImportMerge/importmerge.py:125
+#: ImportMerge/importmerge.py:126
 msgid ""
 "This item will be merged, saving data from your tree.  Any referenced items "
 "were also marked for merging or adding."
 msgstr ""
 
-#: ImportMerge/importmerge.py:127
+#: ImportMerge/importmerge.py:128
 msgid ""
 "This item will be merged, using data from the import.  Any referenced items "
 "were also marked for merging or adding."
 msgstr ""
 
-#: ImportMerge/importmerge.py:129
+#: ImportMerge/importmerge.py:130
 msgid ""
 "The import data will entirely replace the data in your tree.  Any referenced "
 "items were also marked for replacement or removal."
 msgstr ""
 
-#: ImportMerge/importmerge.py:131
+#: ImportMerge/importmerge.py:132
 msgid ""
 "This item will not be changed in your tree.  Any referenced items were also "
 "marked to keep."
 msgstr ""
 
-#: ImportMerge/importmerge.py:146
+#: ImportMerge/importmerge.py:151
 msgid "Family"
 msgstr ""
 
-#: ImportMerge/importmerge.py:146
+#: ImportMerge/importmerge.py:151
 msgid "Person"
 msgstr ""
 
-#: ImportMerge/importmerge.py:146
+#: ImportMerge/importmerge.py:151
 msgid "Citation"
 msgstr ""
 
-#: ImportMerge/importmerge.py:146
+#: ImportMerge/importmerge.py:151
 msgid "Event"
 msgstr ""
 
-#: ImportMerge/importmerge.py:146
+#: ImportMerge/importmerge.py:151
 msgid "Media"
 msgstr ""
 
-#: ImportMerge/importmerge.py:147
+#: ImportMerge/importmerge.py:152
 msgid "Note"
 msgstr ""
 
-#: ImportMerge/importmerge.py:147
+#: ImportMerge/importmerge.py:152
 msgid "Place"
 msgstr ""
 
-#: ImportMerge/importmerge.py:147
+#: ImportMerge/importmerge.py:152
 msgid "Repository"
 msgstr ""
 
-#: ImportMerge/importmerge.py:147
+#: ImportMerge/importmerge.py:152
 msgid "Source"
 msgstr ""
 
-#: ImportMerge/importmerge.py:147
+#: ImportMerge/importmerge.py:152
 msgid "Tag"
 msgstr ""
 
-#: ImportMerge/importmerge.py:330
+#: ImportMerge/importmerge.py:335
 msgid "Importing data..."
 msgstr ""
 
-#: ImportMerge/importmerge.py:339
+#: ImportMerge/importmerge.py:344
 msgid "Import Failure"
 msgstr ""
 
-#: ImportMerge/importmerge.py:343
+#: ImportMerge/importmerge.py:348
 msgid "Searching..."
 msgstr ""
 
-#: ImportMerge/importmerge.py:407
+#: ImportMerge/importmerge.py:412
 msgid "Your Tree and import are the same."
 msgstr ""
 
-#: ImportMerge/importmerge.py:439
+#: ImportMerge/importmerge.py:444
 msgid "Last changed"
 msgstr ""
 
-#: ImportMerge/importmerge.py:452 ImportMerge/importmerge.py:461
-#: ImportMerge/importmerge.py:469 ImportMerge/importmerge.py:477
+#: ImportMerge/importmerge.py:457 ImportMerge/importmerge.py:466
+#: ImportMerge/importmerge.py:474 ImportMerge/importmerge.py:482
 msgid "your tree "
 msgstr ""
 
-#: ImportMerge/importmerge.py:459 ImportMerge/importmerge.py:467
-#: ImportMerge/importmerge.py:475
+#: ImportMerge/importmerge.py:464 ImportMerge/importmerge.py:472
+#: ImportMerge/importmerge.py:480
 msgid "imported "
 msgstr ""
 
-#: ImportMerge/importmerge.py:482 ImportMerge/importmerge.py:962
-#: ImportMerge/importmerge.py:983
+#: ImportMerge/importmerge.py:487 ImportMerge/importmerge.py:967
+#: ImportMerge/importmerge.py:988
 msgid "Original"
 msgstr ""
 
-#: ImportMerge/importmerge.py:483 ImportMerge/importmerge.py:963
-#: ImportMerge/importmerge.py:984
+#: ImportMerge/importmerge.py:488 ImportMerge/importmerge.py:968
+#: ImportMerge/importmerge.py:989
 msgid "Imported"
 msgstr ""
 
-#: ImportMerge/importmerge.py:485 ImportMerge/importmerge.py:965
-#: ImportMerge/importmerge.py:986
+#: ImportMerge/importmerge.py:490 ImportMerge/importmerge.py:970
+#: ImportMerge/importmerge.py:991
 msgid "Result  "
 msgstr ""
 
-#: ImportMerge/importmerge.py:710
+#: ImportMerge/importmerge.py:715
 msgid "Processing..."
 msgstr ""
 
-#: ImportMerge/importmerge.py:711
+#: ImportMerge/importmerge.py:716
 msgid "Import and Merge"
 msgstr ""
 
-#: ImportMerge/importmerge.py:912 ImportMerge/importmerge.glade:407
+#: ImportMerge/importmerge.py:917 ImportMerge/importmerge.glade:407
 msgid "Replace"
 msgstr ""
 
-#: ImportMerge/importmerge.py:917
+#: ImportMerge/importmerge.py:922
 msgid "Add"
 msgstr ""
 
-#: ImportMerge/importmerge.py:922
+#: ImportMerge/importmerge.py:927
 msgid "Delete"
 msgstr ""
 

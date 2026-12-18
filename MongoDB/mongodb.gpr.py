@@ -23,7 +23,7 @@ register(
     name=_("MongoDB"),
     name_accell=_("_MongoDB Database"),
     description=_("MongoDB Database"),
-    version = '1.0.17',
+    version = '1.0.18',
     gramps_target_version="6.1",
     status=UNSTABLE,
     audience=DEVELOPER,

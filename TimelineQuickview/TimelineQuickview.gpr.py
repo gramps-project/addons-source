@@ -9,7 +9,7 @@ register(
     id="timelinequickview",
     name=_("Timeline"),
     description=_("Display a person's events on a timeline"),
-    version = '1.0.39',
+    version = '1.0.40',
     gramps_target_version="6.1",
     status=STABLE,
     fname="TimelineQuickview.py",

@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-26 09:39-0700\n"
+"POT-Creation-Date: 2026-12-18 13:17-0800\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -18,23 +18,23 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
 
-#: StoryExport/StoryExport.py:81
+#: StoryExport/StoryExport.py:85
 msgid "No active person"
 msgstr ""
 
-#: StoryExport/StoryExport.py:82
+#: StoryExport/StoryExport.py:86
 msgid "Select the person whose story to generate, then try again."
 msgstr ""
 
-#: StoryExport/StoryExport.py:98 StoryExport/StoryExport.py:114
+#: StoryExport/StoryExport.py:102 StoryExport/StoryExport.py:118
 msgid "Couldn't generate the story"
 msgstr ""
 
-#: StoryExport/StoryExport.py:117
+#: StoryExport/StoryExport.py:121
 msgid "Story saved"
 msgstr ""
 
-#: StoryExport/StoryExport.py:120
+#: StoryExport/StoryExport.py:124
 #, python-format
 msgid ""
 "%(count)d slides saved to %(path)s.\n"
@@ -43,357 +43,357 @@ msgid ""
 "connect-stories/"
 msgstr ""
 
-#: StoryExport/StoryExport.py:126
+#: StoryExport/StoryExport.py:130
 msgid "_Open in Browser"
 msgstr ""
 
-#: StoryExport/StoryExport.py:127
+#: StoryExport/StoryExport.py:131
 msgid "_Close"
 msgstr ""
 
-#: StoryExport/StoryExport.py:159
+#: StoryExport/StoryExport.py:163
 msgid "Story"
 msgstr ""
 
-#: StoryExport/StoryExport.py:170 StoryExport/StoryExport.py:281
+#: StoryExport/StoryExport.py:174 StoryExport/StoryExport.py:285
 #: StoryExport/StoryExport.gpr.py:24
 msgid "Generate Story"
 msgstr ""
 
-#: StoryExport/StoryExport.py:172 StoryExport/StoryExport.py:286
+#: StoryExport/StoryExport.py:176 StoryExport/StoryExport.py:290
 msgid "_Cancel"
 msgstr ""
 
-#: StoryExport/StoryExport.py:172
+#: StoryExport/StoryExport.py:176
 msgid "_Next"
 msgstr ""
 
-#: StoryExport/StoryExport.py:180
+#: StoryExport/StoryExport.py:184
 msgid "Generate the story of:"
 msgstr ""
 
-#: StoryExport/StoryExport.py:185
+#: StoryExport/StoryExport.py:189
 #, python-format
 msgid "Family: %s"
 msgstr ""
 
-#: StoryExport/StoryExport.py:195
+#: StoryExport/StoryExport.py:199
 msgid "Include families"
 msgstr ""
 
-#: StoryExport/StoryExport.py:198
+#: StoryExport/StoryExport.py:202
 msgid ""
 "Also draw on this person's own families: a spouse's and children's births "
 "and deaths, and their parents' and siblings'."
 msgstr ""
 
-#: StoryExport/StoryExport.py:223
+#: StoryExport/StoryExport.py:227
 msgid "Include each person's own birth and death in this family's story:"
 msgstr ""
 
-#: StoryExport/StoryExport.py:246
+#: StoryExport/StoryExport.py:250
 msgid "Include data marked private"
 msgstr ""
 
-#: StoryExport/StoryExport.py:248
+#: StoryExport/StoryExport.py:252
 msgid "Include living people (and photos they appear in)"
 msgstr ""
 
-#: StoryExport/StoryExport.py:286
+#: StoryExport/StoryExport.py:290
 msgid "_Save"
 msgstr ""
 
-#: StoryExport/StoryExport.py:292
+#: StoryExport/StoryExport.py:296
 msgid "Stories (*.story.zip)"
 msgstr ""
 
-#: StoryExport/storyexport_builder.py:427
+#: StoryExport/storyexport_builder.py:430
 msgid ""
 "This family is marked private. To generate its story, check \"Include data "
 "marked private\"."
 msgstr ""
 
-#: StoryExport/storyexport_builder.py:438
+#: StoryExport/storyexport_builder.py:441
 #, python-format
 msgid ""
 "%s is marked private. To generate their story, check \"Include data marked "
 "private\"."
 msgstr ""
 
-#: StoryExport/storyexport_builder.py:446
+#: StoryExport/storyexport_builder.py:449
 #, python-format
 msgid ""
 "%s is probably living. To generate their story, check \"Include living "
 "people\"."
 msgstr ""
 
-#: StoryExport/storyexport_builder.py:460
+#: StoryExport/storyexport_builder.py:463
 #, python-format
 msgid "%(who)s was born"
 msgstr ""
 
-#: StoryExport/storyexport_builder.py:461
+#: StoryExport/storyexport_builder.py:464
 #, python-format
 msgid "%(who)s was stillborn"
 msgstr ""
 
-#: StoryExport/storyexport_builder.py:462
+#: StoryExport/storyexport_builder.py:465
 #, python-format
 msgid "%(who)s was baptized"
 msgstr ""
 
-#: StoryExport/storyexport_builder.py:463
-#: StoryExport/storyexport_builder.py:464
+#: StoryExport/storyexport_builder.py:466
+#: StoryExport/storyexport_builder.py:467
 #, python-format
 msgid "%(who)s was christened"
 msgstr ""
 
-#: StoryExport/storyexport_builder.py:465
+#: StoryExport/storyexport_builder.py:468
 #, python-format
 msgid "%(who)s was blessed"
 msgstr ""
 
-#: StoryExport/storyexport_builder.py:466
+#: StoryExport/storyexport_builder.py:469
 #, python-format
 msgid "%(who)s was confirmed"
 msgstr ""
 
-#: StoryExport/storyexport_builder.py:467
+#: StoryExport/storyexport_builder.py:470
 #, python-format
 msgid "%(who)s took First Communion"
 msgstr ""
 
-#: StoryExport/storyexport_builder.py:468
+#: StoryExport/storyexport_builder.py:471
 #, python-format
 msgid "%(who)s celebrated their Bar Mitzvah"
 msgstr ""
 
-#: StoryExport/storyexport_builder.py:469
+#: StoryExport/storyexport_builder.py:472
 #, python-format
 msgid "%(who)s celebrated their Bas Mitzvah"
 msgstr ""
 
-#: StoryExport/storyexport_builder.py:470
+#: StoryExport/storyexport_builder.py:473
 #, python-format
 msgid "%(who)s was adopted"
 msgstr ""
 
-#: StoryExport/storyexport_builder.py:471
+#: StoryExport/storyexport_builder.py:474
 #, python-format
 msgid "%(who)s graduated"
 msgstr ""
 
-#: StoryExport/storyexport_builder.py:472
+#: StoryExport/storyexport_builder.py:475
 #, python-format
 msgid "%(who)s was awarded a degree"
 msgstr ""
 
-#: StoryExport/storyexport_builder.py:473
+#: StoryExport/storyexport_builder.py:476
 #, python-format
 msgid "%(who)s emigrated"
 msgstr ""
 
-#: StoryExport/storyexport_builder.py:474
+#: StoryExport/storyexport_builder.py:477
 #, python-format
 msgid "%(who)s immigrated"
 msgstr ""
 
-#: StoryExport/storyexport_builder.py:475
+#: StoryExport/storyexport_builder.py:478
 #, python-format
 msgid "%(who)s was naturalized"
 msgstr ""
 
-#: StoryExport/storyexport_builder.py:476
+#: StoryExport/storyexport_builder.py:479
 #, python-format
 msgid "%(who)s was ordained"
 msgstr ""
 
-#: StoryExport/storyexport_builder.py:477
+#: StoryExport/storyexport_builder.py:480
 #, python-format
 msgid "%(who)s was elected"
 msgstr ""
 
-#: StoryExport/storyexport_builder.py:478
+#: StoryExport/storyexport_builder.py:481
 #, python-format
 msgid "%(who)s retired"
 msgstr ""
 
-#: StoryExport/storyexport_builder.py:479
+#: StoryExport/storyexport_builder.py:482
 #, python-format
 msgid "%(who)s died"
 msgstr ""
 
-#: StoryExport/storyexport_builder.py:480
+#: StoryExport/storyexport_builder.py:483
 #, python-format
 msgid "%(who)s was buried"
 msgstr ""
 
-#: StoryExport/storyexport_builder.py:481
+#: StoryExport/storyexport_builder.py:484
 #, python-format
 msgid "%(who)s was cremated"
 msgstr ""
 
-#: StoryExport/storyexport_builder.py:482
+#: StoryExport/storyexport_builder.py:485
 #, python-format
 msgid "%(who)s had their estate probated"
 msgstr ""
 
-#: StoryExport/storyexport_builder.py:487
-#: StoryExport/storyexport_builder.py:488
+#: StoryExport/storyexport_builder.py:490
+#: StoryExport/storyexport_builder.py:491
 #, python-format
 msgid "%(who)s were married"
 msgstr ""
 
-#: StoryExport/storyexport_builder.py:489
+#: StoryExport/storyexport_builder.py:492
 #, python-format
 msgid "%(who)s had their banns read"
 msgstr ""
 
-#: StoryExport/storyexport_builder.py:490
+#: StoryExport/storyexport_builder.py:493
 #, python-format
 msgid "%(who)s signed a marriage contract"
 msgstr ""
 
-#: StoryExport/storyexport_builder.py:491
+#: StoryExport/storyexport_builder.py:494
 #, python-format
 msgid "%(who)s took out a marriage license"
 msgstr ""
 
-#: StoryExport/storyexport_builder.py:492
+#: StoryExport/storyexport_builder.py:495
 #, python-format
 msgid "%(who)s agreed a marriage settlement"
 msgstr ""
 
-#: StoryExport/storyexport_builder.py:493
+#: StoryExport/storyexport_builder.py:496
 #, python-format
 msgid "%(who)s were engaged"
 msgstr ""
 
-#: StoryExport/storyexport_builder.py:494
+#: StoryExport/storyexport_builder.py:497
 #, python-format
 msgid "%(who)s were divorced"
 msgstr ""
 
-#: StoryExport/storyexport_builder.py:495
+#: StoryExport/storyexport_builder.py:498
 #, python-format
 msgid "%(who)s filed for divorce"
 msgstr ""
 
-#: StoryExport/storyexport_builder.py:496
+#: StoryExport/storyexport_builder.py:499
 #, python-format
 msgid "%(who)s had their marriage annulled"
 msgstr ""
 
-#: StoryExport/storyexport_builder.py:497
+#: StoryExport/storyexport_builder.py:500
 #, python-format
 msgid "%(who)s were recorded in the census"
 msgstr ""
 
-#: StoryExport/storyexport_builder.py:498
+#: StoryExport/storyexport_builder.py:501
 #, python-format
 msgid "%(who)s lived"
 msgstr ""
 
-#: StoryExport/storyexport_builder.py:530
+#: StoryExport/storyexport_builder.py:533
 #, python-format
 msgid "%(names)s and %(last)s"
 msgstr ""
 
-#: StoryExport/storyexport_builder.py:568
+#: StoryExport/storyexport_builder.py:571
 #, python-format
 msgid "%(type)s (%(role)s)"
 msgstr ""
 
-#: StoryExport/storyexport_builder.py:570
-#: StoryExport/storyexport_builder.py:589
+#: StoryExport/storyexport_builder.py:573
+#: StoryExport/storyexport_builder.py:592
 #, python-format
 msgid "%(type)s of %(who)s"
 msgstr ""
 
-#: StoryExport/storyexport_builder.py:581
+#: StoryExport/storyexport_builder.py:584
 #, python-format
 msgid "%(who)s took part in this %(type)s as %(role)s"
 msgstr ""
 
-#: StoryExport/storyexport_builder.py:595
+#: StoryExport/storyexport_builder.py:598
 #, python-format
 msgid "%(moment)s on %(date)s"
 msgstr ""
 
-#: StoryExport/storyexport_builder.py:597
+#: StoryExport/storyexport_builder.py:600
 #, python-format
 msgid "%(moment)s in %(date)s"
 msgstr ""
 
-#: StoryExport/storyexport_builder.py:599
+#: StoryExport/storyexport_builder.py:602
 #, python-format
 msgid "%(moment)s %(date)s"
 msgstr ""
 
-#: StoryExport/storyexport_builder.py:602
+#: StoryExport/storyexport_builder.py:605
 #, python-format
 msgid "%(moment)s in %(place)s"
 msgstr ""
 
-#: StoryExport/storyexport_builder.py:750
+#: StoryExport/storyexport_builder.py:753
 #, python-format
 msgid "%d moment"
 msgid_plural "%d moments"
 msgstr[0] ""
 msgstr[1] ""
 
-#: StoryExport/storyexport_builder.py:790
+#: StoryExport/storyexport_builder.py:793
 msgid "This person isn't included with the chosen privacy settings."
 msgstr ""
 
-#: StoryExport/storyexport_builder.py:810
+#: StoryExport/storyexport_builder.py:813
 #, python-format
 msgid "%s has no events to build a story from."
 msgstr ""
 
-#: StoryExport/storyexport_builder.py:813
-#: StoryExport/storyexport_builder.py:862
+#: StoryExport/storyexport_builder.py:816
+#: StoryExport/storyexport_builder.py:865
 #, python-format
 msgid "The Story of %s"
 msgstr ""
 
-#: StoryExport/storyexport_builder.py:817
+#: StoryExport/storyexport_builder.py:820
 #, python-format
 msgid "%(moments)s from %(name)s's recorded life."
 msgstr ""
 
-#: StoryExport/storyexport_builder.py:840
+#: StoryExport/storyexport_builder.py:843
 msgid "This family isn't included with the chosen privacy settings."
 msgstr ""
 
-#: StoryExport/storyexport_builder.py:844
+#: StoryExport/storyexport_builder.py:847
 msgid "this family"
 msgstr ""
 
-#: StoryExport/storyexport_builder.py:854
+#: StoryExport/storyexport_builder.py:857
 msgid ""
 "This family has no events to build a story from: not on the family itself, "
 "and no births or deaths recorded for its members."
 msgstr ""
 
-#: StoryExport/storyexport_builder.py:865
+#: StoryExport/storyexport_builder.py:868
 #, python-format
 msgid "%(moments)s from the life of %(couple)s and %(children)s."
 msgstr ""
 
-#: StoryExport/storyexport_builder.py:869
+#: StoryExport/storyexport_builder.py:872
 #, python-format
 msgid "their child"
 msgid_plural "their %(count)d children"
 msgstr[0] ""
 msgstr[1] ""
 
-#: StoryExport/storyexport_builder.py:874
+#: StoryExport/storyexport_builder.py:877
 #, python-format
 msgid "%(moments)s from the life of %(couple)s."
 msgstr ""
 
-#: StoryExport/storyexport_builder.py:888
+#: StoryExport/storyexport_builder.py:891
 #, python-format
 msgid "Family %s"
 msgstr ""

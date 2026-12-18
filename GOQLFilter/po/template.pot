@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-08-04 08:52-0700\n"
+"POT-Creation-Date: 2026-12-18 13:17-0800\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -65,6 +65,46 @@ msgstr ""
 
 #: GOQLFilter/whereexprrule.py:301 GOQLFilter/whereexprrule.gpr.py:190
 msgid "Notes matching the <GOQL expression>"
+msgstr ""
+
+#: GOQLFilter/goql_completion_popup.py:408
+msgid "list"
+msgstr ""
+
+#: GOQLFilter/goql_completion_popup.py:408
+msgid "text"
+msgstr ""
+
+#: GOQLFilter/goql_completion_popup.py:410
+msgid "first item"
+msgstr ""
+
+#: GOQLFilter/goql_completion_popup.py:416
+msgid "column"
+msgstr ""
+
+#: GOQLFilter/goql_completion_popup.py:417
+msgid "keyword"
+msgstr ""
+
+#: GOQLFilter/goql_completion_popup.py:418
+msgid "function"
+msgstr ""
+
+#: GOQLFilter/goql_completion_popup.py:419
+msgid "operator"
+msgstr ""
+
+#: GOQLFilter/goql_completion_popup.py:420
+msgid "constants"
+msgstr ""
+
+#: GOQLFilter/goql_completion_popup.py:421
+msgid "value"
+msgstr ""
+
+#: GOQLFilter/goql_completion_popup.py:422
+msgid "variable"
 msgstr ""
 
 #: GOQLFilter/goql.gpr.py:31
