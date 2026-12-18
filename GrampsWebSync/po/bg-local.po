@@ -1,0 +1,450 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GRAMPS 3.2.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-09-08 13:30-0700\n"
+"PO-Revision-Date: 2026-12-03 09:51+0000\n"
+"Last-Translator: Vladimir Korichkov "
+"<vladimir.korichkov@users.noreply.hosted.weblate.org>\n"
+"Language-Team: Bulgarian <https://hosted.weblate.org/projects/gramps-project/"
+"addons/bg/>\n"
+"Language: bg\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2026.12.1.dev0\n"
+"X-Poedit-Language: Bulgarian\n"
+"X-Poedit-Country: BULGARIA\n"
+"X-Poedit-SourceCharset: utf-8\n"
+
+msgid "Gramps Web Sync"
+msgstr "Синхронизация с Gramps Web"
+
+msgid "Synchronizes a local database with a Gramps Web instance."
+msgstr "Синхронизира локална база данни с инсталация на Gramps Web."
+
+msgid "_Try again"
+msgstr "_Нов опит"
+
+msgid "C_onnect"
+msgstr "_Свързване"
+
+msgid "Forget this server?"
+msgstr "Да се забрави ли този сървър?"
+
+msgid ""
+"The address, user name and password stored for this server will be removed, "
+"along with the record of when this family tree last synchronized with it. "
+"The next synchronization will compare the two trees from scratch."
+msgstr ""
+"Адресът, потребителското име и паролата, запазени за този сървър, ще бъдат "
+"премахнати заедно с данните кога това родословно дърво е било синхронизирано "
+"с него за последно. Следващата синхронизация ще сравни двете дървета от "
+"самото начало."
+
+msgid "Forget"
+msgstr "Забравяне"
+
+msgid ""
+"These credentials were last used with a different family tree. Check the "
+"server before continuing."
+msgstr ""
+"Тези данни за вход последно са използвани с друго родословно дърво. "
+"Проверете сървъра, преди да продължите."
+
+msgid "Change server…"
+msgstr "Смяна на сървъра…"
+
+msgid "Server URL:"
+msgstr "URL на сървъра:"
+
+msgid "Username:"
+msgstr "Потребителско име:"
+
+msgid "Password:"
+msgstr "Парола:"
+
+msgid "Remember password"
+msgstr "Запомняне на паролата"
+
+msgid "Forget this server"
+msgstr "Забравяне на този сървър"
+
+msgid "About this tool"
+msgstr "За този инструмент"
+
+msgid "Open the online manual"
+msgstr "Отваряне на онлайн ръководството"
+
+msgid ""
+"This tool allows to synchronize the currently opened family tree with a "
+"remote family tree served by Gramps Web.\n"
+"\n"
+"The tool assumes that the two trees are derivatives of each other, i.e. one "
+"of the two was created from a Gramps XML (not GEDCOM!) export of the other.\n"
+"\n"
+"After successful synchronization, the two trees will be identical. "
+"Modifications will be propagated based on timestamps. You will be prompted "
+"for confirmation before any changes are made to the local or remote trees.\n"
+"\n"
+"If you instead want to merge two significantly different trees with the "
+"option to make manual modifications, use the Import Merge Tool instead."
+msgstr ""
+"Този инструмент синхронизира текущо отвореното родословно дърво с отдалечено "
+"родословно дърво, обслужвано от Gramps Web.\n"
+"\n"
+"Инструментът приема, че двете дървета произлизат едно от друго, т.е. едното "
+"е създадено от изнасяне на другото в Gramps XML (не GEDCOM!).\n"
+"\n"
+"След успешна синхронизация двете дървета ще бъдат еднакви. Промените се "
+"пренасят според времевите отметки. Преди да бъдат направени каквито и да е "
+"промени в локалното или отдалеченото дърво, ще бъдете помолени за "
+"потвърждение.\n"
+"\n"
+"Ако вместо това искате да слеете две значително различаващи се дървета с "
+"възможност за ръчни промени, използвайте инструмента Import Merge."
+
+msgid "Error:"
+msgstr "Грешка:"
+
+msgid "Warning:"
+msgstr "Предупреждение:"
+
+msgid "Sync mode:"
+msgstr "Режим на синхронизация:"
+
+msgid "Copy"
+msgstr "Копиране"
+
+msgid "Synchronization complete"
+msgstr "Синхронизацията завърши"
+
+msgid "Synchronization failed"
+msgstr "Неуспешна синхронизация"
+
+#, python-format
+msgid "Gramps Web Sync %(addon)s, Web API %(api)s"
+msgstr "Gramps Web Sync %(addon)s, Web API %(api)s"
+
+#, python-format
+msgid "Gramps Web Sync %s"
+msgstr "Gramps Web Sync %s"
+
+msgid ""
+"This URL uses http, so your password will be sent in clear text. Use only "
+"for local testing."
+msgstr ""
+"Този URL използва http, така че паролата ви ще бъде изпратена като явен "
+"текст. Използвайте само за локални тестове."
+
+#, python-format
+msgid ""
+"The system keyring could not be used. Snap confinement blocks access until "
+"you run: %s"
+msgstr ""
+"Системният ключодържател не може да бъде използван. Ограниченията на Snap "
+"блокират достъпа, докато не изпълните: %s"
+
+msgid ""
+"The system keyring could not be used. You will need to enter your password "
+"each time."
+msgstr ""
+"Системният ключодържател не може да бъде използван. Ще трябва да въвеждате "
+"паролата си всеки път."
+
+msgid "Authentication failed. Please check your username and password."
+msgstr "Неуспешно удостоверяване. Проверете потребителското име и паролата."
+
+msgid "Access forbidden. Please check username and password."
+msgstr "Достъпът е забранен. Проверете потребителското име и паролата."
+
+msgid "GrampsWeb service not found. Please check the URL."
+msgstr "Услугата Gramps Web не е намерена. Проверете URL адреса."
+
+msgid "Too many requests, please try again in a few seconds."
+msgstr "Твърде много заявки, опитайте отново след няколко секунди."
+
+msgid "GrampsWeb tree is disabled."
+msgstr "Дървото в Gramps Web е деактивирано."
+
+msgid "Connection failed. Please check the URL and your internet connection."
+msgstr "Неуспешна връзка. Проверете URL адреса и интернет връзката си."
+
+msgid "Invalid server response. Please check the URL."
+msgstr "Невалиден отговор от сървъра. Проверете URL адреса."
+
+msgid "Your user does not have sufficient server permissions to use sync."
+msgstr ""
+"Потребителят ви няма достатъчно права на сървъра, за да използва "
+"синхронизацията."
+
+msgid "Failed importing downloaded XML file."
+msgstr "Неуспешно внасяне на изтегления XML файл."
+
+msgid "Unable to synchronize changes to server: objects have been modified."
+msgstr ""
+"Промените не могат да бъдат синхронизирани със сървъра: обектите са били "
+"променени."
+
+msgid "Unexpected error while applying changes."
+msgstr "Неочаквана грешка при прилагане на промените."
+
+msgid ""
+"The family tree was modified while the changes were being reviewed. Nothing "
+"has been applied. Please compare again."
+msgstr ""
+"Родословното дърво е било променено, докато промените са се преглеждали. "
+"Нищо не е приложено. Сравнете отново."
+
+#, python-format
+msgid ""
+"This server runs Gramps Web API %(found)s, but synchronization needs "
+"%(needed)s or newer. Please update the server."
+msgstr ""
+"Този сървър работи с Gramps Web API %(found)s, но синхронизацията изисква "
+"%(needed)s или по-нова версия. Обновете сървъра."
+
+#, python-format
+msgid ""
+"This server did not report a Gramps Web API version, so it is too old to "
+"synchronize with. Version %s or newer is needed."
+msgstr ""
+"Този сървър не съобщи версия на Gramps Web API, следователно е твърде стар "
+"за синхронизация. Нужна е версия %s или по-нова."
+
+#, python-format
+msgid ""
+"This server runs Gramps Web API %(found)s. This version of Gramps works with "
+"Gramps Web API %(major)s, so synchronizing with this server needs a newer "
+"version of Gramps."
+msgstr ""
+"Този сървър работи с Gramps Web API %(found)s. Тази версия на Gramps работи "
+"с Gramps Web API %(major)s, така че за синхронизация с този сървър е нужна "
+"по-нова версия на Gramps."
+
+msgid ""
+"This server is not configured to use a background task queue. "
+"Synchronization needs one: without it, applying changes times out before the "
+"server has finished. Please enable it on the server."
+msgstr ""
+"Този сървър не е настроен да използва опашка за фонови задачи. "
+"Синхронизацията се нуждае от такава: без нея времето за прилагане на "
+"промените изтича, преди сървърът да е приключил. Включете я на сървъра."
+
+#, python-format
+msgid "The server could not apply the changes: %s"
+msgstr "Сървърът не можа да приложи промените: %s"
+
+#, python-format
+msgid "Server error %s. Please check your connection."
+msgstr "Грешка на сървъра %s. Проверете връзката си."
+
+#, python-format
+msgid "Unexpected error: %s"
+msgstr "Неочаквана грешка: %s"
+
+msgid "Signing in…"
+msgstr "Влизане…"
+
+msgid "Downloading the remote family tree…"
+msgstr "Изтегляне на отдалеченото родословно дърво…"
+
+msgid "Comparing the two family trees…"
+msgstr "Сравняване на двете родословни дървета…"
+
+msgid "Checking which media files are missing…"
+msgstr "Проверка кои медийни файлове липсват…"
+
+msgid "Applied the changes to this computer."
+msgstr "Промените са приложени на този компютър."
+
+msgid "Sending the changes to the server…"
+msgstr "Изпращане на промените към сървъра…"
+
+msgid "Downloading media files…"
+msgstr "Изтегляне на медийните файлове…"
+
+msgid "Uploading media files…"
+msgstr "Качване на медийните файлове…"
+
+msgid "Connect"
+msgstr "Свързване"
+
+msgid "Apply changes"
+msgstr "Прилагане на промените"
+
+msgid "Transfer media files"
+msgstr "Прехвърляне на медийните файлове"
+
+msgid "Bidirectional synchronization"
+msgstr "Двупосочна синхронизация"
+
+msgid "Reset the server to match this computer"
+msgstr "Нулиране на сървъра според този компютър"
+
+msgid "Reset this computer to match the server"
+msgstr "Нулиране на този компютър според сървъра"
+
+msgid ""
+"Changes from both sides are combined. Objects edited in both places are "
+"merged."
+msgstr ""
+"Промените от двете страни се обединяват. Обектите, редактирани и на двете "
+"места, се сливат."
+
+msgid ""
+"The server is made to match this computer. Anything changed only on the "
+"server is discarded."
+msgstr ""
+"Сървърът се привежда в съответствие с този компютър. Всичко, променено само "
+"на сървъра, се отхвърля."
+
+msgid ""
+"This computer is made to match the server. Anything changed only here is "
+"discarded."
+msgstr ""
+"Този компютър се привежда в съответствие със сървъра. Всичко, променено само "
+"тук, се отхвърля."
+
+#, python-format
+msgid "Will change on this computer (%s object)"
+msgid_plural "Will change on this computer (%s objects)"
+msgstr[0] "Ще се промени на този компютър (%s обект)"
+msgstr[1] "Ще се променят на този компютър (%s обекта)"
+
+#, python-format
+msgid "Will change on the server (%s object)"
+msgid_plural "Will change on the server (%s objects)"
+msgstr[0] "Ще се промени на сървъра (%s обект)"
+msgstr[1] "Ще се променят на сървъра (%s обекта)"
+
+#, python-format
+msgid "Add %s object"
+msgid_plural "Add %s objects"
+msgstr[0] "Добавяне на %s обект"
+msgstr[1] "Добавяне на %s обекта"
+
+#, python-format
+msgid "Update %s object"
+msgid_plural "Update %s objects"
+msgstr[0] "Обновяване на %s обект"
+msgstr[1] "Обновяване на %s обекта"
+
+#, python-format
+msgid "Merge %s object"
+msgid_plural "Merge %s objects"
+msgstr[0] "Сливане на %s обект"
+msgstr[1] "Сливане на %s обекта"
+
+#, python-format
+msgid "Delete %s object"
+msgid_plural "Delete %s objects"
+msgstr[0] "Изтриване на %s обект"
+msgstr[1] "Изтриване на %s обекта"
+
+#, python-format
+msgid "%s object will be deleted on this computer."
+msgid_plural "%s objects will be deleted on this computer."
+msgstr[0] "%s обект ще бъде изтрит на този компютър."
+msgstr[1] "%s обекта ще бъдат изтрити на този компютър."
+
+#, python-format
+msgid "%s object will be deleted on the server."
+msgid_plural "%s objects will be deleted on the server."
+msgstr[0] "%s обект ще бъде изтрит на сървъра."
+msgstr[1] "%s обекта ще бъдат изтрити на сървъра."
+
+#, python-format
+msgid "%(down)s to download, %(up)s to upload"
+msgstr "%(down)s за изтегляне, %(up)s за качване"
+
+#, python-format
+msgid "Also transfer %(total)s media file (%(counts)s)"
+msgid_plural "Also transfer %(total)s media files (%(counts)s)"
+msgstr[0] "Прехвърляне и на %(total)s медиен файл (%(counts)s)"
+msgstr[1] "Прехвърляне и на %(total)s медийни файла (%(counts)s)"
+
+#, python-format
+msgid "%s media file is missing on both sides and cannot be transferred."
+msgid_plural ""
+"%s media files are missing on both sides and cannot be transferred."
+msgstr[0] ""
+"%s медиен файл липсва и от двете страни и не може да бъде прехвърлен."
+msgstr[1] ""
+"%s медийни файла липсват и от двете страни и не могат да бъдат прехвърлени."
+
+#, python-format
+msgid "Applied %s change."
+msgid_plural "Applied %s changes."
+msgstr[0] "Приложена е %s промяна."
+msgstr[1] "Приложени са %s промени."
+
+msgid "Both trees are already in sync."
+msgstr "Двете дървета вече са синхронизирани."
+
+msgid "Media files are in sync."
+msgstr "Медийните файлове са синхронизирани."
+
+#, python-format
+msgid "Successfully downloaded %s media file."
+msgid_plural "Successfully downloaded %s media files."
+msgstr[0] "Успешно изтеглен %s медиен файл."
+msgstr[1] "Успешно изтеглени %s медийни файла."
+
+#, python-format
+msgid "Encountered %s error during download."
+msgid_plural "Encountered %s errors during download."
+msgstr[0] "Възникна %s грешка при изтеглянето."
+msgstr[1] "Възникнаха %s грешки при изтеглянето."
+
+#, python-format
+msgid "Successfully uploaded %s media file."
+msgid_plural "Successfully uploaded %s media files."
+msgstr[0] "Успешно качен %s медиен файл."
+msgstr[1] "Успешно качени %s медийни файла."
+
+#, python-format
+msgid "Encountered %s error during upload."
+msgid_plural "Encountered %s errors during upload."
+msgstr[0] "Възникна %s грешка при качването."
+msgstr[1] "Възникнаха %s грешки при качването."
+
+msgid "No server configured"
+msgstr "Няма настроен сървър"
+
+#, python-format
+msgid "%(user)s on %(server)s"
+msgstr "%(user)s на %(server)s"
+
+#, python-format
+msgid "%(where)s — %(synced)s"
+msgstr "%(where)s — %(synced)s"
+
+msgid "Never synced"
+msgstr "Никога не е синхронизирано"
+
+msgid "Last synced just now"
+msgstr "Последна синхронизация: току-що"
+
+#, python-format
+msgid "Last synced %s minute ago"
+msgid_plural "Last synced %s minutes ago"
+msgstr[0] "Последна синхронизация: преди %s минута"
+msgstr[1] "Последна синхронизация: преди %s минути"
+
+#, python-format
+msgid "Last synced %s hour ago"
+msgid_plural "Last synced %s hours ago"
+msgstr[0] "Последна синхронизация: преди %s час"
+msgstr[1] "Последна синхронизация: преди %s часа"
+
+#, python-format
+msgid "Last synced %s day ago"
+msgid_plural "Last synced %s days ago"
+msgstr[0] "Последна синхронизация: преди %s ден"
+msgstr[1] "Последна синхронизация: преди %s дни"
+
+#, python-format
+msgid "Last synced on %s"
+msgstr "Последна синхронизация: %s"

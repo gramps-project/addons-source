@@ -1,0 +1,5939 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GRAMPS 3.2.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-09-08 13:30-0700\n"
+"PO-Revision-Date: 2026-12-03 09:51+0000\n"
+"Last-Translator: Vladimir Korichkov "
+"<vladimir.korichkov@users.noreply.hosted.weblate.org>\n"
+"Language-Team: Bulgarian <https://hosted.weblate.org/projects/gramps-project/"
+"addons/bg/>\n"
+"Language: bg\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2026.12.1.dev0\n"
+"X-Poedit-Language: Bulgarian\n"
+"X-Poedit-Country: BULGARIA\n"
+"X-Poedit-SourceCharset: utf-8\n"
+
+#, python-format
+msgid "Form: %s"
+msgstr "Формуляр: %s"
+
+msgid "New Form"
+msgstr "Нов формуляр"
+
+msgid "Edit Form"
+msgstr "Редактиране на формуляр"
+
+msgid "Reference:"
+msgstr "Препратка:"
+
+msgid "[Source recreated after deletion mid-form-edit]"
+msgstr ""
+"[Източникът е създаден отново след изтриване по време на редактиране на "
+"формуляра]"
+
+msgid "Headings"
+msgstr "Заглавия"
+
+#, python-format
+msgid "Census Check for %s"
+msgstr "Проверка на преброяванията за %s"
+
+msgid "Form Gramplet"
+msgstr "Грамплет за формуляри"
+
+msgid "Gramplet interface for Forms"
+msgstr "Интерфейс на грамплет за формуляри"
+
+msgid "Forms"
+msgstr "Формуляри"
+
+msgid "Order"
+msgstr "Ред"
+
+msgid "Form"
+msgstr "Формуляр"
+
+msgid "XML syntax error in Form definition file"
+msgstr "Синтактична грешка в XML във файла с дефиниции на формуляри"
+
+msgid "Failed to read Form definition file"
+msgstr "Неуспешно четене на файла с дефиниции на формуляри"
+
+msgid "Invalid Form definition file"
+msgstr "Невалиден файл с дефиниции на формуляри"
+
+msgid "Select Form"
+msgstr "Избор на формуляр"
+
+msgid ""
+"Check whether any Census events are missing for a person and some of their "
+"descendents"
+msgstr ""
+"Проверява дали липсват събития преброяване за лице и някои от неговите "
+"потомци"
+
+msgid ""
+"Check whether any Census events are missing for a person and some of their "
+"ancestors"
+msgstr ""
+"Проверява дали липсват събития преброяване за лице и някои от неговите предци"
+
+msgid "Total Area in Statute Acres"
+msgstr "Обща площ в законови акри"
+
+msgid "Signature of Head of Household"
+msgstr "Подпис на главата на домакинството"
+
+msgid "Signature of Enumerator"
+msgstr "Подпис на преброителя"
+
+msgid "Persons"
+msgstr "Лица"
+
+msgid "Rooms"
+msgstr "Стаи"
+
+msgid "County or Co. Borough"
+msgstr "Графство или градско графство"
+
+msgid "District Electoral Division or Ward"
+msgstr "Избирателен район или квартал"
+
+msgid "Townland"
+msgstr "Селищна единица (townland)"
+
+msgid "Urban Dist. Town or Village"
+msgstr "Градски район, град или село"
+
+msgid "Street etc with No. of House"
+msgstr "Улица и т.н. с № на къщата"
+
+msgid "No. of Schedule"
+msgstr "№ на листа"
+
+msgid "Name of Public Institution"
+msgstr "Име на обществената институция"
+
+msgid "Name and Surname"
+msgstr "Име и фамилия"
+
+msgid "Relation"
+msgstr "Роднинска връзка"
+
+msgid "Relationship to Head of Household"
+msgstr "Роднинска връзка с главата на домакинството"
+
+msgid "Year Age"
+msgstr "Възраст (години)"
+
+msgid "Age in years"
+msgstr "Възраст в години"
+
+msgid "Month Age"
+msgstr "Възраст (месеци)"
+
+msgid "Age in months"
+msgstr "Възраст в месеци"
+
+msgid "Sex"
+msgstr "Пол"
+
+msgid "Marriage or Orphanhood"
+msgstr "Брак или сирачество"
+
+msgid "Birthplace"
+msgstr "Място на раждане"
+
+msgid "Irish Language"
+msgstr "Ирландски език"
+
+msgid ""
+"\"Irish only\", \"Irish and English\", \"English and Irish\", \"Read but "
+"cannot speak Irish\""
+msgstr ""
+"„Само ирландски“, „Ирландски и английски“, „Английски и ирландски“, „Чете, "
+"но не говори ирландски“"
+
+msgid "Personal Occupation"
+msgstr "Лична професия"
+
+msgid "Years Married"
+msgstr "Години в брак"
+
+msgid "Years married in present Marriage"
+msgstr "Години в настоящия брак"
+
+msgid "Months Married"
+msgstr "Месеци в брак"
+
+msgid "Months married in present Marriage"
+msgstr "Месеци в настоящия брак"
+
+msgid "Present Marriage Children"
+msgstr "Деца от настоящия брак"
+
+msgid "Children born alive to present marriage"
+msgstr "Деца, родени живи от настоящия брак"
+
+msgid "Total Children Under 16 Living"
+msgstr "Общо живи деца под 16 години"
+
+msgid "(1.) Entry no."
+msgstr "(1.) № на записа"
+
+msgid "Superintendent Registrar's District"
+msgstr "Район на главния регистратор"
+
+msgid "Registrar's District"
+msgstr "Район на регистратора"
+
+msgid "Union"
+msgstr "Съюз"
+
+msgid "(10.) Signature of Registrar"
+msgstr "(10.) Подпис на регистратора"
+
+msgid "(11.) Baptismal Name if added after Registration of Birth, and Date"
+msgstr ""
+"(11.) Кръщелно име, ако е добавено след регистрацията на раждането, и дата"
+
+msgid "(3.) Name (if any)"
+msgstr "(3.) Име (ако има)"
+
+msgid "Place of Birth"
+msgstr "Място на раждане"
+
+msgid "(2.) Date and Place of Birth"
+msgstr "(2.) Дата и място на раждане"
+
+msgid "Date of Birth"
+msgstr "Дата на раждане"
+
+msgid "(4.) M or F for male or female"
+msgstr "(4.) M или F за мъжки или женски пол"
+
+msgid "(5.) Name and Surname and Dwelling-place of Father"
+msgstr "(5.) Име, фамилия и местожителство на бащата"
+
+msgid "(7.) Rank or Profession of Father"
+msgstr "(7.) Ранг или професия на бащата"
+
+msgid "(6.) Name and Surname and Maiden Surname of Mother"
+msgstr "(6.) Име, фамилия и моминска фамилия на майката"
+
+msgid "Maiden Surname"
+msgstr "Моминска фамилия"
+
+msgid "(8.) Signature, Qualification, and Residence of Informant"
+msgstr "(8.) Подпис, качество и местожителство на заявителя"
+
+msgid "When Registered"
+msgstr "Кога е регистрирано"
+
+msgid "(9.) Date when birth was registered"
+msgstr "(9.) Дата на регистриране на раждането"
+
+msgid "Year"
+msgstr "Година"
+
+msgid "Solemnized at the Catholic"
+msgstr "Сключен в католическата"
+
+msgid "Certificate number"
+msgstr "Номер на удостоверението"
+
+msgid "Page number"
+msgstr "Номер на страница"
+
+msgid "(1.) Entry No."
+msgstr "(1.) № на записа"
+
+msgid "(2.) When Married"
+msgstr "(2.) Кога е сключен бракът"
+
+msgid "(3.) Name and Surname"
+msgstr "(3.) Име и фамилия"
+
+msgid "(4.) Full or Minor"
+msgstr "(4.) Пълнолетен или непълнолетен"
+
+msgid "Condition"
+msgstr "Семейно положение"
+
+msgid "(5.) Bachelor or Spinster"
+msgstr "(5.) Ерген или неомъжена"
+
+msgid "(6.) Rank or Profession"
+msgstr "(6.) Ранг или професия"
+
+msgid "Residence at the Time of Marriage"
+msgstr "Местожителство към момента на брака"
+
+msgid "(8.) Father's Name and Surname"
+msgstr "(8.) Име и фамилия на бащата"
+
+msgid "(9.) Rank or Profession of Father"
+msgstr "(9.) Ранг или професия на бащата"
+
+msgid "Signed"
+msgstr "Подпис"
+
+msgid "(10.) When Registered"
+msgstr "(10.) Кога е регистрирано"
+
+msgid "(11.) Signature of Registrar"
+msgstr "(11.) Подпис на регистратора"
+
+msgid "Date of Death"
+msgstr "Дата на смърт"
+
+msgid "(2.) Date and Place of Death"
+msgstr "(2.) Дата и място на смъртта"
+
+msgid "Place of Death"
+msgstr "Място на смъртта"
+
+msgid "(4.) M or F for Male or Female"
+msgstr "(4.) M или F за мъжки или женски пол"
+
+msgid "(5.) Widowed or Married"
+msgstr "(5.) Овдовял или женен"
+
+msgid "(6.) Age last Birthday"
+msgstr "(6.) Възраст при последния рожден ден"
+
+msgid "(7.) Rank, Profession, or Occupation"
+msgstr "(7.) Ранг, професия или занятие"
+
+msgid "(8.) Certified Cause of Death and Duration of Illness"
+msgstr "(8.) Удостоверена причина за смъртта и продължителност на заболяването"
+
+msgid "Duration of Illness"
+msgstr "Продължителност на заболяването"
+
+msgid "Relation to deceased"
+msgstr "Връзка с починалия"
+
+msgid "(9.) e.g. Son, Daughter"
+msgstr "(9.) напр. син, дъщеря"
+
+msgid "(9.) e.g. Present at death"
+msgstr "(9.) напр. присъствал при смъртта"
+
+msgid "Schedule"
+msgstr "Опис"
+
+msgid "Township"
+msgstr "Община"
+
+msgid "Comprising"
+msgstr "Обхващащ"
+
+msgid "Enumerator"
+msgstr "Преброител"
+
+msgid "1. Names of Inmates"
+msgstr "1. Имена на обитателите"
+
+msgid "2. Profession, Trade or Occupation"
+msgstr "2. Професия, занаят или занятие"
+
+msgid "3. Place of Birth"
+msgstr "3. Място на раждане"
+
+msgid "4. Religion"
+msgstr "4. Вероизповедание"
+
+msgid "5. Residence if Outside of Limits"
+msgstr "5. Местожителство, ако е извън границите"
+
+msgid "6. Age at Next Birthday"
+msgstr "6. Възраст при следващия рожден ден"
+
+msgid "7. Sex: Male"
+msgstr "7. Пол: мъжки"
+
+msgid "8. Sex: Female"
+msgstr "8. Пол: женски"
+
+msgid "9. Married or Single"
+msgstr "9. Женен/омъжена или неженен/неомъжена"
+
+msgid "Coloured"
+msgstr "Цветнокожи"
+
+msgid "10. Coloured Persons - Negroes"
+msgstr "10. Цветнокожи – негри"
+
+msgid "Indians"
+msgstr "Индианци"
+
+msgid "11. Indians, if any"
+msgstr "11. Индианци, ако има"
+
+msgid "12. Residents: Members, Male"
+msgstr "12. Живущи: членове, мъже"
+
+msgid "13. Residents: Members, Female"
+msgstr "13. Живущи: членове, жени"
+
+msgid "14. Residents: Not Members: Male"
+msgstr "14. Живущи: нечленове: мъже"
+
+msgid "15. Residents: Not Members: Female"
+msgstr "15. Живущи: нечленове: жени"
+
+msgid "16. Members Absent: Male"
+msgstr "16. Отсъстващи членове: мъже"
+
+msgid "17. Members Absent: Female"
+msgstr "17. Отсъстващи членове: жени"
+
+msgid "18. Deaf and Dumb: Male"
+msgstr "18. Глухонеми: мъже"
+
+msgid "19. Deaf and Dumb: Female"
+msgstr "19. Глухонеми: жени"
+
+msgid "20. Blind: Male"
+msgstr "20. Слепи: мъже"
+
+msgid "21. Blind: Female"
+msgstr "21. Слепи: жени"
+
+msgid "22. Lunatics: Male"
+msgstr "22. Душевноболни: мъже"
+
+msgid "23. Lunatics: Female"
+msgstr "23. Душевноболни: жени"
+
+msgid "24. Attending School: Male"
+msgstr "24. Посещаващи училище: мъже"
+
+msgid "25. Attending School: Female"
+msgstr "25. Посещаващи училище: жени"
+
+msgid "26. Births During the Year 1851: Male"
+msgstr "26. Раждания през 1851 г.: мъже"
+
+msgid "27. Births During the Year 1851: Female"
+msgstr "27. Раждания през 1851 г.: жени"
+
+msgid "28. Deaths During the Year 1851: Male"
+msgstr "28. Смъртни случаи през 1851 г.: мъже"
+
+msgid "29. Deaths During the Year 1851: Female"
+msgstr "29. Смъртни случаи през 1851 г.: жени"
+
+msgid "30. Age and Cause of Deaths"
+msgstr "30. Възраст и причина за смъртта"
+
+msgid "Houses"
+msgstr "Къщи"
+
+msgid ""
+"31. Houses: Brick, Stone, Frame, Log, Shanty, or other kinds of residence"
+msgstr ""
+"31. Къщи: тухлени, каменни, паянтови, дървени, бараки или друг вид жилище"
+
+msgid "32. Houses: No. of Stories"
+msgstr "32. Къщи: брой етажи"
+
+msgid "33. No. of Families Occupying"
+msgstr "33. Брой семейства, обитаващи къщата"
+
+msgid "34. Houses: Vacant"
+msgstr "34. Къщи: незаети"
+
+msgid "35. Houses: Building"
+msgstr "35. Къщи: в строеж"
+
+msgid "Shops"
+msgstr "Магазини"
+
+msgid "36. Shops, Stores, Inns, Taverns etc."
+msgstr "36. Работилници, магазини, ханове, кръчми и др."
+
+msgid "37. Public Buildings"
+msgstr "37. Обществени сгради"
+
+msgid "38. Places of Worship"
+msgstr "38. Места за богослужение"
+
+msgid ""
+"39. Information on Mills, Factories etc., their cost, power, produce, etc."
+msgstr ""
+"39. Сведения за мелници, фабрики и др., тяхната стойност, мощност, продукция "
+"и др."
+
+msgid "40. Number of Persons Usually Employed Therein"
+msgstr "40. Брой лица, обичайно заети там"
+
+msgid "41. General Remarks of the Enumerator"
+msgstr "41. Общи бележки на преброителя"
+
+msgid "1. Name of Occupier"
+msgstr "1. Име на обитателя"
+
+msgid "Concession"
+msgstr "Концесия"
+
+msgid "2. Concession or Range"
+msgstr "2. Концесия или ред"
+
+msgid "Lot"
+msgstr "Парцел"
+
+msgid "3. Lot or part of Lot"
+msgstr "3. Парцел или част от парцел"
+
+msgid "4. Number of Acres of Land: Held by each person or family"
+msgstr "4. Брой акри земя: притежавани от всяко лице или семейство"
+
+msgid "5. Number of Acres of Land: Under Cultivation"
+msgstr "5. Брой акри земя: обработваеми"
+
+msgid "6. Number of Acres of Land: Under Crops in 1851"
+msgstr "6. Брой акри земя: засети през 1851 г."
+
+msgid "7. Number of Acres of Land: Under Pasture in 1851"
+msgstr "7. Брой акри земя: пасища през 1851 г."
+
+msgid "8. Number of Acres of Land: Gardens or Orchards"
+msgstr "8. Брой акри земя: градини или овощни градини"
+
+msgid "9. Number of Acres of Land: Under Wood or Wild"
+msgstr "9. Брой акри земя: гори или пустеещи"
+
+msgid "10. Wheat: Acres"
+msgstr "10. Пшеница: акри"
+
+msgid "11. Wheat: Produce Bsh."
+msgstr "11. Пшеница: добив в бушели"
+
+msgid "12. Barley: Acres"
+msgstr "12. Ечемик: акри"
+
+msgid "13. Barley: Produce Bsh."
+msgstr "13. Ечемик: добив в бушели"
+
+msgid "14. Rye: Acres"
+msgstr "14. Ръж: акри"
+
+msgid "15. Rye: Produce Bsh."
+msgstr "15. Ръж: добив в бушели"
+
+msgid "16. Peas: Acres"
+msgstr "16. Грах: акри"
+
+msgid "17. Peas: Produce Bsh."
+msgstr "17. Грах: добив в бушели"
+
+msgid "18. Oats: Acres"
+msgstr "18. Овес: акри"
+
+msgid "19. Oats: Produce Bsh."
+msgstr "19. Овес: добив в бушели"
+
+msgid "20. B.Wheat: Acres"
+msgstr "20. Елда: акри"
+
+msgid "21. B.Wheat: Produce Bsh."
+msgstr "21. Елда: добив в бушели"
+
+msgid "22. Corn: Acres"
+msgstr "22. Царевица: акри"
+
+msgid "23. Corn: Produce Bsh."
+msgstr "23. Царевица: добив в бушели"
+
+msgid "24. Potatoes: Acres"
+msgstr "24. Картофи: акри"
+
+msgid "25. Potatoes: Produce Bsh."
+msgstr "25. Картофи: добив в бушели"
+
+msgid "26. Turnips: Acres"
+msgstr "26. Ряпа: акри"
+
+msgid "27. Turnips: Produce Bsh."
+msgstr "27. Ряпа: добив в бушели"
+
+msgid "28. Clover, Timothy or other grass seed - Bsh."
+msgstr "28. Семе от детелина, тимотейка или друга трева – бушели"
+
+msgid "29. Carrots - Bsh."
+msgstr "29. Моркови – бушели"
+
+msgid "30. Mangle Wurtzel"
+msgstr "30. Фуражно цвекло"
+
+msgid "31. Beans Bush"
+msgstr "31. Боб, бушели"
+
+msgid "32. Hops Lbs."
+msgstr "32. Хмел, фунтове"
+
+msgid "33. Hay, Bundles or Tons"
+msgstr "33. Сено, снопове или тонове"
+
+msgid "34. Flax or Hemp, Lbs."
+msgstr "34. Лен или коноп, фунтове"
+
+msgid "35. Tobacco Lbs."
+msgstr "35. Тютюн, фунтове"
+
+msgid "36. Wool Lbs."
+msgstr "36. Вълна, фунтове"
+
+msgid "40. Maple Sugar Lbs."
+msgstr "40. Кленова захар, фунтове"
+
+msgid "41. Cider Galls."
+msgstr "41. Ябълково вино (сайдер), галони"
+
+msgid "42. Fulled Cloth Yards"
+msgstr "42. Валян плат, ярдове"
+
+msgid "43. Linnen - Yds."
+msgstr "43. Ленено платно – ярдове"
+
+msgid "44. Flannel - Yds."
+msgstr "44. Фланела – ярдове"
+
+msgid "Bulls"
+msgstr "Бикове"
+
+msgid "45. Bulls, Oxen or Steers"
+msgstr "45. Бикове, волове или юнци"
+
+msgid "Milch Cows"
+msgstr "Дойни крави"
+
+msgid "46. Milch Cows"
+msgstr "46. Дойни крави"
+
+msgid "Calves"
+msgstr "Телета"
+
+msgid "47. Calves or Heifers"
+msgstr "47. Телета или юници"
+
+msgid "Horses"
+msgstr "Коне"
+
+msgid "48. Horses of all ages"
+msgstr "48. Коне от всички възрасти"
+
+msgid "Sheep"
+msgstr "Овце"
+
+msgid "49. Sheep"
+msgstr "49. Овце"
+
+msgid "Pigs"
+msgstr "Свине"
+
+msgid "50. Pigs"
+msgstr "50. Свине"
+
+msgid "51. Butter - Lbs."
+msgstr "51. Масло – фунтове"
+
+msgid "52. Cheese - Lbs."
+msgstr "52. Сирене – фунтове"
+
+msgid "Beef"
+msgstr "Говеждо месо"
+
+msgid "53. Beef - Barrels or Cwts."
+msgstr "53. Говеждо месо – бъчви или центнери"
+
+msgid "Pork"
+msgstr "Свинско месо"
+
+msgid "54. Pork - Barrels or Cwts."
+msgstr "54. Свинско месо – бъчви или центнери"
+
+msgid "Fish"
+msgstr "Риба"
+
+msgid "55. Quantity of Fish Cured"
+msgstr "55. Количество осолена или сушена риба"
+
+msgid "56. Remarks"
+msgstr "56. Забележки"
+
+msgid "2. Profession, trade or occupation"
+msgstr "2. Професия, занаят или занятие"
+
+msgid "4. Married during the year"
+msgstr "4. Сключил брак през годината"
+
+msgid "5. Religion"
+msgstr "5. Вероизповедание"
+
+msgid "6. Residence, if out of limits"
+msgstr "6. Местожителство, ако е извън границите"
+
+msgid "7. Age next Birthday"
+msgstr "7. Възраст при следващия рожден ден"
+
+msgid "8. Sex: Male"
+msgstr "8. Пол: мъжки"
+
+msgid "9. Sex:Female"
+msgstr "9. Пол: женски"
+
+msgid "10. Married or Single"
+msgstr "10. Женен/омъжена или неженен/неомъжена"
+
+msgid "Widowers"
+msgstr "Вдовци"
+
+msgid "11. Widowers"
+msgstr "11. Вдовци"
+
+msgid "Widows"
+msgstr "Вдовици"
+
+msgid "12. Widows"
+msgstr "12. Вдовици"
+
+msgid "13. Coloured Persons, Mulato or Indians"
+msgstr "13. Цветнокожи, мулати или индианци"
+
+msgid "14. Members: Male"
+msgstr "14. Членове: мъже"
+
+msgid "15. Members: Female"
+msgstr "15. Членове: жени"
+
+msgid "16. Not Members: Male"
+msgstr "16. Нечленове: мъже"
+
+msgid "17. Not Members: Female"
+msgstr "17. Нечленове: жени"
+
+msgid "18. Members Absent: Male"
+msgstr "18. Отсъстващи членове: мъже"
+
+msgid "19. Members Absent: Female"
+msgstr "19. Отсъстващи членове: жени"
+
+msgid "20. Deaf and Dumb"
+msgstr "20. Глухонеми"
+
+msgid "Blind"
+msgstr "Слепи"
+
+msgid "21. Blind"
+msgstr "21. Слепи"
+
+msgid "Lunatic"
+msgstr "Душевноболни"
+
+msgid "22. Lunatics or Idiots"
+msgstr "22. Душевноболни или слабоумни"
+
+msgid "23. Attending School within the year: Male"
+msgstr "23. Посещавали училище през годината: мъже"
+
+msgid "24. Attending School within the year: Female"
+msgstr "24. Посещавали училище през годината: жени"
+
+msgid "25. Persons over 20, who cannot read or write: Male"
+msgstr "25. Лица над 20 години, които не могат да четат или пишат: мъже"
+
+msgid "26. Persons over 20, who cannot read or write: Female"
+msgstr "26. Лица над 20 години, които не могат да четат или пишат: жени"
+
+msgid "27. Births in 1860: Male"
+msgstr "27. Раждания през 1860 г.: мъже"
+
+msgid "28. Births in 1860: Female"
+msgstr "28. Раждания през 1860 г.: жени"
+
+msgid "29. Deaths in 1860: Male"
+msgstr "29. Смъртни случаи през 1860 г.: мъже"
+
+msgid "30. Deaths in 1860: Female"
+msgstr "30. Смъртни случаи през 1860 г.: жени"
+
+msgid "31. Age and cause of death"
+msgstr "31. Възраст и причина за смъртта"
+
+msgid "32. Houses: Brick, Stone, Frame, Log, etc."
+msgstr "32. Къщи: тухлени, каменни, паянтови, дървени и др."
+
+msgid "33. Houses: No. of Stories"
+msgstr "33. Къщи: брой етажи"
+
+msgid "34. Houses: No. of families living in the house"
+msgstr "34. Къщи: брой семейства, живеещи в къщата"
+
+msgid "35. Houses: Vacant"
+msgstr "35. Къщи: незаети"
+
+msgid "36. Houses: Being built"
+msgstr "36. Къщи: в строеж"
+
+msgid "Vessels"
+msgstr "Плавателни съдове"
+
+msgid "1. Vessels"
+msgstr "1. Плавателни съдове"
+
+msgid "Shanties"
+msgstr "Бараки"
+
+msgid "2. Shanties"
+msgstr "2. Бараки"
+
+msgid "3. Dwelling houses in construction"
+msgstr "3. Жилищни къщи в строеж"
+
+msgid "4. Dwelling houses unoccupied"
+msgstr "4. Необитаеми жилищни къщи"
+
+msgid "5. Dwelling houses inhabited"
+msgstr "5. Обитаеми жилищни къщи"
+
+msgid "6.Families"
+msgstr "6.Семейства"
+
+msgid "7. Names"
+msgstr "7. Имена"
+
+msgid "8. Sex"
+msgstr "8. Пол"
+
+msgid "9. Age"
+msgstr "9. Възраст"
+
+msgid "10. Born within last twelve months"
+msgstr "10. Роден през последните дванадесет месеца"
+
+msgid "11. Country or Province of Birth"
+msgstr "11. Страна или провинция на раждане"
+
+msgid "12. Religion"
+msgstr "12. Вероизповедание"
+
+msgid "13. Origin"
+msgstr "13. Произход"
+
+msgid "14. Profession, Occupation or Trade"
+msgstr "14. Професия, занятие или занаят"
+
+msgid "15. Married or Widowed"
+msgstr "15. Женен/омъжена или овдовял/а"
+
+msgid "16. Married within last twelve months"
+msgstr "16. Сключил брак през последните дванадесет месеца"
+
+msgid "Scholar"
+msgstr "Ученик"
+
+msgid "17. Going to school"
+msgstr "17. Посещава училище"
+
+msgid "18. Over 20 unable to read"
+msgstr "18. Над 20 години, не може да чете"
+
+msgid "19. Over 20 unable to write"
+msgstr "19. Над 20 години, не може да пише"
+
+msgid "22. Unsound mind"
+msgstr "22. Душевноболен"
+
+msgid "23. Date of Operations and Remarks"
+msgstr "23. Дата на преброяването и забележки"
+
+msgid "3. Houses in construction"
+msgstr "3. Къщи в строеж"
+
+msgid "4. Houses unoccupied"
+msgstr "4. Необитаеми къщи"
+
+msgid "5. Houses inhabited"
+msgstr "5. Обитаеми къщи"
+
+msgid "6. Families"
+msgstr "6. Семейства"
+
+msgid "16. Going to school"
+msgstr "16. Посещава училище"
+
+msgid "17. Deaf and Dumb"
+msgstr "17. Глухоням"
+
+msgid "18. Blind"
+msgstr "18. Сляп"
+
+msgid "19. Unsound mind"
+msgstr "19. Душевноболен"
+
+msgid "20. Date of Operations and Remarks"
+msgstr "20. Дата на преброяването и забележки"
+
+msgid "1. Vessels and Shanties"
+msgstr "1. Плавателни съдове и бараки"
+
+msgid "2. Houses in construction"
+msgstr "2. Къщи в строеж"
+
+msgid "3. Houses unoccupied"
+msgstr "3. Необитаеми къщи"
+
+msgid "4. Houses inhabited"
+msgstr "4. Обитаеми къщи"
+
+msgid "5. Families"
+msgstr "5. Семейства"
+
+msgid "6. Names"
+msgstr "6. Имена"
+
+msgid "7. Sex"
+msgstr "7. Пол"
+
+msgid "8. Age"
+msgstr "8. Възраст"
+
+msgid "9. Married or Widowed"
+msgstr "9. Женен/омъжена или овдовял/а"
+
+msgid "10. Relationship to Head of Family"
+msgstr "10. Роднинска връзка с главата на семейството"
+
+msgid "12. FrenchCanadian"
+msgstr "12. Френски канадец"
+
+msgid "13. Birth Place of Father"
+msgstr "13. Място на раждане на бащата"
+
+msgid "14. Birth Place of Mother"
+msgstr "14. Място на раждане на майката"
+
+msgid "15. Religion"
+msgstr "15. Вероизповедание"
+
+msgid "16. Profession, Occupation or Trade"
+msgstr "16. Професия, занятие или занаят"
+
+msgid "Employer"
+msgstr "Работодател"
+
+msgid "17. Employers"
+msgstr "17. Работодатели"
+
+msgid "Employee"
+msgstr "Служител"
+
+msgid "18. Wage Earner"
+msgstr "18. Наемен работник"
+
+msgid "Unemployed"
+msgstr "Безработен"
+
+msgid "19. Unemployed during week preceding Census"
+msgstr "19. Безработен през седмицата преди преброяването"
+
+msgid "Employees"
+msgstr "Служители"
+
+msgid "20. Employer to state average number of hands employed during year"
+msgstr "20. Работодателят да посочи средния брой наети работници през годината"
+
+msgid "21. Instruction: Read"
+msgstr "21. Грамотност: чете"
+
+msgid "22. Instruction: Write"
+msgstr "22. Грамотност: пише"
+
+msgid "23. Deaf and Dumb"
+msgstr "23. Глухоням"
+
+msgid "24. Blind"
+msgstr "24. Сляп"
+
+msgid "25. Unsound mind"
+msgstr "25. Душевноболен"
+
+msgid "House"
+msgstr "Къща"
+
+msgid "1. Dwelling house"
+msgstr "1. Жилищна къща"
+
+msgid "2. Family or household"
+msgstr "2. Семейство или домакинство"
+
+msgid "3. Name of each person in family"
+msgstr "3. Име на всяко лице в семейството"
+
+msgid "4. Sex"
+msgstr "4. Пол"
+
+msgid "Colour"
+msgstr "Цвят на кожата"
+
+msgid "5. Colour"
+msgstr "5. Цвят на кожата"
+
+msgid "6. Relation to head of family"
+msgstr "6. Роднинска връзка с главата на семейството"
+
+msgid "7. Single, married, widowed, divorced or legally separated"
+msgstr ""
+"7. Неженен/неомъжена, женен/омъжена, овдовял/а, разведен/а или законно "
+"разделен/а"
+
+msgid "8. Month and Date of Birth"
+msgstr "8. Месец и ден на раждане"
+
+msgid "9. Year of birth"
+msgstr "9. Година на раждане"
+
+msgid "10. Age at last birthday"
+msgstr "10. Възраст при последния рожден ден"
+
+msgid "11. Country or place of birth"
+msgstr "11. Страна или място на раждане"
+
+msgid "12. Year of immigration to Canada, if an immigrant"
+msgstr "12. Година на имиграция в Канада, ако е имигрант"
+
+msgid "13. Year of naturalization, if formerly an alien"
+msgstr "13. Година на натурализация, ако преди е бил чужденец"
+
+msgid "Race"
+msgstr "Раса"
+
+msgid "14. Racial or tribal origin"
+msgstr "14. Расов или племенен произход"
+
+msgid "Nationality"
+msgstr "Националност"
+
+msgid "15. Nationality"
+msgstr "15. Националност"
+
+msgid "16. Religion"
+msgstr "16. Вероизповедание"
+
+msgid "17. Profession, occupation, trade or means of living of each person"
+msgstr "17. Професия, занятие, занаят или източник на препитание на всяко лице"
+
+msgid "18. Living on own means"
+msgstr "18. Живее със собствени средства"
+
+msgid "19. Employer"
+msgstr "19. Работодател"
+
+msgid "20. Employee"
+msgstr "20. Нает работник"
+
+msgid "21. Working on own account"
+msgstr "21. Работи за своя сметка"
+
+msgid "22. Working at trade in factory or in home"
+msgstr "22. Упражнява занаят във фабрика или у дома"
+
+msgid "23. Months employed at trade in factory"
+msgstr "23. Месеци работа по занаята във фабрика"
+
+msgid "24. Months employed at trade in home"
+msgstr "24. Месеци работа по занаята у дома"
+
+msgid "25. Months employed in other occupation than trace in factory or home"
+msgstr "25. Месеци работа по друго занятие освен занаят във фабрика или у дома"
+
+msgid "26. Earnings from occupation or trade"
+msgstr "26. Доходи от занятие или занаят"
+
+msgid "27. Extra earning (From other than chief occupation or trade)"
+msgstr "27. Допълнителни доходи (от друго освен основното занятие или занаят)"
+
+msgid "28. Months at school in 1910"
+msgstr "28. Месеци в училище през 1910 г."
+
+msgid "Read"
+msgstr "Чете"
+
+msgid "29. Can read"
+msgstr "29. Може да чете"
+
+msgid "Write"
+msgstr "Пише"
+
+msgid "30. Can write"
+msgstr "30. Може да пише"
+
+msgid "31. Can speak English"
+msgstr "31. Говори английски"
+
+msgid "32. Can speak French"
+msgstr "32. Говори френски"
+
+msgid "33. Mother tongue (If spoken)"
+msgstr "33. Майчин език (ако го говори)"
+
+msgid "Infirmities"
+msgstr "Недъзи"
+
+msgid "34. Infirmities: a. Deaf and dumb; b. Blind; c. Unsound mind"
+msgstr "34. Недъзи: а. глухоням; б. сляп; в. душевноболен"
+
+msgid "Name from Schedule 1"
+msgstr "Име от Списък 1"
+
+msgid "Line on Schedule 2"
+msgstr "Ред в Списък 2"
+
+msgid "2. Page from Schedule 1"
+msgstr "2. Страница от Списък 1"
+
+msgid "3. Line from Schedule 1"
+msgstr "3. Ред от Списък 1"
+
+msgid "3. Place of Habitation"
+msgstr "3. Място на обитаване"
+
+msgid "4. Houses: In construction"
+msgstr "4. Къщи: в строеж"
+
+msgid "5. Houses: Vacant"
+msgstr "5. Къщи: необитавани"
+
+msgid "6. Houses: Inhabited"
+msgstr "6. Къщи: обитавани"
+
+msgid "Institution"
+msgstr "Институция"
+
+msgid "7. Institution: Special or legal name"
+msgstr "7. Институция: специално или официално наименование"
+
+msgid "Buildings"
+msgstr "Сгради"
+
+msgid "8. Institution: Number of buildings"
+msgstr "8. Институция: брой сгради"
+
+msgid "9. Number of families in house or institution"
+msgstr "9. Брой семейства в къщата или институцията"
+
+msgid "10. Number of rooms in house or institution for each famiy"
+msgstr "10. Брой стаи в къщата или институцията за всяко семейство"
+
+msgid "Inmates"
+msgstr "Обитатели"
+
+msgid "11. Number of inmates in institution"
+msgstr "11. Брой обитатели в институцията"
+
+msgid "12. Real Estate Owned: Grand total of acres"
+msgstr "12. Притежавани недвижими имоти: общо акри"
+
+msgid "13. Real Estate Owned: Number of town or village lots"
+msgstr "13. Притежавани недвижими имоти: брой градски или селски парцели"
+
+msgid "14. Real Estate Owned: Number of dwelling houses"
+msgstr "14. Притежавани недвижими имоти: брой жилищни къщи"
+
+msgid "15. Real Estate Owned: Number of stores, warehouses, etc."
+msgstr "15. Притежавани недвижими имоти: брой магазини, складове и др."
+
+msgid "16. Real Estate Owned: Number of barns, stables and other outbuildings"
+msgstr ""
+"16. Притежавани недвижими имоти: брой хамбари, конюшни и други стопански "
+"постройки"
+
+msgid "17. Real Estate Owned: Number of silos and capacity in cubic feet"
+msgstr ""
+"17. Притежавани недвижими имоти: брой силози и вместимост в кубически футове"
+
+msgid "18. Real Estate Owned: Number of manufacturing establishments"
+msgstr "18. Притежавани недвижими имоти: брой производствени предприятия"
+
+msgid "19. Real Estate Leased: Grand total of acres"
+msgstr "19. Наети недвижими имоти: общо акри"
+
+msgid "20. Real Estate Leased: Number of town or village lots"
+msgstr "20. Наети недвижими имоти: брой градски или селски парцели"
+
+msgid "21. Real Estate Leased: Number of dwelling houses"
+msgstr "21. Наети недвижими имоти: брой жилищни къщи"
+
+msgid "22. Real Estate Leased: Number of stores, warehouses, etc."
+msgstr "22. Наети недвижими имоти: брой магазини, складове и др."
+
+msgid "23. Real Estate Leased: Number of barns, stables and other outbuildings"
+msgstr ""
+"23. Наети недвижими имоти: брой хамбари, конюшни и други стопански постройки"
+
+msgid "24. Real Estate Leased: Number of silos and capacity in cubic feet"
+msgstr "24. Наети недвижими имоти: брой силози и вместимост в кубически футове"
+
+msgid "25. Real Estate Leased: Number of manufacturing establishments"
+msgstr "25. Наети недвижими имоти: брой производствени предприятия"
+
+msgid "Denomination"
+msgstr "Вероизповедание"
+
+msgid "26. Church or place of worship: Religious denomination"
+msgstr "26. Църква или молитвен дом: вероизповедание"
+
+msgid "Communicants"
+msgstr "Причастяващи се"
+
+msgid "27. Church or place of worship: Number of communicants"
+msgstr "27. Църква или молитвен дом: брой причастяващи се"
+
+msgid "Seating"
+msgstr "Места за сядане"
+
+msgid "28. Church or place of worship: Seating capacity"
+msgstr "28. Църква или молитвен дом: брой места за сядане"
+
+msgid "29. Sunday School: Religious Denomination"
+msgstr "29. Неделно училище: вероизповедание"
+
+msgid "30. Sunday School: Number of officers and teachers"
+msgstr "30. Неделно училище: брой служители и учители"
+
+msgid "31. Sunday School: Number of Scholars"
+msgstr "31. Неделно училище: брой ученици"
+
+msgid "32. School: Number of rooms"
+msgstr "32. Училище: брой стаи"
+
+msgid "33. School: Number of teachers"
+msgstr "33. Училище: брой учители"
+
+msgid "34. School: Number of Scholars"
+msgstr "34. Училище: брой ученици"
+
+msgid "35. Date of visit"
+msgstr "35. Дата на посещението"
+
+msgid "Reason"
+msgstr "Причина"
+
+msgid "36. The reason, if not enumerated on first visit"
+msgstr "36. Причината, ако не е преброено при първото посещение"
+
+msgid "37. Date when enumerated"
+msgstr "37. Дата на преброяването"
+
+msgid "1. No. of family in order of visitation"
+msgstr "1. Номер на семейството по реда на посещение"
+
+msgid "2. Name of each person in the family"
+msgstr "2. Име на всяко лице в семейството"
+
+msgid "3.Relation to head of family"
+msgstr "3. Отношение към главата на семейството"
+
+msgid "5. Married, single, widowed or divorced"
+msgstr "5. Женен, неженен, овдовял или разведен"
+
+msgid "6. Age"
+msgstr "6. Възраст"
+
+msgid "7. Country or place of birth"
+msgstr "7. Държава или място на раждане"
+
+msgid "8. Year of immigration to Canada"
+msgstr "8. Година на имиграция в Канада"
+
+msgid "9. Post office address"
+msgstr "9. Пощенски адрес"
+
+msgid "Section"
+msgstr "Секция"
+
+msgid "10. Location: Section"
+msgstr "10. Местоположение: секция"
+
+msgid "11. Location: Township"
+msgstr "11. Местоположение: тауншип"
+
+msgid "12. Location: Range"
+msgstr "12. Местоположение: редица"
+
+msgid "Meridian"
+msgstr "Меридиан"
+
+msgid "13. Location: Meridian"
+msgstr "13. Местоположение: меридиан"
+
+msgid "14. Livestock: Horses, all ages"
+msgstr "14. Добитък: коне, всички възрасти"
+
+msgid "Cows"
+msgstr "Крави"
+
+msgid "15. Livestock: Milch cows"
+msgstr "15. Добитък: дойни крави"
+
+msgid "16. Other horned or meat cattle, all ages"
+msgstr "16. Друг рогат или месодаен добитък, всички възрасти"
+
+msgid "17. Sheep and lambs, all ages"
+msgstr "17. Овце и агнета, всички възрасти"
+
+msgid "18. Hogs and pigs, all ages"
+msgstr "18. Свине и прасета, всички възрасти"
+
+msgid "4. Place of habitation"
+msgstr "4. Място на обитаване"
+
+msgid "5. Sex"
+msgstr "5. Пол"
+
+msgid "8. Month of birth"
+msgstr "8. Месец на раждане"
+
+msgid "16. Chief occupation or trade"
+msgstr "16. Основно занятие или занаят"
+
+msgid "18. Employment other than at chief trade or occupation, if any"
+msgstr "18. Друга работа освен основния занаят или занятие, ако има"
+
+msgid "22. State where person employed"
+msgstr "22. Къде работи лицето"
+
+msgid "23. Weeks employed in 1910 at chief occupation or trade"
+msgstr "23. Седмици работа през 1910 г. по основното занятие или занаят"
+
+msgid "24. Weeks employed in 1910 at other than chief occupation or trade"
+msgstr "24. Седмици работа през 1910 г. извън основното занятие или занаят"
+
+msgid "25. Hours of working time per week at chief occupation"
+msgstr "25. Работни часове седмично по основното занятие"
+
+msgid "26. Hours of working time per week at other occupation, if any"
+msgstr "26. Работни часове седмично по друго занятие, ако има"
+
+msgid "27. Total earnings in 1910 from chief occupation or trade"
+msgstr "27. Общи доходи през 1910 г. от основното занятие или занаят"
+
+msgid "28. Total earnings in 1910 from other than chief occupation or trade"
+msgstr "28. Общи доходи през 1910 г. извън основното занятие или занаят"
+
+msgid "Wages"
+msgstr "Надница"
+
+msgid "29. Rate of earnings per hour when employed by the hour-Cents"
+msgstr "29. Почасово възнаграждение при работа на час, в центове"
+
+msgid "30. Insurance: Upon life"
+msgstr "30. Застраховка: живот"
+
+msgid "31. Insurance: Against accident or illness"
+msgstr "31. Застраховка: срещу злополука или болест"
+
+msgid "32. Insurance: Cost of insurance in census year"
+msgstr "32. Застраховка: цена на застраховката в годината на преброяването"
+
+msgid "33. Months at school in 1910"
+msgstr "33. Месеци в училище през 1910 г."
+
+msgid "34. Can Read"
+msgstr "34. Може да чете"
+
+msgid "35. Can Write"
+msgstr "35. Може да пише"
+
+msgid "36. Language commonly spoken"
+msgstr "36. Обичайно говорим език"
+
+msgid ""
+"37. Cost of education in 1910 for persons over 16 years of age at College, "
+"Convent or University"
+msgstr ""
+"37. Разходи за образование през 1910 г. за лица над 16 години в колеж, "
+"манастирско училище или университет"
+
+msgid "38. Blind"
+msgstr "38. Сляп"
+
+msgid "39. Deaf and dumb"
+msgstr "39. Глухоням"
+
+msgid "40. Crazy or lunatic"
+msgstr "40. Луд или душевноболен"
+
+msgid "Idiotic"
+msgstr "Слабоумен"
+
+msgid "41. Idiotic or silly"
+msgstr "41. Слабоумен или малоумен"
+
+msgid "1. House"
+msgstr "1. Къща"
+
+msgid "Dwelling house"
+msgstr "Жилищна къща"
+
+msgid "2. Family"
+msgstr "2. Семейство"
+
+msgid "Family or household"
+msgstr "Семейство или домакинство"
+
+msgid "3. Name"
+msgstr "3. Име"
+
+msgid "Name of each person in family"
+msgstr "Име на всяко лице в семейството"
+
+msgid "5. Relation to head of family"
+msgstr "5. Отношение към главата на семейството"
+
+msgid "6. Single, married, widowed, divorced or legally separated"
+msgstr "6. Неженен, женен, овдовял, разведен или законно разделен"
+
+msgid "7. Month of birth"
+msgstr "7. Месец на раждане"
+
+msgid "8. Age at last birthday"
+msgstr "8. Навършени години при последния рожден ден"
+
+msgid "9. Country or place of birth"
+msgstr "9. Държава или място на раждане"
+
+msgid "10. Racial or tribal origin"
+msgstr "10. Расов или племенен произход"
+
+msgid "11. Religion"
+msgstr "11. Вероизповедание"
+
+msgid "12. Months at school in 1910"
+msgstr "12. Месеци в училище през 1910 г."
+
+msgid "13. Can Read"
+msgstr "13. Може да чете"
+
+msgid "14. Can Write"
+msgstr "14. Може да пише"
+
+msgid "15. Language commonly spoken"
+msgstr "15. Обичайно говорим език"
+
+msgid ""
+"16. Infirmities: a. blind; b. deaf and dumb; c. idotic or silly; d. crazy or "
+"lunatic"
+msgstr ""
+"16. Недъзи: а. сляп; б. глухоням; в. слабоумен или малоумен; г. луд или "
+"душевноболен"
+
+msgid "1. Dwelling House"
+msgstr "1. Жилищна къща"
+
+msgid "2. Family, Household or Institution"
+msgstr "2. Семейство, домакинство или институция"
+
+msgid "3. Name of each person in family, household or institution"
+msgstr "3. Име на всяко лице в семейството, домакинството или институцията"
+
+msgid "4. Military Service"
+msgstr "4. Военна служба"
+
+msgid "5. Place of Habitation: Township"
+msgstr "5. Място на обитаване: тауншип"
+
+msgid "6. Place of Habitation: Range"
+msgstr "6. Място на обитаване: редица"
+
+msgid "7. Place of Habitation: Meridian"
+msgstr "7. Място на обитаване: меридиан"
+
+msgid "8. Place of Habitation: Municipality"
+msgstr "8. Място на обитаване: община"
+
+msgid "9. Relationship to head of family or household"
+msgstr "9. Отношение към главата на семейството или домакинството"
+
+msgid "10. Sex"
+msgstr "10. Пол"
+
+msgid "11. Single, married, widowed, divorced or legally separated"
+msgstr "11. Неженен, женен, овдовял, разведен или законно разделен"
+
+msgid "12. Age at last birthday"
+msgstr "12. Навършени години при последния рожден ден"
+
+msgid "13. Country or place of birth"
+msgstr "13. Държава или място на раждане"
+
+msgid "14. Religion"
+msgstr "14. Вероизповедание"
+
+msgid "15. Year of immigration to Canada"
+msgstr "15. Година на имиграция в Канада"
+
+msgid "16. Year of naturalization"
+msgstr "16. Година на натурализация"
+
+msgid "17. Nationality"
+msgstr "17. Националност"
+
+msgid "18. Race or tribal origin"
+msgstr "18. Расов или племенен произход"
+
+msgid "19. Can speak English"
+msgstr "19. Говори английски"
+
+msgid "20. Can speak French"
+msgstr "20. Говори френски"
+
+msgid "21. Other language spoken as mother tongue"
+msgstr "21. Друг език, говорен като майчин"
+
+msgid "22. Can Read"
+msgstr "22. Може да чете"
+
+msgid "23. Can Write"
+msgstr "23. Може да пише"
+
+msgid "24. Chief occupation or trade"
+msgstr "24. Основно занятие или занаят"
+
+msgid "25. Employer, \"E\", Employee, \"W\""
+msgstr "25. Работодател – \"E\", нает работник – \"W\""
+
+msgid "26. State where person is employed"
+msgstr "26. Къде работи лицето"
+
+msgid "NARA publication"
+msgstr "Публикация на NARA"
+
+msgid "Roll No."
+msgstr "№ на ролката"
+
+msgid "Page No."
+msgstr "№ на страница"
+
+msgid "Sheet No."
+msgstr "№ на лист"
+
+msgid "Minor Civil Division"
+msgstr "Малка административна единица"
+
+msgid "County of"
+msgstr "Окръг"
+
+msgid "District (or Territory) of"
+msgstr "Район (или територия)"
+
+msgid "Free white males 16 & up"
+msgstr "Свободни бели мъже на 16 и повече години"
+
+msgid "Free white males under 16"
+msgstr "Свободни бели мъже под 16 години"
+
+msgid "Free white females"
+msgstr "Свободни бели жени"
+
+msgid "All other free persons"
+msgstr "Всички други свободни лица"
+
+msgid "Slaves"
+msgstr "Роби"
+
+msgid "Enumeration Date"
+msgstr "Дата на преброяването"
+
+msgid "Free white males under 10"
+msgstr "Свободни бели мъже под 10 години"
+
+msgid "Free white males 10-15"
+msgstr "Свободни бели мъже 10–15 г."
+
+msgid "Free white males 16-25"
+msgstr "Свободни бели мъже 16–25 г."
+
+msgid "Free white males 26-44"
+msgstr "Свободни бели мъже 26–44 г."
+
+msgid "Free white males 45 and over"
+msgstr "Свободни бели мъже на 45 и повече години"
+
+msgid "Free white females under 10"
+msgstr "Свободни бели жени под 10 години"
+
+msgid "Free white females 10-15"
+msgstr "Свободни бели жени 10–15 г."
+
+msgid "Free white females 16-25"
+msgstr "Свободни бели жени 16–25 г."
+
+msgid "Free white females 26-44"
+msgstr "Свободни бели жени 26–44 г."
+
+msgid "Free white females 45 and over"
+msgstr "Свободни бели жени на 45 и повече години"
+
+msgid "Free white males 16-18"
+msgstr "Свободни бели мъже 16–18 г."
+
+msgid "Foreigners not naturalized"
+msgstr "Ненатурализирани чужденци"
+
+msgid "Persons engaged in Agriculture"
+msgstr "Лица, заети в земеделието"
+
+msgid "Persons engaged in Commerce"
+msgstr "Лица, заети в търговията"
+
+msgid "Persons engaged in Manufactures"
+msgstr "Лица, заети в манифактурите"
+
+msgid "Slave males under 14"
+msgstr "Роби мъже под 14 години"
+
+msgid "Slave males 14-25"
+msgstr "Роби мъже 14–25 г."
+
+msgid "Slave males 26-44"
+msgstr "Роби мъже 26–44 г."
+
+msgid "Slave males 45 and over"
+msgstr "Роби мъже на 45 и повече години"
+
+msgid "Slave females under 14"
+msgstr "Робини под 14 години"
+
+msgid "Slave females 14-25"
+msgstr "Робини 14–25 г."
+
+msgid "Slave females 26-44"
+msgstr "Робини 26–44 г."
+
+msgid "Slave females 45 and over"
+msgstr "Робини на 45 и повече години"
+
+msgid "Free colored males under 14"
+msgstr "Свободни цветнокожи мъже под 14 години"
+
+msgid "Free colored males 14-25"
+msgstr "Свободни цветнокожи мъже 14–25 г."
+
+msgid "Free colored males 26-44"
+msgstr "Свободни цветнокожи мъже 26–44 г."
+
+msgid "Free colored males 45 and over"
+msgstr "Свободни цветнокожи мъже на 45 и повече години"
+
+msgid "Free colored females under 14"
+msgstr "Свободни цветнокожи жени под 14 години"
+
+msgid "Free colored females 14-25"
+msgstr "Свободни цветнокожи жени 14–25 г."
+
+msgid "Free colored females 26-44"
+msgstr "Свободни цветнокожи жени 26–44 г."
+
+msgid "Free colored females 45 and over"
+msgstr "Свободни цветнокожи жени на 45 и повече години"
+
+msgid "Free white males under 5"
+msgstr "Свободни бели мъже под 5 години"
+
+msgid "Free white males 5-9"
+msgstr "Свободни бели мъже 5–9 г."
+
+msgid "Free white males 10-14"
+msgstr "Свободни бели мъже 10–14 г."
+
+msgid "Free white males 15-20"
+msgstr "Свободни бели мъже 15–20 г."
+
+msgid "Free white males 20-29"
+msgstr "Свободни бели мъже 20–29 г."
+
+msgid "Free white males 30-39"
+msgstr "Свободни бели мъже 30–39 г."
+
+msgid "Free white males 40-49"
+msgstr "Свободни бели мъже 40–49 г."
+
+msgid "Free white males 50-59"
+msgstr "Свободни бели мъже 50–59 г."
+
+msgid "Free white males 60-69"
+msgstr "Свободни бели мъже 60–69 г."
+
+msgid "Free white males 70-79"
+msgstr "Свободни бели мъже 70–79 г."
+
+msgid "Free white males 80-89"
+msgstr "Свободни бели мъже 80–89 г."
+
+msgid "Free white males 90-99"
+msgstr "Свободни бели мъже 90–99 г."
+
+msgid "Free white males 100 and over"
+msgstr "Свободни бели мъже на 100 и повече години"
+
+msgid "Free white females under 5"
+msgstr "Свободни бели жени под 5 години"
+
+msgid "Free white females 5-9"
+msgstr "Свободни бели жени 5–9 г."
+
+msgid "Free white females 10-14"
+msgstr "Свободни бели жени 10–14 г."
+
+msgid "Free white females 15-20"
+msgstr "Свободни бели жени 15–20 г."
+
+msgid "Free white females 20-29"
+msgstr "Свободни бели жени 20–29 г."
+
+msgid "Free white females 30-39"
+msgstr "Свободни бели жени 30–39 г."
+
+msgid "Free white females 40-49"
+msgstr "Свободни бели жени 40–49 г."
+
+msgid "Free white females 50-59"
+msgstr "Свободни бели жени 50–59 г."
+
+msgid "Free white females 60-69"
+msgstr "Свободни бели жени 60–69 г."
+
+msgid "Free white females 70-79"
+msgstr "Свободни бели жени 70–79 г."
+
+msgid "Free white females 80-89"
+msgstr "Свободни бели жени 80–89 г."
+
+msgid "Free white females 90-99"
+msgstr "Свободни бели жени 90–99 г."
+
+msgid "Free white females 100 and over"
+msgstr "Свободни бели жени на 100 и повече години"
+
+msgid "Slave males under 10"
+msgstr "Роби мъже под 10 години"
+
+msgid "Slave males 10-23"
+msgstr "Роби мъже 10–23 г."
+
+msgid "Slave males 24-35"
+msgstr "Роби мъже 24–35 г."
+
+msgid "Slave males 36-54"
+msgstr "Роби мъже 36–54 г."
+
+msgid "Slave males 55-99"
+msgstr "Роби мъже 55–99 г."
+
+msgid "Slave males 100 and over"
+msgstr "Роби мъже на 100 и повече години"
+
+msgid "Slave females under 10"
+msgstr "Робини под 10 години"
+
+msgid "Slave females 10-23"
+msgstr "Робини 10–23 г."
+
+msgid "Slave females 24-35"
+msgstr "Робини 24–35 г."
+
+msgid "Slave females 36-54"
+msgstr "Робини 36–54 г."
+
+msgid "Slave females 55-99"
+msgstr "Робини 55–99 г."
+
+msgid "Slave females 100 and over"
+msgstr "Робини на 100 и повече години"
+
+msgid "Free colored males under 10"
+msgstr "Свободни цветнокожи мъже под 10 години"
+
+msgid "Free colored males 10-23"
+msgstr "Свободни цветнокожи мъже 10–23 г."
+
+msgid "Free colored males 24-35"
+msgstr "Свободни цветнокожи мъже 24–35 г."
+
+msgid "Free colored males 36-54"
+msgstr "Свободни цветнокожи мъже 36–54 г."
+
+msgid "Free colored males 55-99"
+msgstr "Свободни цветнокожи мъже 55–99 г."
+
+msgid "Free colored males 100 and over"
+msgstr "Свободни цветнокожи мъже на 100 и повече години"
+
+msgid "Free colored females under 10"
+msgstr "Свободни цветнокожи жени под 10 години"
+
+msgid "Free colored females 10-23"
+msgstr "Свободни цветнокожи жени 10–23 г."
+
+msgid "Free colored females 24-35"
+msgstr "Свободни цветнокожи жени 24–35 г."
+
+msgid "Free colored females 36-54"
+msgstr "Свободни цветнокожи жени 36–54 г."
+
+msgid "Free colored females 55-99"
+msgstr "Свободни цветнокожи жени 55–99 г."
+
+msgid "Free colored females 100 and over"
+msgstr "Свободни цветнокожи жени на 100 и повече години"
+
+msgid "White persons deaf/dumb under 14"
+msgstr "Бели лица, глухонеми, под 14 години"
+
+msgid "White persons deaf/dumb 14-24"
+msgstr "Бели лица, глухонеми, 14–24 г."
+
+msgid "White persons deaf/dumb 25 and over"
+msgstr "Бели лица, глухонеми, на 25 и повече години"
+
+msgid "White persons blind"
+msgstr "Бели лица, слепи"
+
+msgid "Aliens"
+msgstr "Чужденци"
+
+msgid "Slaves and colored persons deaf/dumb under 14"
+msgstr "Роби и цветнокожи лица, глухонеми, под 14 години"
+
+msgid "Slaves and colored persons deaf/dumb 14-24"
+msgstr "Роби и цветнокожи лица, глухонеми, 14–24 г."
+
+msgid "Slaves and colored persons deaf/dumb 25 and over"
+msgstr "Роби и цветнокожи лица, глухонеми, на 25 и повече години"
+
+msgid "Slaves and colored persons blind"
+msgstr "Роби и цветнокожи лица, слепи"
+
+msgid "Persons employed in Mining"
+msgstr "Лица, заети в минното дело"
+
+msgid "Persons employed in Agriculture"
+msgstr "Лица, заети в земеделието"
+
+msgid "Persons employed in Commerce"
+msgstr "Лица, заети в търговията"
+
+msgid "Persons employed in Manufacture and trade"
+msgstr "Лица, заети в производството и занаятите"
+
+msgid "Persons employed in Navigation of the ocean"
+msgstr "Лица, заети в океанското корабоплаване"
+
+msgid "Persons employed in Navigation of canals, lakes, rivers"
+msgstr "Лица, заети в плаването по канали, езера и реки"
+
+msgid "Learned professional engineers"
+msgstr "Образовани професионалисти и инженери"
+
+msgid "Names of pensioners for Revolutionary or military services"
+msgstr "Имена на пенсионери за революционна или военна служба"
+
+msgid "Ages"
+msgstr "Възраст"
+
+msgid "White persons insane and idiots at public charge"
+msgstr "Бели лица, душевноболни и идиоти, на обществена издръжка"
+
+msgid "White persons insane and idiots at private charge"
+msgstr "Бели лица, душевноболни и идиоти, на частна издръжка"
+
+msgid "Colored persons deaf/dumb"
+msgstr "Цветнокожи лица, глухонеми"
+
+msgid "Colored persons blind"
+msgstr "Цветнокожи лица, слепи"
+
+msgid "Colored persons insane and idiots at private charge"
+msgstr "Цветнокожи лица, душевноболни и идиоти, на частна издръжка"
+
+msgid "Colored persons insane and idiots at public charge"
+msgstr "Цветнокожи лица, душевноболни и идиоти, на обществена издръжка"
+
+msgid "Universities or college"
+msgstr "Университети или колежи"
+
+msgid "Number of students"
+msgstr "Брой студенти"
+
+msgid "Academies and Grammar Schools"
+msgstr "Академии и граматически училища"
+
+msgid "No. of scholars"
+msgstr "Брой учащи се"
+
+msgid "Primary and Common Schools"
+msgstr "Основни и общи училища"
+
+msgid "No. of scholars at public charge"
+msgstr "Брой учащи се на обществена издръжка"
+
+msgid "White persons illiterate over 20"
+msgstr "Неграмотни бели лица над 20 години"
+
+msgid "State of"
+msgstr "Щат"
+
+msgid "Line No."
+msgstr "№ на ред"
+
+msgid "Family No."
+msgstr "№ на семейството"
+
+msgid "Value of real estate"
+msgstr "Стойност на недвижимото имущество"
+
+msgid "Place of birth"
+msgstr "Място на раждане"
+
+msgid "Married within the year"
+msgstr "Сключил брак през годината"
+
+msgid "Attended school within the year"
+msgstr "Посещавал училище през годината"
+
+msgid "Illiterate and over 20"
+msgstr "Неграмотен и над 20 години"
+
+msgid "Deaf, dumb, blind, insane, idiotic, pauper or convict"
+msgstr "Глух, ням, сляп, душевноболен, слабоумен, бедняк или осъден"
+
+msgid "Production of Agriculture in"
+msgstr "Земеделска продукция в"
+
+msgid "in the County of"
+msgstr "в окръг"
+
+msgid "Owner, Agent, or Manager"
+msgstr "Собственик, агент или управител"
+
+msgid "Acres Improved"
+msgstr "Обработени акри"
+
+msgid "Acres Unimproved"
+msgstr "Необработени акри"
+
+msgid "Cash Value of Farm"
+msgstr "Пазарна стойност на фермата"
+
+msgid "Value of Farming Implements and Machinery"
+msgstr "Стойност на земеделските сечива и машини"
+
+msgid "Asses and Mules"
+msgstr "Магарета и мулета"
+
+msgid "Working Oxen"
+msgstr "Работни волове"
+
+msgid "Other Cattle"
+msgstr "Друг едър рогат добитък"
+
+msgid "Swine"
+msgstr "Свине"
+
+msgid "Value of Live Stock"
+msgstr "Стойност на добитъка"
+
+msgid "Wheat"
+msgstr "Пшеница"
+
+msgid "Indian Corn"
+msgstr "Царевица"
+
+msgid "Oats"
+msgstr "Овес"
+
+msgid "Rice"
+msgstr "Ориз"
+
+msgid "Tobacco"
+msgstr "Тютюн"
+
+msgid "Ginned Cotton"
+msgstr "Почистен памук"
+
+msgid "Wool"
+msgstr "Вълна"
+
+msgid "Peas and Beans"
+msgstr "Грах и боб"
+
+msgid "Irish Potatoes"
+msgstr "Картофи"
+
+msgid "Sweet Potatoes"
+msgstr "Сладки картофи"
+
+msgid "Barley"
+msgstr "Ечемик"
+
+msgid "Buckwheat"
+msgstr "Елда"
+
+msgid "Value of Orchard Products"
+msgstr "Стойност на овощната продукция"
+
+msgid "Wine"
+msgstr "Вино"
+
+msgid "Value of Market Gardens"
+msgstr "Стойност на зеленчуковите градини"
+
+msgid "Butter"
+msgstr "Масло"
+
+msgid "Cheese"
+msgstr "Сирене"
+
+msgid "Hay"
+msgstr "Сено"
+
+msgid "Clover Seed"
+msgstr "Семе от детелина"
+
+msgid "Other Grass Seeds"
+msgstr "Семена от други треви"
+
+msgid "Hops"
+msgstr "Хмел"
+
+msgid "Hemp Dew Rotted"
+msgstr "Коноп, накиснат на роса"
+
+msgid "Hemp Water Rotted"
+msgstr "Коноп, накиснат във вода"
+
+msgid "Flax"
+msgstr "Лен"
+
+msgid "Flaxseed"
+msgstr "Ленено семе"
+
+msgid "Silk Cocoons"
+msgstr "Копринени пашкули"
+
+msgid "Maple Sugar"
+msgstr "Кленова захар"
+
+msgid "Cane Sugar"
+msgstr "Тръстикова захар"
+
+msgid "Molasses"
+msgstr "Меласа"
+
+msgid "Beeswax"
+msgstr "Пчелен восък"
+
+msgid "Value of Homemade Manufactures"
+msgstr "Стойност на домашно произведените изделия"
+
+msgid "Value of Animals Slaughtered"
+msgstr "Стойност на заклания добитък"
+
+msgid "Post Office"
+msgstr "Пощенска станция"
+
+msgid "Value of personal estate"
+msgstr "Стойност на движимото имущество"
+
+msgid "Live Stock June 1, 1860"
+msgstr "Добитък към 1 юни 1860 г."
+
+msgid "Produce during the year ending June 1, 1860"
+msgstr "Продукция през годината, завършваща на 1 юни 1860 г."
+
+msgid "Wheat, bushels of"
+msgstr "Пшеница, бушели"
+
+msgid "Rye, bushels of"
+msgstr "Ръж, бушели"
+
+msgid "Indian Corn, bushels of"
+msgstr "Царевица, бушели"
+
+msgid "Oats, bushels of"
+msgstr "Овес, бушели"
+
+msgid "Rice, pounds of"
+msgstr "Ориз, фунтове"
+
+msgid "Tobacco, pounds of"
+msgstr "Тютюн, фунтове"
+
+msgid "Ginned Cotton, bales of 400 lbs."
+msgstr "Очистен памук, бали по 400 фунта"
+
+msgid "Wool, pounds of"
+msgstr "Вълна, фунтове"
+
+msgid "Peas and Beans, bushels of"
+msgstr "Грах и фасул, бушели"
+
+msgid "Irish Potatoes, bushels of"
+msgstr "Картофи (ирландски), бушели"
+
+msgid "Sweet Potatoes, bushels of"
+msgstr "Сладки картофи, бушели"
+
+msgid "Barley, bushels of"
+msgstr "Ечемик, бушели"
+
+msgid "Buckwheat, bushels of"
+msgstr "Елда, бушели"
+
+msgid "Value of Orchard Products in $"
+msgstr "Стойност на овощните продукти в $"
+
+msgid "Wine, gallons of"
+msgstr "Вино, галони"
+
+msgid "Value of products of market gardens"
+msgstr "Стойност на продуктите от зеленчукови градини за пазара"
+
+msgid "Butter, pounds of"
+msgstr "Масло, фунтове"
+
+msgid "Cheese, pounds of"
+msgstr "Сирене, фунтове"
+
+msgid "Hay, tons of"
+msgstr "Сено, тонове"
+
+msgid "Clover Seed, bushels of"
+msgstr "Семе от детелина, бушели"
+
+msgid "Other Grass Seeds, bushels of"
+msgstr "Други тревни семена, бушели"
+
+msgid "Hops, pounds of"
+msgstr "Хмел, фунтове"
+
+msgid "Hemp Dew Rotted, tons of"
+msgstr "Коноп, мочен на роса, тонове"
+
+msgid "Hemp Water Rotted, tons of"
+msgstr "Коноп, мочен във вода, тонове"
+
+msgid "Flax, pounds of"
+msgstr "Лен, фунтове"
+
+msgid "Flaxseed, bushels of"
+msgstr "Ленено семе, бушели"
+
+msgid "Silk Cocoons, pounds of"
+msgstr "Копринени пашкули, фунтове"
+
+msgid "Maple Sugar, pounds of"
+msgstr "Кленова захар, фунтове"
+
+msgid "Cane sugar, hogshead of 1,000 pounds"
+msgstr "Тръстикова захар, бъчви по 1000 фунта"
+
+msgid "Molasses, gallons of"
+msgstr "Меласа, галони"
+
+msgid "Beeswax, pounds of"
+msgstr "Пчелен восък, фунтове"
+
+msgid "Honey, pounds of"
+msgstr "Мед, фунтове"
+
+msgid "Value of home-made manufactures"
+msgstr "Стойност на домашно произведените изделия"
+
+msgid "Persons who Died during the Year ending 1 June 1860 in"
+msgstr "Лица, починали през годината, завършваща на 1 юни 1860, в"
+
+msgid "Free or slave"
+msgstr "Свободен или роб"
+
+msgid "Married or widowed"
+msgstr "Женен или овдовял"
+
+msgid "Month in which person died"
+msgstr "Месец на смъртта"
+
+msgid "Cause of death"
+msgstr "Причина за смъртта"
+
+msgid "Number of days ill"
+msgstr "Брой дни боледуване"
+
+msgid "Father of foreign birth"
+msgstr "Баща, роден в чужбина"
+
+msgid "Mother of foreign birth"
+msgstr "Майка, родена в чужбина"
+
+msgid "Month, if born within the year"
+msgstr "Месец, ако е роден през годината"
+
+msgid "Month, if married within the year"
+msgstr "Месец, ако е сключил брак през годината"
+
+msgid "Cannot read"
+msgstr "Не може да чете"
+
+msgid "Cannot write"
+msgstr "Не може да пише"
+
+msgid "Deaf, dumb, blind, insane or idiotic"
+msgstr "Глух, ням, сляп, душевноболен или умствено изостанал"
+
+msgid "Male citizen 21 and over"
+msgstr "Гражданин от мъжки пол на 21 и повече години"
+
+msgid ""
+"Male citizen 21 and over where right to vote is denied on grounds other than "
+"rebellion or other crime"
+msgstr ""
+"Гражданин от мъжки пол на 21 и повече години, на когото е отказано правото "
+"на глас по причини, различни от бунт или друго престъпление"
+
+msgid "Supervisor's Dist. No."
+msgstr "Надзорен окръг №"
+
+msgid "Enumeration Dist. No."
+msgstr "Преброителен участък №"
+
+msgid "Month, if born within the census year"
+msgstr "Месец, ако е роден през годината на преброяването"
+
+msgid "Relationship to head"
+msgstr "Отношение към главата на домакинството"
+
+msgid "Single"
+msgstr "Неженен/неомъжена"
+
+msgid "Widowed, divorced"
+msgstr "Овдовял, разведен"
+
+msgid "Married during the census year"
+msgstr "Сключил брак през годината на преброяването"
+
+msgid "Number of months unemployed during the census year"
+msgstr "Брой месеци без работа през годината на преброяването"
+
+msgid "Illness on day of enumeration"
+msgstr "Болест в деня на преброяването"
+
+msgid "Deaf and dumb"
+msgstr "Глухоням"
+
+msgid "Insane"
+msgstr "Душевноболен"
+
+msgid "Maimed, crippled, bedridden, or otherwise disabled"
+msgstr "Осакатен, сакат, прикован към леглото или с друго увреждане"
+
+msgid "Attended school within the census year"
+msgstr "Посещавал училище през годината на преброяването"
+
+msgid "Place of birth of father"
+msgstr "Място на раждане на бащата"
+
+msgid "Place of birth of mother"
+msgstr "Място на раждане на майката"
+
+msgid "Owner"
+msgstr "Собственик"
+
+msgid "Rents for fixed money"
+msgstr "Наемател срещу парична сума"
+
+msgid "Rents for share of products"
+msgstr "Наемател срещу дял от продукцията"
+
+msgid "Acres Tilled"
+msgstr "Акри обработвана земя"
+
+msgid "Acres Permanent Meadows, Pastures, Orchards, Vineyards"
+msgstr "Акри постоянни ливади, пасища, овощни градини, лозя"
+
+msgid "Acres Woodland and forest"
+msgstr "Акри гори и горски площи"
+
+msgid "Acres Other unimproved land"
+msgstr "Акри друга необработена земя"
+
+msgid "Value of Farm"
+msgstr "Стойност на фермата"
+
+msgid "Value of Implements and Machinery"
+msgstr "Стойност на инвентара и машините"
+
+msgid "Cost of building and repairing fences in 1879"
+msgstr "Разходи за изграждане и ремонт на огради през 1879"
+
+msgid "Cost of Fertilizers purchased in 1879"
+msgstr "Разходи за закупени торове през 1879"
+
+msgid "Farm Labor Hiring 1879"
+msgstr "Наемане на селскостопански работници 1879"
+
+msgid "Weeks hired labor in 1879"
+msgstr "Седмици наемен труд през 1879"
+
+msgid "Estimated value of all farm productions for 1879"
+msgstr "Приблизителна стойност на цялата селскостопанска продукция за 1879"
+
+msgid "Acreage Grass Lands Mown in 1879"
+msgstr "Акри окосени тревни площи през 1879"
+
+msgid "Acreage Grass Lands Not Mown in 1879"
+msgstr "Акри неокосени тревни площи през 1879"
+
+msgid "Tons Hay Harvested in 1879"
+msgstr "Тонове прибрано сено през 1879"
+
+msgid "Bushels Clover Seed Harvested in 1879"
+msgstr "Бушели прибрано семе от детелина през 1879"
+
+msgid "Bushels Grass Seed Harvested in 1879"
+msgstr "Бушели прибрано тревно семе през 1879"
+
+msgid "Horses on hand"
+msgstr "Налични коне"
+
+msgid "Mules and Asses on hand"
+msgstr "Налични мулета и магарета"
+
+msgid "Working Oxen on hand"
+msgstr "Налични работни волове"
+
+msgid "Milch Cows on hand"
+msgstr "Налични млечни крави"
+
+msgid "Other Cattle on hand"
+msgstr "Друг наличен едър рогат добитък"
+
+msgid "Calves Dropped in 1879"
+msgstr "Родени телета през 1879"
+
+msgid "Cattle Purchased in 1879"
+msgstr "Закупен едър рогат добитък през 1879"
+
+msgid "Cattle Sold living in 1879"
+msgstr "Продаден жив едър рогат добитък през 1879"
+
+msgid "Cattle Slaughtered in 1879"
+msgstr "Заклан едър рогат добитък през 1879"
+
+msgid "Cattle Died, strayed, or stolen in 1879"
+msgstr "Едър рогат добитък, умрял, изгубен или откраднат през 1879"
+
+msgid "Gallons Milk Sold or sent to butter or cheese factories in 1879"
+msgstr ""
+"Галони мляко, продадено или предадено на маслобойни или сироварни през 1879"
+
+msgid "Pounds Butter made on farm in 1879"
+msgstr "Фунтове масло, произведено във фермата през 1879"
+
+msgid "Pounds Cheese made on farm in 1879"
+msgstr "Фунтове сирене, произведено във фермата през 1879"
+
+msgid "Sheep on hand"
+msgstr "Налични овце"
+
+msgid "Lambs Dropped in 1879"
+msgstr "Родени агнета през 1879"
+
+msgid "Sheep and Lambs Purchased in 1879"
+msgstr "Закупени овце и агнета през 1879"
+
+msgid "Sheep and Lambs Sold living in 1879"
+msgstr "Продадени живи овце и агнета през 1879"
+
+msgid "Sheep and Lambs Slaughtered in 1879"
+msgstr "Заклани овце и агнета през 1879"
+
+msgid "Sheep and Lambs Killed by dogs in 1879"
+msgstr "Овце и агнета, убити от кучета през 1879"
+
+msgid "Sheep and Lambs Died of Disease in 1879"
+msgstr "Овце и агнета, умрели от болест през 1879"
+
+msgid "Sheep and Lambs Died of stress or weather in 1879"
+msgstr "Овце и агнета, умрели от изтощение или лошо време през 1879"
+
+msgid "Number of Fleece, Spring 1880"
+msgstr "Брой руна, пролет 1880"
+
+msgid "Pounds Wool, Spring 1880"
+msgstr "Фунтове вълна, пролет 1880"
+
+msgid "Swine on hand"
+msgstr "Налични свине"
+
+msgid "Barnyard Poultry on hand"
+msgstr "Налични домашни птици"
+
+msgid "Other Poultry on hand"
+msgstr "Други налични птици"
+
+msgid "Dozen eggs produced in 1879"
+msgstr "Дузини снесени яйца през 1879"
+
+msgid "Acres Barley in 1879"
+msgstr "Акри ечемик през 1879"
+
+msgid "Bushels Barley in 1879"
+msgstr "Бушели ечемик през 1879"
+
+msgid "Acres Buckwheat in 1879"
+msgstr "Акри елда през 1879"
+
+msgid "Bushels Buckwheat in 1879"
+msgstr "Бушели елда през 1879"
+
+msgid "Acres Indian Corn in 1879"
+msgstr "Акри царевица през 1879"
+
+msgid "Bushels Indian Corn in 1879"
+msgstr "Бушели царевица през 1879"
+
+msgid "Acres Oats in 1879"
+msgstr "Акри овес през 1879"
+
+msgid "Bushels Oats in 1879"
+msgstr "Бушели овес през 1879"
+
+msgid "Acres Rye in 1879"
+msgstr "Акри ръж през 1879"
+
+msgid "Bushels Rye in 1879"
+msgstr "Бушели ръж през 1879"
+
+msgid "Acres Wheat in 1879"
+msgstr "Акри пшеница през 1879"
+
+msgid "Bushels Wheat in 1879"
+msgstr "Бушели пшеница през 1879"
+
+msgid "Bushels Canadian Peas in 1879"
+msgstr "Бушели канадски грах през 1879"
+
+msgid "Bushels Beans in 1879"
+msgstr "Бушели фасул през 1879"
+
+msgid "Acres Flax in 1879"
+msgstr "Акри лен през 1879"
+
+msgid "Bushels Flax Sued in 1879"
+msgstr "Бушели ленено семе през 1879"
+
+msgid "Tons Flax Straw in 1879"
+msgstr "Тонове ленена слама през 1879"
+
+msgid "Pounds Flax Fiber in 1879"
+msgstr "Фунтове ленено влакно през 1879"
+
+msgid "Acres Hemp in 1879"
+msgstr "Акри коноп през 1879"
+
+msgid "Tons Hemp in 1879"
+msgstr "Тонове коноп през 1879"
+
+msgid "Acres Sorghum in 1879"
+msgstr "Акри сорго през 1879"
+
+msgid "Pounds Sorghum Sugar in 1879"
+msgstr "Фунтове захар от сорго през 1879"
+
+msgid "Gallons Sorghum Molasses in 1879"
+msgstr "Галони меласа от сорго през 1879"
+
+msgid "Pounds Maple Sugar in 1879"
+msgstr "Фунтове кленова захар през 1879"
+
+msgid "Gallons Maple Molasses in 1879"
+msgstr "Галони кленов сироп през 1879"
+
+msgid "Acres Broom Corn in 1879"
+msgstr "Акри метлено сорго през 1879"
+
+msgid "Pounds Broom Corn in 1879"
+msgstr "Фунтове метлено сорго през 1879"
+
+msgid "Acres Hops in 1879"
+msgstr "Акри хмел през 1879"
+
+msgid "Pounds Hops in 1879"
+msgstr "Фунтове хмел през 1879"
+
+msgid "Acres Potatoes (Irish) in 1879"
+msgstr "Акри картофи (ирландски) през 1879"
+
+msgid "Bushels Potatoes (Irish) in 1879"
+msgstr "Бушели картофи (ирландски) през 1879"
+
+msgid "Acres Potatoes (Sweet) in 1879"
+msgstr "Акри сладки картофи през 1879"
+
+msgid "Bushels Potatoes (Sweet) in 1879"
+msgstr "Бушели сладки картофи през 1879"
+
+msgid "Acres Tobacco in 1879"
+msgstr "Акри тютюн през 1879"
+
+msgid "Pounds Tobacco in 1879"
+msgstr "Фунтове тютюн през 1879"
+
+msgid "Acres Apple Orchards in 1879"
+msgstr "Акри ябълкови градини през 1879"
+
+msgid "Number of Bearing Apple Trees in 1879"
+msgstr "Брой плододаващи ябълкови дървета през 1879"
+
+msgid "Bushels Apples in 1879"
+msgstr "Бушели ябълки през 1879"
+
+msgid "Acres Peach Orchards in 1879"
+msgstr "Акри прасковени градини през 1879"
+
+msgid "Number of Bearing Peach Trees in 1879"
+msgstr "Брой плододаващи прасковени дървета през 1879"
+
+msgid "Bushels Peaches in 1879"
+msgstr "Бушели праскови през 1879"
+
+msgid "Total value of Orchard Products Sold or Consumed in 1879"
+msgstr ""
+"Обща стойност на овощните продукти, продадени или консумирани през 1879"
+
+msgid "Acres Nurseries"
+msgstr "Акри разсадници"
+
+msgid "Value of Nursery Products Sold"
+msgstr "Стойност на продадената продукция от разсадници"
+
+msgid "Acres Vineyards"
+msgstr "Акри лозя"
+
+msgid "Grapes sold in 1879"
+msgstr "Продадено грозде през 1879"
+
+msgid "Wine made in 1879"
+msgstr "Произведено вино през 1879"
+
+msgid "Value of Market Garden Produce Sold in 1879"
+msgstr "Стойност на продадената продукция от зеленчукови градини през 1879"
+
+msgid "Pounds Honey in 1879"
+msgstr "Фунтове мед през 1879"
+
+msgid "Pounds Beeswax in 1879"
+msgstr "Фунтове пчелен восък през 1879"
+
+msgid "Cords of Wood cut in 1879"
+msgstr "Кордове нарязани дърва през 1879"
+
+msgid "Value of forest products sold or consumed in 1879"
+msgstr "Стойност на горските продукти, продадени или консумирани през 1879"
+
+msgid "Street and No."
+msgstr "Улица и №"
+
+msgid "Ward"
+msgstr "Район"
+
+msgid "Veteran of Civil War or widow of a veteran"
+msgstr "Ветеран от Гражданската война или вдовица на ветеран"
+
+msgid "Single, married, widowed or divorced"
+msgstr "Несемеен, женен, овдовял или разведен"
+
+msgid "Mother of how many children and number of children living"
+msgstr "Майка на колко деца и брой живи деца"
+
+msgid "Number of years in US"
+msgstr "Брой години в САЩ"
+
+msgid "Naturalized"
+msgstr "Натурализиран"
+
+msgid "Naturalization papers taken out"
+msgstr "Подадени документи за натурализация"
+
+msgid "Able to read"
+msgstr "Може да чете"
+
+msgid "Able to write"
+msgstr "Може да пише"
+
+msgid "Able to speak English; if not, the language spoken"
+msgstr "Говори ли английски; ако не, говорим език"
+
+msgid "Suffering from disease"
+msgstr "Страда от болест"
+
+msgid "Whether defective and name of defect"
+msgstr "Има ли увреждане и какво"
+
+msgid "Prisoner, convict, homeless child or pauper"
+msgstr "Затворник, осъден, бездомно дете или бедняк"
+
+msgid "Supplemental schedule and page"
+msgstr "Допълнителен списък и страница"
+
+msgid "Supervisor's District No."
+msgstr "Надзорен окръг №"
+
+msgid "Enumeration District No."
+msgstr "Преброителен участък №"
+
+msgid "Rank"
+msgstr "Чин"
+
+msgid "Company"
+msgstr "Рота"
+
+msgid "Regiment/Vessel"
+msgstr "Полк/кораб"
+
+msgid "Date Enlisted"
+msgstr "Дата на постъпване"
+
+msgid "Date Discharged"
+msgstr "Дата на уволнение"
+
+msgid "Length of Service"
+msgstr "Продължителност на службата"
+
+msgid "Disability Incurred"
+msgstr "Получено увреждане"
+
+msgid "State (or Territory) of"
+msgstr "Щат (или територия)"
+
+msgid "Division of County"
+msgstr "Подразделение на окръга"
+
+msgid "Name of Institution"
+msgstr "Наименование на институцията"
+
+msgid "City, Town, Village"
+msgstr "Град, градче, село"
+
+msgid "Ward of city"
+msgstr "Район на града"
+
+msgid "Street Address"
+msgstr "Адрес (улица)"
+
+msgid "Relation to head"
+msgstr "Отношение към главата на домакинството"
+
+msgid "Month of birth"
+msgstr "Месец на раждане"
+
+msgid "Year of birth"
+msgstr "Година на раждане"
+
+msgid "Years of present marriage"
+msgstr "Години в настоящия брак"
+
+msgid "Mother of how many children"
+msgstr "Майка на колко деца"
+
+msgid "Number of children living"
+msgstr "Брой живи деца"
+
+msgid "Year of immigration"
+msgstr "Година на имиграция"
+
+msgid "Months not employed"
+msgstr "Месеци без работа"
+
+msgid "Attended school"
+msgstr "Посещавал училище"
+
+msgid "Can read"
+msgstr "Може да чете"
+
+msgid "Can write"
+msgstr "Може да пише"
+
+msgid "Can speak English"
+msgstr "Говори английски"
+
+msgid "Home owned or rented"
+msgstr "Собствено или наето жилище"
+
+msgid "Owned free or mortgaged"
+msgstr "Собственост без тежести или ипотекирана"
+
+msgid "Farm or house"
+msgstr "Ферма или къща"
+
+msgid "Number of farm schedule"
+msgstr "Номер на селскостопанския списък"
+
+msgid "Naturalized or alien"
+msgstr "Натурализиран или чужденец"
+
+msgid "Able to speak English; if not, language spoken"
+msgstr "Говори ли английски; ако не, говорим език"
+
+msgid "Nature of industry"
+msgstr "Отрасъл"
+
+msgid "Employer, employee or working on own account"
+msgstr "Работодател, служител или самостоятелно зает"
+
+msgid "Out of work"
+msgstr "Без работа"
+
+msgid "Weeks out of work in 1909"
+msgstr "Седмици без работа през 1909"
+
+msgid "Attended school since Sept. 1, 1909"
+msgstr "Посещавал училище от 1 септ. 1909"
+
+msgid "Civil War veteran"
+msgstr "Ветеран от Гражданската война"
+
+msgid "If owned, free or mortgaged"
+msgstr "Ако е собствено, без тежести или ипотекирано"
+
+msgid "Year of naturalization"
+msgstr "Година на натурализация"
+
+msgid "Attended school since Sept. 1, 1919"
+msgstr "Посещавал училище от 1 септ. 1919"
+
+msgid "Mother tongue"
+msgstr "Майчин език"
+
+msgid "Father mother tongue"
+msgstr "Майчин език на бащата"
+
+msgid "Mother's mother tongue"
+msgstr "Майчин език на майката"
+
+msgid "Able to speak English"
+msgstr "Говори английски"
+
+msgid "Industry"
+msgstr "Отрасъл"
+
+msgid "Employer, worker or working on own account"
+msgstr "Работодател, работник или самостоятелно зает"
+
+msgid "Incorporated place"
+msgstr "Населено място с общинска управа"
+
+msgid "Unincorporated place"
+msgstr "Населено място без общинска управа"
+
+msgid "Value of home or monthly rental"
+msgstr "Стойност на жилището или месечен наем"
+
+msgid "Radio set"
+msgstr "Радиоприемник"
+
+msgid "Farm?"
+msgstr "Ферма?"
+
+msgid "Marital condition"
+msgstr "Семейно положение"
+
+msgid "Age at first marriage"
+msgstr "Възраст при първия брак"
+
+msgid "Attended school since Sept. 1, 1929"
+msgstr "Посещавал училище от 1 септ. 1929"
+
+msgid "Able to read and write"
+msgstr "Може да чете и пише"
+
+msgid "Language before coming to US"
+msgstr "Език преди пристигането в САЩ"
+
+msgid "Class of worker"
+msgstr "Категория работещ"
+
+msgid "Employed"
+msgstr "Нает работник"
+
+msgid "Line number for unemployed"
+msgstr "Номер на реда за безработни"
+
+msgid "Veteran"
+msgstr "Ветеран"
+
+msgid "What war"
+msgstr "Коя война"
+
+msgid "Home Owned/Rented"
+msgstr "Жилище собствено/наето"
+
+msgid "Home value/monthly rental"
+msgstr "Стойност на жилището/месечен наем"
+
+msgid "Color/Race"
+msgstr "Цвят на кожата/раса"
+
+msgid "Age at Last Birthday"
+msgstr "Възраст при последния рожден ден"
+
+msgid "Marital Status"
+msgstr "Семейно положение"
+
+msgid "Attended school/college since March 1, 1940"
+msgstr "Посещавал училище/колеж от 1 март 1940"
+
+msgid "Highest grade completed"
+msgstr "Най-висок завършен клас"
+
+msgid "Citizenship if foreign born"
+msgstr "Гражданство, ако е роден в чужбина"
+
+msgid "City (April 1, 1935)"
+msgstr "Град (1 април 1935)"
+
+msgid "State (Territory/Country)"
+msgstr "Щат (територия/държава)"
+
+msgid "On a Farm (Y/N)"
+msgstr "Във ферма (Д/Н)"
+
+msgid "At Work during week March 24-30"
+msgstr "На работа през седмицата 24–30 март"
+
+msgid "public Emergency Work?"
+msgstr "Обществена работа при извънредни обстоятелства?"
+
+msgid "Seeking work?"
+msgstr "Търси работа?"
+
+msgid "Have a Job?"
+msgstr "Има работа?"
+
+msgid "housework (H), school (S), unable to work (U) or other (Ot)"
+msgstr ""
+"домакинска работа (H), училище (S), неработоспособен (U) или друго (Ot)"
+
+msgid "# hours worked during week March 24-30, 1940"
+msgstr "Брой изработени часове през седмицата 24–30 март 1940"
+
+msgid "Weeks unemployed up to March 30, 1940"
+msgstr "Седмици без работа до 30 март 1940"
+
+msgid "# weeks worked in 1939"
+msgstr "Брой изработени седмици през 1939"
+
+msgid "Amount of money, wages, salary in 1939"
+msgstr "Сума на парите, надниците и заплатата през 1939"
+
+msgid "Income of more than $50 from other sources?"
+msgstr "Доход над 50 $ от други източници?"
+
+msgid "Number of Farm Schedule"
+msgstr "Номер на селскостопанския списък"
+
+msgid "Veteran?"
+msgstr "Ветеран?"
+
+msgid "If child, veteran-father dead?"
+msgstr "Ако е дете, починал ли е бащата ветеран?"
+
+msgid "War/Military Service"
+msgstr "Война/военна служба"
+
+msgid "Have Federal SSN?"
+msgstr "Има ли федерален осигурителен номер (SSN)?"
+
+msgid "Deductions made in 1939?"
+msgstr "Направени ли са удръжки през 1939?"
+
+msgid "If so, made from all, 1/2 or more, less from wages in 1939?"
+msgstr ""
+"Ако да, от цялата заплата, от 1/2 или повече, или от по-малко от половината "
+"през 1939?"
+
+msgid "Usual Occupation"
+msgstr "Обичайна професия"
+
+msgid "Usual Industry"
+msgstr "Обичаен отрасъл"
+
+msgid "Usual Class of Work"
+msgstr "Обичайна категория работещ"
+
+msgid "If woman, married more than once?"
+msgstr "Ако е жена, омъжвала ли се е повече от веднъж?"
+
+msgid "Number of children ever born"
+msgstr "Брой родени деца"
+
+msgid "Incorporated place or township"
+msgstr "Населено място с общинска управа или община"
+
+msgid "E. D. Number"
+msgstr "Номер на преброителния участък"
+
+msgid "Hotel, large rooming house, institution, military installation, etc."
+msgstr "Хотел, голям пансион, институция, военно поделение и др."
+
+msgid "Is this house on a farm (or ranch)?"
+msgstr "Намира ли се тази къща във ферма (или ранчо)?"
+
+msgid "On 3+ acres of land?"
+msgstr "На 3 или повече акра земя?"
+
+msgid "Is this house on a place of three or more acres?"
+msgstr "Намира ли се тази къща в имот от три или повече акра?"
+
+msgid "Agricultural Questionnaire Number"
+msgstr "Номер на селскостопанския въпросник"
+
+msgid "Age at last birthday"
+msgstr "Възраст при последния рожден ден"
+
+msgid "How old was he on his last birthday?"
+msgstr "На колко години е бил при последния си рожден ден?"
+
+msgid "Marital status"
+msgstr "Семейно положение"
+
+msgid "Is he now married, widowed, divorced, separated, or never married?"
+msgstr ""
+"Сега женен ли е, овдовял, разведен, разделен или никога не е сключвал брак?"
+
+msgid "What State (or foreign country) was he born in?"
+msgstr "В кой щат (или чужда държава) е роден?"
+
+msgid "Is he naturalized?"
+msgstr "Натурализиран ли е?"
+
+msgid "housework (H), work (W), unable to work (U) or other (Ot)"
+msgstr "домакинска работа (H), работа (W), неработоспособен (U) или друго (Ot)"
+
+msgid ""
+"What was this person doing most of last week—working, keeping house, or "
+"something else?"
+msgstr ""
+"С какво се е занимавало това лице през по-голямата част от миналата седмица "
+"— работа, домакинство или нещо друго?"
+
+msgid "Worked last week? (Y/N)"
+msgstr "Работил миналата седмица? (Д/Н)"
+
+msgid ""
+"Did this person do any work at all last week, not counting work around the "
+"house?"
+msgstr ""
+"Работило ли е това лице изобщо миналата седмица, без да се брои домашната "
+"работа?"
+
+msgid "Looking for work?"
+msgstr "Търси работа?"
+
+msgid "Was this person looking for work?"
+msgstr "Търсило ли е това лице работа?"
+
+msgid "Has a job or business?"
+msgstr "Има работа или бизнес?"
+
+msgid "Even though he didn’t work last week, does he have a job or business?"
+msgstr "Макар че не е работил миналата седмица, има ли работа или бизнес?"
+
+msgid "# hours worked last week"
+msgstr "Брой изработени часове миналата седмица"
+
+msgid "How many hours did he work last week?"
+msgstr "Колко часа е работил миналата седмица?"
+
+msgid "Type of work"
+msgstr "Вид работа"
+
+msgid "What kind of work was he doing?"
+msgstr "Каква работа е вършил?"
+
+msgid "Business or industry"
+msgstr "Дейност или отрасъл"
+
+msgid "What kind of business or industry was he working in?"
+msgstr "В каква дейност или отрасъл е работил?"
+
+msgid "Same house in Apr 1949?"
+msgstr "Същата къща през април 1949?"
+
+msgid "Was he living in this same house a year ago?"
+msgstr "Живял ли е в същата къща преди година?"
+
+msgid "Farm in Apr 1949?"
+msgstr "Във ферма през април 1949?"
+
+msgid "Was he living on a farm a year ago?"
+msgstr "Живял ли е във ферма преди година?"
+
+msgid "Same county in Apr 1949?"
+msgstr "Същият окръг през април 1949?"
+
+msgid "Was he living in this same county a year ago?"
+msgstr "Живял ли е в същия окръг преди година?"
+
+msgid "State or foreign country"
+msgstr "Щат или чужда държава"
+
+msgid "What country was his father born in?"
+msgstr "В коя държава е роден баща му?"
+
+msgid "What country was his mother born in?"
+msgstr "В коя държава е родена майка му?"
+
+msgid "Highest grade attended"
+msgstr "Най-висок посещаван клас"
+
+msgid "What is the highest grade of school that he has attended?"
+msgstr "Кой е най-високият клас, който е посещавал?"
+
+msgid "Completed?"
+msgstr "Завършен?"
+
+msgid "Did he finish this grade?"
+msgstr "Завършил ли е този клас?"
+
+msgid "Attended school since Feb 1, 1950?"
+msgstr "Посещавал училище от 1 февр. 1950?"
+
+msgid "Has he attended school at any time since February 1st?"
+msgstr "Посещавал ли е училище по което и да е време от 1 февруари насам?"
+
+msgid "How many weeks has he been looking for work?"
+msgstr "Колко седмици е търсил работа?"
+
+msgid "# weeks worked in 1949"
+msgstr "Брой изработени седмици през 1949"
+
+msgid ""
+"Last year, in how many weeks did this person do any work at all, not "
+"counting work around the house?"
+msgstr ""
+"През миналата година в колко седмици това лице е работило изобщо, без да се "
+"брои домашната работа?"
+
+msgid "Amount of wages/salary in 1949"
+msgstr "Размер на надниците/заплатата през 1949"
+
+msgid ""
+"Last year, how much money did he earn working as an employee for wages or "
+"salary?"
+msgstr ""
+"Колко пари е изкарал миналата година като служител срещу надница или заплата?"
+
+msgid "Amount of money from own business in 1949"
+msgstr "Доход от собствен бизнес през 1949"
+
+msgid ""
+"Last year, how much money did he earn working in his own business, "
+"professional practice, or farm?"
+msgstr ""
+"Колко пари е изкарал миналата година от собствен бизнес, професионална "
+"практика или ферма?"
+
+msgid "Amount of other income in 1949"
+msgstr "Размер на другите доходи през 1949"
+
+msgid ""
+"Last year, how much money did he receive from interest, dividends, veteran’s "
+"allowances, pensions, rents, or other income?"
+msgstr ""
+"Колко пари е получил миналата година от лихви, дивиденти, помощи за "
+"ветерани, пенсии, наеми или други доходи?"
+
+msgid "Relatives in household wages/salary in 1949"
+msgstr "Надници/заплати на роднините в домакинството през 1949"
+
+msgid ""
+"Last year, how much money did his relatives in this household earn working "
+"for wages or salary?"
+msgstr ""
+"Колко пари са изкарали миналата година роднините му в това домакинство срещу "
+"надница или заплата?"
+
+msgid "Relatives in household earnings from own business in 1949"
+msgstr "Доходи на роднините в домакинството от собствен бизнес през 1949"
+
+msgid ""
+"Last year, how much money did his relatives in this household earn in own "
+"business, professional practice, or farm?"
+msgstr ""
+"Колко пари са изкарали миналата година роднините му в това домакинство от "
+"собствен бизнес, професионална практика или ферма?"
+
+msgid "Relatives in household other income in 1949"
+msgstr "Други доходи на роднините в домакинството през 1949"
+
+msgid ""
+"Last year, how much money did his relatives in this household receive from "
+"interest, dividends, veteran’s allowances, pensions, rents, or other income?"
+msgstr ""
+"Колко пари са получили миналата година роднините му в това домакинство от "
+"лихви, дивиденти, помощи за ветерани, пенсии, наеми или други доходи?"
+
+msgid "WWII Veteran?"
+msgstr "Ветеран от Втората световна война?"
+
+msgid "Did he ever serve in the U. S. Armed Forces during World War II?"
+msgstr ""
+"Служил ли е някога във Въоръжените сили на САЩ по време на Втората световна "
+"война?"
+
+msgid "WWI Veteran?"
+msgstr "Ветеран от Първата световна война?"
+
+msgid "World War I?"
+msgstr "Първата световна война?"
+
+msgid "Any other time, including present service?"
+msgstr "По друго време, включително настояща служба?"
+
+msgid "What kind of work did this person do in his last job?"
+msgstr "Каква работа е вършило това лице на последното си работно място?"
+
+msgid "What kind of business or industry did he work in?"
+msgstr "В каква дейност или отрасъл е работил?"
+
+msgid "Class of worker [last job]"
+msgstr "Категория работещ [последна работа]"
+
+msgid "Has this person been married more than once?"
+msgstr "Сключвало ли е това лице брак повече от веднъж?"
+
+msgid "# years since marriage ended"
+msgstr "Брой години от края на брака"
+
+msgid ""
+"How many years since this person was married, widowed, divorced, or "
+"separated?"
+msgstr ""
+"Преди колко години това лице е сключило брак, овдовяло, развело се или се е "
+"разделило?"
+
+msgid "How many children has she ever borne, not counting stillbirths?"
+msgstr "Колко деца е родила, без да се броят мъртвородените?"
+
+msgid "Census Date"
+msgstr "Дата на преброяването"
+
+msgid "District of"
+msgstr "Окръг"
+
+msgid "Married Y/N"
+msgstr "Женен (Д/Н)"
+
+msgid "Spouses Age"
+msgstr "Възраст на съпруга/съпругата"
+
+msgid "File No."
+msgstr "Досие №"
+
+msgid "Post Office Address"
+msgstr "Пощенски адрес"
+
+msgid "Entered service as (rank)"
+msgstr "Постъпил на служба като (чин)"
+
+msgid "Date Entered"
+msgstr "Дата на постъпване"
+
+msgid "Place of Enlistment"
+msgstr "Място на постъпване"
+
+msgid "Name, Letter of Co., Number of Regiment"
+msgstr "Име, буква на ротата, номер на полка"
+
+msgid "Continued until"
+msgstr "Служил до"
+
+msgid "Re-enlisted as"
+msgstr "Постъпил отново като"
+
+msgid "On date"
+msgstr "На дата"
+
+msgid "and continued until"
+msgstr "и служил до"
+
+msgid "3rd enlistment"
+msgstr "Трето постъпване"
+
+msgid "Enlisted on"
+msgstr "Постъпил на"
+
+msgid "Enlistment Place"
+msgstr "Място на постъпване"
+
+msgid "in the command of"
+msgstr "под командването на"
+
+msgid "Other service, if any"
+msgstr "Друга служба, ако има такава"
+
+msgid "No. on pension roll"
+msgstr "№ в пенсионния регистър"
+
+msgid "County lived in when first placed on roll"
+msgstr "Окръг на местожителство при вписване в регистъра"
+
+msgid "Other states lived in and when"
+msgstr "Други щати, в които е живял, и кога"
+
+msgid "Moved to Alabama"
+msgstr "Преместил се в Алабама"
+
+msgid "Branch of service"
+msgstr "Род войски"
+
+msgid "Letter of Company"
+msgstr "Буква на ротата"
+
+msgid "Number of Regiment"
+msgstr "Номер на полка"
+
+msgid "Was it an Alabama Regiment"
+msgstr "Полкът от Алабама ли беше"
+
+msgid "If not, give name of state"
+msgstr "Ако не, посочете името на щата"
+
+msgid "Name of your Captain"
+msgstr "Име на вашия капитан"
+
+msgid "Name of your Colonel"
+msgstr "Име на вашия полковник"
+
+msgid "By what other name was your Company called"
+msgstr "С какво друго име е наричана ротата ви"
+
+msgid "By what other name was your Regiment called"
+msgstr "С какво друго име е наричан полкът ви"
+
+msgid "Battles in which you took part"
+msgstr "Битки, в които сте участвали"
+
+msgid "Ever wounded"
+msgstr "Ранен ли сте били"
+
+msgid "When wounded"
+msgstr "Кога сте ранен"
+
+msgid "In what battles"
+msgstr "В кои битки"
+
+msgid "Were you captured"
+msgstr "Пленен ли сте били"
+
+msgid "When captured"
+msgstr "Кога сте пленен"
+
+msgid "Where captured"
+msgstr "Къде сте пленен"
+
+msgid "Were you imprisoned"
+msgstr "Затворен ли сте били"
+
+msgid "When imprisoned"
+msgstr "Кога сте затворен"
+
+msgid "Where imprisoned"
+msgstr "Къде сте затворен"
+
+msgid "How were you discharged"
+msgstr "Как сте уволнен"
+
+msgid "Did you transfer to another Company or Command"
+msgstr "Преминахте ли в друга рота или командване"
+
+msgid "If so, give Company and Regiment"
+msgstr "Ако да, посочете ротата и полка"
+
+msgid "What branch of service and date of transfer"
+msgstr "Род войски и дата на преминаване"
+
+msgid "Captains name"
+msgstr "Име на капитана"
+
+msgid "Colonels name"
+msgstr "Име на полковника"
+
+msgid "Length of service"
+msgstr "Продължителност на службата"
+
+msgid "Are you married"
+msgstr "Женен ли сте"
+
+msgid "Age of wife"
+msgstr "Възраст на съпругата"
+
+msgid "Birthplace of wife"
+msgstr "Място на раждане на съпругата"
+
+msgid "Date married"
+msgstr "Дата на брака"
+
+msgid "Place married"
+msgstr "Място на брака"
+
+msgid "When, where and circumstances you quit the service"
+msgstr "Кога, къде и при какви обстоятелства напуснахте службата"
+
+msgid "Paroled at close of war"
+msgstr "Освободен под честна дума в края на войната"
+
+msgid "If so, when"
+msgstr "Ако да, кога"
+
+msgid "and where"
+msgstr "и къде"
+
+msgid "Have you your parole"
+msgstr "Имате ли документа за освобождаване"
+
+msgid "Voting Precinct and County"
+msgstr "Избирателен участък и окръг"
+
+msgid "With whom are you living"
+msgstr "С кого живеете"
+
+msgid "Regularly received your pension warrant"
+msgstr "Получавате ли редовно пенсионния си чек"
+
+msgid "If No give information regarding the same"
+msgstr "Ако не, дайте сведения за това"
+
+msgid "Witness name and P.O Address"
+msgstr "Име и пощенски адрес на свидетеля"
+
+msgid "Widow of"
+msgstr "Вдовица на"
+
+msgid "Her age"
+msgstr "Нейната възраст"
+
+msgid "Her date of birth"
+msgstr "Нейната дата на раждане"
+
+msgid "Date of marriage"
+msgstr "Дата на брака"
+
+msgid "Born within census year"
+msgstr "Роден през годината на преброяването"
+
+msgid "Married during census year"
+msgstr "Сключил брак през годината на преброяването"
+
+msgid "Months unemployed during census year"
+msgstr "Месеци без работа през годината на преброяването"
+
+msgid "(Day of the Enumerator's visit) sick or temporarily disabled"
+msgstr ""
+"(В деня на посещението на преброителя) болен или временно нетрудоспособен"
+
+msgid "Deaf and Dumb"
+msgstr "Глухоням"
+
+msgid "Maimed, Crippled, Bedridden, or otherwise disabled."
+msgstr "Осакатен, сакат, прикован на легло или с друго увреждане."
+
+msgid "Can not read"
+msgstr "Не може да чете"
+
+msgid "Can not write"
+msgstr "Не може да пише"
+
+msgid "Street Name"
+msgstr "Име на улицата"
+
+msgid "House No."
+msgstr "№ на къщата"
+
+msgid "Precinct No."
+msgstr "№ на участъка"
+
+msgid "Inside or Outside City Limits"
+msgstr "В или извън границите на града"
+
+msgid "Age Male"
+msgstr "Възраст, мъже"
+
+msgid "Age Female"
+msgstr "Възраст, жени"
+
+msgid "Relation to Family"
+msgstr "Отношение към семейството"
+
+msgid "Degree of Education"
+msgstr "Степен на образование"
+
+msgid "Owner or Renter"
+msgstr "Собственик или наемател"
+
+msgid "In or Out"
+msgstr "Вътре или извън"
+
+msgid "White Males Under 10"
+msgstr "Бели мъже под 10"
+
+msgid "White Males 10 to 20"
+msgstr "Бели мъже от 10 до 20"
+
+msgid "White Males 20 to 30"
+msgstr "Бели мъже от 20 до 30"
+
+msgid "White Males 30 to 40"
+msgstr "Бели мъже от 30 до 40"
+
+msgid "White Males 40 to 50"
+msgstr "Бели мъже от 40 до 50"
+
+msgid "White Males 50 to 60"
+msgstr "Бели мъже от 50 до 60"
+
+msgid "White Males 60 to 70"
+msgstr "Бели мъже от 60 до 70"
+
+msgid "White Males 70 to 80"
+msgstr "Бели мъже от 70 до 80"
+
+msgid "White Males 80 to 90"
+msgstr "Бели мъже от 80 до 90"
+
+msgid "White Males Over 90"
+msgstr "Бели мъже над 90"
+
+msgid "White Females Under 10"
+msgstr "Бели жени под 10"
+
+msgid "White Females 10 to 20"
+msgstr "Бели жени от 10 до 20"
+
+msgid "White Females 20 to 30"
+msgstr "Бели жени от 20 до 30"
+
+msgid "White Females 30 to 40"
+msgstr "Бели жени от 30 до 40"
+
+msgid "White Females 40 to 50"
+msgstr "Бели жени от 40 до 50"
+
+msgid "White Females 50 to 60"
+msgstr "Бели жени от 50 до 60"
+
+msgid "White Females 60 to 70"
+msgstr "Бели жени от 60 до 70"
+
+msgid "White Females 70 to 80"
+msgstr "Бели жени от 70 до 80"
+
+msgid "White Females 80 to 90"
+msgstr "Бели жени от 80 до 90"
+
+msgid "White Females Over 90"
+msgstr "Бели жени над 90"
+
+msgid "Male Negroes and Mulattoes"
+msgstr "Негри и мулати, мъже"
+
+msgid "Female Negroes and Mulattoes"
+msgstr "Негри и мулати, жени"
+
+msgid "Militia"
+msgstr "Опълчение"
+
+msgid "Manufactories of All Kinds"
+msgstr "Манифактури от всякакъв вид"
+
+msgid "Value of products of manufactories"
+msgstr "Стойност на продукцията на манифактурите"
+
+msgid "Value of products of Coal Mines"
+msgstr "Стойност на продукцията на въглищните мини"
+
+msgid "Pounds of Wool"
+msgstr "Фунтове вълна"
+
+msgid "Number of Colleges"
+msgstr "Брой колежи"
+
+msgid "Number of Pupils"
+msgstr "Брой ученици"
+
+msgid "Number of Common Schools"
+msgstr "Брой общински училища"
+
+msgid "Males over 21 years"
+msgstr "Мъже над 21 години"
+
+msgid "Males under 21 years"
+msgstr "Мъже под 21 години"
+
+msgid "Total number"
+msgstr "Общ брой"
+
+msgid "Widowed"
+msgstr "Овдовял"
+
+msgid "Years resident in the state"
+msgstr "Години на пребиваване в щата"
+
+msgid "Native voters"
+msgstr "Родени в страната избиратели"
+
+msgid "Naturalized voters"
+msgstr "Натурализирани избиратели"
+
+msgid "Owners of land"
+msgstr "Собственици на земя"
+
+msgid "Paupers"
+msgstr "Бедняци"
+
+msgid "Acres of improved land"
+msgstr "Акри обработена земя"
+
+msgid "Acres of unimproved land"
+msgstr "Акри необработена земя"
+
+msgid "Acres in meadow"
+msgstr "Акри ливади"
+
+msgid "Tons of hay"
+msgstr "Тонове сено"
+
+msgid "Bushels of grass seed"
+msgstr "Бушели тревно семе"
+
+msgid "Acres of spring wheat"
+msgstr "Акри пролетна пшеница"
+
+msgid "Bushels harvested (spring wheat)"
+msgstr "Прибрани бушели (пролетна пшеница)"
+
+msgid "Acres of winter wheat"
+msgstr "Акри зимна пшеница"
+
+msgid "Bushels harvested (winter wheat)"
+msgstr "Прибрани бушели (зимна пшеница)"
+
+msgid "Acres of oats"
+msgstr "Акри овес"
+
+msgid "Bushels harvested (oats)"
+msgstr "Прибрани бушели (овес)"
+
+msgid "Acres of corn"
+msgstr "Акри царевица"
+
+msgid "Bushels harvested (corn)"
+msgstr "Прибрани бушели (царевица)"
+
+msgid "Acres of potatoes"
+msgstr "Акри картофи"
+
+msgid "Bushels harvested (potatoes)"
+msgstr "Прибрани бушели (картофи)"
+
+msgid "Number of hogs sold"
+msgstr "Брой продадени свине"
+
+msgid "Value of hogs sold"
+msgstr "Стойност на продадените свине"
+
+msgid "Number of cattle sold"
+msgstr "Брой продадени говеда"
+
+msgid "Value of cattle sold"
+msgstr "Стойност на продадените говеда"
+
+msgid "Pounds of butter manufactured"
+msgstr "Фунтове произведено масло"
+
+msgid "Pounds of cheese"
+msgstr "Фунтове сирене"
+
+msgid "Pounds of wool"
+msgstr "Фунтове вълна"
+
+msgid "Value of domestic manufactures"
+msgstr "Стойност на домашното производство"
+
+msgid "Value of general manufactures"
+msgstr "Стойност на общото производство"
+
+msgid "Town of"
+msgstr "Градче"
+
+msgid "City of"
+msgstr "Град"
+
+msgid "Township of"
+msgstr "Община"
+
+msgid "Street and Number"
+msgstr "Улица и номер"
+
+msgid "Place of birth, county"
+msgstr "Място на раждане, окръг"
+
+msgid "Place of birth, state or territory"
+msgstr "Място на раждане, щат или територия"
+
+msgid "Place of birth, country"
+msgstr "Място на раждане, държава"
+
+msgid "Father (N, Native; F, Foreign)"
+msgstr "Баща (N – местен; F – чужденец)"
+
+msgid "Mother (N, Native; F, Foreign)"
+msgstr "Майка (N – местна; F – чужденка)"
+
+msgid "Subject to military duty"
+msgstr "Подлежи на военна служба"
+
+msgid "Entitled to vote"
+msgstr "С право на глас"
+
+msgid "Alien who has taken out first papers"
+msgstr "Чужденец, подал първи документи за гражданство"
+
+msgid "Alien who has not taken out first papers"
+msgstr "Чужденец, неподал първи документи за гражданство"
+
+msgid "Over 10 and cannot read or write"
+msgstr "Над 10 г. и не може да чете и пише"
+
+msgid "Over 10 and can read but not write"
+msgstr "Над 10 г., може да чете, но не и да пише"
+
+msgid "Deaf and dumb, blind, insane, or idiotic"
+msgstr "Глухоням, сляп, душевноболен или слабоумен"
+
+msgid "Age 18 or older"
+msgstr "Възраст 18 или повече"
+
+msgid "Age 5 to 18"
+msgstr "Възраст от 5 до 18"
+
+msgid "Age under 5"
+msgstr "Възраст под 5"
+
+msgid "White Male"
+msgstr "Бял мъж"
+
+msgid "White Female"
+msgstr "Бяла жена"
+
+msgid "Colored Male"
+msgstr "Цветнокож мъж"
+
+msgid "Colored Female"
+msgstr "Цветнокожа жена"
+
+msgid "Single, Widowed, or Divorced"
+msgstr "Неженен, овдовял или разведен"
+
+msgid "Father (N,Native; F,Foreign)"
+msgstr "Баща (N – местен; F – чужденец)"
+
+msgid "Mother (N,Native; F,Foreign)"
+msgstr "Майка (N – местна; F – чужденка)"
+
+msgid "Religious belief"
+msgstr "Вероизповедание"
+
+msgid "Can read but not write, over 10 years old"
+msgstr "Може да чете, но не и да пише, над 10 години"
+
+msgid "Cannot read or write, over 10 years old"
+msgstr "Не може да чете и пише, над 10 години"
+
+msgid "Children over 6 and under 17 not attending school in 1894"
+msgstr "Деца над 6 и под 17 години, непосещавали училище през 1894"
+
+msgid "Births in 1894"
+msgstr "Раждания през 1894"
+
+msgid "Deaths in 1894"
+msgstr "Смъртни случаи през 1894"
+
+msgid "Deaf and dumb not in State School for Deaf"
+msgstr "Глухонеми извън щатското училище за глухи"
+
+msgid "Blind not in State College for Blind"
+msgstr "Слепи извън щатския колеж за слепи"
+
+msgid "Insane not in State Hospital for Insane"
+msgstr "Душевноболни извън щатската болница за душевноболни"
+
+msgid "Company if in Civil War"
+msgstr "Рота, ако е участвал в Гражданската война"
+
+msgid "Regiment if in Civil War"
+msgstr "Полк, ако е участвал в Гражданската война"
+
+msgid "State if in Civil War"
+msgstr "Щат, ако е участвал в Гражданската война"
+
+msgid "Arm of service and rank if in Civil War"
+msgstr "Род войски и чин, ако е участвал в Гражданската война"
+
+msgid "Regiment if in Mexican War"
+msgstr "Полк, ако е участвал в Мексиканската война"
+
+msgid "State if in Mexican War"
+msgstr "Щат, ако е участвал в Мексиканската война"
+
+msgid "Card No."
+msgstr "№ на картата"
+
+msgid "P.O. Address"
+msgstr "Пощенски адрес"
+
+msgid "P. O. Address"
+msgstr "Пощенски адрес"
+
+msgid "Can you read?"
+msgstr "Можете ли да четете?"
+
+msgid "Can you write?"
+msgstr "Можете ли да пишете?"
+
+msgid "Color, White-Black-Yellow-Red"
+msgstr "Цвят: бял – черен – жълт – червен"
+
+msgid "Place of Birth-Self"
+msgstr "Място на раждане – лицето"
+
+msgid "Place of birth, Self"
+msgstr "Място на раждане, лицето"
+
+msgid "Place of Birth-Mother"
+msgstr "Място на раждане – майка"
+
+msgid "Place of birth, Mother"
+msgstr "Място на раждане, майка"
+
+msgid "Place of Birth-Father"
+msgstr "Място на раждане – баща"
+
+msgid "Place of birth, Father"
+msgstr "Място на раждане, баща"
+
+msgid "Own home or farm"
+msgstr "Собствен дом или ферма"
+
+msgid "Do you own your home or farm?"
+msgstr "Притежавате ли дома или фермата си?"
+
+msgid "Value of home or farm"
+msgstr "Стойност на дома или фермата"
+
+msgid "Entire value of home or farm?"
+msgstr "Пълна стойност на дома или фермата?"
+
+msgid "How much incumberance on home or farm"
+msgstr "Размер на тежестите върху дома или фермата"
+
+msgid "How much incumberance on your home or farm?"
+msgstr "Какъв е размерът на тежестите върху дома или фермата ви?"
+
+msgid "If foreign born, are you naturalized"
+msgstr "Ако е роден в чужбина, натурализиран ли е"
+
+msgid "If you are foreign born, are you naturalized?"
+msgstr "Ако сте родени в чужбина, натурализирани ли сте?"
+
+msgid "Years in U.S."
+msgstr "Години в САЩ"
+
+msgid "Years in Iowa"
+msgstr "Години в Айова"
+
+msgid "Years in Iowa>"
+msgstr "Години в Айова>"
+
+msgid "Conjugal condition; Single-Married-Widowed-Divorced-Separated"
+msgstr "Семейно положение: неженен – женен – овдовял – разведен – разделен"
+
+msgid "Months in school in 1904-Public"
+msgstr "Месеци в училище през 1904 – държавно"
+
+msgid "Months in school in 1904; Public"
+msgstr "Месеци в училище през 1904; държавно"
+
+msgid "Months in school in 1904-High"
+msgstr "Месеци в училище през 1904 – гимназия"
+
+msgid "Months in school in 1904; High"
+msgstr "Месеци в училище през 1904; гимназия"
+
+msgid "Months in school in 1904-Private"
+msgstr "Месеци в училище през 1904 – частно"
+
+msgid "Months in school in 1904; Private"
+msgstr "Месеци в училище през 1904; частно"
+
+msgid "Months in school in 1904-College"
+msgstr "Месеци в училище през 1904 – колеж"
+
+msgid "Months in school in 1904; College"
+msgstr "Месеци в училище през 1904; колеж"
+
+msgid "Months unemployed in 1904"
+msgstr "Месеци без работа през 1904"
+
+msgid "Military-Service in which war"
+msgstr "Военна служба – в коя война"
+
+msgid "Military Service in; Civil War-Mexican War-Spanish War"
+msgstr ""
+"Военна служба в: Гражданската война – Мексиканската война – Испанската война"
+
+msgid "Military-Company"
+msgstr "Военна служба – рота"
+
+msgid "Military Service; Company"
+msgstr "Военна служба; рота"
+
+msgid "Military-Regiment"
+msgstr "Военна служба – полк"
+
+msgid "Military Service; Regiment"
+msgstr "Военна служба; полк"
+
+msgid "Military-State"
+msgstr "Военна служба – щат"
+
+msgid "Military Service; State"
+msgstr "Военна служба; щат"
+
+msgid "Military-Class of service"
+msgstr "Военна служба – род войски"
+
+msgid "Military Service; Class of service; Cavalry-Infantry-Artillery-Navy"
+msgstr "Военна служба; род войски; кавалерия – пехота – артилерия – флот"
+
+msgid "Military-Date of enlistment"
+msgstr "Военна служба – дата на постъпване"
+
+msgid "Military Service; Date of enlistment"
+msgstr "Военна служба; дата на постъпване"
+
+msgid "Military-Date of discharge"
+msgstr "Военна служба – дата на уволнение"
+
+msgid "Military Service; Date of discharge"
+msgstr "Военна служба; дата на уволнение"
+
+msgid "Military-Remarks"
+msgstr "Военна служба – забележки"
+
+msgid "Military Service; Remarks"
+msgstr "Военна служба; забележки"
+
+msgid "Town or Township"
+msgstr "Градче или община"
+
+msgid "Months in 1914 Unemployed"
+msgstr "Месеци без работа през 1914"
+
+msgid "Earnings for 1914 from occupation"
+msgstr "Доходи от професията за 1914"
+
+msgid "Extent of Education Common"
+msgstr "Образование: основно"
+
+msgid "Extent of Education Grammar"
+msgstr "Образование: прогимназиално"
+
+msgid "Extent of Education High School"
+msgstr "Образование: гимназия"
+
+msgid "Extent of Education College"
+msgstr "Образование: колеж"
+
+msgid "Own house or farm"
+msgstr "Собствена къща или ферма"
+
+msgid "Incumbrance on farm or home"
+msgstr "Тежести върху фермата или дома"
+
+msgid "Value of farm or home"
+msgstr "Стойност на фермата или дома"
+
+msgid "Military Service: Civil War"
+msgstr "Военна служба: Гражданската война"
+
+msgid "Military Service: Mexican"
+msgstr "Военна служба: Мексиканската война"
+
+msgid "Military Service: Spanish"
+msgstr "Военна служба: Испанската война"
+
+msgid "Military Service: Infantry"
+msgstr "Военна служба: пехота"
+
+msgid "Military Service: Cavalry"
+msgstr "Военна служба: кавалерия"
+
+msgid "Military Service: Artillery"
+msgstr "Военна служба: артилерия"
+
+msgid "Military Service: Navy"
+msgstr "Военна служба: флот"
+
+msgid "Military Service: State"
+msgstr "Военна служба: щат"
+
+msgid "Military Service: Regiment"
+msgstr "Военна служба: полк"
+
+msgid "Military Service: Company"
+msgstr "Военна служба: рота"
+
+msgid "Church Affiliation"
+msgstr "Църковна принадлежност"
+
+msgid "Father's Birthplace"
+msgstr "Място на раждане на бащата"
+
+msgid "Mother's Birthplace"
+msgstr "Място на раждане на майката"
+
+msgid "Months in School 1914: Public"
+msgstr "Месеци в училище 1914: държавно"
+
+msgid "Months in School 1914: High"
+msgstr "Месеци в училище 1914: гимназия"
+
+msgid "Months in School 1914: Private"
+msgstr "Месеци в училище 1914: частно"
+
+msgid "Months in School 1914: College"
+msgstr "Месеци в училище 1914: колеж"
+
+msgid "Deaf"
+msgstr "Глух"
+
+msgid "Idiot"
+msgstr "Слабоумен"
+
+msgid "Naturalized if foreign born?"
+msgstr "Натурализиран, ако е роден в чужбина?"
+
+msgid "House Number"
+msgstr "Номер на къщата"
+
+msgid "Color or Race"
+msgstr "Цвят или раса"
+
+msgid "Home Owned or Rented"
+msgstr "Собствено или наемно жилище"
+
+msgid "Home Owned Free or Mortgaged"
+msgstr "Собствено жилище – свободно или ипотекирано"
+
+msgid "Home Value"
+msgstr "Стойност на жилището"
+
+msgid "Mortgage Debt"
+msgstr "Ипотечен дълг"
+
+msgid "Monthly Rent"
+msgstr "Месечен наем"
+
+msgid "Insurance on Home"
+msgstr "Застраховка на жилището"
+
+msgid "Years in US"
+msgstr "Години в САЩ"
+
+msgid "Attended Rural School"
+msgstr "Посещавал селско училище"
+
+msgid "Attended Grade School"
+msgstr "Посещавал основно училище"
+
+msgid "Attended High School"
+msgstr "Посещавал гимназия"
+
+msgid "Attended College"
+msgstr "Посещавал колеж"
+
+msgid "Highest Grade Rural School"
+msgstr "Най-висок клас в селско училище"
+
+msgid "Highest Grade Grammar School"
+msgstr "Най-висок клас в основно училище"
+
+msgid "Highest Grade High School"
+msgstr "Най-висок клас в гимназия"
+
+msgid "No. Years College"
+msgstr "Брой години в колеж"
+
+msgid "Months in School 1924"
+msgstr "Месеци в училище 1924"
+
+msgid "Able to Read"
+msgstr "Може да чете"
+
+msgid "Able to Write"
+msgstr "Може да пише"
+
+msgid "Father's Name"
+msgstr "Име на бащата"
+
+msgid "Father's Place of Birth"
+msgstr "Място на раждане на бащата"
+
+msgid "Mother's Name"
+msgstr "Име на майката"
+
+msgid "Mother's Place of Birth"
+msgstr "Място на раждане на майката"
+
+msgid "Parents Place of Marriage"
+msgstr "Място на брака на родителите"
+
+msgid "Civil War Veteran"
+msgstr "Ветеран от Гражданската война"
+
+msgid "Civil War Service Branch"
+msgstr "Род войски в Гражданската война"
+
+msgid "Civil War State"
+msgstr "Щат в Гражданската война"
+
+msgid "Spanish-American War Veteran"
+msgstr "Ветеран от Испано-американската война"
+
+msgid "Spanish-American War Service Branch"
+msgstr "Род войски в Испано-американската война"
+
+msgid "Spanish-American War State"
+msgstr "Щат в Испано-американската война"
+
+msgid "World War Veteran"
+msgstr "Ветеран от Световната война"
+
+msgid "World War Service Branch"
+msgstr "Род войски в Световната война"
+
+msgid "World War State"
+msgstr "Щат в Световната война"
+
+msgid "Agricultural Pursuits"
+msgstr "Селско стопанство"
+
+msgid "Professional Services"
+msgstr "Професионални услуги"
+
+msgid "Domestic/Personal Services"
+msgstr "Домашни/лични услуги"
+
+msgid "Trade and Transportation"
+msgstr "Търговия и транспорт"
+
+msgid "Manufacturing and Mechanical"
+msgstr "Производство и механика"
+
+msgid "Unclassified Laborer"
+msgstr "Некласифициран работник"
+
+msgid "Months unemployed due to illness"
+msgstr "Месеци без работа поради болест"
+
+msgid "Income lost due to illness"
+msgstr "Загубени доходи поради болест"
+
+msgid "Months unemployed"
+msgstr "Месеци без работа"
+
+msgid "Free Inhabitants in"
+msgstr "Свободни жители в"
+
+msgid "Regiment"
+msgstr "Полк"
+
+msgid "Real Estate"
+msgstr "Недвижимо имущество"
+
+msgid "Personal Estate"
+msgstr "Лично имущество"
+
+msgid "Attended School"
+msgstr "Посещавал училище"
+
+msgid "Illiterate"
+msgstr "Неграмотен"
+
+msgid "Disabled"
+msgstr "С увреждане"
+
+msgid "Personal Property"
+msgstr "Лично имущество"
+
+msgid "Where From"
+msgstr "Откъде"
+
+msgid "School"
+msgstr "Училище"
+
+msgid "Cannot Read 10-15"
+msgstr "Не може да чете 10–15"
+
+msgid "Cannot Read 15-21"
+msgstr "Не може да чете 15–21"
+
+msgid "Cannot Read 21+"
+msgstr "Не може да чете 21+"
+
+msgid "Cannot Write 10-15"
+msgstr "Не може да пише 10–15"
+
+msgid "Cannot Write 15-21"
+msgstr "Не може да пише 15–21"
+
+msgid "Cannot Write 21+"
+msgstr "Не може да пише 21+"
+
+msgid "Cannot Read/Write 10-15"
+msgstr "Не може да чете/пише 10–15"
+
+msgid "Cannot Read/Write 15-21"
+msgstr "Не може да чете/пише 15–21"
+
+msgid "Cannot Read/Write 21+"
+msgstr "Не може да чете/пише 21+"
+
+msgid "Widow(er)"
+msgstr "Вдовец/вдовица"
+
+msgid "Learning"
+msgstr "Образование"
+
+msgid "Illiteracy 10-15"
+msgstr "Неграмотност 10–15"
+
+msgid "Illiteracy 15-21"
+msgstr "Неграмотност 15–21"
+
+msgid "Illiteracy 21+"
+msgstr "Неграмотност 21+"
+
+msgid "Honorably discharged"
+msgstr "Почетно уволнен"
+
+msgid "State Enlisted"
+msgstr "Щат на постъпване"
+
+msgid "Arm of Service"
+msgstr "Род войски"
+
+msgid "Prison"
+msgstr "Затвор"
+
+msgid "Where from Kansas"
+msgstr "Откъде е дошъл в Канзас"
+
+msgid "Trade or profession being learned"
+msgstr "Изучаван занаят или професия"
+
+msgid "Illiterate and 10 to 15 years old"
+msgstr "Неграмотен, на възраст от 10 до 15 години"
+
+msgid "Illiterate and 16 to 21 years old"
+msgstr "Неграмотен, на възраст от 16 до 21 години"
+
+msgid "Illiterate and over 21"
+msgstr "Неграмотен, над 21 години"
+
+msgid "Honorably discharged from military service"
+msgstr "Почетно уволнен от военна служба"
+
+msgid "State in which enlisted"
+msgstr "Щат, в който е постъпил"
+
+msgid "Company or command"
+msgstr "Рота или командване"
+
+msgid "Regiment or other organization"
+msgstr "Полк или друго формирование"
+
+msgid "Arm of service"
+msgstr "Род войски"
+
+msgid "Prison in which confined as a prisoner of war"
+msgstr "Затвор, в който е държан като военнопленник"
+
+msgid "Home owned free or mortgaged"
+msgstr "Собствено жилище – свободно или ипотекирано"
+
+msgid "Where from to Kansas"
+msgstr "Откъде е дошъл в Канзас"
+
+msgid "Number of months unemployed"
+msgstr "Брой месеци без работа"
+
+msgid "Illiterate and 15 to 21 years old"
+msgstr "Неграмотен, на възраст от 15 до 21 години"
+
+msgid "Number of volumes in home library"
+msgstr "Брой томове в домашната библиотека"
+
+msgid "Number of house"
+msgstr "Номер на къщата"
+
+msgid "Year of immigration to the United States"
+msgstr "Година на имиграция в САЩ"
+
+msgid "Naturalized, alien or first papers"
+msgstr "Натурализиран, чужденец или с първи документи"
+
+msgid "Attended school within year"
+msgstr "Посещавал училище през годината"
+
+msgid "Nativity"
+msgstr "Място на раждане"
+
+msgid "Father's Nativity"
+msgstr "Място на раждане на бащата"
+
+msgid "Mother's Nativity"
+msgstr "Място на раждане на майката"
+
+msgid "Inhabitants in"
+msgstr "Жители в"
+
+msgid "Served in Federal army during rebellion"
+msgstr "Служил във федералната армия по време на бунта"
+
+msgid "Residence in State - Years"
+msgstr "Пребиваване в щата – години"
+
+msgid "Residence in State - Months"
+msgstr "Пребиваване в щата – месеци"
+
+msgid "Residence in District - Years"
+msgstr "Пребиваване в окръга – години"
+
+msgid "Residence in District - Months"
+msgstr "Пребиваване в окръга – месеци"
+
+msgid "Months Employed"
+msgstr "Месеци на работа"
+
+msgid "Solder/Sailor"
+msgstr "Войник/моряк"
+
+msgid "Foreign father"
+msgstr "Баща чужденец"
+
+msgid "Foreign mother"
+msgstr "Майка, родена в чужбина"
+
+msgid "Organized Township"
+msgstr "Организирана община"
+
+msgid "Unorganized Township"
+msgstr "Неорганизирана община"
+
+msgid "Name of Village"
+msgstr "Име на селото"
+
+msgid "Name of City"
+msgstr "Име на града"
+
+msgid "Sub-division"
+msgstr "Подразделение"
+
+msgid "Precincts"
+msgstr "Избирателни участъци"
+
+msgid "Enumerated date from"
+msgstr "Дата на преброяването от"
+
+msgid "Enumerated date to"
+msgstr "Дата на преброяването до"
+
+msgid "Enumeration number"
+msgstr "Номер на преброяването"
+
+msgid "Fathers birthplace"
+msgstr "Месторождение на бащата"
+
+msgid "Mothers birthplace"
+msgstr "Месторождение на майката"
+
+msgid "Residence in District - years"
+msgstr "Живее в окръга – години"
+
+msgid "Residence in District - months"
+msgstr "Живее в окръга – месеци"
+
+msgid "Army service"
+msgstr "Военна служба"
+
+msgid "Wars"
+msgstr "Войни"
+
+msgid "White males under 10"
+msgstr "Бели мъже под 10"
+
+msgid "White males 10-17"
+msgstr "Бели мъже 10-17"
+
+msgid "White males 18-20"
+msgstr "Бели мъже 18-20"
+
+msgid "White males 21-44"
+msgstr "Бели мъже 21-44"
+
+msgid "White males 45 and over"
+msgstr "Бели мъже на 45 и повече"
+
+msgid "Total White Males"
+msgstr "Общо бели мъже"
+
+msgid "White females under 10"
+msgstr "Бели жени под 10"
+
+msgid "White females 10-17"
+msgstr "Бели жени 10-17"
+
+msgid "White females 18-20"
+msgstr "Бели жени 18-20"
+
+msgid "White females 21-44"
+msgstr "Бели жени 21-44"
+
+msgid "White females 45 and over"
+msgstr "Бели жени на 45 и повече"
+
+msgid "Total White Females"
+msgstr "Общо бели жени"
+
+msgid "Total White Population"
+msgstr "Общо бяло население"
+
+msgid "White persons between 6 and 18"
+msgstr "Бели лица между 6 и 18"
+
+msgid "No. White persons who can read and write"
+msgstr "Брой бели лица, които могат да четат и пишат"
+
+msgid "Colored males under 10"
+msgstr "Цветнокожи мъже под 10"
+
+msgid "Colored males 10-17"
+msgstr "Цветнокожи мъже 10-17"
+
+msgid "Colored males 18-20"
+msgstr "Цветнокожи мъже 18-20"
+
+msgid "Colored males 21-44"
+msgstr "Цветнокожи мъже 21-44"
+
+msgid "Colored males 45 and over"
+msgstr "Цветнокожи мъже на 45 и повече"
+
+msgid "Total Colored Males"
+msgstr "Общо цветнокожи мъже"
+
+msgid "Colored females under 10"
+msgstr "Цветнокожи жени под 10"
+
+msgid "Colored females 10-17"
+msgstr "Цветнокожи жени 10-17"
+
+msgid "Colored females 18-20"
+msgstr "Цветнокожи жени 18-20"
+
+msgid "Colored females 21-44"
+msgstr "Цветнокожи жени 21-44"
+
+msgid "Colored females 45 and over"
+msgstr "Цветнокожи жени на 45 и повече"
+
+msgid "Total Colored Females"
+msgstr "Общо цветнокожи жени"
+
+msgid "Total Colored Population"
+msgstr "Общо цветнокожо население"
+
+msgid "Colored persons between 6 and 18"
+msgstr "Цветнокожи лица между 6 и 18"
+
+msgid "No. Colored persons who can read and write"
+msgstr "Брой цветнокожи лица, които могат да четат и пишат"
+
+msgid "Deaf and Dumb Males"
+msgstr "Глухонеми мъже"
+
+msgid "Deaf and Dumb Males Age"
+msgstr "Възраст на глухонемите мъже"
+
+msgid "Deaf and Dumb Females"
+msgstr "Глухонеми жени"
+
+msgid "Deaf and Dumb Females Age"
+msgstr "Възраст на глухонемите жени"
+
+msgid "Deaf and Dumb White"
+msgstr "Глухонеми бели"
+
+msgid "Deaf and Dumb Colored"
+msgstr "Глухонеми цветнокожи"
+
+msgid "No. Deaf and Dumb taught to read and write"
+msgstr "Брой глухонеми, обучени да четат и пишат"
+
+msgid "Blind Males"
+msgstr "Слепи мъже"
+
+msgid "Blind Males Age"
+msgstr "Възраст на слепите мъже"
+
+msgid "Blind Females"
+msgstr "Слепи жени"
+
+msgid "Blind Females Age"
+msgstr "Възраст на слепите жени"
+
+msgid "Blind White"
+msgstr "Слепи бели"
+
+msgid "Blind Colored"
+msgstr "Слепи цветнокожи"
+
+msgid "No. Blind taught to read and write"
+msgstr "Брой слепи, обучени да четат и пишат"
+
+msgid "Insane Males"
+msgstr "Душевноболни мъже"
+
+msgid "Insane Males Age"
+msgstr "Възраст на душевноболните мъже"
+
+msgid "Insane Females"
+msgstr "Душевноболни жени"
+
+msgid "Insane Females Age"
+msgstr "Възраст на душевноболните жени"
+
+msgid "Insane White"
+msgstr "Душевноболни бели"
+
+msgid "Insane Colored"
+msgstr "Душевноболни цветнокожи"
+
+msgid "No. Insane taught to read and write"
+msgstr "Брой душевноболни, обучени да четат и пишат"
+
+msgid "Live Stock Horses"
+msgstr "Добитък – коне"
+
+msgid "Live Stock Mules"
+msgstr "Добитък – мулета"
+
+msgid "Live Stock Jacks"
+msgstr "Добитък – магарета"
+
+msgid "Live Stock Jennies"
+msgstr "Добитък – магарици"
+
+msgid "Live Stock Cattle"
+msgstr "Добитък – едър рогат добитък"
+
+msgid "Live Stock Sheep"
+msgstr "Добитък – овце"
+
+msgid "Live Stock Hogs"
+msgstr "Добитък – свине"
+
+msgid "Products Bushels Wheat"
+msgstr "Продукция – бушели пшеница"
+
+msgid "Products Bushels Corn"
+msgstr "Продукция – бушели царевица"
+
+msgid "Products Bushels Oats"
+msgstr "Продукция – бушели овес"
+
+msgid "Products Bushels Barley"
+msgstr "Продукция – бушели ечемик"
+
+msgid "Products Bushels Rye"
+msgstr "Продукция – бушели ръж"
+
+msgid "Products Lbs. Tobacco"
+msgstr "Продукция – фунтове тютюн"
+
+msgid "Products Lbs. Wool"
+msgstr "Продукция – фунтове вълна"
+
+msgid "Products Lbs. Sugar"
+msgstr "Продукция – фунтове захар"
+
+msgid "Products Tons Hay"
+msgstr "Продукция – тонове сено"
+
+msgid "Products Tons Hemp"
+msgstr "Продукция – тонове коноп"
+
+msgid "Products Galls. Whiskey"
+msgstr "Продукция – галони уиски"
+
+msgid "Products Galls. Wine"
+msgstr "Продукция – галони вино"
+
+msgid "Products Galls. Molasses"
+msgstr "Продукция – галони меласа"
+
+msgid "Total Population"
+msgstr "Общо население"
+
+msgid "Building Material"
+msgstr "Строителен материал"
+
+msgid "Dwelling Value"
+msgstr "Стойност на жилището"
+
+msgid "Birthplace (NY County or other)"
+msgstr "Месторождение (окръг в Ню Йорк или друго)"
+
+msgid "Years resident in this city or town"
+msgstr "Години пребиваване в този град или селище"
+
+msgid "Native Voter"
+msgstr "Избирател по рождение"
+
+msgid "Naturalized Voter"
+msgstr "Натурализиран избирател"
+
+msgid "Alien"
+msgstr "Чужденец"
+
+msgid "Persons of color not taxed"
+msgstr "Цветнокожи лица, необлагани с данък"
+
+msgid "Over 21/Illiterate"
+msgstr "Над 21/неграмотен"
+
+msgid "Landowner"
+msgstr "Земевладелец"
+
+msgid "Deaf, Dumb, Blind, Insane, Idiotic"
+msgstr "Глухоням, сляп, душевноболен, слабоумен"
+
+msgid "Inhabitants in the"
+msgstr "Жители в"
+
+msgid "Parent of how many children"
+msgstr "Родител на колко деца"
+
+msgid "Number of times married"
+msgstr "Брой бракове"
+
+msgid "Place of Occupation"
+msgstr "Място на работа"
+
+msgid "Land owner"
+msgstr "Земевладелец"
+
+msgid "Now in army"
+msgstr "Понастоящем в армията"
+
+msgid "Now in navy"
+msgstr "Понастоящем във флота"
+
+msgid "Formerly in army"
+msgstr "Бивш военнослужещ в армията"
+
+msgid "Formerly in navy"
+msgstr "Бивш военнослужещ във флота"
+
+msgid "Usual place of employment (if not same city/town)"
+msgstr "Обичайно място на работа (ако не е в същия град/селище)"
+
+msgid "Election District of the Town of"
+msgstr "Избирателен район на град"
+
+msgid "the County of"
+msgstr "окръг"
+
+msgid "Birth Country"
+msgstr "Държава на раждане"
+
+msgid "Citizen or Alien"
+msgstr "Гражданин или чужденец"
+
+msgid "Inhabitants living in"
+msgstr "Жители, живеещи в"
+
+msgid "Election District, Ward"
+msgstr "Избирателен район, квартал"
+
+msgid "Number of years in the US"
+msgstr "Брой години в САЩ"
+
+msgid "Class"
+msgstr "Категория"
+
+msgid "Inmate: Residence given when admitted"
+msgstr "Настанен: местожителство, посочено при приемането"
+
+msgid "Inhabitants of Block No."
+msgstr "Жители на квартал №"
+
+msgid "Election District No."
+msgstr "Избирателен район №"
+
+msgid "Ward No."
+msgstr "Градски район №"
+
+msgid "City or Village"
+msgstr "Град или село"
+
+msgid "Assembly District No."
+msgstr "Законодателен избирателен район №"
+
+msgid "Where and When Naturalized"
+msgstr "Къде и кога е натурализиран"
+
+msgid "WM 21-60"
+msgstr "Бели мъже 21-60"
+
+msgid "WM under 21 above 60 "
+msgstr "Бели мъже под 21 и над 60 "
+
+msgid "WF all ages"
+msgstr "Бели жени, всички възрасти"
+
+msgid "Blacks 12-50"
+msgstr "Чернокожи 12-50"
+
+msgid "Blacks under 12 above 50"
+msgstr "Чернокожи под 12 и над 50"
+
+msgid "Native White Males"
+msgstr "Бели мъже, родени в страната"
+
+msgid "Native White Females"
+msgstr "Бели жени, родени в страната"
+
+msgid "Native Colored Males"
+msgstr "Цветнокожи мъже, родени в страната"
+
+msgid "Native Colored Females"
+msgstr "Цветнокожи жени, родени в страната"
+
+msgid "Foreign Males"
+msgstr "Мъже, родени в чужбина"
+
+msgid "Foreign Females"
+msgstr "Жени, родени в чужбина"
+
+msgid "Male Children 5 and Under"
+msgstr "Момчета на 5 и по-малко"
+
+msgid "Female Children 5 and Under"
+msgstr "Момичета на 5 и по-малко"
+
+msgid "Males 5 to 20 Years of Age"
+msgstr "Мъже на възраст от 5 до 20 години"
+
+msgid "Females 5 to 20 Years of Age"
+msgstr "Жени на възраст от 5 до 20 години"
+
+msgid "Males 20 to 60 Years of Age"
+msgstr "Мъже на възраст от 20 до 60 години"
+
+msgid "Females 20 to 60 Years of Age"
+msgstr "Жени на възраст от 20 до 60 години"
+
+msgid "Males Over 60 Years of Age"
+msgstr "Мъже на възраст над 60 години"
+
+msgid "Females Over 60 Years of Age"
+msgstr "Жени на възраст над 60 години"
+
+msgid "P.O."
+msgstr "Пощ. станция"
+
+msgid "Sec."
+msgstr "Секц."
+
+msgid "No."
+msgstr "№"
+
+msgid "St./Ave "
+msgstr "Ул./бул. "
+
+msgid "Hotel or Institution"
+msgstr "Хотел или институция"
+
+msgid "Years in South Dakota"
+msgstr "Години в Южна Дакота"
+
+msgid "Years in United States"
+msgstr "Години в САЩ"
+
+msgid "Birthplace of Father"
+msgstr "Месторождение на бащата"
+
+msgid "Birthplace of Mother"
+msgstr "Месторождение на майката"
+
+msgid "Black"
+msgstr "Черен"
+
+msgid "Red"
+msgstr "Червен"
+
+msgid "Yellow"
+msgstr "Жълт"
+
+msgid "Divorced"
+msgstr "Разведен/а"
+
+msgid "Can Read"
+msgstr "Може да чете"
+
+msgid "Can't Read"
+msgstr "Не може да чете"
+
+msgid "Can Write"
+msgstr "Може да пише"
+
+msgid "Can't Write"
+msgstr "Не може да пише"
+
+msgid "Do you own your home or farm"
+msgstr "Притежавате ли дома или фермата си"
+
+msgid "Ancestry"
+msgstr "Произход"
+
+msgid "Father's birthplace"
+msgstr "Месторождение на бащата"
+
+msgid "Mother's birthplace"
+msgstr "Месторождение на майката"
+
+msgid "Extent of Education"
+msgstr "Степен на образование"
+
+msgid "Graduate of"
+msgstr "Завършил/а"
+
+msgid "Maiden name of wife"
+msgstr "Моминско име на съпругата"
+
+msgid "Year married"
+msgstr "Година на брака"
+
+msgid "Church affiliation"
+msgstr "Църковна принадлежност"
+
+msgid "If Foreign Born, are you Naturalized"
+msgstr "Ако сте родени в чужбина, натурализирани ли сте"
+
+msgid "Years in S.D."
+msgstr "Години в Ю. Дакота"
+
+msgid "Division"
+msgstr "Подрайон"
+
+msgid "Male under 21"
+msgstr "Мъже под 21"
+
+msgid "Male over 21"
+msgstr "Мъже над 21"
+
+msgid "Female under 21"
+msgstr "Жени под 21"
+
+msgid "Female over 21"
+msgstr "Жени над 21"
+
+msgid "Town/City"
+msgstr "Град/селище"
+
+msgid "Heads of Families"
+msgstr "Глави на семейства"
+
+msgid "White males"
+msgstr "Бели мъже"
+
+msgid "White females"
+msgstr "Бели жени"
+
+msgid "Colored males"
+msgstr "Цветнокожи мъже"
+
+msgid "Colored females"
+msgstr "Цветнокожи жени"
+
+msgid "Deaf & Dumb"
+msgstr "Глухонеми"
+
+msgid "Foreign Birth"
+msgstr "Родени в чужбина"
+
+msgid "Inhabitants of"
+msgstr "Жители на"
+
+msgid "in"
+msgstr "в"
+
+msgid "of"
+msgstr "от"
+
+msgid "Nativity - United States"
+msgstr "Родени в САЩ"
+
+msgid "Nativity - Germany"
+msgstr "Родени в Германия"
+
+msgid "Nativity - Great Britain"
+msgstr "Родени във Великобритания"
+
+msgid "Nativity - Ireland"
+msgstr "Родени в Ирландия"
+
+msgid "Nativity - France"
+msgstr "Родени във Франция"
+
+msgid "Nativity - British America"
+msgstr "Родени в Британска Америка"
+
+msgid "Nativity - Scandinavian"
+msgstr "Родени в Скандинавия"
+
+msgid "Nativity - Holland"
+msgstr "Родени в Холандия"
+
+msgid "Nativity - All other countries"
+msgstr "Родени във всички други държави"
+
+msgid "Residing in the"
+msgstr "Живущи в"
+
+msgid "Co."
+msgstr "Рота"
+
+msgid "Reg't."
+msgstr "Полк"
+
+msgid "State or Vessel"
+msgstr "Щат или кораб"
+
+msgid "Parents place of birth"
+msgstr "Месторождение на родителите"
+
+msgid "Owned/Rented"
+msgstr "Собствен/нает"
+
+msgid "Free/Mortgaged"
+msgstr "Свободен/ипотекиран"
+
+msgid "Farm/House"
+msgstr "Ферма/къща"
+
+msgid "Certificate Number"
+msgstr "Номер на удостоверението"
+
+msgid "Entry Number"
+msgstr "Номер на вписването"
+
+msgid "Date Registered"
+msgstr "Дата на регистрация"
+
+msgid "Registrar"
+msgstr "Длъжностно лице по гражданско състояние"
+
+msgid "Twin, triplet or other"
+msgstr "Близнак, тризнак или друго"
+
+msgid "No. in order of birth"
+msgstr "Пореден номер по раждане"
+
+msgid "Legitimate"
+msgstr "Законно"
+
+msgid "Date of birth"
+msgstr "Дата на раждане"
+
+msgid "Place of Record"
+msgstr "Място на регистриране"
+
+msgid "Book/Volume"
+msgstr "Книга/том"
+
+msgid "Race/Color"
+msgstr "Раса/цвят на кожата"
+
+msgid ""
+"STOP! If you want this record to be attached to the Parents move to Father."
+msgstr ""
+"СТОП! Ако искате този запис да бъде свързан с родителите, преминете към "
+"„Баща“."
+
+msgid "Mother (Maiden Name)"
+msgstr "Майка (моминско име)"
+
+msgid "Residence of Parents"
+msgstr "Местожителство на родителите"
+
+msgid "By Whom Reported"
+msgstr "Съобщено от"
+
+msgid "Date Recorded"
+msgstr "Дата на регистриране"
+
+msgid "License No."
+msgstr "Разрешително №"
+
+msgid "Date of Marriage"
+msgstr "Дата на брака"
+
+msgid "Married by"
+msgstr "Бракосъчетани от"
+
+msgid "Place of Marriage"
+msgstr "Място на брака"
+
+msgid "Consent given by"
+msgstr "Съгласие, дадено от"
+
+msgid "Bond/Licence"
+msgstr "Гаранция/разрешително"
+
+msgid "Length of Residence"
+msgstr "Продължителност на пребиваването"
+
+msgid "Served in U.S. Military"
+msgstr "Служил във въоръжените сили на САЩ"
+
+msgid "Spouse's Name"
+msgstr "Име на съпруга/та"
+
+msgid "Birth date of deceased"
+msgstr "Дата на раждане на починалия"
+
+msgid "Industry or Business"
+msgstr "Отрасъл или дейност"
+
+msgid "Name of employer"
+msgstr "Име на работодателя"
+
+msgid "Date last worked"
+msgstr "Дата на последна работа"
+
+msgid "Years in this occupation"
+msgstr "Години в тази професия"
+
+msgid "Education Level"
+msgstr "Образователна степен"
+
+msgid "Social Security No."
+msgstr "Номер на социалната осигуровка"
+
+msgid "Place of Burial"
+msgstr "Място на погребението"
+
+msgid "Date of Burial"
+msgstr "Дата на погребението"
+
+msgid "Residence Place"
+msgstr "Местожителство"
+
+msgid "Burial Date"
+msgstr "Дата на погребението"
+
+msgid "Burial Place"
+msgstr "Място на погребението"
+
+msgid "Congressional District"
+msgstr "Избирателен район за Конгреса"
+
+msgid "in the Counties of"
+msgstr "в окръзите"
+
+msgid "in the month of"
+msgstr "през месец"
+
+msgid "Age 1 July 1863"
+msgstr "Възраст към 1 юли 1863"
+
+msgid "White or Colored"
+msgstr "Бял или цветнокож"
+
+msgid "Former Military Service"
+msgstr "Предишна военна служба"
+
+msgid "Station Headquarters"
+msgstr "Седалище на щаба"
+
+msgid "Congr. Dist. of"
+msgstr "Избирателен район за Конгреса на"
+
+msgid "Card (A, B, or C)"
+msgstr "Карта (A, B или C)"
+
+msgid "Serial No."
+msgstr "Сериен №"
+
+msgid "Registration No."
+msgstr "Регистрационен №"
+
+msgid "Order No."
+msgstr "Пореден №"
+
+msgid "Age in yrs."
+msgstr "Възраст в год."
+
+msgid "Home Address"
+msgstr "Домашен адрес"
+
+msgid "Natural-born, Naturalized Citizen, Alien, Noncitizen or citizen Indian"
+msgstr ""
+"Гражданин по рождение, натурализиран гражданин, чужденец, индианец "
+"негражданин или гражданин"
+
+msgid "If not a citizen, of what nation are you a citizen or subject?"
+msgstr "Ако не сте гражданин, на коя държава сте гражданин или поданик?"
+
+msgid "Employer's Name & address"
+msgstr "Име и адрес на работодателя"
+
+msgid "Nearest Relative"
+msgstr "Най-близък роднина"
+
+msgid "Dependants & Address"
+msgstr "Издържани лица и адрес"
+
+msgid ""
+"Have you a father, mother, wife, child under 12, or a sister or brother "
+"under 12, solely dependent on your support (specify which)?"
+msgstr ""
+"Имате ли баща, майка, съпруга, дете под 12 години или сестра или брат под 12 "
+"години, които се издържат изцяло от вас (посочете кои)?"
+
+msgid "What military service have you had? (Branch, Years, Nation or State)"
+msgstr "Каква военна служба сте отбили? (род войска, години, държава или щат)"
+
+msgid "Do you claim exemption from draft (specify grounds)"
+msgstr "Искате ли освобождаване от наборна служба (посочете основанията)"
+
+msgid "Race "
+msgstr "Раса "
+
+msgid "Build / Weight"
+msgstr "Телосложение / тегло"
+
+msgid "Hair Color"
+msgstr "Цвят на косата"
+
+msgid "Bald"
+msgstr "Плешив"
+
+msgid "Disability"
+msgstr "Увреждане"
+
+msgid "Place of Registration"
+msgstr "Място на регистрация"
+
+msgid "Date of Registration"
+msgstr "Дата на регистрация"
+
+msgid "Serial Number"
+msgstr "Сериен номер"
+
+msgid "Order Number"
+msgstr "Пореден номер"
+
+msgid "Registration Card"
+msgstr "Регистрационна карта"
+
+msgid ""
+"Found in lower left corner\n"
+"      D.S.S. Form 1\n"
+"        (Men 21 - 31)\n"
+"      D.S.S. Form 1 (Rev. 6-9-41)\n"
+"        (Men who turned 21 since 1st registration)\n"
+"      D.S.S. Form 1 (Rev. 1/1/42)\n"
+"        (Men born Feb 17, 1897 to Dec 31 1921)\n"
+"      D.S.S. Form 1 (Rev. 4/1/42)\n"
+"        (Men 45-64)\n"
+"      D.S.S. Form 1 (Rev. 6/1/42)\n"
+"        (Men 18-20)\n"
+"      D.S.S. Form 1 (Rev. 11/16/42)\n"
+"        (Men who turned 18 since\n"
+"         previous registration)"
+msgstr ""
+"Намира се в долния ляв ъгъл\n"
+"      D.S.S. Form 1\n"
+"        (мъже на 21 - 31 г.)\n"
+"      D.S.S. Form 1 (Rev. 6-9-41)\n"
+"        (мъже, навършили 21 г. след първата регистрация)\n"
+"      D.S.S. Form 1 (Rev. 1/1/42)\n"
+"        (мъже, родени от 17 февр. 1897 до 31 дек. 1921)\n"
+"      D.S.S. Form 1 (Rev. 4/1/42)\n"
+"        (мъже на 45-64 г.)\n"
+"      D.S.S. Form 1 (Rev. 6/1/42)\n"
+"        (мъже на 18-20 г.)\n"
+"      D.S.S. Form 1 (Rev. 11/16/42)\n"
+"        (мъже, навършили 18 г. след\n"
+"         предишната регистрация)"
+
+msgid "(1) First, Middle, Last"
+msgstr "(1) Собствено, бащино, фамилно име"
+
+msgid "Place of Residence"
+msgstr "Местожителство"
+
+msgid ""
+"(2) Address or Place of Residence\n"
+" No. and street or R.F.D. No., Town, County, State"
+msgstr ""
+"(2) Адрес или местожителство\n"
+" № и улица или № на селски пощенски маршрут (R.F.D.), град, окръг, щат"
+
+msgid "Mailing Address"
+msgstr "Пощенски адрес"
+
+msgid ""
+" Not used on D.S.S. Form 1\n"
+" (3) Used on all other forms"
+msgstr ""
+" Не се използва в D.S.S. Form 1\n"
+" (3) Използва се във всички други формуляри"
+
+msgid "Telephone"
+msgstr "Телефон"
+
+msgid ""
+"(3) On D.S.S. Form 1\n"
+"(4) On all other forms"
+msgstr ""
+"(3) В D.S.S. Form 1\n"
+"(4) Във всички други формуляри"
+
+msgid ""
+"(4) On D.S.S. Form 1\n"
+"(5) On all other forms"
+msgstr ""
+"(4) В D.S.S. Form 1\n"
+"(5) Във всички други формуляри"
+
+msgid "(Below Age in Years)"
+msgstr "(под възрастта в години)"
+
+msgid ""
+"(5) On D.S.S. Form 1\n"
+"(6) On all other forms"
+msgstr ""
+"(5) В D.S.S. Form 1\n"
+"(6) Във всички други формуляри"
+
+msgid "Country of Citizenship"
+msgstr "Държава на гражданство"
+
+msgid ""
+"(6) On D.S.S. Form 1\n"
+"Not used on other forms"
+msgstr ""
+"(6) В D.S.S. Form 1\n"
+"Не се използва в други формуляри"
+
+msgid "Who will always know your address (Name & Address)"
+msgstr "Кой винаги ще знае адреса ви (име и адрес)"
+
+msgid ""
+"(7 & 9) On D.S.S. Form 1\n"
+"(7) On all but D.S.S. Form 1 (Rev. 6-9-41)\n"
+"(8) On D.S.S. Form 1 (Rev. 6-9-41)"
+msgstr ""
+"(7 и 9) В D.S.S. Form 1\n"
+"(7) Във всички освен D.S.S. Form 1 (Rev. 6-9-41)\n"
+"(8) В D.S.S. Form 1 (Rev. 6-9-41)"
+
+msgid "Relationship "
+msgstr "Роднинска връзка "
+
+msgid "(8) Only on D.S.S. Form 1"
+msgstr "(8) Само в D.S.S. Form 1"
+
+msgid "Occupation "
+msgstr "Професия "
+
+msgid "(7) Only on D.S.S. Form 1 (Rev. 6-9-41)"
+msgstr "(7) Само в D.S.S. Form 1 (Rev. 6-9-41)"
+
+msgid ""
+"(10) On D.S.S. Form 1\n"
+"(9) On D.S.S. Form 1 (Rev. 6-9-41)\n"
+"(8) on all others forms"
+msgstr ""
+"(10) В D.S.S. Form 1\n"
+"(9) В D.S.S. Form 1 (Rev. 6-9-41)\n"
+"(8) Във всички други формуляри"
+
+msgid "Place of employment or business"
+msgstr "Място на работа или дейност"
+
+msgid ""
+"(11) On D.S.S. Form 1\n"
+"(10) On D.S.S. Form 1 (Rev. 6-9-41)\n"
+"(9) on all others forms"
+msgstr ""
+"(11) В D.S.S. Form 1\n"
+"(10) В D.S.S. Form 1 (Rev. 6-9-41)\n"
+"(9) Във всички други формуляри"
+
+msgid ""
+"White\n"
+"Negro\n"
+"Oriental\n"
+"Indian\n"
+"Filipino"
+msgstr ""
+"Бял\n"
+"Негър\n"
+"Ориенталец\n"
+"Индианец\n"
+"Филипинец"
+
+msgid "Complexion"
+msgstr "Тен"
+
+msgid ""
+"Sallow\n"
+"Light\n"
+"Ruddy\n"
+"Dark\n"
+"Freckled\n"
+"Light brown\n"
+"Dark brown\n"
+"Black"
+msgstr ""
+"Бледожълт\n"
+"Светъл\n"
+"Румен\n"
+"Тъмен\n"
+"Луничав\n"
+"Светлокафяв\n"
+"Тъмнокафяв\n"
+"Черен"
+
+msgid "Eyes"
+msgstr "Очи"
+
+msgid ""
+"Blue\n"
+"Gray\n"
+"Hazel\n"
+"Brown\n"
+"Black"
+msgstr ""
+"Сини\n"
+"Сиви\n"
+"Лешникови\n"
+"Кафяви\n"
+"Черни"
+
+msgid "Hair"
+msgstr "Коса"
+
+msgid ""
+"Blonde\n"
+"Red\n"
+"Brown\n"
+"Black\n"
+"Gray\n"
+"Bald"
+msgstr ""
+"Руса\n"
+"Рижа\n"
+"Кестенява\n"
+"Черна\n"
+"Сива\n"
+"Плешив"
+
+msgid "Other characteristics"
+msgstr "Други белези"
+
+msgid "Date entered"
+msgstr "Дата на постъпване"
+
+msgid "Place entered"
+msgstr "Място на постъпване"
+
+msgid "Term of enlistment"
+msgstr "Срок на службата"
+
+msgid "Eye color"
+msgstr "Цвят на очите"
+
+msgid "Hair color"
+msgstr "Цвят на косата"
+
+msgid "Rank in"
+msgstr "Чин при постъпване"
+
+msgid "Branch"
+msgstr "Род войска"
+
+msgid "Regiment/Unit/Ship"
+msgstr "Полк/поделение/кораб"
+
+msgid "Service Number"
+msgstr "Служебен номер"
+
+msgid "No. of enlistment"
+msgstr "Брой постъпвания"
+
+msgid "Date discharged"
+msgstr "Дата на уволнение"
+
+msgid "Place discharged"
+msgstr "Място на уволнение"
+
+msgid "Rank out"
+msgstr "Чин при уволнение"
+
+msgid "Industry/Employer"
+msgstr "Отрасъл/работодател"
+
+msgid "Residents Status"
+msgstr "Статус на пребиваване"
+
+msgid "Town or City"
+msgstr "Град или село"
+
+msgid "Where Born"
+msgstr "Място на раждане"
+
+msgid "Comments"
+msgstr "Забележки"
+
+msgid "Place of Work"
+msgstr "Месторабота"
+
+msgid "Years at current residence"
+msgstr "Години на настоящия адрес"
+
+msgid "Previous residence"
+msgstr "Предишно местожителство"
+
+msgid "Children Living"
+msgstr "Живи деца"
+
+msgid "Children Dead"
+msgstr "Починали деца"
+
+msgid "Year stayed in parish"
+msgstr "Година на установяване в енорията"
+
+msgid "Previous Residence"
+msgstr "Предишно местожителство"
+
+msgid "Income"
+msgstr "Доход"
+
+msgid "Assets"
+msgstr "Имущество"
+
+msgid "State Tax"
+msgstr "Държавен данък"
+
+msgid "Council"
+msgstr "Общински данък"
+
+msgid "Residence on 5 Nov 1924"
+msgstr "Местожителство на 5 ноем. 1924 г."
+
+msgid "Stay on 5 Nov 1929"
+msgstr "Пребиваване на 5 ноем. 1929 г."
+
+msgid "Date Married"
+msgstr "Дата на брака"
+
+msgid "Event Place (Original)"
+msgstr "Място на събитието (оригинал)"
+
+msgid "Birth Year (Estimated)"
+msgstr "Година на раждане (приблизително)"
+
+msgid "Spouse's Gender"
+msgstr "Пол на съпруга/та"
+
+msgid "Spouse's Age"
+msgstr "Възраст на съпруга/та"
+
+msgid "Spouse's Birth Year (Estimated)"
+msgstr "Година на раждане на съпруга/та (приблизително)"
+
+msgid "Spouse's Father's Name"
+msgstr "Име на бащата на съпруга/та"
+
+msgid "Spouse's Mother's Name"
+msgstr "Име на майката на съпруга/та"
+
+msgid "Record Number"
+msgstr "Номер на записа"
+
+msgid "Volume"
+msgstr "Том"
+
+msgid "Volume Beginning Year"
+msgstr "Начална година на тома"
+
+msgid "Volume Ending Year"
+msgstr "Крайна година на тома"
+
+msgid "Can read and write"
+msgstr "Може да чете и пише"
+
+msgid "Military"
+msgstr "Военна служба"
+
+msgid "Taxes"
+msgstr "Данъци"
+
+msgid "Type of roof"
+msgstr "Вид покрив"
+
+msgid "Arrived since"
+msgstr "Живее тук от"
+
+msgid "Registration District"
+msgstr "Регистрационен район"
+
+msgid "Administrative Area"
+msgstr "Административна област"
+
+msgid "County/Administrative Area"
+msgstr "Графство/административна област"
+
+msgid "Banns/Licence"
+msgstr "Оглашение/разрешение"
+
+msgid "Deceased"
+msgstr "Починал"
+
+msgid "Maiden surname of woman who was married"
+msgstr "Моминска фамилия на омъжената жена"
+
+msgid "Usual Address"
+msgstr "Обичаен адрес"
+
+msgid "City or Borough"
+msgstr "Град или градски окръг"
+
+msgid "Parish or Township"
+msgstr "Енория или тауншип"
+
+msgid "NAMES of each Person who abode therein the preceding Night."
+msgstr "ИМЕНА на всяко лице, пренощувало там предишната нощ."
+
+msgid ""
+"AGE, rounded down to the nearest five years for those aged fifteen or over."
+msgstr ""
+"ВЪЗРАСТ, закръглена надолу до най-близките пет години за навършилите "
+"петнадесет или повече."
+
+msgid "PROFESSION, TRADE, EMPLOYMENT or of INDEPENDENT MEANS."
+msgstr "ПРОФЕСИЯ, ЗАНАЯТ, РАБОТА или СОБСТВЕНИ СРЕДСТВА."
+
+msgid ""
+"Whether Born in same County (Y or N), Scotland (S), Ireland (I) or Foreign "
+"Parts (P)."
+msgstr ""
+"Дали е роден в същото графство (Y или N), в Шотландия (S), в Ирландия (I) "
+"или в чужбина (P)."
+
+msgid "Ecclesiastical District"
+msgstr "Църковен район"
+
+msgid ""
+"Name and Surname of each Person who abode in the house, on the Night of the "
+"30th March, 1851"
+msgstr ""
+"Име и фамилия на всяко лице, пренощувало в къщата в нощта на 30 март 1851 г."
+
+msgid "Relation to Head of Family"
+msgstr "Отношение към главата на семейството"
+
+msgid "Rank, Profession or Occupation"
+msgstr "Положение, професия или занятие"
+
+msgid "Whether Blind or Deaf and Dumb"
+msgstr "Дали е сляп или глухоням"
+
+msgid "City or Municipal Borough"
+msgstr "Град или общински окръг"
+
+msgid "Municipal Ward"
+msgstr "Общински район"
+
+msgid "Parliamentary Borough"
+msgstr "Парламентарен окръг"
+
+msgid "Hamlet or Tything"
+msgstr "Махала или десетина"
+
+msgid "Name and Surname of each Person"
+msgstr "Име и фамилия на всяко лице"
+
+msgid "Rank, Profession of Occupation"
+msgstr "Положение, професия или занятие"
+
+msgid "Whether Blind, or Deaf-and-Dumb"
+msgstr "Дали е сляп или глухоням"
+
+msgid "Civil Parish or Township"
+msgstr "Гражданска енория или тауншип"
+
+msgid "Village or Hamlet"
+msgstr "Село или махала"
+
+msgid "Local Board or Improvement Commissioners District"
+msgstr "Район на местен съвет или на комисия по благоустройство"
+
+msgid "NAME and Surname of each Person"
+msgstr "ИМЕ и фамилия на всяко лице"
+
+msgid "RELATION to Head of Family"
+msgstr "ОТНОШЕНИЕ към главата на семейството"
+
+msgid "CONDITION"
+msgstr "СЕМЕЙНО ПОЛОЖЕНИЕ"
+
+msgid "AGE of"
+msgstr "ВЪЗРАСТ на"
+
+msgid "Rank, Profession or OCCUPATION"
+msgstr "Положение, професия или ЗАНЯТИЕ"
+
+msgid ""
+"Whether\n"
+"1. Deaf-and-Dumb\n"
+"2. Blind\n"
+"3. Imbecile or Idiot\n"
+"4. Lunatic"
+msgstr ""
+"Дали е\n"
+"1. глухоням\n"
+"2. сляп\n"
+"3. слабоумен или малоумен\n"
+"4. душевноболен"
+
+msgid "Town, Village or Hamlet"
+msgstr "Град, село или махала"
+
+msgid "Urban Sanitary District"
+msgstr "Градски санитарен район"
+
+msgid "Rural Sanitary District"
+msgstr "Селски санитарен район"
+
+msgid "Ecclesiastical Parish or District"
+msgstr "Църковна енория или район"
+
+msgid "CONDITION as to Marriage"
+msgstr "СЕМЕЙНО ПОЛОЖЕНИЕ"
+
+msgid "AGE last Birthday of"
+msgstr "ВЪЗРАСТ при последния рожден ден на"
+
+msgid ""
+"If\n"
+"(1) Deaf-and-Dumb\n"
+"(2) Blind\n"
+"(3) Imbecile or Idiot\n"
+"(4) Lunatic"
+msgstr ""
+"Ако е\n"
+"(1) глухоням\n"
+"(2) сляп\n"
+"(3) слабоумен или малоумен\n"
+"(4) душевноболен"
+
+msgid "Administrative County"
+msgstr "Административно графство"
+
+msgid "Civil Parish"
+msgstr "Гражданска енория"
+
+msgid "Municipal Borough"
+msgstr "Общински окръг"
+
+msgid "Parliamentary Borough or Division"
+msgstr "Парламентарен окръг или избирателен район"
+
+msgid "PROFESSION or OCCUPATION"
+msgstr "ПРОФЕСИЯ или ЗАНЯТИЕ"
+
+msgid "Neither"
+msgstr "Нито едното"
+
+msgid "Neither Employer nor Employed"
+msgstr "Нито работодател, нито нает работник"
+
+msgid ""
+"If\n"
+"(1) Deaf-and-Blind\n"
+"(2) Blind\n"
+"(3) Lunatic, Imbecile or Idiot"
+msgstr ""
+"Ако е\n"
+"(1) глухоням\n"
+"(2) сляп\n"
+"(3) душевноболен, слабоумен или малоумен"
+
+msgid "Ecclesiastical Parish"
+msgstr "Църковна енория"
+
+msgid "County Borough, Municipal Borough, or Urban District"
+msgstr "Градско графство, общински окръг или градски район"
+
+msgid "Ward of Municipal Borough or of Urban District"
+msgstr "Район на общински окръг или на градски район"
+
+msgid "Rural District"
+msgstr "Селски район"
+
+msgid "Town or Village or Hamlet"
+msgstr "Град, село или махала"
+
+msgid "Condition as to Marriage"
+msgstr "Семейно положение"
+
+msgid "Age last Birthday of"
+msgstr "Възраст при последния рожден ден на"
+
+msgid "PROFESSION OR OCCUPATION"
+msgstr "ПРОФЕСИЯ ИЛИ ЗАНЯТИЕ"
+
+msgid "Work Type"
+msgstr "Вид работа"
+
+msgid "Employer, Worker or Own Account"
+msgstr "Работодател, работник или за своя сметка"
+
+msgid "At Home"
+msgstr "У дома"
+
+msgid "If Working at Home"
+msgstr "Ако работи у дома"
+
+msgid ""
+"If\n"
+"(1) Deaf and Dumb\n"
+"(2) Blind\n"
+"(3) Lunatic\n"
+"(4) Imbecile, feeble-minded"
+msgstr ""
+"Ако е\n"
+"(1) глухоням\n"
+"(2) сляп\n"
+"(3) душевноболен\n"
+"(4) слабоумен, малоумен"
+
+msgid "Registration Sub-District"
+msgstr "Регистрационен подрайон"
+
+msgid "Enumeration District"
+msgstr "Преброителен участък"
+
+msgid "Number of Rooms"
+msgstr "Брой стаи"
+
+msgid "NAME AND SURNAME"
+msgstr "ИМЕ И ФАМИЛИЯ"
+
+msgid "RELATIONSHIP to Head of Family"
+msgstr "ОТНОШЕНИЕ към главата на семейството"
+
+msgid "AGE (last Birthday)"
+msgstr "ВЪЗРАСТ (при последния рожден ден)"
+
+msgid ""
+"\"Single,\" \"Married,\" \"Widower,\" or \"Widow,\" for all persons aged 15 "
+"years and upwards."
+msgstr ""
+"„Неженен/неомъжена“, „женен/омъжена“, „вдовец“ или „вдовица“ за всички лица "
+"на 15 и повече години."
+
+msgid "Completed Years the present Marriage has lasted."
+msgstr "Навършени години на настоящия брак."
+
+msgid "Children Total"
+msgstr "Общо деца"
+
+msgid "Total Children Born Alive."
+msgstr "Общо родени живи деца."
+
+msgid "Children still Living."
+msgstr "Още живи деца."
+
+msgid "Children Died"
+msgstr "Починали деца"
+
+msgid "Children who have Died."
+msgstr "Деца, които са починали."
+
+msgid "Industry or Service with which worker is connected."
+msgstr "Отрасъл или услуга, с които е свързан работникът."
+
+msgid "Whether Employer, Worker or Working on Own Account"
+msgstr "Дали е работодател, работник или работи за своя сметка"
+
+msgid "Whether Working at Home"
+msgstr "Дали работи у дома"
+
+msgid "BIRTHPLACE of every Person."
+msgstr "МЯСТО НА РАЖДАНЕ на всяко лице."
+
+msgid "NATIONALITY of every Person born in a Foreign Country."
+msgstr "НАЦИОНАЛНОСТ на всяко лице, родено в чужда страна."
+
+msgid "INFIRMITY"
+msgstr "НЕДЪГ"
+
+msgid "NAME and SURNAME"
+msgstr "ИМЕ и ФАМИЛИЯ"
+
+msgid "RELATIONSHIP to Head of Household"
+msgstr "РОДНИНСКА ВРЪЗКА с главата на домакинството"
+
+msgid "AGE years"
+msgstr "ВЪЗРАСТ в години"
+
+msgid "Age Months"
+msgstr "Възраст в месеци"
+
+msgid "AGE months"
+msgstr "ВЪЗРАСТ в месеци"
+
+msgid "SEX"
+msgstr "ПОЛ"
+
+msgid "MARRIAGE or ORPHANHOOD"
+msgstr "БРАК или СИРАЧЕСТВО"
+
+msgid ""
+"If attending a School or any kind of Educational Institution for the purpose "
+"of receiving Instruction"
+msgstr "Ако посещава училище или друго учебно заведение с цел обучение"
+
+msgid ""
+"State here the precise branch of Profession, Trade, Manufacture, Service, &c."
+msgstr ""
+"Посочете тук точния клон на професията, занаята, производството, услугата и "
+"т.н."
+
+msgid "Number of living children"
+msgstr "Брой живи деца"
+
+msgid "Total number under sixteen years of age. If none write \"None.\""
+msgstr "Общ брой под шестнадесет години. Ако няма, напишете „Няма“."
+
+msgid "Ages of living children"
+msgstr "Възраст на живите деца"
+
+msgid "For each child place a X in the column corresponding to its age."
+msgstr "За всяко дете поставете X в колоната, отговаряща на възрастта му."
+
+msgid "E.D. Letter Code"
+msgstr "Буквен код на преброителния район"
+
+msgid "Borough, U.D. or R.D."
+msgstr "Градска община, градски или селски район"
+
+msgid "Registration District and Sub-district"
+msgstr "Регистрационен район и подрайон"
+
+msgid "SURNAMES and OTHER NAMES."
+msgstr "ФАМИЛИИ и ДРУГИ ИМЕНА."
+
+msgid "O, V, S, P or I"
+msgstr "O, V, S, P или I"
+
+msgid "M or F"
+msgstr "M или F"
+
+msgid "S, M, W or D."
+msgstr "S, M, W или D."
+
+msgid "PERSONAL OCCUPATION"
+msgstr "ЛИЧНА ПРОФЕСИЯ"
+
+msgid "Instructions"
+msgstr "Указания"
+
+msgid "See INSTRUCTIONS"
+msgstr "Вижте УКАЗАНИЯТА"
+
+msgid "Language Spoken"
+msgstr "Говорим език"
+
+msgid "LANGUAGE SPOKEN."
+msgstr "ГОВОРИМ ЕЗИК."
+
+msgid "GROS Data"
+msgstr "Данни на GROS"
+
+msgid "Born in County"
+msgstr "Роден в графството"
+
+msgid "Foreigner, Born England or Ireland"
+msgstr "Чужденец, роден в Англия или Ирландия"
+
+msgid "Quoad Sacra Parish"
+msgstr "Църковна енория (Quoad Sacra)"
+
+msgid "Parliamentary Burgh"
+msgstr "Парламентарен бърг"
+
+msgid "Royal Burgh"
+msgstr "Кралски бърг"
+
+msgid "Town or Village"
+msgstr "Град или село"
+
+msgid "House Schedule No"
+msgstr "№ на домакинския лист"
+
+msgid "Relation to Head"
+msgstr "Връзка с главата"
+
+msgid "Blind, or Deaf and Dumb"
+msgstr "Сляп или глухоням"
+
+msgid "No. Of Schedule"
+msgstr "№ на листа"
+
+msgid "Road, Street, etc, and No. or Name of House"
+msgstr "Път, улица и т.н. и № или име на къщата"
+
+msgid "House Inhabited"
+msgstr "Обитавана къща"
+
+msgid "House U or B"
+msgstr "Къща U или B"
+
+msgid "Rank, Profession, or Occupation"
+msgstr "Ранг, професия или занятие"
+
+msgid "Whether Blind, or Deaf and Dumb"
+msgstr "Дали е сляп или глухоням"
+
+msgid "No. of Children from 5 to 13 attending School"
+msgstr "Брой деца от 5 до 13 години, посещаващи училище"
+
+msgid "No. of Rooms with one or more Windows"
+msgstr "Брой стаи с един или повече прозорци"
+
+msgid "Police Burgh"
+msgstr "Полицейски бърг"
+
+msgid "Whether 1. Deaf and Dumb, 2. Blind, 3. Imbecile or Idiot 4. Lunatic"
+msgstr "Дали е 1. глухоням, 2. сляп, 3. слабоумен или идиот, 4. душевноболен"
+
+msgid "School Board District"
+msgstr "Район на училищното настоятелство"
+
+msgid "School board District"
+msgstr "Район на училищното настоятелство"
+
+msgid "Parliamentary Division"
+msgstr "Парламентарен избирателен район"
+
+msgid "Municipal Burgh"
+msgstr "Общински бърг"
+
+msgid "Burgh Ward"
+msgstr "Квартал на бърга"
+
+msgid "Island"
+msgstr "Остров"
+
+msgid "Gaellic or G. & E."
+msgstr "Гелски или гелски и английски"
+
+msgid "Parish Ward"
+msgstr "Квартал на енорията"
+
+msgid "Profession or Occupation"
+msgstr "Професия или занятие"
+
+msgid "Employer, Worker or on Own Account"
+msgstr "Работодател, работник или за своя сметка"
+
+msgid "Working at Home"
+msgstr "Работи у дома"
+
+msgid "District Electoral Division"
+msgstr "Избирателен район"
+
+msgid "No. on Form B"
+msgstr "№ във формуляр B"
+
+msgid "\"Read and Write\", \"Read\" or \"Cannot Read\""
+msgstr "„Чете и пише“, „Чете“ или „Не може да чете“"
+
+msgid ""
+"\"Irish\" or \"Irish & English\", in other cases no entry should be made"
+msgstr ""
+"„Ирландски“ или „Ирландски и английски“, в останалите случаи не се попълва"
+
+msgid ""
+"\"Deaf and Dumb\", \"Dumb only\", \"Blind\", \"Imbecile or Idiot\", or "
+"\"Lunatic\""
+msgstr ""
+"„Глухоням“, „Само ням“, „Сляп“, „Слабоумен или идиот“ или „Душевноболен“"
+
+msgid "Poor Law Union"
+msgstr "Съюз по Закона за бедните"
+
+msgid "Barony"
+msgstr "Барония"
+
+msgid "Urban District"
+msgstr "Градски район"
+
+msgid "Head of Family"
+msgstr "Глава на семейството"
+
+msgid "Total Children"
+msgstr "Общо деца"
+
+msgid "Children born alive to present Marriage"
+msgstr "Деца, родени живи от настоящия брак"

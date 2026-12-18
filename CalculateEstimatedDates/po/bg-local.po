@@ -2,22 +2,24 @@ msgid ""
 msgstr ""
 "Project-Id-Version: GRAMPS 3.2.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-02-16 15:10-0800\n"
-"PO-Revision-Date: 2010-03-03 01:10+0200\n"
-"Last-Translator: Boril Gourinov <boril.gourinov@gmail.com>\n"
-"Language-Team: Bulgarian <dict@fsa-bg.org>\n"
+"POT-Creation-Date: 2026-06-02 12:49-0700\n"
+"PO-Revision-Date: 2026-12-03 09:51+0000\n"
+"Last-Translator: Vladimir Korichkov "
+"<vladimir.korichkov@users.noreply.hosted.weblate.org>\n"
+"Language-Team: Bulgarian <https://hosted.weblate.org/projects/gramps-project/"
+"addons/bg/>\n"
 "Language: bg\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: KBabel 1.11.4\n"
-"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2026.12.1.dev0\n"
 "X-Poedit-Language: Bulgarian\n"
 "X-Poedit-Country: BULGARIA\n"
 "X-Poedit-SourceCharset: utf-8\n"
 
 msgid "Select filter to restrict people"
-msgstr "Създаване на филтър за ограничаване на хората"
+msgstr "Изберете филтър за ограничаване на хората"
 
 msgid "Calculated Date Estimates"
 msgstr "Изчислени приблизителни дати"
@@ -26,56 +28,58 @@ msgid "Source to remove and/or add"
 msgstr "Източник за премахване и/или добавяне"
 
 msgid "Remove previously added events, notes, and source"
-msgstr "Премахване на предишно създадени дати"
+msgstr "Премахване на добавените преди това събития, бележки и източник"
 
 msgid ""
 "Remove calculated events, notes, and source; occurs immediately on Execute"
-msgstr "Премахва изчислените събития, бележки и източници веднага след Изпълни"
+msgstr ""
+"Премахва изчислените събития, бележки и източник; изпълнява се веднага при "
+"„Изпълнение“"
 
 msgid "Do not add birth events"
-msgstr "Не се добавят раждания"
+msgstr "Без добавяне на събития за раждане"
 
 msgid "Add birth events without dates"
-msgstr "Добавя раждане без дата"
+msgstr "Добавяне на събития за раждане без дати"
 
 msgid "Add birth events with dates"
-msgstr "Добавя раждане с дата"
+msgstr "Добавяне на събития за раждане с дати"
 
 msgid "Add a birth events with or without estimated dates"
-msgstr "Прибавя раждане с или без оценъчни дати"
+msgstr "Добавяне на събития за раждане с или без приблизителни дати"
 
 msgid "Do not add death events"
-msgstr "Да не се добавят умирания"
+msgstr "Без добавяне на събития за смърт"
 
 msgid "Add death events without dates"
-msgstr "Добавя смърт без дата"
+msgstr "Добавяне на събития за смърт без дати"
 
 msgid "Add death events with dates"
-msgstr "Добавя смърт с дата"
+msgstr "Добавяне на събития за смърт с дати"
 
 msgid "Add death events with or without estimated dates"
-msgstr "Прибавя смърт с или без оценъчни дати"
+msgstr "Добавяне на събития за смърт с или без приблизителни дати"
 
 msgid "Maximum age"
 msgstr "Максимална възраст"
 
 msgid "Maximum age that one can live to"
-msgstr "Максимална възраст, до която човек може да достигне"
+msgstr "Най-голямата възраст, до която може да доживее човек"
 
 msgid "Maximum age difference between siblings"
-msgstr "Максимална разлика във възрастта между братята/сестрите"
+msgstr "Най-голяма разлика във възрастта между братя и сестри"
 
 msgid "Average years between two generations"
-msgstr "Средно години между две поколения"
+msgstr "Средна разлика в години между две поколения"
 
 msgid "Estimated Dates"
-msgstr "Приблизителна дата"
+msgstr "Приблизителни дати"
 
 msgid "Approximate (about)"
 msgstr "Приблизително (около)"
 
 msgid "Extremes (after and before)"
-msgstr "Крайно (след и преди)"
+msgstr "Крайни граници (след и преди)"
 
 msgid "Dates on events are either about or after/before"
 msgstr "Датите на събитията са около или след/преди"
@@ -99,24 +103,23 @@ msgid ""
 "You may have to run the tool repeatedly (without removing previous events) "
 "to add all of the events possible."
 msgstr ""
-"Инструмента „Изчисляване на приблизителни дати“ се използваза да се добавят "
-"раждане и смърт на хора на които тези събития липсват.\n"
+"Инструментът „Изчисляване на приблизителни дати“ добавя и премахва събития "
+"за раждане и смърт на хора, при които тези събития липсват.\n"
 "\n"
 "Използване:\n"
-"1. Отидете на листа Настройки\n"
-"2. Изберете [ ] Премахване за да се премахнат предишните приблизителни "
-"оценки\n"
-"3. Изберете „Добаване на дата“ за да се изчислят прблизителни дати\n"
-"4. Щракнете „Изпълни“\n"
-"5. Изберете хора на които да седобавят събитията\n"
-"6. Щракнете „Добавяне на избраните събития“\n"
+"1. Отидете в раздела „Опции“\n"
+"2. Отметнете [ ] „Премахване“, за да премахнете предишните оценки\n"
+"3. Изберете опциите за добавяне на дати за събития със или без дати\n"
+"4. Щракнете „Изпълнение“\n"
+"5. Изберете хората, на които да се добавят събития\n"
+"6. Щракнете бутона „Добавяне на избраните събития“, за да ги създадете\n"
 "\n"
-"ЗАБЕЛЕЖКА: ако решите да направите дадено събитие постоянно го махнете от "
-"източника. Иначе то ще бъде премахнато следващият път, когато автоматично "
+"ЗАБЕЛЕЖКА: ако решите да направите дадено събитие постоянно, премахнете го "
+"от източника. Иначе то ще бъде премахнато следващия път, когато автоматично "
 "премахвате тези събития.\n"
 "\n"
-"Може да се наложи да пускате инструмента няколкократно, без да премахвате "
-"предните събития, за да добавите всички възможни събития."
+"Може да се наложи да пуснете инструмента няколко пъти (без да премахвате "
+"предишните събития), за да добавите всички възможни събития."
 
 msgid "Calculate Estimated Dates"
 msgstr "Изчисляване на приблизителните дати"
@@ -125,54 +128,58 @@ msgid "Select All"
 msgstr "Избор на всичко"
 
 msgid "Select None"
-msgstr "Избор на нищо"
+msgstr "Без избор"
 
 msgid "Toggle Selection"
 msgstr "Обръщане на избора"
 
 msgid "Add Selected Events"
-msgstr "Добавяне на избраните на събития"
+msgstr "Добавяне на избраните събития"
 
 msgid "Remove Events, Notes, and Source and Reselect Data"
-msgstr "Премахва събития, бележки и източници и преизбира информацията"
+msgstr "Премахване на събития, бележки и източник и повторен избор на данни"
 
 msgid ""
 "Are you sure you want to remove previous events, notes, and source and "
 "reselect data?"
 msgstr ""
-"Сигурни ли сте, че искате да премахнете предишните събития,бележки и "
-"източници и да преизберете информацията?"
+"Сигурни ли сте, че искате да премахнете предишните събития, бележки и "
+"източник и да изберете данните отново?"
 
 msgid "Remove and Run Select Again"
-msgstr "Премахва и стартира на избора отново"
+msgstr "Премахване и нов избор"
 
 msgid "Reselect Data"
-msgstr "Преизбиране на информация"
+msgstr "Повторен избор на данни"
 
 msgid "Are you sure you want to reselect data?"
-msgstr "Сигурни ли сте, че искате да изберете отново информацията?"
+msgstr "Сигурни ли сте, че искате да изберете данните отново?"
 
 msgid "Run Select Again"
-msgstr "Започва избора отново"
+msgstr "Нов избор"
 
 msgid "Evidence"
-msgstr "Свидетелства"
+msgstr "Доказателство"
 
 msgid "Relative"
-msgstr "Роднини"
+msgstr "Роднина"
 
 msgid "Processing...\n"
-msgstr "Тече обработка...\n"
+msgstr "Обработване…\n"
 
 msgid "Removing old estimations... "
-msgstr "Премахване на старите преценки... "
+msgstr "Премахване на старите оценки… "
 
 #, python-format
 msgid "Removing '%s'..."
-msgstr "Премахване „%s“..."
+msgstr "Премахване на „%s“…"
 
 msgid "done!\n"
 msgstr "готово!\n"
+
+#, python-format
+msgid "Skipped %d people due to errors (see log).\n"
+msgstr "Пропуснати са %d лица поради грешки (вижте дневника).\n"
 
 msgid ""
 "Selecting... \n"
@@ -182,13 +189,13 @@ msgstr ""
 "\n"
 
 msgid "Add birth and death events"
-msgstr "Добавяне на ново събитие"
+msgstr "Добавяне на събития за раждане и смърт"
 
 msgid "Add birth event"
-msgstr "лисващо раждане"
+msgstr "Добавяне на събитие за раждане"
 
 msgid "Add death event"
-msgstr "Добавяне на ново събитие"
+msgstr "Добавяне на събитие за смърт"
 
 msgid "No events to be added."
 msgstr "Няма събития за добавяне."
@@ -198,39 +205,43 @@ msgstr "Избиране... "
 
 #, python-format
 msgid "Adding events '%s'..."
-msgstr "Добавяне на събития „%s“..."
+msgstr "Добавяне на събития „%s“…"
 
 #, python-format
 msgid "Added birth event based on %(evidence)s, from %(name)s"
-msgstr "Добавено е раждане основано на %(evidence)s, от %(name)s"
+msgstr "Добавено е раждане въз основа на %(evidence)s, от %(name)s"
 
 #, python-format
 msgid "Added birth event based on %s"
-msgstr "Добавено е раждане на %s"
+msgstr "Добавено е раждане въз основа на %s"
 
 msgid "Estimated birth date"
 msgstr "Приблизителна дата на раждане"
 
 #, python-format
 msgid "Added death event based on %(evidence)s, from %(person)s"
-msgstr "Добавена е смърт основана на%(evidence)s, от %(person)s"
+msgstr "Добавена е смърт въз основа на %(evidence)s, от %(person)s"
 
 #, python-format
 msgid "Added death event based on %s"
-msgstr "Добавена е смърт на %s"
+msgstr "Добавена е смърт въз основа на %s"
 
 msgid "Estimated death date"
-msgstr "Приблизителна дата на смъртта"
+msgstr "Приблизителна дата на смърт"
 
 msgid " Done! Committing..."
-msgstr " Готово! Съхраняване..."
+msgstr " Готово! Запазване…"
 
 #, python-format
 msgid "Added %d events."
-msgstr "Добавени %d събития."
+msgstr "Добавени са %d събития."
+
+#, python-format
+msgid " (Skipped %d rows due to errors; see log.)"
+msgstr " (Пропуснати са %d реда поради грешки; вижте дневника.)"
 
 msgid "Estimated date"
 msgstr "Приблизителна дата"
 
 msgid "Calculates estimated dates for birth and death."
-msgstr "Изчисляване на приблизителните дати за раждане и смърт."
+msgstr "Изчислява приблизителни дати на раждане и смърт."

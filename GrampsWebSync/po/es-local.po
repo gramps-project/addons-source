@@ -3,8 +3,9 @@ msgstr ""
 "Project-Id-Version: GRAMPS 3.1\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-09-08 13:30-0700\n"
-"PO-Revision-Date: 2026-07-24 05:14+0000\n"
-"Last-Translator: Juan Saavedra <jcsaaver@gmail.com>\n"
+"PO-Revision-Date: 2026-12-18 12:51+0000\n"
+"Last-Translator: \"Fco. Javier F. Serrador\" "
+"<fserrador@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Spanish <https://hosted.weblate.org/projects/gramps-project/"
 "addons/es/>\n"
 "Language: es\n"
@@ -12,7 +13,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.8.dev0\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 msgid "Gramps Web Sync"
 msgstr "Sincronizar Web de Gramps"
@@ -21,11 +22,58 @@ msgid "Synchronizes a local database with a Gramps Web instance."
 msgstr ""
 "Sincroniza una base de datos local con una instancia de la Web de Gramps."
 
+msgid "_Try again"
+msgstr "_Probar de nuevo"
+
+msgid "C_onnect"
+msgstr "C_onectar"
+
+msgid "Forget this server?"
+msgstr "¿Olvido este servidor?"
+
+msgid ""
+"The address, user name and password stored for this server will be removed, "
+"along with the record of when this family tree last synchronized with it. "
+"The next synchronization will compare the two trees from scratch."
+msgstr ""
+"Se eliminarán la dirección, el nombre de usuario y la contraseña almacenados "
+"para este servidor, junto con el registro de la última sincronización de "
+"este árbol genealógico con él. La próxima sincronización comparará ambos "
+"árboles desde cero."
+
+msgid "Forget"
+msgstr "Olvidar"
+
+msgid ""
+"These credentials were last used with a different family tree. Check the "
+"server before continuing."
+msgstr ""
+"Estas credenciales fueron las últimas utilizadas con un árbol de familia "
+"diferente. Compruebe el servidor antes de continuar."
+
+msgid "Change server…"
+msgstr "Cambiar servidor…"
+
+msgid "Server URL:"
+msgstr "URL del servidor:"
+
 msgid "Username:"
-msgstr "Nombre de usuario:"
+msgstr "Usuario:"
 
 msgid "Password:"
 msgstr "Contraseña:"
+
+msgid "Remember password"
+msgstr "Recordar contraseña"
+
+msgid "Forget this server"
+msgstr "Olvida este servidor"
+
+msgid "About this tool"
+msgstr "Sobre esta herramienta"
+
+msgid "Open the online manual"
+msgstr "Abra el manual en línea"
 
 msgid ""
 "This tool allows to synchronize the currently opened family tree with a "
@@ -60,8 +108,50 @@ msgstr ""
 msgid "Error:"
 msgstr "Error:"
 
+msgid "Warning:"
+msgstr "Aviso:"
+
+msgid "Sync mode:"
+msgstr "Modo Sinc:"
+
 msgid "Copy"
 msgstr "Copiar"
+
+msgid "Synchronization complete"
+msgstr "Sincronización completa"
+
+msgid "Synchronization failed"
+msgstr "Sincronización incorrecta"
+
+#, python-format
+msgid "Gramps Web Sync %(addon)s, Web API %(api)s"
+msgstr "Gramps Web Sync %(addon)s, Web API %(api)s"
+
+#, python-format
+msgid "Gramps Web Sync %s"
+msgstr "Gramps Web Sync %s"
+
+msgid ""
+"This URL uses http, so your password will be sent in clear text. Use only "
+"for local testing."
+msgstr ""
+"Esta URL utiliza http, por tanto su contraseña necesitará enviarla el texto "
+"en claro. Solo lo utilize para pruebas locales."
+
+#, python-format
+msgid ""
+"The system keyring could not be used. Snap confinement blocks access until "
+"you run: %s"
+msgstr ""
+"El anillo de clave del sistema no pudo ser utilizado. El confinamiento de "
+"Snap bloquea el acceso hasta que ejecute: %s"
+
+msgid ""
+"The system keyring could not be used. You will need to enter your password "
+"each time."
+msgstr ""
+"No se pudo utilizar el llavero del sistema. Deberá introducir su contraseña "
+"cada vez."
 
 msgid "Authentication failed. Please check your username and password."
 msgstr "Autenticación incorrecta. Compruebe su nombre de usuario y contraseña."
@@ -100,6 +190,54 @@ msgstr ""
 msgid "Unexpected error while applying changes."
 msgstr "Error inesperado al aplicar cambios."
 
+msgid ""
+"The family tree was modified while the changes were being reviewed. Nothing "
+"has been applied. Please compare again."
+msgstr ""
+"El árbol genealógico fue modificado mientras se revisaban los cambios. No se "
+"ha aplicado nada. Por favor compare nuevamente."
+
+#, python-format
+msgid ""
+"This server runs Gramps Web API %(found)s, but synchronization needs "
+"%(needed)s or newer. Please update the server."
+msgstr ""
+"Este servidor ejecuta Gramps Web API %(found)s, pero la sincronización "
+"requiere %(needed)s o una versión posterior. Por favor, actualice el "
+"servidor."
+
+#, python-format
+msgid ""
+"This server did not report a Gramps Web API version, so it is too old to "
+"synchronize with. Version %s or newer is needed."
+msgstr ""
+"Este servidor no informó una versión de Gramps Web API, por lo que es "
+"demasiado antigua para sincronizarse. Se necesita la versión %s o posterior."
+
+#, python-format
+msgid ""
+"This server runs Gramps Web API %(found)s. This version of Gramps works with "
+"Gramps Web API %(major)s, so synchronizing with this server needs a newer "
+"version of Gramps."
+msgstr ""
+"Este servidor ejecuta Gramps Web API %(found)s. Esta versión de Gramps "
+"funciona con Gramps Web API %(major)s, por lo que la sincronización con este "
+"servidor requiere una versión más reciente de Gramps."
+
+msgid ""
+"This server is not configured to use a background task queue. "
+"Synchronization needs one: without it, applying changes times out before the "
+"server has finished. Please enable it on the server."
+msgstr ""
+"Este servidor no está configurado para usar una cola de tareas en segundo "
+"plano. La sincronización la requiere: sin ella, la aplicación de los cambios "
+"expira antes de que el servidor haya finalizado. Por favor, habilítela en el "
+"servidor."
+
+#, python-format
+msgid "The server could not apply the changes: %s"
+msgstr "El servidor no pudo aplicar las modificaciones: %s"
+
 #, python-format
 msgid "Server error %s. Please check your connection."
 msgstr "Error del servidor %s. Por favor, compruebe su conexión."
@@ -108,5 +246,208 @@ msgstr "Error del servidor %s. Por favor, compruebe su conexión."
 msgid "Unexpected error: %s"
 msgstr "Error inesperado: %s"
 
+msgid "Signing in…"
+msgstr "Iniciando sesión…"
+
+msgid "Downloading the remote family tree…"
+msgstr "Descargando el árbol de familia remoto…"
+
+msgid "Comparing the two family trees…"
+msgstr "Comparando los dos árboles de familia…"
+
+msgid "Checking which media files are missing…"
+msgstr "Comprobando cuales archivos del medio están ausentes…"
+
+msgid "Applied the changes to this computer."
+msgstr "Las modificaciones a este equipo fueron aplicadas."
+
+msgid "Sending the changes to the server…"
+msgstr "Envinado las modificaciones al servidor…"
+
+msgid "Downloading media files…"
+msgstr "Descargando archivos del medio…"
+
+msgid "Uploading media files…"
+msgstr "Subiendo archivos del medio…"
+
+msgid "Connect"
+msgstr "Conectar"
+
+msgid "Apply changes"
+msgstr "Aplicar cambios"
+
+msgid "Transfer media files"
+msgstr "Transfiere archivos del medio"
+
+msgid "Bidirectional synchronization"
+msgstr "Sincronización bidireccional"
+
+msgid "Reset the server to match this computer"
+msgstr "Restablezca el servidor para que coincida con este equipo"
+
+msgid "Reset this computer to match the server"
+msgstr "Restablezca este equipo para que coincida con el servidor"
+
+msgid ""
+"Changes from both sides are combined. Objects edited in both places are "
+"merged."
+msgstr ""
+"Los cambios de ambos lados se combinan. Los objetos editados en ambos "
+"lugares se fusionan."
+
+msgid ""
+"The server is made to match this computer. Anything changed only on the "
+"server is discarded."
+msgstr ""
+"El servidor está diseñado para funcionar en conjunto con este sistema. "
+"Cualquier cambio realizado únicamente en el servidor se descarta."
+
+msgid ""
+"This computer is made to match the server. Anything changed only here is "
+"discarded."
+msgstr ""
+"Este equipo está diseñado para funcionar en conjunto con el servidor. "
+"Cualquier modificación realizada únicamente aquí se descarta."
+
+#, python-format
+msgid "Will change on this computer (%s object)"
+msgid_plural "Will change on this computer (%s objects)"
+msgstr[0] "Se modificarán en este equipo (%s objeto)"
+msgstr[1] "Se modificará en este equipo (%s objetos)"
+
+#, python-format
+msgid "Will change on the server (%s object)"
+msgid_plural "Will change on the server (%s objects)"
+msgstr[0] "Se modificará en el servidor (%s objeto)"
+msgstr[1] "Se modificarán en el servidor (%s objetos)"
+
+#, python-format
+msgid "Add %s object"
+msgid_plural "Add %s objects"
+msgstr[0] "Agregar %s objeto"
+msgstr[1] "Agregar %s objetos"
+
+#, python-format
+msgid "Update %s object"
+msgid_plural "Update %s objects"
+msgstr[0] "Actualiza %s objeto"
+msgstr[1] "Actualiza %s objetos"
+
+#, python-format
+msgid "Merge %s object"
+msgid_plural "Merge %s objects"
+msgstr[0] "Fusiona %s objeto"
+msgstr[1] "Fusiona %s objetos"
+
+#, python-format
+msgid "Delete %s object"
+msgid_plural "Delete %s objects"
+msgstr[0] "Borrar %s objeto"
+msgstr[1] "Borrar %s objetos"
+
+#, python-format
+msgid "%s object will be deleted on this computer."
+msgid_plural "%s objects will be deleted on this computer."
+msgstr[0] "%s objeto será borrado en este equipo."
+msgstr[1] "%s objetos serán borrados en este equipo."
+
+#, python-format
+msgid "%s object will be deleted on the server."
+msgid_plural "%s objects will be deleted on the server."
+msgstr[0] "%s objeto será borrado en el servidor."
+msgstr[1] "%s objetos serán borrados en el servidor."
+
+#, python-format
+msgid "%(down)s to download, %(up)s to upload"
+msgstr "%(down)s para descargar, %(up)s para subir"
+
+#, python-format
+msgid "Also transfer %(total)s media file (%(counts)s)"
+msgid_plural "Also transfer %(total)s media files (%(counts)s)"
+msgstr[0] "Además transfiere %(total)s medio con %(counts)s archivo"
+msgstr[1] "Además transfiere %(total)s medio con %(counts)s archivos"
+
+#, python-format
+msgid "%s media file is missing on both sides and cannot be transferred."
+msgid_plural ""
+"%s media files are missing on both sides and cannot be transferred."
+msgstr[0] ""
+"%s archivo del medio está ausente en ambos lados y no puede ser transferido."
+msgstr[1] ""
+"%s archivos del medio están ausentes en ambos lados y no pueden ser "
+"transferidos."
+
+#, python-format
+msgid "Applied %s change."
+msgid_plural "Applied %s changes."
+msgstr[0] "Se aplicó %s cambio."
+msgstr[1] "Se aplicaron %s cambios."
+
+msgid "Both trees are already in sync."
+msgstr "Ambos árboles ya están sincronizados."
+
 msgid "Media files are in sync."
 msgstr "Archivos de medio sincronizados."
+
+#, python-format
+msgid "Successfully downloaded %s media file."
+msgid_plural "Successfully downloaded %s media files."
+msgstr[0] "Archivo %s del medio descargado correctamente."
+msgstr[1] "Archivos %s del medio descargados correctamente."
+
+#, python-format
+msgid "Encountered %s error during download."
+msgid_plural "Encountered %s errors during download."
+msgstr[0] "Se encontró %s error durante la descarga."
+msgstr[1] "Se encontraron %s errores durante la descarga."
+
+#, python-format
+msgid "Successfully uploaded %s media file."
+msgid_plural "Successfully uploaded %s media files."
+msgstr[0] "Se subió correctamente %s archivo del medio."
+msgstr[1] "Se subieron correctamente %s archivos del medio."
+
+#, python-format
+msgid "Encountered %s error during upload."
+msgid_plural "Encountered %s errors during upload."
+msgstr[0] "Se encontró %s error durante la subida."
+msgstr[1] "Se encontraron %s errores durante la subida."
+
+msgid "No server configured"
+msgstr "Ningún servidor configurado"
+
+#, python-format
+msgid "%(user)s on %(server)s"
+msgstr "%(user)s en %(server)s"
+
+#, python-format
+msgid "%(where)s — %(synced)s"
+msgstr "%(where)s — %(synced)s"
+
+msgid "Never synced"
+msgstr "Nunca sincronizados"
+
+msgid "Last synced just now"
+msgstr "Última sincronía justo ahora"
+
+#, python-format
+msgid "Last synced %s minute ago"
+msgid_plural "Last synced %s minutes ago"
+msgstr[0] "Última sincronización hace %s minuto"
+msgstr[1] "Última sincronización hace %s minutos"
+
+#, python-format
+msgid "Last synced %s hour ago"
+msgid_plural "Last synced %s hours ago"
+msgstr[0] "Última sincronización hace %s hora"
+msgstr[1] "Última sincronización hace %s horas"
+
+#, python-format
+msgid "Last synced %s day ago"
+msgid_plural "Last synced %s days ago"
+msgstr[0] "Última sincronización hace %s día"
+msgstr[1] "Última sincronización hace %s días"
+
+#, python-format
+msgid "Last synced on %s"
+msgstr "Último sincronizado el %s"

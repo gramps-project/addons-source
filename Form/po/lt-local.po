@@ -2,9 +2,10 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lt\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-06-02 12:49-0700\n"
-"PO-Revision-Date: 2026-01-04 20:01+0000\n"
-"Last-Translator: openSUSE Lietuviškai <opensuse.lietuviu.kalba@gmail.com>\n"
+"POT-Creation-Date: 2026-09-08 13:30-0700\n"
+"PO-Revision-Date: 2026-12-17 11:51+0000\n"
+"Last-Translator: Tadas Masiulionis "
+"<tadasmasiulionis@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Lithuanian <https://hosted.weblate.org/projects/gramps-"
 "project/addons/lt/>\n"
 "Language: lt\n"
@@ -13,10 +14,14 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
 "(n%100<10 || n%100>=20) ? 1 : 2);\n"
-"X-Generator: Weblate 5.15.1\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 "Generated-By: pygettext.py 1.4\n"
 "X-Poedit-Language: Lithuanian\n"
 "X-Poedit-Country: LITHUANIA\n"
+
+#, python-format
+msgid "Form: %s"
+msgstr "Forma: %s"
 
 msgid "New Form"
 msgstr "Nauja forma"
@@ -33,11 +38,17 @@ msgstr "Antraštės"
 msgid "Form Gramplet"
 msgstr "Forma Gramplet"
 
+msgid "Gramplet interface for Forms"
+msgstr "Gramplet formų sąsaja"
+
 msgid "Forms"
 msgstr "Formos"
 
 msgid "Form"
 msgstr "Forma"
+
+msgid "Invalid Form definition file"
+msgstr "Netinkama formos aprašo rinkmena"
 
 msgid "Select Form"
 msgstr "Pasirinkite formą"
@@ -45,8 +56,17 @@ msgstr "Pasirinkite formą"
 msgid "Persons"
 msgstr "Asmenys"
 
+msgid "Townland"
+msgstr "Kaimo teritorinis vienetas"
+
+msgid "Sex"
+msgstr "Lytis"
+
 msgid "Birthplace"
 msgstr "Gimimovieta"
+
+msgid "Irish Language"
+msgstr "Airių kalba"
 
 msgid "Date of Death"
 msgstr "Mirimo data"
@@ -54,8 +74,236 @@ msgstr "Mirimo data"
 msgid "Place of Death"
 msgstr "Mirimo vieta"
 
+msgid "Schedule"
+msgstr "Tvarkaraštis"
+
+msgid "EnumDistrict"
+msgstr "Surašymo apylinkė"
+
+msgid "Township"
+msgstr "Valsčius"
+
+msgid "Comprising"
+msgstr "Apimantis"
+
+msgid "OfTheSaid"
+msgstr "Minėtojo"
+
+msgid "Enumerator"
+msgstr "Surašinėtojas"
+
+msgid "1. Names of Inmates"
+msgstr "1. Įstaigos gyventojų vardai ir pavardės"
+
+msgid "2. Profession, Trade or Occupation"
+msgstr "2. Profesija, amatas arba užsiėmimas"
+
+msgid "BirthPlace"
+msgstr "GimimoVieta"
+
+msgid "3. Place of Birth"
+msgstr "3. Gimimo vieta"
+
+msgid "4. Religion"
+msgstr "4. Religija"
+
+msgid "5. Residence if Outside of Limits"
+msgstr "5. Gyvenamoji vieta, jei yra už nustatytų ribų"
+
+msgid "6. Age at Next Birthday"
+msgstr "6. Amžius per sekantį gimtadienį"
+
+msgid "SexMale"
+msgstr "LytisVyras"
+
+msgid "7. Sex: Male"
+msgstr "7. Lytis: vyras"
+
+msgid "SexFemale"
+msgstr "LytisMoteris"
+
+msgid "8. Sex: Female"
+msgstr "8. Lytis: moteris"
+
+msgid "MaritalStatus"
+msgstr "ŠeiminėPadėtis"
+
+msgid "9. Married or Single"
+msgstr "9. Susituokęs (-usi) arba vienišas (-a)"
+
+msgid "Coloured"
+msgstr "Spalvotas"
+
+msgid "10. Coloured Persons - Negroes"
+msgstr "10. Spalvotieji asmenys – juodaodžiai"
+
+msgid "BlindMale"
+msgstr "AklasVyras"
+
+msgid "20. Blind: Male"
+msgstr "20. Aklas: vyras"
+
+msgid "BlindFemale"
+msgstr "AklaMoteris"
+
+msgid "21. Blind: Female"
+msgstr "21. Akla: moteris"
+
+msgid "Column37"
+msgstr "Stulpelis37"
+
+msgid "37."
+msgstr "37."
+
+msgid "Column38"
+msgstr "Stulpelis38"
+
+msgid "38."
+msgstr "38."
+
+msgid "Column39"
+msgstr "Stulpelis39"
+
+msgid "39."
+msgstr "39."
+
+msgid "Horses"
+msgstr "Arkliai"
+
+msgid "Sheep"
+msgstr "Avys"
+
+msgid "49. Sheep"
+msgstr "49. Avys"
+
+msgid "Pigs"
+msgstr "Kiaulės"
+
+msgid "50. Pigs"
+msgstr "50. Kiaulės"
+
+msgid "5. Religion"
+msgstr "5. Religija"
+
+msgid "7. Age next Birthday"
+msgstr "7. Amžius sekantį gimtadienį"
+
+msgid "8. Sex: Male"
+msgstr "8. Lytis: vyras"
+
+msgid "9. Sex:Female"
+msgstr "9. Lytis: moteris"
+
+msgid "Widowers"
+msgstr "Našliai"
+
+msgid "11. Widowers"
+msgstr "11. Našliai"
+
+msgid "Widows"
+msgstr "Našlės"
+
+msgid "12. Widows"
+msgstr "12. Našlės"
+
+msgid "MemberMale"
+msgstr "NarysVyras"
+
+msgid "14. Members: Male"
+msgstr "14. Nariai: vyrai"
+
+msgid "MemberFemale"
+msgstr "NarysMoteris"
+
+msgid "15. Members: Female"
+msgstr "15. Nariai: moterys"
+
+msgid "Blind"
+msgstr "Aklas"
+
+msgid "21. Blind"
+msgstr "21. Aklas"
+
+msgid "Shanties"
+msgstr "Lūšnos"
+
+msgid "2. Shanties"
+msgstr "2. Lūšnos"
+
+msgid "6.Families"
+msgstr "6. Šeimos"
+
+msgid "7. Names"
+msgstr "7. Vardai"
+
+msgid "8. Sex"
+msgstr "8. Lytis"
+
+msgid "9. Age"
+msgstr "9. Amžius"
+
+msgid "13. Origin"
+msgstr "13. Kilmė"
+
+msgid "14. Profession, Occupation or Trade"
+msgstr "14. Profesija, užsiėmimas arba amatas"
+
+msgid "6. Families"
+msgstr "6. Šeimos"
+
+msgid "6. Names"
+msgstr "6. Vardai"
+
+msgid "7. Sex"
+msgstr "7. Lytis"
+
+msgid "8. Age"
+msgstr "8. Amžius"
+
+msgid "Employer"
+msgstr "Darbdavys"
+
+msgid "17. Employers"
+msgstr "17. Darbdaviai"
+
+msgid "Employee"
+msgstr "Darbuotojas"
+
+msgid "18. Wage Earner"
+msgstr "18. Samdomas darbuotojas"
+
+msgid "Unemployed"
+msgstr "Bedarbis"
+
 msgid "SubTitle"
 msgstr "Paantraštė"
+
+msgid "4. Sex"
+msgstr "4. Lytis"
+
+msgid "Colour"
+msgstr "Spalva"
+
+msgid "5. Colour"
+msgstr "5. Spalva"
+
+msgid "BirthMonth"
+msgstr "GimimoMėnuo"
+
+msgid "Nationality"
+msgstr "Tautybė"
+
+msgid "15. Nationality"
+msgstr "15. Tautybė"
+
+msgid "16. Religion"
+msgstr "16. Religija"
+
+msgid "19. Employer"
+msgstr "19. Darbdavys"
+
+msgid "20. Employee"
+msgstr "20. Darbuotojas"
 
 msgid "Father's Name"
 msgstr "Tėvo vardas"
@@ -65,6 +313,84 @@ msgstr "Motinos vardas"
 
 msgid "Disabled"
 msgstr "Išjungta"
+
+msgid "Class"
+msgstr "Klasė"
+
+msgid "City or Village"
+msgstr "Miestas arba kaimas"
+
+msgid "Native White Males"
+msgstr "Šioje šalyje gimę baltieji vyrai"
+
+msgid "Native White Females"
+msgstr "Šioje šalyje gimusios baltosios moterys"
+
+msgid "Native Colored Males"
+msgstr "Šioje šalyje gimę spalvotieji vyrai"
+
+msgid "Native Colored Females"
+msgstr "Šioje šalyje gimusios spalvotosios moterys"
+
+msgid "Foreign Males"
+msgstr "Užsienyje gimę vyrai"
+
+msgid "Foreign Females"
+msgstr "Užsienyje gimusios moterys"
+
+msgid "Male Children 5 and Under"
+msgstr "5 metų ir jaunesni berniukai"
+
+msgid "Female Children 5 and Under"
+msgstr "5 metų ir jaunesnės mergaitės"
+
+msgid "Males 5 to 20 Years of Age"
+msgstr "5–20 metų amžiaus vyrai"
+
+msgid "Females 5 to 20 Years of Age"
+msgstr "5–20 metų amžiaus moterys"
+
+msgid "Males 20 to 60 Years of Age"
+msgstr "20–60 metų amžiaus vyrai"
+
+msgid "Females 20 to 60 Years of Age"
+msgstr "20–60 metų amžiaus moterys"
+
+msgid "Males Over 60 Years of Age"
+msgstr "Vyresni nei 60 metų vyrai"
+
+msgid "Females Over 60 Years of Age"
+msgstr "Vyresnės nei 60 metų moterys"
+
+msgid "P.O."
+msgstr "Pašto skyrius"
+
+msgid "Sec."
+msgstr "Skyr."
+
+msgid "T."
+msgstr "Mstl."
+
+msgid "No."
+msgstr "Nr."
+
+msgid "St./Ave "
+msgstr "G-vė / pr. "
+
+msgid "Hotel or Institution"
+msgstr "Viešbutis arba įstaiga"
+
+msgid "Years in South Dakota"
+msgstr "Gyvenimo trukmė Pietų Dakotoje"
+
+msgid "Years in United States"
+msgstr "Gyvenimo trukmė Jungtinėse Valstijose"
+
+msgid "Birthplace of Father"
+msgstr "Kur gimė tėvas"
+
+msgid "Birthplace of Mother"
+msgstr "Kur gimė motina"
 
 msgid "Black"
 msgstr "Juoda"
@@ -90,26 +416,297 @@ msgstr "Gali rašyti"
 msgid "Can't Write"
 msgstr "Negali rašyti"
 
+msgid "Do you own your home or farm"
+msgstr "Ar jums priklauso nuosavas namas ar ūkis"
+
+msgid "Ancestry"
+msgstr "Giminės kilmė"
+
+msgid "Father's birthplace"
+msgstr "Tėvo gimimo vieta"
+
+msgid "Mother's birthplace"
+msgstr "Motinos gimimo vieta"
+
+msgid "Extent of Education"
+msgstr "Įgyto išsilavinimo lygis"
+
+msgid "Graduate of"
+msgstr "Baigė (mokymo įstaigą)"
+
+msgid "Maiden name of wife"
+msgstr "Žmonos mergautinė pavardė"
+
+msgid "Church affiliation"
+msgstr "Religinė priklausomybė"
+
+msgid "If Foreign Born, are you Naturalized"
+msgstr "Jei gimėte užsienyje, ar esate įgijęs (-usi) pilietybę"
+
+msgid "Years in S.D."
+msgstr "Gyvenimo trukmė Pietų Dakotoje."
+
+msgid "Division"
+msgstr "Padalinys"
+
+msgid "Male under 21"
+msgstr "Vyras, jaunesnis nei 21 metų"
+
+msgid "Male over 21"
+msgstr "Vyras, vyresnis nei 21 metų"
+
+msgid "Female under 21"
+msgstr "Moteris, jaunesnė nei 21 metų"
+
+msgid "Female over 21"
+msgstr "Moteris, vyresnė nei 21 metų"
+
+msgid "Town/City"
+msgstr "Miestelis, miestas"
+
+msgid "Heads of Families"
+msgstr "Šeimų galvos"
+
+msgid "White males"
+msgstr "Baltieji vyrai"
+
+msgid "White females"
+msgstr "Baltosios moterys"
+
+msgid "Colored males"
+msgstr "Spalvotieji vyrai"
+
+msgid "Colored females"
+msgstr "Spalvotosios moterys"
+
+msgid "Deaf & Dumb"
+msgstr "Kurčias ir nebylys"
+
+msgid "Foreign Birth"
+msgstr "Gimimas užsienyje"
+
+msgid "Inhabitants of"
+msgstr "Gyventojai"
+
+msgid "of"
+msgstr "iš"
+
+msgid "Nativity - United States"
+msgstr "Gimimo vieta – Jungtinės Valstijos"
+
+msgid "Nativity - Germany"
+msgstr "Gimimo vieta – Vokietija"
+
+msgid "Nativity - Great Britain"
+msgstr "Gimimo vieta – Didžioji Britanija"
+
+msgid "Nativity - Ireland"
+msgstr "Gimimo vieta – Airija"
+
+msgid "Nativity - France"
+msgstr "Gimimo vieta – Prancūzija"
+
+msgid "Nativity - British America"
+msgstr "Gimimo vieta – Britų Amerika"
+
+msgid "Nativity - Scandinavian"
+msgstr "Gimimo vieta – Skandinavija"
+
+msgid "Nativity - Holland"
+msgstr "Gimimo vieta – Olandija"
+
+msgid "Nativity - All other countries"
+msgstr "Gimimo vieta – Visos kitos šalys"
+
+msgid "Residing in the"
+msgstr "Gyvena"
+
+msgid "Co."
+msgstr "Apskr."
+
+msgid "Reg't."
+msgstr "Plk."
+
+msgid "State or Vessel"
+msgstr "Valstija arba laivas"
+
+msgid "Parents place of birth"
+msgstr "Tėvų gimimo vieta"
+
+msgid "Owned/Rented"
+msgstr "Nuosavybė / nuoma"
+
+msgid "Free/Mortgaged"
+msgstr "Neįkeistas / įkeistas"
+
+msgid "Farm/House"
+msgstr "Ūkis / namas"
+
+msgid "Twin, triplet or other"
+msgstr "Dvynys, trynys ar kita"
+
+msgid "No. in order of birth"
+msgstr "Gimimo eilės nr."
+
+msgid "Legitimate"
+msgstr "Gimęs santuokoje"
+
+msgid "Place of Record"
+msgstr "Įrašo vieta"
+
+msgid "Book/Volume"
+msgstr "Knyga / tomas"
+
+msgid "Race/Color"
+msgstr "Rasė / spalva"
+
+msgid ""
+"STOP! If you want this record to be attached to the Parents move to Father."
+msgstr ""
+"SUSTOKITE! Jei norite, kad šis įrašas būtų susietas su tėvais, pereikite į "
+"skiltį „Tėvas“."
+
+msgid "Mother (Maiden Name)"
+msgstr "Motina (mergautinė pavardė)"
+
+msgid "Residence of Parents"
+msgstr "Tėvų gyvenamoji vieta"
+
+msgid "By Whom Reported"
+msgstr "Kas pranešė"
+
+msgid "Date Recorded"
+msgstr "Įrašo data"
+
+msgid "License No."
+msgstr "Licencijos nr."
+
 msgid "Date of Marriage"
 msgstr "Santuokos data"
+
+msgid "Married by"
+msgstr "Sutuokė"
 
 msgid "Place of Marriage"
 msgstr "Santuokos vieta"
 
+msgid "Consent given by"
+msgstr "Sutikimą davė"
+
+msgid "Bond/Licence"
+msgstr "Laidavimo raštas / leidimas tuoktis"
+
+msgid "Length of Residence"
+msgstr "Gyvenimo šioje vietoje trukmė"
+
+msgid "Served in U.S. Military"
+msgstr "Tarnavo JAV kariuomenėje"
+
 msgid "Spouse's Name"
 msgstr "Sutuoktinio vardas"
+
+msgid "Birth date of deceased"
+msgstr "Mirusiojo gimimo data"
+
+msgid "Industry or Business"
+msgstr "Pramonė arba verslas"
+
+msgid "Name of employer"
+msgstr "Darbdavio pavadinimas"
+
+msgid "Date last worked"
+msgstr "Paskutinė darbo data"
+
+msgid "Years in this occupation"
+msgstr "Metai šioje profesijoje"
+
+msgid "Education Level"
+msgstr "Išsilavinimo lygis"
+
+msgid "Social Security No."
+msgstr "Socialinio draudimo nr."
 
 msgid "Place of Burial"
 msgstr "Palaidojimo vieta"
 
+msgid "Date of Burial"
+msgstr "Palaidojimo Data"
+
 msgid "Residence Place"
 msgstr "Gyvenamoji vieta"
+
+msgid "Burial Date"
+msgstr "Laidojimo data"
+
+msgid "Burial Place"
+msgstr "Laidojimo vieta"
+
+msgid "Congressional District"
+msgstr "Kongreso rinkimų apygarda"
+
+msgid "in the Counties of"
+msgstr "apskrityse"
+
+msgid "in the month of"
+msgstr "mėnesį"
+
+msgid "Age 1 July 1863"
+msgstr "Amžius 1863-07-01"
+
+msgid "White or Colored"
+msgstr "Baltasis arba spalvotasis"
+
+msgid "Former Military Service"
+msgstr "Ankstesnė karo tarnyba"
+
+msgid "Station Headquarters"
+msgstr "Stoties štabas"
+
+msgid "Congr. Dist. of"
+msgstr "Kongreso apygarda"
+
+msgid "Card (A, B, or C)"
+msgstr "Kortelė (A, B arba C)"
+
+msgid "Serial No."
+msgstr "Serijos nr."
+
+msgid "Registration No."
+msgstr "Registracijos nr."
+
+msgid "Order No."
+msgstr "Eilės nr."
+
+msgid "Age in yrs."
+msgstr "Amžius, m."
 
 msgid "Home Address"
 msgstr "Namų adresas"
 
+msgid "Employer's Name & address"
+msgstr "Darbdavio pavadinimas ir adresas"
+
 msgid "Nearest Relative"
 msgstr "Artimiausi giminaičiai"
+
+msgid "Dependants & Address"
+msgstr "Išlaikomi asmenys ir adresas"
+
+msgid ""
+"Have you a father, mother, wife, child under 12, or a sister or brother "
+"under 12, solely dependent on your support (specify which)?"
+msgstr ""
+"Ar turite tėvą, motiną, žmoną, jaunesnį nei 12 metų vaiką arba jaunesnę nei "
+"12 metų seserį ar brolį, kurie yra visiškai priklausomi nuo jūsų finansinės "
+"paramos (nurodykite, kas)?"
+
+msgid "What military service have you had? (Branch, Years, Nation or State)"
+msgstr ""
+"Kokią karinę tarnybą esate atlikęs? (kariuomenės rūšis, tarnybos metai, "
+"valstybė arba valstija)"
+
+msgid "Do you claim exemption from draft (specify grounds)"
+msgstr "Ar prašote atleisti nuo šaukimo į karinę tarnybą (nurodykite pagrindą)"
 
 msgid "Race "
 msgstr "Rasė "
@@ -123,20 +720,226 @@ msgstr "Plaukų spalva"
 msgid "Bald"
 msgstr "Plikas"
 
+msgid "Place of Registration"
+msgstr "Registracijos vieta"
+
+msgid "Date of Registration"
+msgstr "Registracijos data"
+
+msgid "Serial Number"
+msgstr "Serijos numeris"
+
+msgid "Order Number"
+msgstr "Eilės numeris"
+
+msgid "Registration Card"
+msgstr "Registracijos kortelė"
+
+msgid ""
+"Found in lower left corner\n"
+"      D.S.S. Form 1\n"
+"        (Men 21 - 31)\n"
+"      D.S.S. Form 1 (Rev. 6-9-41)\n"
+"        (Men who turned 21 since 1st registration)\n"
+"      D.S.S. Form 1 (Rev. 1/1/42)\n"
+"        (Men born Feb 17, 1897 to Dec 31 1921)\n"
+"      D.S.S. Form 1 (Rev. 4/1/42)\n"
+"        (Men 45-64)\n"
+"      D.S.S. Form 1 (Rev. 6/1/42)\n"
+"        (Men 18-20)\n"
+"      D.S.S. Form 1 (Rev. 11/16/42)\n"
+"        (Men who turned 18 since\n"
+"         previous registration)"
+msgstr ""
+"Nurodyta apatiniame kairiajame kampe\n"
+"      D.S.S. forma nr. 1\n"
+"      (vyrai nuo 21 iki 31 metų)\n"
+"      D.S.S. forma nr. 1 (red. 1941-06-09)\n"
+"      (vyrai, kuriems po pirmosios registracijos sukako 21 metai)\n"
+"      D.S.S. forma nr. 1 (red. 1942-01-01)\n"
+"      (vyrai, gimę nuo 1897 m. vasario 17 d. iki 1921 m. gruodžio 31 d.)\n"
+"      D.S.S. forma nr. 1 (red. 1942-04-01)\n"
+"      (vyrai nuo 45 iki 64 metų)\n"
+"      D.S.S. forma nr. 1 (red. 1942-06-01)\n"
+"      (vyrai nuo 18 iki 20 metų)\n"
+"      D.S.S. forma nr. 1 (red. 1942-11-16)\n"
+"      (vyrai, kuriems po ankstesnės\n"
+"      registracijos sukako 18 metų)"
+
+msgid "(1) First, Middle, Last"
+msgstr "(1) Vardas, antrasis vardas, pavardė"
+
 msgid "Place of Residence"
 msgstr "Gyvenamoji vieta"
+
+msgid ""
+"(2) Address or Place of Residence\n"
+" No. and street or R.F.D. No., Town, County, State"
+msgstr ""
+"(2) Adresas arba gyvenamoji vieta\n"
+" Namo numeris ir gatvė arba kaimo pašto maršruto numeris (R.F.D. nr.), "
+"miestas, apygarda, valstija"
+
+msgid "Mailing Address"
+msgstr "Pašto adresas"
+
+msgid ""
+" Not used on D.S.S. Form 1\n"
+" (3) Used on all other forms"
+msgstr ""
+" Nenaudojama D.S.S. formoje nr. 1\n"
+" (3) Naudojama visose kitose formose"
 
 msgid "Telephone"
 msgstr "Telefonas"
 
+msgid ""
+"(3) On D.S.S. Form 1\n"
+"(4) On all other forms"
+msgstr ""
+"(3) D.S.S. formoje nr. 1\n"
+"(4) Visose kitose formose"
+
+msgid ""
+"(4) On D.S.S. Form 1\n"
+"(5) On all other forms"
+msgstr ""
+"(4) D.S.S. formoje nr. 1\n"
+"(5) Visose kitose formose"
+
+msgid ""
+"(5) On D.S.S. Form 1\n"
+"(6) On all other forms"
+msgstr ""
+"(5) D.S.S. formoje nr. 1\n"
+"(6) Visose kitose formose"
+
+msgid "Country of Citizenship"
+msgstr "Pilietybė"
+
+msgid ""
+"(6) On D.S.S. Form 1\n"
+"Not used on other forms"
+msgstr ""
+"(6) D.S.S. formoje nr. 1\n"
+"Kitose formose nenaudojama"
+
+msgid "Who will always know your address (Name & Address)"
+msgstr "Asmuo, kuris visada žinos jūsų adresą (vardas ir adresas)"
+
+msgid "Relationship "
+msgstr "Ryšys "
+
+msgid "(8) Only on D.S.S. Form 1"
+msgstr "(8) Tik D.S.S. formoje nr. 1"
+
+msgid "Occupation "
+msgstr "Profesija "
+
+msgid "(7) Only on D.S.S. Form 1 (Rev. 6-9-41)"
+msgstr "(7) Tik D.S.S. formoje nr. 1 (red. 1941-06-09)"
+
+msgid ""
+"(10) On D.S.S. Form 1\n"
+"(9) On D.S.S. Form 1 (Rev. 6-9-41)\n"
+"(8) on all others forms"
+msgstr ""
+"(10) D.S.S. formoje nr. 1\n"
+"(9) D.S.S. formoje nr. 1 (red. 1941-06-09)\n"
+"(8) Visose kitose formose"
+
+msgid "Place of employment or business"
+msgstr "Darbovietės arba įmonės adresas"
+
+msgid ""
+"(11) On D.S.S. Form 1\n"
+"(10) On D.S.S. Form 1 (Rev. 6-9-41)\n"
+"(9) on all others forms"
+msgstr ""
+"(11) D.S.S. formoje nr. 1\n"
+"(10) D.S.S. formoje nr. 1 (red. 1941-06-09)\n"
+"(9) visose kitose formose"
+
+msgid ""
+"White\n"
+"Negro\n"
+"Oriental\n"
+"Indian\n"
+"Filipino"
+msgstr ""
+"Baltasis\n"
+"Juodaodis\n"
+"Azijietis\n"
+"Indėnas\n"
+"Filipinietis"
+
+msgid "Complexion"
+msgstr "Odos spalva"
+
+msgid ""
+"Sallow\n"
+"Light\n"
+"Ruddy\n"
+"Dark\n"
+"Freckled\n"
+"Light brown\n"
+"Dark brown\n"
+"Black"
+msgstr ""
+"Gelsva\n"
+"Šviesi\n"
+"Rausva\n"
+"Tamsi\n"
+"Strazdanota\n"
+"Šviesiai ruda\n"
+"Tamsiai ruda\n"
+"Juoda"
+
 msgid "Eyes"
 msgstr "Akys"
+
+msgid ""
+"Blue\n"
+"Gray\n"
+"Hazel\n"
+"Brown\n"
+"Black"
+msgstr ""
+"Mėlynos\n"
+"Pilkos\n"
+"Gintarinės (rusvai žalsvos)\n"
+"Rudos\n"
+"Juodos"
 
 msgid "Hair"
 msgstr "Plaukai"
 
+msgid ""
+"Blonde\n"
+"Red\n"
+"Brown\n"
+"Black\n"
+"Gray\n"
+"Bald"
+msgstr ""
+"Šviesūs\n"
+"Rausvi\n"
+"Rudi\n"
+"Juodi\n"
+"Žili\n"
+"Pliki"
+
 msgid "Other characteristics"
 msgstr "Kitos savybės"
+
+msgid "Date entered"
+msgstr "Įrašymo data"
+
+msgid "Place entered"
+msgstr "Įrašymo vieta"
+
+msgid "Term of enlistment"
+msgstr "Tarnybos trukmė"
 
 msgid "Eye color"
 msgstr "Akių spalva"
@@ -144,8 +947,35 @@ msgstr "Akių spalva"
 msgid "Hair color"
 msgstr "Plaukų spalva"
 
+msgid "Rank in"
+msgstr "Laipsnis tarnybos pradžioje"
+
 msgid "Branch"
 msgstr "Šaka"
+
+msgid "Regiment/Unit/Ship"
+msgstr "Pulkas / dalinys / laivas"
+
+msgid "Service Number"
+msgstr "Tarnybos numeris"
+
+msgid "No. of enlistment"
+msgstr "Šaukimo numeris"
+
+msgid "Date discharged"
+msgstr "Pabaigos data"
+
+msgid "Place discharged"
+msgstr "Pabaigos vieta"
+
+msgid "Rank out"
+msgstr "Laipsnis baigiant tarnybą"
+
+msgid "Industry/Employer"
+msgstr "Veiklos sritis / darbdavys"
+
+msgid "Residents Status"
+msgstr "Gyventojų statusas"
 
 msgid "Spouse's Gender"
 msgstr "Sutuoktinio lytis"
@@ -162,14 +992,104 @@ msgstr "V ar M"
 msgid "Born in County"
 msgstr "Gimė šalyje"
 
+msgid "Quoad Sacra Parish"
+msgstr "Bažnytinė parapija"
+
+msgid "Parliamentary Burgh"
+msgstr "Parlamentinis miestas"
+
+msgid "Royal Burgh"
+msgstr "Karališkasis miestas"
+
 msgid "Town or Village"
 msgstr "Miestelis ar kaimas"
+
+msgid "House Schedule No"
+msgstr "Namo surašymo lapo nr"
+
+msgid "Relation to Head"
+msgstr "Ryšys su namų ūkio vadovu"
+
+msgid "Blind, or Deaf and Dumb"
+msgstr "Aklas arba kurčias ir nebylys"
+
+msgid "No. Of Schedule"
+msgstr "Surašymo lapo nr"
+
+msgid "Road, Street, etc, and No. or Name of House"
+msgstr "Kelias, gatvė ar kita, taip pat namo numeris arba pavadinimas"
+
+msgid "House Inhabited"
+msgstr "Namas apgyvendintas"
+
+msgid "Rank, Profession, or Occupation"
+msgstr "Padėtis, profesija arba užsiėmimas"
+
+msgid "Police Burgh"
+msgstr "Policijos savivaldos miestas"
+
+msgid "School Board District"
+msgstr "Mokyklų Valdybos Apygarda"
+
+msgid "School board District"
+msgstr "Mokyklų valdybos apygarda"
+
+msgid "Parliamentary Division"
+msgstr "Parlamento rinkimų apygarda"
+
+msgid "Municipal Burgh"
+msgstr "Savivaldos miestas"
+
+msgid "Burgh Ward"
+msgstr "Miesto apylinkė"
+
+msgid "Island"
+msgstr "Sala"
+
+msgid "Gaellic or G. & E."
+msgstr "Gėlų kalba arba gėlų ir anglų k."
+
+msgid "Parish Ward"
+msgstr "Parapijos apylinkė"
+
+msgid "Profession or Occupation"
+msgstr "Profesija arba užsiėmimas"
+
+msgid "Employer, Worker or on Own Account"
+msgstr "Darbdavys, samdomasis darbuotojas arba savarankiškai dirbantis asmuo"
 
 msgid "Working at Home"
 msgstr "Darbas namuose"
 
+msgid "District Electoral Division"
+msgstr "Rinkimų apylinkė"
+
+msgid "No. on Form B"
+msgstr "Nr. B formoje"
+
+msgid "\"Read and Write\", \"Read\" or \"Cannot Read\""
+msgstr "„Skaityti ir įrašyti“, „Skaityti“ arba „Neleidžiama skaityti“"
+
+msgid ""
+"\"Irish\" or \"Irish & English\", in other cases no entry should be made"
+msgstr ""
+"„Airių kalba“ arba „airių ir anglų kalbos“. Kitais atvejais nieko neįrašyti"
+
+msgid ""
+"\"Deaf and Dumb\", \"Dumb only\", \"Blind\", \"Imbecile or Idiot\", or "
+"\"Lunatic\""
+msgstr ""
+"„Kurčias ir nebylys“, „Tik nebylys“, „Aklas“, „Silpnaprotis arba idiotas“ "
+"arba „Psichikos ligonis“"
+
+msgid "Poor Law Union"
+msgstr "Vargšų šelpimo apygarda"
+
 msgid "Barony"
 msgstr "Baronija"
+
+msgid "Urban District"
+msgstr "Miesto rajonas"
 
 msgid "Head of Family"
 msgstr "Šeimos galva"

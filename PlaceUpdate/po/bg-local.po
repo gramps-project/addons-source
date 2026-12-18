@@ -1,0 +1,79 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GRAMPS 3.2.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-09-08 13:31-0700\n"
+"PO-Revision-Date: 2026-12-03 09:51+0000\n"
+"Last-Translator: Vladimir Korichkov "
+"<vladimir.korichkov@users.noreply.hosted.weblate.org>\n"
+"Language-Team: Bulgarian <https://hosted.weblate.org/projects/gramps-project/"
+"addons/bg/>\n"
+"Language: bg\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2026.12.1.dev0\n"
+"X-Poedit-Language: Bulgarian\n"
+"X-Poedit-Country: BULGARIA\n"
+"X-Poedit-SourceCharset: utf-8\n"
+
+msgid "Set properties for multiple places"
+msgstr "Задаване на свойства на много места"
+
+msgid ""
+"This gramplet allows setting properties for multiple places at the same time"
+msgstr ""
+"Този грамплет позволява задаване на свойства на много места едновременно"
+
+msgid "New enclosing place"
+msgstr "Ново обхващащо място"
+
+msgid "Timespan:"
+msgstr "Период:"
+
+msgid "Set timespan for enclosing places"
+msgstr "Задаване на период за обхващащите места"
+
+msgid "Clear original enclosing places"
+msgstr "Изчистване на първоначалните обхващащи места"
+
+msgid "Clear tags"
+msgstr "Изчистване на етикетите"
+
+msgid "Generate hierarchy"
+msgstr "Генериране на йерархия"
+
+msgid "use spaces as separator"
+msgstr "използване на интервали като разделител"
+
+msgid "reverse hierarchy"
+msgstr "обратна йерархия"
+
+msgid "Replace text"
+msgstr "Замяна на текст"
+
+msgid "Use regex"
+msgstr "Използване на регулярен израз"
+
+msgid "Old text:"
+msgstr "Стар текст:"
+
+msgid "New text:"
+msgstr "Нов текст:"
+
+msgid "Clear selections"
+msgstr "Изчистване на избора"
+
+msgid "Apply to selected places"
+msgstr "Прилагане към избраните места"
+
+msgid "Setting place properties"
+msgstr "Задаване на свойствата на местата"
+
+#, python-brace-format
+msgid "Regex operation failed: {}"
+msgstr "Операцията с регулярен израз е неуспешна: {}"
+
+msgid "Gramplet to manipulate multiple places"
+msgstr "Грамплет за обработка на много места наведнъж"

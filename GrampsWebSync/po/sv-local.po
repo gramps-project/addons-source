@@ -3,8 +3,8 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-09-08 13:30-0700\n"
-"PO-Revision-Date: 2026-09-30 15:23+0000\n"
-"Last-Translator: Pär Ekholm <github1@m.pekholm.org>\n"
+"PO-Revision-Date: 2026-12-03 09:51+0000\n"
+"Last-Translator: Pär Ekholm <pehlm@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/gramps-project/"
 "addons/sv/>\n"
 "Language: sv\n"
@@ -12,7 +12,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.10.dev0\n"
+"X-Generator: Weblate 2026.12.1.dev0\n"
 
 msgid "Gramps Web Sync"
 msgstr "Gramps Webb-synkronisering"
@@ -119,6 +119,14 @@ msgstr "Synkroniseringen klar"
 msgid "Synchronization failed"
 msgstr "Synkroniseringen misslyckades"
 
+#, python-format
+msgid "Gramps Web Sync %(addon)s, Web API %(api)s"
+msgstr "Gramps Web-synkronisering %(addon)s, Web API %(api)s"
+
+#, python-format
+msgid "Gramps Web Sync %s"
+msgstr "Gramps Web-synkronisering %s"
+
 msgid ""
 "This URL uses http, so your password will be sent in clear text. Use only "
 "for local testing."
@@ -186,14 +194,40 @@ msgstr ""
 "Släktträdet ändrades medan ändringarna granskades. Ingenting har tillämpats. "
 "Jämför igen."
 
+#, python-format
+msgid ""
+"This server runs Gramps Web API %(found)s, but synchronization needs "
+"%(needed)s or newer. Please update the server."
+msgstr ""
+"Servern kör Gramps Web API %(found)s, men synkroniseringen kräver %(needed)s "
+"eller senare. Uppdatera servern."
+
+#, python-format
+msgid ""
+"This server did not report a Gramps Web API version, so it is too old to "
+"synchronize with. Version %s or newer is needed."
+msgstr ""
+"Servern rapporterade ingen version av Gramps Web API och är därför för "
+"gammal för att synkronisera. Version %s eller senare krävs."
+
+#, python-format
+msgid ""
+"This server runs Gramps Web API %(found)s. This version of Gramps works with "
+"Gramps Web API %(major)s, so synchronizing with this server needs a newer "
+"version of Gramps."
+msgstr ""
+"Servern kör Gramps Web API %(found)s. Den här versionen av Gramps är "
+"kompatibel med Gramps Web API %(major)s. Du behöver en nyare version av "
+"Gramps för att synkronisera med servern."
+
 msgid ""
 "This server is not configured to use a background task queue. "
 "Synchronization needs one: without it, applying changes times out before the "
 "server has finished. Please enable it on the server."
 msgstr ""
-"Denna server är inte konfigurerad för att använda en bakgrundsuppgiftskö. "
-"Synkronisering behövs: utan den kan tillämpningen av ändringar avbrytas "
-"innan servern är klar. Vänligen aktivera den på servern."
+"Servern saknar en kö för bakgrundsuppgifter. Synkroniseringen behöver en "
+"sådan kö för att undvika att tidsgränsen överskrids innan servern har "
+"tillämpat ändringarna. Aktivera kön på servern."
 
 #, python-format
 msgid "The server could not apply the changes: %s"
@@ -273,14 +307,14 @@ msgstr ""
 #, python-format
 msgid "Will change on this computer (%s object)"
 msgid_plural "Will change on this computer (%s objects)"
-msgstr[0] "Kommer ändra på denna dator (%s objekt)"
-msgstr[1] "Kommer ändra på denna dator (%s objekt)"
+msgstr[0] "Ändras på den här datorn (%s objekt)"
+msgstr[1] "Ändras på den här datorn (%s objekt)"
 
 #, python-format
 msgid "Will change on the server (%s object)"
 msgid_plural "Will change on the server (%s objects)"
-msgstr[0] "Kommer ändra på servern (%s objekt)"
-msgstr[1] "Kommer ändra på servern (%s objekt)"
+msgstr[0] "Ändras på servern (%s objekt)"
+msgstr[1] "Ändras på servern (%s objekt)"
 
 #, python-format
 msgid "Add %s object"
@@ -370,3 +404,42 @@ msgid "Encountered %s error during upload."
 msgid_plural "Encountered %s errors during upload."
 msgstr[0] "%s fel uppstod under uppladdningen."
 msgstr[1] "%s fel uppstod under uppladdningen."
+
+msgid "No server configured"
+msgstr "Ingen server har angetts"
+
+#, python-format
+msgid "%(user)s on %(server)s"
+msgstr "%(user)s på %(server)s"
+
+#, python-format
+msgid "%(where)s — %(synced)s"
+msgstr "%(where)s – %(synced)s"
+
+msgid "Never synced"
+msgstr "Aldrig synkroniserat"
+
+msgid "Last synced just now"
+msgstr "Synkroniserades nyss"
+
+#, python-format
+msgid "Last synced %s minute ago"
+msgid_plural "Last synced %s minutes ago"
+msgstr[0] "Synkroniserades senast för %s minut sedan"
+msgstr[1] "Synkroniserades senast för %s minuter sedan"
+
+#, python-format
+msgid "Last synced %s hour ago"
+msgid_plural "Last synced %s hours ago"
+msgstr[0] "Synkroniserades senast för %s timme sedan"
+msgstr[1] "Synkroniserades senast för %s timmar sedan"
+
+#, python-format
+msgid "Last synced %s day ago"
+msgid_plural "Last synced %s days ago"
+msgstr[0] "Synkroniserades senast för %s dag sedan"
+msgstr[1] "Synkroniserades senast för %s dagar sedan"
+
+#, python-format
+msgid "Last synced on %s"
+msgstr "Synkroniserades senast %s"

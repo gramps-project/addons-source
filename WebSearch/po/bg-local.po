@@ -1,0 +1,531 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GRAMPS 3.2.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-09-08 13:31-0700\n"
+"PO-Revision-Date: 2026-12-03 09:51+0000\n"
+"Last-Translator: Vladimir Korichkov "
+"<vladimir.korichkov@users.noreply.hosted.weblate.org>\n"
+"Language-Team: Bulgarian <https://hosted.weblate.org/projects/gramps-project/"
+"addons/bg/>\n"
+"Language: bg\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2026.12.1.dev0\n"
+"X-Poedit-Language: Bulgarian\n"
+"X-Poedit-Country: BULGARIA\n"
+"X-Poedit-SourceCharset: utf-8\n"
+
+msgid "No title"
+msgstr "Без заглавие"
+
+msgid "No data available."
+msgstr "Няма налични данни."
+
+msgid "HISTORICAL ADMINISTRATIVE DIVISIONS OF"
+msgstr "ИСТОРИЧЕСКО АДМИНИСТРАТИВНО ДЕЛЕНИЕ НА"
+
+msgid "Foundation date:"
+msgstr "Дата на основаване:"
+
+msgid "Note:"
+msgstr "Бележка:"
+
+msgid "Coordinates:"
+msgstr "Координати:"
+
+msgid "Administrative history"
+msgstr "Административна история"
+
+msgid "Data provided to AI:"
+msgstr "Данни, предоставени на ИИ:"
+
+msgid "Full hierarchy"
+msgstr "Пълна йерархия"
+
+msgid "Place Type:"
+msgstr "Тип на мястото:"
+
+msgid "Last Retrieved At:"
+msgstr "Последно извличане:"
+
+msgid "Save Coordinates to the Place"
+msgstr "Запазване на координатите в мястото"
+
+msgid "AI provider is disabled"
+msgstr "Доставчикът на ИИ е изключен"
+
+msgid "No AI API key provided"
+msgstr "Не е зададен API ключ за ИИ"
+
+msgid "AI-generated historical place data is currently disabled"
+msgstr ""
+"Генерирането на исторически данни за места чрез ИИ в момента е изключено"
+
+msgid "AI provider is unknown. Please check your AI provider settings."
+msgstr ""
+"Доставчикът на ИИ е неизвестен. Проверете настройките на доставчика на ИИ."
+
+msgid "⏳ Generating historical place data, please wait..."
+msgstr "⏳ Генериране на исторически данни за мястото, моля, изчакайте…"
+
+msgid "Keys"
+msgstr "Ключове"
+
+msgid "Website URL"
+msgstr "URL на уебсайта"
+
+msgid "Add link to note"
+msgstr "Добавяне на връзката към бележка"
+
+msgid "Add link to attribute"
+msgstr "Добавяне на връзката към признак"
+
+msgid "Show QR-code"
+msgstr "Показване на QR код"
+
+msgid "Copy link to clipboard"
+msgstr "Копиране на връзката в клипборда"
+
+msgid "Hide link for selected item"
+msgstr "Скриване на връзката за избрания елемент"
+
+msgid "Hide link for all items"
+msgstr "Скриване на връзката за всички елементи"
+
+msgid "Edit Attribute with the Link"
+msgstr "Редактиране на признака с връзката"
+
+msgid "Edit Note with the Link"
+msgstr "Редактиране на бележката с връзката"
+
+msgid "Edit Internet link"
+msgstr "Редактиране на интернет връзката"
+
+msgid "🔍 AI Suggestions"
+msgstr "🔍 Предложения от ИИ"
+
+msgid "Attribute no longer matches this WebSearch row"
+msgstr "Признакът вече не съответства на този ред на WebSearch"
+
+msgid "Attribute no longer exists. The extra icon is removed"
+msgstr "Признакът вече не съществува. Допълнителната икона е премахната"
+
+msgid "Note no longer exists"
+msgstr "Бележката вече не съществува"
+
+msgid "Note no longer exists. The extra icon is removed"
+msgstr "Бележката вече не съществува. Допълнителната икона е премахната"
+
+msgid "Internet link no longer matches this WebSearch row"
+msgstr "Интернет връзката вече не съответства на този ред на WebSearch"
+
+#, python-brace-format
+msgid ""
+"📌 This '{title}' web link was archived for future reference by the "
+"WebSearch gramplet (v. {version}):\n"
+"\n"
+"🔗 {url}\n"
+"\n"
+"You can use this link to revisit the source and verify the information "
+"related to this entity."
+msgstr ""
+"📌 Тази уеб връзка „{title}“ е архивирана за бъдеща справка от грамплета "
+"WebSearch (версия {version}):\n"
+"\n"
+"🔗 {url}\n"
+"\n"
+"Можете да използвате тази връзка, за да посетите отново източника и да "
+"проверите сведенията, свързани с този обект."
+
+#, python-format
+msgid "Note #%(id)s has been successfully added"
+msgstr "Бележка №%(id)s е добавена успешно"
+
+msgid "Error creating note"
+msgstr "Грешка при създаване на бележката"
+
+msgid "URL is copied to the Clipboard"
+msgstr "URL адресът е копиран в клипборда"
+
+msgid "WebSearch Link"
+msgstr "Връзка от WebSearch"
+
+msgid "Attribute has been successfully added"
+msgstr "Признакът е добавен успешно"
+
+#, python-brace-format
+msgid "Title: {title}"
+msgstr "Заглавие: {title}"
+
+#, python-brace-format
+msgid "Replaced: {keys}"
+msgstr "Заменени: {keys}"
+
+#, python-brace-format
+msgid "Empty: {keys}"
+msgstr "Празни: {keys}"
+
+#, python-brace-format
+msgid "Comment: {comment}"
+msgstr "Коментар: {comment}"
+
+msgid "Column - Icons"
+msgstr "Колона – Икони"
+
+msgid "Column - Source Types (flags)"
+msgstr "Колона – Типове източници (знамена)"
+
+msgid "Column - Keys"
+msgstr "Колона – Ключове"
+
+msgid "Column - Title"
+msgstr "Колона – Заглавие"
+
+msgid "Column - Website Url"
+msgstr "Колона – URL на уебсайта"
+
+msgid "Column - Comment"
+msgstr "Колона – Коментар"
+
+msgid "Icon - Visited URLs (checkmark)"
+msgstr "Икона – Посетени URL адреси (отметка)"
+
+msgid "Icon - Saved URLs (floppy disk)"
+msgstr "Икона – Запазени URL адреси (дискета)"
+
+msgid "Icon - URLs linked to UID attributes (UID badge)"
+msgstr "Икона – URL адреси, свързани с признаци UID (значка UID)"
+
+msgid "Icon - URLs from regional CSV files (flag)"
+msgstr "Икона – URL адреси от регионални CSV файлове (знаме)"
+
+msgid "Icon - URLs from static CSV files (red pin)"
+msgstr "Икона – URL адреси от статични CSV файлове (червена карфица)"
+
+msgid "Icon - URLs from common CSV files (earth)"
+msgstr "Икона – URL адреси от общи CSV файлове (земно кълбо)"
+
+msgid "Icon - URLs from cross CSV files (shuffle arrows)"
+msgstr "Икона – URL адреси от кръстосани CSV файлове (разбъркващи стрелки)"
+
+msgid "Icon - URLs from custom user directory (spreadsheet icon)"
+msgstr ""
+"Икона – URL адреси от потребителската папка (икона на електронна таблица)"
+
+msgid "Icon - URLs from the 'Attributes' tab ('A' icon)"
+msgstr "Икона – URL адреси от раздела „Признаци“ (икона „A“)"
+
+msgid "Icon - URLs from the 'Internet' tab ('I' icon)"
+msgstr "Икона – URL адреси от раздела „Интернет“ (икона „I“)"
+
+msgid "Icon - URLs from the 'Notes' tab ('N' icon)"
+msgstr "Икона – URL адреси от раздела „Бележки“ (икона „N“)"
+
+msgid "QR-code"
+msgstr "QR код"
+
+msgid "⚠ Missing dependency \"qrcode\""
+msgstr "⚠ Липсва зависимостта „qrcode“"
+
+#, python-brace-format
+msgid ""
+"⚠ Error generating QR code:\n"
+"Original error: “{}”"
+msgstr ""
+"⚠ Грешка при генериране на QR кода:\n"
+"Оригинална грешка: „{}“"
+
+msgid "Note Link (parsed)"
+msgstr "Връзка от бележка (разпозната)"
+
+msgid "Note Link (internal)"
+msgstr "Връзка от бележка (вътрешна)"
+
+msgid "Note Link (external)"
+msgstr "Връзка от бележка (външна)"
+
+msgid "## 🧩 About WebSearch"
+msgstr "## 🧩 За WebSearch"
+
+msgid ""
+"WebSearch is a Gramplet for Gramps that helps you search genealogy-related "
+"websites."
+msgstr ""
+"WebSearch е грамплет за Gramps, който ви помага да търсите в уебсайтове, "
+"свързани с генеалогията."
+
+msgid ""
+"It supports CSV-based link templates, AI-assisted site discovery, and direct "
+"integration with notes and attributes."
+msgstr ""
+"Поддържа шаблони за връзки от CSV файлове, откриване на сайтове с помощта на "
+"ИИ и пряка интеграция с бележки и признаци."
+
+msgid "## ⚙️ System Information"
+msgstr "## ⚙️ Системна информация"
+
+msgid "🔻 **Missing:** `qrcode`"
+msgstr "🔻 **Липсва:** `qrcode`"
+
+msgid "ℹ️ This Python library is not available in your system."
+msgstr "ℹ️ Тази библиотека на Python не е налична в системата ви."
+
+msgid "Without it, QR code generation will not work."
+msgstr "Без нея генерирането на QR кодове няма да работи."
+
+msgid "💡 Usually installed with: `pip install qrcode[pil]`"
+msgstr "💡 Обикновено се инсталира с: `pip install qrcode[pil]`"
+
+msgid ""
+"*Note: Some operating systems or environments may require alternative "
+"installation methods.*"
+msgstr ""
+"*Забележка: някои операционни системи или среди може да изискват друг начин "
+"на инсталиране.*"
+
+msgid "🔻 **Missing:** `openai`"
+msgstr "🔻 **Липсва:** `openai`"
+
+msgid "ℹ️ This library is required for accessing OpenAI-based features."
+msgstr "ℹ️ Тази библиотека е необходима за функциите, базирани на OpenAI."
+
+msgid ""
+"Without it, AI-generated site suggestions and place history will be disabled."
+msgstr ""
+"Без нея предложенията за сайтове и историята на местата, генерирани от ИИ, "
+"ще бъдат изключени."
+
+msgid "💡 Usually installed with: `pip install openai`"
+msgstr "💡 Обикновено се инсталира с: `pip install openai`"
+
+msgid "🔻 **Missing:** `requests`"
+msgstr "🔻 **Липсва:** `requests`"
+
+msgid "ℹ️ This library is used to communicate with web APIs."
+msgstr "ℹ️ Тази библиотека се използва за връзка с уеб API."
+
+msgid "Without it, external data sources may not be accessible."
+msgstr "Без нея външните източници на данни може да са недостъпни."
+
+msgid "💡 Usually installed with: `pip install requests`"
+msgstr "💡 Обикновено се инсталира с: `pip install requests`"
+
+msgid "## 📂 Data File Locations"
+msgstr "## 📂 Местоположение на файловете с данни"
+
+msgid ""
+"Below are the paths to system and user-defined data files used by WebSearch."
+msgstr ""
+"По-долу са пътищата до системните и потребителските файлове с данни, "
+"използвани от WebSearch."
+
+msgid "#### CSV File Paths"
+msgstr "#### Пътища до CSV файловете"
+
+#, python-format
+msgid "- **System path:** `{dir|%s}` – contains the built-in CSV files"
+msgstr "- **Системен път:** `{dir|%s}` – съдържа вградените CSV файлове"
+
+#, python-format
+msgid "- **User-defined path:** `{dir|%s}` – for custom user-defined CSV files"
+msgstr ""
+"- **Потребителски път:** `{dir|%s}` – за собствени CSV файлове на потребителя"
+
+msgid "#### JSON File Paths"
+msgstr "#### Пътища до JSON файловете"
+
+#, python-format
+msgid ""
+"- **System path:** `{dir|%s}` – contains the built-in attribute_mapping.json "
+"file"
+msgstr ""
+"- **Системен път:** `{dir|%s}` – съдържа вградения файл "
+"attribute_mapping.json"
+
+#, python-format
+msgid ""
+"- **User-defined path:** `{dir|%s}` – for custom user-defined "
+"attribute_mapping.json file"
+msgstr ""
+"- **Потребителски път:** `{dir|%s}` – за собствен файл "
+"attribute_mapping.json на потребителя"
+
+msgid "  💡 *Tip: click any path above to open it in your file manager.*"
+msgstr ""
+"  💡 *Съвет: щракнете върху някой от пътищата по-горе, за да го отворите във "
+"файловия мениджър.*"
+
+msgid "📖 View detailed usage in: "
+msgstr "📖 Подробно описание на използването: "
+
+msgid "## 💬 Support"
+msgstr "## 💬 Поддръжка"
+
+msgid "👤 Created and maintained by Yurii Liubymyi"
+msgstr "👤 Създаден и поддържан от Yurii Liubymyi"
+
+msgid ""
+"💬 For help or feedback, feel free to mention `@Urchello` on the Gramps "
+"forum:"
+msgstr ""
+"💬 За помощ или обратна връзка споменете `@Urchello` във форума на Gramps:"
+
+msgid "Gramps Forum (Discourse)"
+msgstr "Форум на Gramps (Discourse)"
+
+msgid "✅ Bug reports and feature requests are completely **free of charge**."
+msgstr ""
+"✅ Докладите за грешки и предложенията за нови функции са напълно "
+"**безплатни**."
+
+msgid "GitHub Issues"
+msgstr "Проблеми в GitHub (Issues)"
+
+msgid "Gramps Bug Tracker"
+msgstr "Система за проследяване на грешки на Gramps"
+
+#, python-format
+msgid "🧩 WebSearch Gramplet version: `%s`"
+msgstr "🧩 Версия на грамплета WebSearch: `%s`"
+
+msgid "Middle Name Handling"
+msgstr "Обработка на второто име"
+
+msgid "Leave alone"
+msgstr "Без промяна"
+
+msgid "Separate"
+msgstr "Отделно"
+
+msgid "URL Compactness Level"
+msgstr "Степен на съкращаване на URL"
+
+msgid "Shortest - No Prefix, No Keys"
+msgstr "Най-кратко – без префикс, без ключове"
+
+msgid "Compact - No Prefix, Keys Without Attributes"
+msgstr "Сбито – без префикс, ключове без признаци"
+
+msgid "Compact - No Prefix, Keys With Attributes"
+msgstr "Сбито – без префикс, ключове с признаци"
+
+msgid "Long - Without Prefix on the Left"
+msgstr "Дълго – без префикс отляво"
+
+msgid "URL Prefix Replacement"
+msgstr "Замяна на префикса на URL"
+
+msgid "AI Provider"
+msgstr "Доставчик на ИИ"
+
+msgid "(Disabled)"
+msgstr "(Изключено)"
+
+msgid "OpenAI API Key"
+msgstr "API ключ за OpenAI"
+
+msgid "OpenAI Model"
+msgstr "Модел на OpenAI"
+
+msgid "Mistral API Key"
+msgstr "API ключ за Mistral"
+
+msgid "Mistral Model"
+msgstr "Модел на Mistral"
+
+msgid "Show Links From the 'Attributes' tab"
+msgstr "Показване на връзките от раздела „Признаци“"
+
+msgid "Show Links From the 'Internet' tab"
+msgstr "Показване на връзките от раздела „Интернет“"
+
+msgid "Show Links From the Notes"
+msgstr "Показване на връзките от бележките"
+
+msgid "Enable AI-generated historical place data"
+msgstr "Включване на исторически данни за места, генерирани от ИИ"
+
+msgid "Custom country code for AI notes (optional)"
+msgstr "Собствен код на държава за бележките от ИИ (по избор)"
+
+msgid "Enable CSV Files"
+msgstr "Включване на CSV файловете"
+
+msgid "Display Columns"
+msgstr "Показвани колони"
+
+msgid "Display Icons"
+msgstr "Показвани икони"
+
+msgid ""
+"Customized queries for online services based on the active Person, Place, "
+"Family, or Source record"
+msgstr ""
+"Персонализирани заявки към онлайн услуги въз основа на активния запис за "
+"лице, място, семейство или източник"
+
+#, python-format
+msgid "Visited: %s"
+msgstr "Посетено: %s"
+
+#, python-format
+msgid "Link: %s"
+msgstr "Връзка: %s"
+
+#, python-format
+msgid "Attribute: %s"
+msgstr "Признак: %s"
+
+#, python-format
+msgid "Value: %s"
+msgstr "Стойност: %s"
+
+#, python-format
+msgid "Loaded from file: %s"
+msgstr "Заредено от файл: %s"
+
+#, python-format
+msgid "Domain: %s"
+msgstr "Домейн: %s"
+
+#, python-format
+msgid "Object: %s"
+msgstr "Обект: %s"
+
+#, python-format
+msgid "Pattern: %s"
+msgstr "Шаблон: %s"
+
+#, python-format
+msgid "Object Gramps ID: %s"
+msgstr "Gramps ID на обекта: %s"
+
+msgid "Link visited"
+msgstr "Посетена връзка"
+
+msgid "Link saved to Note"
+msgstr "Връзката е запазена в бележка"
+
+msgid "Link saved to Attribute"
+msgstr "Връзката е запазена в признак"
+
+msgid "Place history loaded"
+msgstr "Историята на мястото е заредена"
+
+msgid "Domain skipped"
+msgstr "Домейнът е пропуснат"
+
+msgid "Link hidden for object"
+msgstr "Връзката е скрита за обекта"
+
+msgid "Link hidden for all objects"
+msgstr "Връзката е скрита за всички обекти"
+
+msgid "Attribute updated"
+msgstr "Признакът е обновен"
+
+msgid "Note updated"
+msgstr "Бележката е обновена"

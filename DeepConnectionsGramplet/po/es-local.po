@@ -3,8 +3,9 @@ msgstr ""
 "Project-Id-Version: GRAMPS 3.1\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-02 09:25-0800\n"
-"PO-Revision-Date: 2026-07-24 05:14+0000\n"
-"Last-Translator: Juan Saavedra <jcsaaver@gmail.com>\n"
+"PO-Revision-Date: 2026-12-18 12:51+0000\n"
+"Last-Translator: \"Fco. Javier F. Serrador\" "
+"<fserrador@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Spanish <https://hosted.weblate.org/projects/gramps-project/"
 "addons/es/>\n"
 "Language: es\n"
@@ -12,7 +13,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.8.dev0\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 msgid "Deep Connections Gramplet"
 msgstr "Conexiones profundas de Gramplet"
@@ -25,6 +26,12 @@ msgstr "Conexiones Profundas"
 
 msgid "sibling"
 msgstr "hermano"
+
+msgid "parent"
+msgstr "parentesco"
+
+msgid "spouse"
+msgstr "cónyuge"
 
 msgid "mentioned in note"
 msgstr "mencionado en nota"
@@ -67,6 +74,9 @@ msgid ""
 msgstr ""
 "Profundidad de búsqueda: {depth} | Personas procesadas: {processed} | Tamaño "
 "de la cola: {queue_size}"
+
+msgid "Loading family links..."
+msgstr "Cargando enlaces de familia…"
 
 #, python-format
 msgid ""

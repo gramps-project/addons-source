@@ -1,0 +1,130 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GRAMPS 3.2.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-14 11:54-0800\n"
+"PO-Revision-Date: 2026-12-03 09:51+0000\n"
+"Last-Translator: Vladimir Korichkov "
+"<vladimir.korichkov@users.noreply.hosted.weblate.org>\n"
+"Language-Team: Bulgarian <https://hosted.weblate.org/projects/gramps-project/"
+"addons/bg/>\n"
+"Language: bg\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2026.12.1.dev0\n"
+"X-Poedit-Language: Bulgarian\n"
+"X-Poedit-Country: BULGARIA\n"
+"X-Poedit-SourceCharset: utf-8\n"
+
+msgid "_UID attribute"
+msgstr "Признак _UID"
+
+msgid "Add _UID attribute to persons who don't have one"
+msgstr "Добавяне на признак _UID на лицата, които нямат такъв"
+
+msgid "Existing _UID attributes are never modified or overwritten"
+msgstr "Съществуващите признаци _UID никога не се променят и не се презаписват"
+
+msgid "Attribute type"
+msgstr "Вид признак"
+
+msgid "Name of the attribute type to add"
+msgstr "Име на вида признак, който да се добави"
+
+msgid "Value template"
+msgstr "Шаблон за стойността"
+
+#, python-brace-format
+msgid ""
+"Supported macros: ${GUID} - a new random GUID, ${NAME} - the person's name"
+msgstr ""
+"Поддържани макроси: ${GUID} – нов случаен GUID, ${NAME} – името на лицето"
+
+msgid "Marriage events"
+msgstr "Събития „Брак“"
+
+msgid "Add missing 'Marriage' events to families"
+msgstr "Добавяне на липсващи събития „Брак“ към семействата"
+
+msgid ""
+"Gramps only writes the required MARR tags on GEDCOM export if the family has "
+"an explicit 'Marriage' event"
+msgstr ""
+"При изнасяне в GEDCOM Gramps записва задължителните тагове MARR само ако "
+"семейството има изрично събитие „Брак“"
+
+msgid "Fallback for unknown status (Unknown)"
+msgstr "Стойност при неизвестен статус (Неизвестен)"
+
+msgid "marriage (legally married)"
+msgstr "marriage (законен брак)"
+
+msgid "not married (unmarried)"
+msgstr "not married (без брак)"
+
+msgid "civil (civil union)"
+msgstr "civil (граждански съюз)"
+
+msgid "unknown (unknown)"
+msgstr "unknown (неизвестно)"
+
+msgid ""
+"This value is written to MARR.TYPE when the family's relationship status in "
+"Gramps is 'Unknown'"
+msgstr ""
+"Тази стойност се записва в MARR.TYPE, когато видът на връзката на "
+"семейството в Gramps е „Неизвестен“"
+
+msgid "Prepare for Familio export"
+msgstr "Подготовка за изнасяне към Familio"
+
+msgid "Prepare Familio export"
+msgstr "Подготовка на изнасянето към Familio"
+
+msgid "No attribute type set for _UID, skipping this step.\n"
+msgstr "Не е зададен вид признак за _UID, тази стъпка се пропуска.\n"
+
+#, python-format
+msgid "Adding attribute '%s'...\n"
+msgstr "Добавяне на признак „%s“…\n"
+
+msgid "Processing people..."
+msgstr "Обработка на хората…"
+
+#, python-format
+msgid ""
+"Added '%(attr_type)s' attributes: %(count)d\n"
+"\n"
+msgstr ""
+"Добавени признаци „%(attr_type)s“: %(count)d\n"
+"\n"
+
+msgid "Adding 'Marriage' events...\n"
+msgstr "Добавяне на събития „Брак“…\n"
+
+msgid "Processing families..."
+msgstr "Обработка на семействата…"
+
+#, python-format
+msgid "Added new 'Marriage' events: %d\n"
+msgstr "Добавени нови събития „Брак“: %d\n"
+
+#, python-format
+msgid ""
+"\n"
+"Done. _UID added: %(uid_count)d, marriage events added: %(marriage_count)d\n"
+msgstr ""
+"\n"
+"Готово. Добавени _UID: %(uid_count)d, добавени събития „Брак“: "
+"%(marriage_count)d\n"
+
+msgid ""
+"Adds a missing _UID attribute to persons (without overwriting existing ones) "
+"and adds missing 'Marriage' events to families, so that GEDCOM export "
+"produces the tags Familio expects."
+msgstr ""
+"Добавя липсващ признак _UID на лицата (без да презаписва съществуващите) и "
+"липсващи събития „Брак“ на семействата, така че изнасянето в GEDCOM да "
+"създава таговете, които Familio очаква."

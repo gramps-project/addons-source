@@ -2,9 +2,9 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-05-03 15:05-0700\n"
-"PO-Revision-Date: 2026-05-10 14:47+0000\n"
-"Last-Translator: Pär Ekholm <github1@m.pekholm.org>\n"
+"POT-Creation-Date: 2026-09-08 13:31-0700\n"
+"PO-Revision-Date: 2026-12-03 09:51+0000\n"
+"Last-Translator: Pär Ekholm <pehlm@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/gramps-project/"
 "addons/sv/>\n"
 "Language: sv\n"
@@ -12,7 +12,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.5-dev\n"
+"X-Generator: Weblate 2026.12.1.dev0\n"
 
 msgid "lxml"
 msgstr "lxml"
@@ -29,8 +29,21 @@ msgstr "Gramplet för testning av etree med Gramps XML"
 msgid "Invalid timestamp"
 msgstr "Ogiltig tidsstämpel"
 
+msgid ""
+"Select a Gramps XML file and\n"
+" click on the Run button."
+msgstr ""
+"Välj en Gramps XML-fil och\n"
+"klicka på Kör."
+
 msgid "No file loaded..."
 msgstr "Ingen fil laddades..."
+
+msgid "Number of additions and modifications back"
+msgstr "Antal senaste tillägg och ändringar att visa"
+
+msgid "Print more informations on console"
+msgstr "Skriv mer information i konsolen"
 
 msgid "Is it a compressed .gramps?"
 msgstr "Är det en komprimerad .gramps?"
@@ -38,6 +51,9 @@ msgstr "Är det en komprimerad .gramps?"
 #, python-format
 msgid "Cannot uncompress \"%s\""
 msgstr "Kan inte packa upp \"%s\""
+
+msgid "Is it a .gramps?"
+msgstr "Är det en .gramps-fil?"
 
 #, python-format
 msgid "Cannot copy \"%s\""
@@ -54,6 +70,10 @@ msgid "Cannot parse content of \"%(file)s\""
 msgstr "Kan inte tolka innehållet av \"%(file)s\""
 
 #, python-format
+msgid "XML: Last %s additions and modifications since %s, were on :\n"
+msgstr "XML: De %s senaste tilläggen och ändringarna sedan %s gjordes:\n"
+
+#, python-format
 msgid ""
 "\n"
 "XML: Number of records and relations : \t%s\n"
@@ -62,6 +82,102 @@ msgstr ""
 "\n"
 "XML: Antal poster och relationer : \t%s\n"
 "\n"
+
+#, python-format
+msgid ""
+"Number of tags : \n"
+"\t\t\t%06s\t|\t(%06s)*\n"
+msgstr ""
+"Antal taggar:\n"
+"\t\t\t%06s\t|\t(%06s)*\n"
+
+#, python-format
+msgid ""
+"Number of tags : \n"
+"\t\t\t%06s\n"
+msgstr ""
+"Antal taggar:\n"
+"\t\t\t%06s\n"
+
+#, python-format
+msgid ""
+"Number of  events : \n"
+"\t\t\t%06s\t|\t(%06s)*\n"
+msgstr ""
+"Antal händelser:\n"
+"\t\t\t%06s\t|\t(%06s)*\n"
+
+#, python-format
+msgid ""
+"Number of persons : \n"
+"\t\t\t%06s\t|\t(%06s) and (%06s)* surnames\n"
+msgstr ""
+"Antal personer:\n"
+"\t\t\t%06s\t|\t(%06s) och (%06s)* efternamn\n"
+
+#, python-format
+msgid ""
+"Number of persons : \n"
+"\t\t\t%06s\t|\t(%06s)*\n"
+msgstr ""
+"Antal personer:\n"
+"\t\t\t%06s\t|\t(%06s)*\n"
+
+#, python-format
+msgid ""
+"Number of families : \n"
+"\t\t\t%06s\t|\t(%06s)*\n"
+msgstr ""
+"Antal familjer:\n"
+"\t\t\t%06s\t|\t(%06s)*\n"
+
+#, python-format
+msgid ""
+"Number of sources : \n"
+"\t\t\t%06s\t|\t(%06s)*\n"
+msgstr ""
+"Antal källor:\n"
+"\t\t\t%06s\t|\t(%06s)*\n"
+
+#, python-format
+msgid ""
+"Number of citations : \n"
+"\t\t\t%06s\t|\t(%06s)*\n"
+msgstr ""
+"Antal citeringar:\n"
+"\t\t\t%06s\t|\t(%06s)*\n"
+
+#, python-format
+msgid ""
+"Number of places : \n"
+"\t\t\t%06s\t|\t(%06s)*\n"
+msgstr ""
+"Antal platser:\n"
+"\t\t\t%06s\t|\t(%06s)*\n"
+
+#, python-format
+msgid ""
+"Number of media objects : \n"
+"\t\t\t%06s\t|\t(%06s)*\n"
+msgstr ""
+"Antal medieobjekt:\n"
+"\t\t\t%06s\t|\t(%06s)*\n"
+
+#, python-format
+msgid ""
+"Number of repositories : \n"
+"\t\t\t%06s\t|\t(%06s)*\n"
+msgstr ""
+"Antal arkivplatser:\n"
+"\t\t\t%06s\t|\t(%06s)*\n"
+
+#, python-format
+msgid ""
+"Number of notes : \n"
+"\t\t\t%06s\t|\t(%06s)*\n"
+msgstr ""
+"Antal notiser:\n"
+"\t\t\t%06s\t|\t(%06s)*\n"
 
 #, python-format
 msgid ""
@@ -91,6 +207,15 @@ msgstr "python3 lxml saknas"
 msgid "Please, try to install \"python3 lxml\" package."
 msgstr "Vänligen, försök installera \"python3 lxml\"-paketet."
 
+msgid "xmllint options"
+msgstr "Alternativ för xmllint"
+
+msgid "debug places"
+msgstr "Felsök platser"
+
+msgid "debug xml"
+msgstr "Felsök XML"
+
 msgid "XSD validation (lxml)"
 msgstr "XSD-validering (lxml)"
 
@@ -101,6 +226,12 @@ msgstr "xmllint: hoppa över DTD-validering för \"%(file)s\""
 #, python-format
 msgid "xmllint: skip RelaxNG validation for \"%(file)s\""
 msgstr "xmllint: hoppa över RelaxNG-validering för \"%(file)s\""
+
+msgid "Custom \"test.xml\" file"
+msgstr "Egen fil med namnet ”test.xml”"
+
+msgid "Please try to fix \"test.xml\""
+msgstr "Försök reparera ”test.xml”"
 
 msgid "RelaxNG validation"
 msgstr "RelaxNG-validering"
@@ -119,8 +250,27 @@ msgstr "Kan inte tolka \"%(file)s\" via etree"
 msgid "Parsing file..."
 msgstr "Tolkar filen..."
 
+#, python-format
+msgid " - (%(lang)s)"
+msgstr " - (%(lang)s)"
+
+#, python-format
+msgid " - (? or %(lang)s)"
+msgstr " - (? eller %(lang)s)"
+
 msgid "Missing header"
 msgstr "Rubrik saknas"
+
+msgid ""
+"Not a valid .gramps.\n"
+"Cannot run the gramplet...\n"
+"Please, try to use a .gramps\n"
+"generated by Gramps 6.x."
+msgstr ""
+"Ogiltig .gramps-fil.\n"
+"Det går inte att köra Grampleten.\n"
+"Försök med en .gramps-fil\n"
+"som har skapats av Gramps 6.x."
 
 msgid "0"
 msgstr "0"
@@ -137,8 +287,43 @@ msgstr " av Gramps "
 msgid "Period: "
 msgstr "Period: "
 
+#, python-brace-format
+msgid "\t{number} surname"
+msgid_plural "\t{number} surnames; no frequency yet"
+msgstr[0] "\t{number} efternamn"
+msgstr[1] "\t{number} efternamn; frekvensen är ännu inte beräknad"
+
+#, python-brace-format
+msgid "\t{number} surname; no frequency yet"
+msgstr "\t{number} efternamn; frekvensen är ännu inte beräknad"
+
+#, python-brace-format
+msgid "\t{number} place"
+msgid_plural "\t{number} places"
+msgstr[0] "\t{number} plats"
+msgstr[1] "\t{number} platser"
+
+#, python-brace-format
+msgid "\t{number} note"
+msgid_plural "\t{number} notes"
+msgstr[0] "\t{number} notis"
+msgstr[1] "\t{number} notiser"
+
+#, python-brace-format
+msgid "\t{number} source"
+msgid_plural "\t{number} sources"
+msgstr[0] "\t{number} källa"
+msgstr[1] "\t{number} källor"
+
 msgid "Gallery.html"
 msgstr "Gallery.html"
+
+#, python-format
+msgid "1. Has generated a media index on \"%(file)s\".\n"
+msgstr "1. Ett medieindex har skapats i ”%(file)s”.\n"
+
+msgid "XML SyntaxError"
+msgstr "Syntaxfel i XML"
 
 msgid "Matches XSD schema."
 msgstr "Matchar XSD-schema."
@@ -169,3 +354,17 @@ msgstr "Norge"
 
 msgid "Portugal"
 msgstr "Portugal"
+
+#, python-format
+msgid "2. Has generated \"%s\".\n"
+msgstr "2. Filen ”%s” har skapats.\n"
+
+#, python-format
+msgid ""
+"Try to open\n"
+" \"%s\"\n"
+" into your preferred web navigator ..."
+msgstr ""
+"Försöker öppna\n"
+"”%s”\n"
+"i din förvalda webbläsare …"

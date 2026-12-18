@@ -1,0 +1,309 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GRAMPS 3.2.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-06-02 12:49-0700\n"
+"PO-Revision-Date: 2026-12-03 09:51+0000\n"
+"Last-Translator: Vladimir Korichkov "
+"<vladimir.korichkov@users.noreply.hosted.weblate.org>\n"
+"Language-Team: Bulgarian <https://hosted.weblate.org/projects/gramps-project/"
+"addons/bg/>\n"
+"Language: bg\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2026.12.1.dev0\n"
+"X-Poedit-Language: Bulgarian\n"
+"X-Poedit-Country: BULGARIA\n"
+"X-Poedit-SourceCharset: utf-8\n"
+
+#, python-brace-format
+msgid "Failure writing {target_path}: {message}"
+msgstr "Неуспешно записване на {target_path}: {message}"
+
+#, python-format
+msgid "Failed to create directory structure : %s"
+msgstr "Неуспешно създаване на структурата от папки: %s"
+
+#, python-format
+msgid "Failed to copy web files : %s"
+msgstr "Неуспешно копиране на уеб файловете: %s"
+
+msgid "Ancestral Collapsible Tree Options"
+msgstr "Опции на сгъваемото дърво на прародителите"
+
+msgid "Include Generations"
+msgstr "Включени поколения"
+
+msgid "Male Background Color"
+msgstr "Цвят на фона за мъже"
+
+msgid "RGB-color for male box background."
+msgstr "RGB цвят за фона на клетките на мъже."
+
+msgid "Male Expandable Background Color"
+msgstr "Цвят на фона за разгъваеми клетки на мъже"
+
+msgid "RGB-color for male expandable box background."
+msgstr "RGB цвят за фона на разгъваемите клетки на мъже."
+
+msgid "Female Background"
+msgstr "Фон за жени"
+
+msgid "RGB-color for female box background."
+msgstr "RGB цвят за фона на клетките на жени."
+
+msgid "Female Expandable Background"
+msgstr "Фон за разгъваеми клетки на жени"
+
+msgid "RGB-color for female expandable box background."
+msgstr "RGB цвят за фона на разгъваемите клетки на жени."
+
+msgid "The destination path for generated files."
+msgstr "Целевата папка за създадените файлове."
+
+msgid "The destination file name for html content."
+msgstr "Името на целевия файл за HTML съдържанието."
+
+msgid "Ancestral Fan Chart"
+msgstr "Ветрилна диаграма на прародителите"
+
+msgid ""
+"Generates a web page with a graphical representation of ancestors (SVG) "
+"represented as a Fan Chart from the D3.js JavaScript library."
+msgstr ""
+"Създава уеб страница с графично представяне на прародителите (SVG) като "
+"ветрилна диаграма чрез JavaScript библиотеката D3.js."
+
+#, python-format
+msgctxt "spouse"
+msgid "See %(reference)s : %(spouse)s"
+msgstr "Вижте %(reference)s : %(spouse)s"
+
+msgid "Generating report..."
+msgstr "Създаване на доклада…"
+
+msgid "Descendant Indented Tree"
+msgstr "Дърво на потомците с отстъпи"
+
+msgid "Invalid Destination Directory"
+msgstr "Невалидна целева папка"
+
+#, python-format
+msgid ""
+"Destinaton diretory %s does not exist\n"
+"Do you want to attempt to create it?"
+msgstr ""
+"Целевата папка %s не съществува.\n"
+"Искате ли да опитате да я създадете?"
+
+#, python-brace-format
+msgid "Failed to create {target_path}: {message}"
+msgstr "Неуспешно създаване на {target_path}: {message}"
+
+#, python-format
+msgid ""
+"Destination file %s already exists.\n"
+"Do you want to overwrite it?"
+msgstr ""
+"Целевият файл %s вече съществува.\n"
+"Искате ли да го презапишете?"
+
+msgid "Default View"
+msgstr "Изглед по подразбиране"
+
+msgid "Expand All"
+msgstr "Разгъване на всички"
+
+msgid "Include contraction level"
+msgstr "Ниво на свиване"
+
+msgid "The number of descendant levels to contract on initial display."
+msgstr "Броят нива на потомци, които да са свити при първоначалното показване."
+
+msgid "The font size in pixels for each node."
+msgstr "Размерът на шрифта в пиксели за всеки възел."
+
+msgid "Whether to show duplicate family trees in the report."
+msgstr "Дали да се показват повтарящите се родословни дървета в доклада."
+
+msgid "Expanded Row Background Color"
+msgstr "Цвят на фона на разгънат ред"
+
+msgid "RGB-color for expanded row background."
+msgstr "RGB цвят за фона на разгънатите редове."
+
+msgid "Expandable Background Color"
+msgstr "Цвят на фона на разгъваем ред"
+
+msgid "RGB-color for expandable row background."
+msgstr "RGB цвят за фона на разгъваемите редове."
+
+msgid "Non-Expandable Background Color"
+msgstr "Цвят на фона на неразгъваем ред"
+
+msgid "RGB-color for non-expandable row background."
+msgstr "RGB цвят за фона на неразгъваемите редове."
+
+msgid "Include records marked private"
+msgstr "Включване на поверителните записи"
+
+msgid "Whether to include private objects."
+msgstr "Дали да се включат поверителните обекти."
+
+msgid "Include Last Name Only"
+msgstr "Включване само на фамилията"
+
+msgid "Include Full Name Only"
+msgstr "Включване само на пълното име"
+
+msgid "How to handle living people."
+msgstr "Как да се обработват живите лица."
+
+msgid "Whether or not to include people who may have recently died."
+msgstr "Дали да се включат лицата, които може да са починали наскоро."
+
+msgid "Navigation"
+msgstr "Навигация"
+
+msgid "Contraction/Expansion mechanism"
+msgstr "Начин на свиване/разгъване"
+
+msgid "Entire node."
+msgstr "Целият възел."
+
+msgid "Arrow images at start of node."
+msgstr "Стрелки в началото на възела."
+
+msgid "Plus/Minus images at start of node."
+msgstr "Знаци плюс/минус в началото на възела."
+
+msgid "Where to click to expand/contract nodes."
+msgstr "Къде да се щрака за разгъване/свиване на възлите."
+
+msgid "Auto-generate HREF links for nodes"
+msgstr "Автоматично създаване на HREF връзки за възлите"
+
+msgid "Whether to auto-generate HTML links for each node on the report."
+msgstr "Дали автоматично да се създават HTML връзки за всеки възел в доклада."
+
+msgid "URL prefix path."
+msgstr "Начален път на URL."
+
+msgid "URL prefix to apply to each auto-generated HREF link."
+msgstr ""
+"Начална част на URL, която се добавя към всяка автоматично създадена HREF "
+"връзка."
+
+msgid "URL file extension"
+msgstr "Разширение на файла в URL"
+
+msgid "No file extension."
+msgstr "Без разширение на файла."
+
+msgid "URL file name delimeter"
+msgstr "Разделител в името на файла в URL"
+
+msgid "Remove all whitespace."
+msgstr "Премахване на всички интервали."
+
+msgid "Replace whitespace with dash(-)."
+msgstr "Замяна на интервалите с тире (-)."
+
+msgid "Replace whitespace with underscore(_)"
+msgstr "Замяна на интервалите с долна черта (_)"
+
+msgid "What to use as file name delimiter replacing whitespace."
+msgstr "Какво да замества интервалите като разделител в името на файла."
+
+msgid "Generations to generate HREF links"
+msgstr "Поколения за създаване на HREF връзки"
+
+msgid "The number of generations to generate HREF links."
+msgstr "Броят поколения, за които да се създават HREF връзки."
+
+msgid "Exclude persons who died before (years)"
+msgstr "Изключване на лица, починали преди (години)"
+
+msgid ""
+"Whether to generate links for people who died in infancy, -1 excludes nobody."
+msgstr ""
+"Дали да се създават връзки за лица, починали в ранна възраст; -1 не изключва "
+"никого."
+
+msgid "Exclude center person"
+msgstr "Изключване на централното лице"
+
+msgid "Whether or not to generate links for center person."
+msgstr "Дали да се създават връзки за централното лице."
+
+msgid "Exclude Spouses"
+msgstr "Изключване на съпрузите"
+
+msgid "Whether or not to generate links for spouses."
+msgstr "Дали да се създават връзки за съпрузите."
+
+msgid "Biography Content"
+msgstr "Съдържание на биографията"
+
+msgid "Show biography tooltips"
+msgstr "Показване на подсказки с биография"
+
+msgid "Whether to show biography tooltips when hovering over a node."
+msgstr ""
+"Дали да се показват подсказки с биография при посочване на възел с мишката."
+
+msgid "Text Color"
+msgstr "Цвят на текста"
+
+msgid "RGB-color for biography text."
+msgstr "RGB цвят за текста на биографията."
+
+msgid "RGB-color for biography tooltip."
+msgstr "RGB цвят за подсказката с биография."
+
+msgid "Header Font size"
+msgstr "Размер на шрифта на заглавието"
+
+msgid "The font size in pixels for biography header text."
+msgstr "Размерът на шрифта в пиксели за заглавния текст на биографията."
+
+msgid "Body Font size"
+msgstr "Размер на шрифта на основния текст"
+
+msgid "The font size in pixels for biography body text."
+msgstr "Размерът на шрифта в пиксели за основния текст на биографията."
+
+msgid ""
+"Generates a web page with a graphical representation of descendants (SVG) "
+"representedas a Collapsible Indented Tree Layout from the D3.js JavaScript "
+"library."
+msgstr ""
+"Създава уеб страница с графично представяне на потомците (SVG) като сгъваемо "
+"дърво с отстъпи чрез JavaScript библиотеката D3.js."
+
+msgid "Ancestral Fan Chart Options"
+msgstr "Опции на ветрилната диаграма на прародителите"
+
+msgid "Paternal Background Color"
+msgstr "Цвят на фона по бащина линия"
+
+msgid "RGB-color for paternal box background."
+msgstr "RGB цвят за фона на клетките по бащина линия."
+
+msgid "Maternal Background"
+msgstr "Фон по майчина линия"
+
+msgid "RGB-color for maternal box background."
+msgstr "RGB цвят за фона на клетките по майчина линия."
+
+msgid "Ancestral Collapsible Tree"
+msgstr "Сгъваемо дърво на прародителите"
+
+msgid ""
+"Generates a web page with a graphical representation of ancestors (SVG) "
+"represented as a Collapsible Tree Layout from the D3.js JavaScript library."
+msgstr ""
+"Създава уеб страница с графично представяне на прародителите (SVG) като "
+"сгъваемо дърво чрез JavaScript библиотеката D3.js."

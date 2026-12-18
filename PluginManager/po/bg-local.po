@@ -1,0 +1,96 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GRAMPS 3.2.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-06-02 12:49-0700\n"
+"PO-Revision-Date: 2026-12-03 09:51+0000\n"
+"Last-Translator: Vladimir Korichkov "
+"<vladimir.korichkov@users.noreply.hosted.weblate.org>\n"
+"Language-Team: Bulgarian <https://hosted.weblate.org/projects/gramps-project/"
+"addons/bg/>\n"
+"Language: bg\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2026.12.1.dev0\n"
+"X-Poedit-Language: Bulgarian\n"
+"X-Poedit-Country: BULGARIA\n"
+"X-Poedit-SourceCharset: utf-8\n"
+
+msgid "Plugin Manager Enhanced"
+msgstr "Разширено управление на приставките"
+
+msgid "An Addon/Plugin Manager with several additional capabilities"
+msgstr "Управление на добавките/приставките с няколко допълнителни възможности"
+
+msgid "Plugin Manager - Enhanced"
+msgstr "Управление на приставките – разширено"
+
+msgid ""
+"Enter search words to filter the addons.\n"
+"All the words must be present somewhere in the row or\n"
+"the addon filename to be included in the search.\n"
+"Word case and order is ignored."
+msgstr ""
+"Въведете думи за търсене, за да филтрирате добавките.\n"
+"Всички думи трябва да присъстват някъде в реда или\n"
+"в името на файла на добавката, за да бъде включена в резултата.\n"
+"Регистърът и редът на думите не се вземат предвид."
+
+msgid "Search..."
+msgstr "Търсене…"
+
+msgid "Restart..."
+msgstr "Рестартиране…"
+
+msgid ""
+"Please Restart Gramps so that your addon changes can be safely completed."
+msgstr ""
+"Рестартирайте Gramps, за да могат промените в добавките да бъдат завършени "
+"безопасно."
+
+#, python-format
+msgid "Error removing the '%s' directory, The uninstall may have failed"
+msgstr ""
+"Грешка при премахването на папката '%s', деинсталирането може да е неуспешно"
+
+msgid ""
+"'*' items are supplied by 3rd party authors,\n"
+"<s>strikeout</s> items are hidden"
+msgstr ""
+"Елементите с '*' са от външни автори,\n"
+"<s>зачертаните</s> елементи са скрити"
+
+msgid "Hide"
+msgstr "Скриване"
+
+msgid "Show hidden items"
+msgstr "Показване на скритите елементи"
+
+msgid "Show Built-in items"
+msgstr "Показване на вградените елементи"
+
+msgid "* indicates 3rd party addon"
+msgstr "* означава добавка от външен автор"
+
+msgid "Plugins"
+msgstr "Приставки"
+
+msgid "Unhide"
+msgstr "Показване"
+
+msgid "Uninstall"
+msgstr "Деинсталиране"
+
+msgid "*Available"
+msgstr "*Налична"
+
+msgid "Built-in"
+msgstr "Вградена"
+
+msgid "*Installed"
+msgstr "*Инсталирана"
+
+msgid "Update Available"
+msgstr "Налична е актуализация"

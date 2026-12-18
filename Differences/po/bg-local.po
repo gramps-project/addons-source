@@ -1,0 +1,75 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GRAMPS 3.2.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-06-02 12:49-0700\n"
+"PO-Revision-Date: 2026-12-03 09:51+0000\n"
+"Last-Translator: Vladimir Korichkov "
+"<vladimir.korichkov@users.noreply.hosted.weblate.org>\n"
+"Language-Team: Bulgarian <https://hosted.weblate.org/projects/gramps-project/"
+"addons/bg/>\n"
+"Language: bg\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2026.12.1.dev0\n"
+"X-Poedit-Language: Bulgarian\n"
+"X-Poedit-Country: BULGARIA\n"
+"X-Poedit-SourceCharset: utf-8\n"
+
+msgid "Database Differences Report"
+msgstr "Доклад за разликите между бази данни"
+
+msgid "Differences between Database and File"
+msgstr "Разлики между базата данни и файла"
+
+msgid "No differences"
+msgstr "Няма разлики"
+
+msgid "Missing items in File that are added in Database"
+msgstr "Обекти, липсващи във файла, но добавени в базата данни"
+
+#, python-format
+msgid "Missing %s: %s"
+msgstr "Липсващи %s: %s"
+
+msgid "Nothing missing"
+msgstr "Нищо не липсва"
+
+msgid "Added items in File that are missing in Database"
+msgstr "Обекти, добавени във файла, но липсващи в базата данни"
+
+#, python-format
+msgid "Added %s: %s "
+msgstr "Добавени %s: %s "
+
+msgid "Nothing added"
+msgstr "Нищо не е добавено"
+
+msgid "Family Tree file"
+msgstr "Файл с родословно дърво"
+
+msgid "Select a .gpkg or .gramps file"
+msgstr "Изберете файл .gpkg или .gramps"
+
+msgid "Show items that are different"
+msgstr "Показване на обектите, които се различават"
+
+msgid "Include items that are different"
+msgstr "Включване на обектите, които се различават"
+
+msgid "Show items missing from file"
+msgstr "Показване на обектите, липсващи във файла"
+
+msgid "Include items not in file but in database"
+msgstr "Включване на обектите, които ги няма във файла, но са в базата данни"
+
+msgid "Show items added in file"
+msgstr "Показване на обектите, добавени във файла"
+
+msgid "Include items in file but not in database"
+msgstr "Включване на обектите, които са във файла, но ги няма в базата данни"
+
+msgid "Compares an external database with the current one."
+msgstr "Сравнява външна база данни с текущата."

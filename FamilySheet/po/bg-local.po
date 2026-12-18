@@ -1,0 +1,121 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GRAMPS 3.2.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-06-02 12:49-0700\n"
+"PO-Revision-Date: 2026-12-03 09:51+0000\n"
+"Last-Translator: Vladimir Korichkov "
+"<vladimir.korichkov@users.noreply.hosted.weblate.org>\n"
+"Language-Team: Bulgarian <https://hosted.weblate.org/projects/gramps-project/"
+"addons/bg/>\n"
+"Language: bg\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2026.12.1.dev0\n"
+"X-Poedit-Language: Bulgarian\n"
+"X-Poedit-Country: BULGARIA\n"
+"X-Poedit-SourceCharset: utf-8\n"
+
+msgid "Family Sheet"
+msgstr "Семеен лист"
+
+msgid ""
+"Produces a family sheet showing full information about a person and his/her "
+"partners and children."
+msgstr ""
+"Създава семеен лист с пълната информация за лице, неговите партньори и деца."
+
+#, python-format
+msgid "Address (%(date)s): %(location)s"
+msgstr "Адрес (%(date)s): %(location)s"
+
+#, python-format
+msgid "Address: %(location)s"
+msgstr "Адрес: %(location)s"
+
+msgid "Source references:"
+msgstr "Препратки към източници:"
+
+#, python-format
+msgid ", page %s"
+msgstr ", стр. %s"
+
+msgid "Notes:"
+msgstr "Бележки:"
+
+#, python-format
+msgid "on %(ymd_date)s"
+msgstr "на %(ymd_date)s"
+
+#, python-format
+msgid "in %(ym_date)s"
+msgstr "през %(ym_date)s"
+
+#, python-format
+msgid "in %(y_date)s"
+msgstr "през %(y_date)s"
+
+#, python-format
+msgid "on %(placeholder)s"
+msgstr "на %(placeholder)s"
+
+#, python-format
+msgid "on %(placeholder)s (%(partial)s)"
+msgstr "на %(placeholder)s (%(partial)s)"
+
+#, python-format
+msgid "in %(place)s"
+msgstr "в %(place)s"
+
+msgid "Center person"
+msgstr "Централно лице"
+
+msgid "The person whose partners and children are printed"
+msgstr "Лицето, чиито партньори и деца се отпечатват"
+
+msgid "Print sheets for"
+msgstr "Отпечатване на листове за"
+
+msgid "Center person only"
+msgstr "Само централното лице"
+
+msgid "Center person and descendants in side branches"
+msgstr "Централното лице и потомците в страничните клонове"
+
+msgid "Center person and all descendants"
+msgstr "Централното лице и всички потомци"
+
+msgid "Whether to include descendants, and which ones."
+msgstr "Дали да се включат потомците и кои от тях."
+
+msgid "Replace first name with call name"
+msgstr "Замяна на собственото име с името, с което е наричан/а"
+
+msgid "Underline call name in first name / add call name to first name"
+msgstr ""
+"Подчертаване на името, с което е наричан/а, в собственото име / добавяне към "
+"собственото име"
+
+msgid "Whether to include call name, and how."
+msgstr "Дали и как да се включи името, с което е наричан/а."
+
+msgid "Print placeholders for missing information"
+msgstr "Отпечатване на празни места за липсващата информация"
+
+msgid "The basic style used for the text display"
+msgstr "Основният стил, използван за показване на текста"
+
+msgid "The style used for the page key on the top"
+msgstr "Стилът, използван за ключа на страницата в горната част"
+
+msgid "The style used for names"
+msgstr "Стилът, използван за имената"
+
+msgid "The style used for numbers"
+msgstr "Стилът, използван за числата"
+
+msgid "The style used for footnotes (notes and source references)"
+msgstr ""
+"Стилът, използван за бележките под линия (бележки и препратки към източници)"

@@ -2,9 +2,10 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lt\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-05-03 15:05-0700\n"
-"PO-Revision-Date: 2026-01-04 20:01+0000\n"
-"Last-Translator: openSUSE Lietuviškai <opensuse.lietuviu.kalba@gmail.com>\n"
+"POT-Creation-Date: 2026-09-08 13:31-0700\n"
+"PO-Revision-Date: 2026-12-17 11:51+0000\n"
+"Last-Translator: Tadas Masiulionis "
+"<tadasmasiulionis@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Lithuanian <https://hosted.weblate.org/projects/gramps-"
 "project/addons/lt/>\n"
 "Language: lt\n"
@@ -13,7 +14,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
 "(n%100<10 || n%100>=20) ? 1 : 2);\n"
-"X-Generator: Weblate 5.15.1\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 "Generated-By: pygettext.py 1.4\n"
 "X-Poedit-Language: Lithuanian\n"
 "X-Poedit-Country: LITHUANIA\n"
@@ -38,11 +39,49 @@ msgstr "Atsiprašome, jūsų OS dar nepalaikoma!"
 msgid "Parsing issue"
 msgstr "Analizavimo problema"
 
+#, python-format
+msgid ""
+"Number of tags : \n"
+"\t\t\t%06s\t|\t(%06s)*\n"
+msgstr ""
+"Gairių skaičius: \n"
+"\t\t\t%06s\t|\t(%06s)*\n"
+
+#, python-format
+msgid ""
+"Number of tags : \n"
+"\t\t\t%06s\n"
+msgstr ""
+"Gairių skaičius: \n"
+"\t\t\t%06s\n"
+
+#, python-format
+msgid ""
+"Number of  events : \n"
+"\t\t\t%06s\t|\t(%06s)*\n"
+msgstr ""
+"Įvykių skaičius: \n"
+"\t\t\t%06s\t|\t(%06s)*\n"
+
+#, python-format
+msgid ""
+"Number of persons : \n"
+"\t\t\t%06s\t|\t(%06s) and (%06s)* surnames\n"
+msgstr ""
+"Asmenų skaičius: \n"
+"\t\t\t%06s\t|\t(%06s) ir (%06s)* pavardės\n"
+
+msgid "Where is gzip?"
+msgstr "Kur yra gzip?"
+
 msgid "Missing python3 lxml"
 msgstr "Trūksta python3 lxml"
 
 msgid "Please, try to install \"python3 lxml\" package."
 msgstr "Pabandykite įdiegti „python3 lxml“ paketą."
+
+msgid "Please try to fix \"test.xml\""
+msgstr "Pabandykite pataisyti „test.xml“"
 
 msgid "File issue"
 msgstr "Rinkmenos problema"
@@ -53,8 +92,17 @@ msgstr "Analizuojama rinkmena..."
 msgid "Missing header"
 msgstr "Trūksta antraštės"
 
+msgid "0"
+msgstr "0"
+
 msgid "Period: "
 msgstr "Laikotarpis: "
+
+msgid "Gallery.html"
+msgstr "Galerija.html"
+
+msgid "List of sources"
+msgstr "Šaltinių sąrašas"
 
 msgid "Australia"
 msgstr "Australija"

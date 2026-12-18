@@ -1,0 +1,88 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: lt\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-09-08 13:30-0700\n"
+"PO-Revision-Date: 2026-12-17 11:51+0000\n"
+"Last-Translator: Tadas Masiulionis "
+"<tadasmasiulionis@users.noreply.hosted.weblate.org>\n"
+"Language-Team: Lithuanian <https://hosted.weblate.org/projects/gramps-"
+"project/addons/lt/>\n"
+"Language: lt\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
+"(n%100<10 || n%100>=20) ? 1 : 2);\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
+"Generated-By: pygettext.py 1.4\n"
+"X-Poedit-Language: Lithuanian\n"
+"X-Poedit-Country: LITHUANIA\n"
+
+msgid "Check Associations data"
+msgstr "Patikrinti sąsajų duomenis"
+
+msgid "Display all person Associations in a sortable, hotlinked table"
+msgstr ""
+"Rodyti visas asmenų sąsajas surūšiuojamoje lentelėje su aktyviosiomis "
+"nuorodomis"
+
+msgid "Associations state tool"
+msgstr "Susiejimų būsenos įrankis"
+
+#, python-format
+msgid "Error initializing data: %s"
+msgstr "Klaida įkeliant duomenis: %s"
+
+#, python-format
+msgid "Error processing person %s: %s"
+msgstr "Klaida apdorojant asmenį %s: %s"
+
+msgid "Processing associations..."
+msgstr "Apdorojami susiejimai…"
+
+#, python-format
+msgid "Could not create progress dialog: %s"
+msgstr "Nepavyko sukurti eigos dialogo lango: %s"
+
+#, python-format
+msgid "Processing %d of %d persons"
+msgstr "Apdorojama %d iš %d asmenų"
+
+#, python-format
+msgid "Error displaying associations: %s"
+msgstr "Klaida rodant sąsajas: %s"
+
+msgid "Starting Name"
+msgstr "Pradinis vardas"
+
+msgid "Associate"
+msgstr "Susijęs asmuo"
+
+#, python-format
+msgid "Total associations found: %d"
+msgstr "Iš viso rasta sąsajų: %d"
+
+msgid "Edit Starting Person"
+msgstr "Taisyti pradinį vardą"
+
+msgid "Edit Associate Person"
+msgstr "Taisyti susietą asmenį"
+
+msgid "Edit Association"
+msgstr "Taisyti sąsają"
+
+msgid "Copy row to clipboard"
+msgstr "Kopijuoti eilutę į iškarpinę"
+
+msgid "Create Note from row"
+msgstr "Sukurti pastabą iš eilutės"
+
+msgid "Association:"
+msgstr "Sąsaja:"
+
+msgid "Starting Person"
+msgstr "Pradinis asmuo"
+
+msgid "Link type"
+msgstr "Nuorodos rūšis"

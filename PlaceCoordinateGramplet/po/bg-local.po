@@ -1,0 +1,108 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GRAMPS 3.2.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-09-08 13:31-0700\n"
+"PO-Revision-Date: 2026-12-03 09:51+0000\n"
+"Last-Translator: Vladimir Korichkov "
+"<vladimir.korichkov@users.noreply.hosted.weblate.org>\n"
+"Language-Team: Bulgarian <https://hosted.weblate.org/projects/gramps-project/"
+"addons/bg/>\n"
+"Language: bg\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2026.12.1.dev0\n"
+"X-Poedit-Language: Bulgarian\n"
+"X-Poedit-Country: BULGARIA\n"
+"X-Poedit-SourceCharset: utf-8\n"
+
+msgid "The place was not found. You may clarify the search keywords."
+msgstr "Мястото не е открито. Можете да уточните ключовите думи за търсене."
+
+msgid "Failed to search for the coordinates due to some unexpected error."
+msgstr "Търсенето на координати е неуспешно поради неочаквана грешка."
+
+msgid "The place was not found."
+msgstr "Мястото не е открито."
+
+msgid "The place was not identified."
+msgstr "Мястото не е разпознато."
+
+msgid "Coordinates were not given."
+msgstr "Не са зададени координати."
+
+msgid "Failed to interpret the input format."
+msgstr "Входният формат не може да бъде разчетен."
+
+#, python-brace-format
+msgid "DB entry [{id}] {name}:"
+msgstr "Запис в базата данни [{id}] {name}:"
+
+msgid "Nothing has been searched yet"
+msgstr "Все още не е търсено нищо"
+
+msgid "No place is active"
+msgstr "Няма активно място"
+
+msgid "Place Coordinate Gramplet view"
+msgstr "Изглед на грамплета за координати на място"
+
+msgid "View for the place coordinate gramplet."
+msgstr "Изглед за грамплета за координати на място."
+
+msgid "Place and Coordinates"
+msgstr "Място и координати"
+
+msgid "Gramplet that simplifies setting the coordinates of a place"
+msgstr "Грамплет, който улеснява задаването на координатите на място"
+
+msgid "Place Coordinates"
+msgstr "Координати на място"
+
+msgid "Place Coordinate Gramplet"
+msgstr "Грамплет за координати на място"
+
+msgid "Map Menu"
+msgstr "Меню на картата"
+
+msgid "Add city as place"
+msgstr "Добавяне на населеното място като място"
+
+msgid "Add addess as place"
+msgstr "Добавяне на адреса като място"
+
+msgid "Search for:"
+msgstr "Търсене на:"
+
+msgid "Found place:"
+msgstr "Открито място:"
+
+msgid "No DB entry is selected"
+msgstr "Не е избран запис от базата данни"
+
+msgid "Postal-Code:"
+msgstr "Пощенски код:"
+
+msgid "Show found place externally in Google Maps"
+msgstr "Показване на откритото място в Google Maps"
+
+msgid ""
+"Take last clicked position\n"
+"from Geography map"
+msgstr ""
+"Вземане на последно щракнатата позиция\n"
+"от географската карта"
+
+msgid "Search location from DB"
+msgstr "Търсене на местоположение от базата данни"
+
+msgid "Apply geo location to Database"
+msgstr "Прилагане на географското местоположение към базата данни"
+
+msgid "Go"
+msgstr "Търсене"
+
+msgid "Show help"
+msgstr "Показване на помощ"

@@ -1,0 +1,98 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GRAMPS 3.2.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-06-02 12:49-0700\n"
+"PO-Revision-Date: 2026-12-03 09:51+0000\n"
+"Last-Translator: Vladimir Korichkov "
+"<vladimir.korichkov@users.noreply.hosted.weblate.org>\n"
+"Language-Team: Bulgarian <https://hosted.weblate.org/projects/gramps-project/"
+"addons/bg/>\n"
+"Language: bg\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2026.12.1.dev0\n"
+"X-Poedit-Language: Bulgarian\n"
+"X-Poedit-Country: BULGARIA\n"
+"X-Poedit-SourceCharset: utf-8\n"
+
+msgid "Ancestor tree using LaTeX genealogytree"
+msgstr "Дърво на предците с LaTeX genealogytree"
+
+msgid "Descendant tree using LaTeX genealogytree"
+msgstr "Дърво на потомците с LaTeX genealogytree"
+
+msgid "Grandparent Tree"
+msgstr "Дърво на бабите и дядовците"
+
+msgid "Grandparent tree using LaTeX genealogytree"
+msgstr "Дърво на бабите и дядовците с LaTeX genealogytree"
+
+msgid "Sandclock Tree"
+msgstr "Дърво „пясъчен часовник“"
+
+msgid "Sandclock tree using LaTeX genealogytree"
+msgstr "Дърво „пясъчен часовник“ с LaTeX genealogytree"
+
+msgid "Sandclock Tree for a Family"
+msgstr "Дърво „пясъчен часовник“ за семейство"
+
+msgid "Sandclock tree for a family using LaTeX genealogytree"
+msgstr "Дърво „пясъчен часовник“ за семейство с LaTeX genealogytree"
+
+msgid "The center family for the report"
+msgstr "Централното семейство за доклада"
+
+msgid "Generations up"
+msgstr "Поколения нагоре"
+
+msgid "Generations down"
+msgstr "Поколения надолу"
+
+msgid "Include siblings"
+msgstr "Включване на братята и сестрите"
+
+msgid "Include siblings of ancestors."
+msgstr "Включване на братята и сестрите на предците."
+
+msgid "Include images"
+msgstr "Включване на изображения"
+
+msgid "Include images of people in the nodes."
+msgstr "Включване на изображения на хората във възлите."
+
+msgid "Compact tree layout"
+msgstr "Компактно оформление на дървото"
+
+msgid ""
+"Use the genealogytree 'database pole reduced' template, which packs more "
+"generations per page. Useful for large sandclock trees that otherwise clip "
+"off the rendered page."
+msgstr ""
+"Използване на шаблона 'database pole reduced' на genealogytree, който побира "
+"повече поколения на страница. Полезно за големи дървета тип „пясъчен "
+"часовник“, които иначе излизат извън страницата."
+
+#, python-format
+msgid "Person %s does not have both a paternal and a maternal grandparent"
+msgstr ""
+"Лицето %s няма едновременно баба или дядо по бащина линия и баба или дядо по "
+"майчина линия"
+
+msgid "Grandparent family spacing"
+msgstr "Разстояние между семействата на бабите и дядовците"
+
+msgid "Extra spacing of grandparent families (mm)"
+msgstr "Допълнително разстояние между семействата на бабите и дядовците (mm)"
+
+msgid "First spouse left"
+msgstr "Първият съпруг/а вляво"
+
+msgid ""
+"Always put first of multiple spouses on the left. This can help reduce line-"
+"crossings with multiple marriages."
+msgstr ""
+"Първият от няколко съпрузи винаги да е вляво. Това може да намали "
+"пресичането на линиите при няколко брака."

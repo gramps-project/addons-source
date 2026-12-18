@@ -2,9 +2,10 @@ msgid ""
 msgstr ""
 "Project-Id-Version: GRAMPS 3.1\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-05-03 15:05-0700\n"
-"PO-Revision-Date: 2026-05-04 21:37+0000\n"
-"Last-Translator: Francisco Serrador <fserrador@gmail.com>\n"
+"POT-Creation-Date: 2026-09-08 13:31-0700\n"
+"PO-Revision-Date: 2026-12-18 12:51+0000\n"
+"Last-Translator: \"Fco. Javier F. Serrador\" "
+"<fserrador@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Spanish <https://hosted.weblate.org/projects/gramps-project/"
 "addons/es/>\n"
 "Language: es\n"
@@ -12,13 +13,38 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.17.1\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
+
+msgid "lxml"
+msgstr "lxml"
+
+msgid "Gramplet for testing lxml and XSLT"
+msgstr "Gramplet para pruebas lxml y XSLT"
+
+msgid "etree"
+msgstr "etree"
+
+msgid "Gramplet for testing etree with Gramps XML"
+msgstr "Gramplet para testear etree con XML de Gramps"
 
 msgid "Invalid timestamp"
 msgstr "Cronomarcador no válido"
 
+msgid ""
+"Select a Gramps XML file and\n"
+" click on the Run button."
+msgstr ""
+"Seleccione un archivo Gramps XML y\n"
+" pulse en el botón Ejecutar."
+
 msgid "No file loaded..."
 msgstr "No se cargó ningún archivo…"
+
+msgid "Number of additions and modifications back"
+msgstr "Número de adiciones y modificaciones anteriores"
+
+msgid "Print more informations on console"
+msgstr "Escriba más informaciones en la consola"
 
 msgid "Is it a compressed .gramps?"
 msgstr "¿Es un .gramps comprimido?"
@@ -27,12 +53,27 @@ msgstr "¿Es un .gramps comprimido?"
 msgid "Cannot uncompress \"%s\""
 msgstr "No se puede descomprimir «%s»"
 
+msgid "Is it a .gramps?"
+msgstr "¿Es un .gramps?"
+
 #, python-format
 msgid "Cannot copy \"%s\""
 msgstr "No se puede copiar «%s»"
 
 msgid "Sorry, no support for your OS yet!"
 msgstr "Todavía no se admite su sistema operativo."
+
+msgid "Parsing issue"
+msgstr "Incidencia de intérprete"
+
+#, python-format
+msgid "Cannot parse content of \"%(file)s\""
+msgstr "No se puede interpretar contenido de \"%(file)s\""
+
+#, python-format
+msgid "XML: Last %s additions and modifications since %s, were on :\n"
+msgstr ""
+"XML: las últimas %s adiciones y modificaciones desde %s, fueron sobre :\n"
 
 #, python-format
 msgid ""
@@ -44,23 +85,256 @@ msgstr ""
 "XML: Número de registros y relaciones: \t%s\n"
 "\n"
 
+#, python-format
+msgid ""
+"Number of tags : \n"
+"\t\t\t%06s\t|\t(%06s)*\n"
+msgstr ""
+"Número de etiquetas: \n"
+"\t\t\t%06s\t|\t(%06s)*\n"
+
+#, python-format
+msgid ""
+"Number of tags : \n"
+"\t\t\t%06s\n"
+msgstr ""
+"Número de etiquetas: \n"
+"\t\t\t%06s\n"
+
+#, python-format
+msgid ""
+"Number of  events : \n"
+"\t\t\t%06s\t|\t(%06s)*\n"
+msgstr ""
+"Número de eventos: \n"
+"\t\t\t%06s\t|\t(%06s)*\n"
+
+#, python-format
+msgid ""
+"Number of persons : \n"
+"\t\t\t%06s\t|\t(%06s) and (%06s)* surnames\n"
+msgstr ""
+"Número de personas: \n"
+"\t\t\t%06s\t|\t(%06s) y (%06s)* apellidos*\n"
+
+#, python-format
+msgid ""
+"Number of persons : \n"
+"\t\t\t%06s\t|\t(%06s)*\n"
+msgstr ""
+"Número de personas: \n"
+"\t\t\t%06s\t|\t(%06s)*\n"
+
+#, python-format
+msgid ""
+"Number of families : \n"
+"\t\t\t%06s\t|\t(%06s)*\n"
+msgstr ""
+"Número de familias: \n"
+"\t\t\t%06s\t|\t(%06s)*\n"
+
+#, python-format
+msgid ""
+"Number of sources : \n"
+"\t\t\t%06s\t|\t(%06s)*\n"
+msgstr ""
+"Número de fuentes: \n"
+"\t\t\t%06s\t|\t(%06s)*\n"
+
+#, python-format
+msgid ""
+"Number of citations : \n"
+"\t\t\t%06s\t|\t(%06s)*\n"
+msgstr ""
+"Número de citas: \n"
+"\t\t\t%06s\t|\t(%06s)*\n"
+
+#, python-format
+msgid ""
+"Number of places : \n"
+"\t\t\t%06s\t|\t(%06s)*\n"
+msgstr ""
+"Número de lugares: \n"
+"\t\t\t%06s\t|\t(%06s)*\n"
+
+#, python-format
+msgid ""
+"Number of media objects : \n"
+"\t\t\t%06s\t|\t(%06s)*\n"
+msgstr ""
+"Número de objetos audiovisuales: \n"
+"\t\t\t%06s\t|\t(%06s)*\n"
+
+#, python-format
+msgid ""
+"Number of repositories : \n"
+"\t\t\t%06s\t|\t(%06s)*\n"
+msgstr ""
+"Número de repositorios: \n"
+"\t\t\t%06s\t|\t(%06s)*\n"
+
+#, python-format
+msgid ""
+"Number of notes : \n"
+"\t\t\t%06s\t|\t(%06s)*\n"
+msgstr ""
+"Número de notas: \n"
+"\t\t\t%06s\t|\t(%06s)*\n"
+
+#, python-format
+msgid ""
+"\n"
+"XML: Number of additional records and relations: \t%s\n"
+msgstr ""
+"\n"
+"XML: Número de registros adicionales y relaciones:\t%s\n"
+
+#, python-format
+msgid ""
+"* loaded Family Tree base:\n"
+" \"%s\"\n"
+msgstr ""
+"* cargada base Árbol Familiar:\n"
+" \"%s\"\n"
+
 msgid "Where is gzip?"
 msgstr "¿Dónde está gzip?"
 
 msgid "\"gzip\" is missing"
 msgstr "Falta «gzip»"
 
+msgid "Missing python3 lxml"
+msgstr "Ausencia lxml de python3"
+
 msgid "Please, try to install \"python3 lxml\" package."
 msgstr "Intente instalar el paquete «python3 lxml»."
 
+msgid "xmllint options"
+msgstr "Opciones de xmllint"
+
+msgid "debug places"
+msgstr "lugares de depuración"
+
+msgid "debug xml"
+msgstr "depuración xml"
+
+msgid "XSD validation (lxml)"
+msgstr "Validación XSD (lxml)"
+
+#, python-format
+msgid "xmllint: skip DTD validation for \"%(file)s\""
+msgstr "xmllint: omite validación DTD para «%(file)s»"
+
+#, python-format
+msgid "xmllint: skip RelaxNG validation for \"%(file)s\""
+msgstr "xmllint: omite validación RelazNG para «%(file)s»"
+
+msgid "Custom \"test.xml\" file"
+msgstr "Archivo personal \"text.xml\""
+
+msgid "Please try to fix \"test.xml\""
+msgstr "Intente reparar \"text.xml\""
+
+msgid "RelaxNG validation"
+msgstr "Validación RelaxNG"
+
+#, python-format
+msgid "Cannot validate \"%(file)s\" via RelaxNG schema"
+msgstr "No se puede validar \"%(file)s\" por medio de esquema RelaxNG"
+
+msgid "File issue"
+msgstr "Incidencia de archivo"
+
+#, python-format
+msgid "Cannot parse \"%(file)s\" via etree"
+msgstr "No se puede interpretar «%(file)s» por medio de etree"
+
 msgid "Parsing file..."
-msgstr "Procesando archivo..."
+msgstr "Sintaxis de archivo..."
+
+#, python-format
+msgid " - (%(lang)s)"
+msgstr " - (%(lang)s)"
+
+#, python-format
+msgid " - (? or %(lang)s)"
+msgstr " - (? o %(lang)s)"
+
+msgid "Missing header"
+msgstr "Cabecera ausente"
+
+msgid ""
+"Not a valid .gramps.\n"
+"Cannot run the gramplet...\n"
+"Please, try to use a .gramps\n"
+"generated by Gramps 6.x."
+msgstr ""
+"No es un .gramps válido.\n"
+"No se puede ejecutar el gramplete…\n"
+"Pruebe a usar un .gramps\n"
+"generado por Gramps 6.x."
+
+msgid "0"
+msgstr "0"
+
+msgid "File parsed with"
+msgstr "Archivo interpretado con"
+
+msgid "File was generated on "
+msgstr "Archivo fue generado el "
+
+msgid " by Gramps "
+msgstr " por Gramps "
 
 msgid "Period: "
 msgstr "Período: "
 
+#, python-brace-format
+msgid "\t{number} surname"
+msgid_plural "\t{number} surnames; no frequency yet"
+msgstr[0] "\t{number} apellido"
+msgstr[1] "\t{number} apellidos; aún sin frecuencia"
+
+#, python-brace-format
+msgid "\t{number} surname; no frequency yet"
+msgstr "\t{number} apellido; ninguna frecuencia aún"
+
+#, python-brace-format
+msgid "\t{number} place"
+msgid_plural "\t{number} places"
+msgstr[0] "\t{number} lugar"
+msgstr[1] "\t{number} lugares"
+
+#, python-brace-format
+msgid "\t{number} note"
+msgid_plural "\t{number} notes"
+msgstr[0] "\t{number} nota"
+msgstr[1] "\t{number} notas"
+
+#, python-brace-format
+msgid "\t{number} source"
+msgid_plural "\t{number} sources"
+msgstr[0] "\t{number} origen"
+msgstr[1] "\t{number} orígenes"
+
 msgid "Gallery.html"
 msgstr "Galería.html"
+
+#, python-format
+msgid "1. Has generated a media index on \"%(file)s\".\n"
+msgstr "1. Ha generado un índice de medio en «%(file)s».\n"
+
+msgid "XML SyntaxError"
+msgstr "XML SyntaxError"
+
+msgid "Matches XSD schema."
+msgstr "Coincide con esquema XSD."
+
+msgid "xmllint: skip DTD validation"
+msgstr "xmllint: omite validación DTD"
+
+msgid "I am looking at ..."
+msgstr "Esto mirando en …"
 
 msgid "Content generated by Gramps"
 msgstr "Contenido generado por Gramps"
@@ -82,3 +356,17 @@ msgstr "Noruega"
 
 msgid "Portugal"
 msgstr "Portugal"
+
+#, python-format
+msgid "2. Has generated \"%s\".\n"
+msgstr "2. Ha generado «%s».\n"
+
+#, python-format
+msgid ""
+"Try to open\n"
+" \"%s\"\n"
+" into your preferred web navigator ..."
+msgstr ""
+"Pruebe a abrir\n"
+" «%s»\n"
+" en su navegador web preferido …"

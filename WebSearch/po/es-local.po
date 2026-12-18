@@ -3,8 +3,9 @@ msgstr ""
 "Project-Id-Version: GRAMPS 3.1\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-09-08 13:31-0700\n"
-"PO-Revision-Date: 2026-07-24 05:14+0000\n"
-"Last-Translator: Juan Saavedra <jcsaaver@gmail.com>\n"
+"PO-Revision-Date: 2026-12-18 12:51+0000\n"
+"Last-Translator: \"Fco. Javier F. Serrador\" "
+"<fserrador@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Spanish <https://hosted.weblate.org/projects/gramps-project/"
 "addons/es/>\n"
 "Language: es\n"
@@ -12,7 +13,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.8.dev0\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 msgid "No title"
 msgstr "Ningún título"
@@ -44,6 +45,9 @@ msgstr "Jerarquía completa"
 msgid "Place Type:"
 msgstr "Tipo de lugar:"
 
+msgid "Last Retrieved At:"
+msgstr "Última consulta:"
+
 msgid "Save Coordinates to the Place"
 msgstr "Guardar coordenadas en el lugar"
 
@@ -52,6 +56,17 @@ msgstr "Se desactivó el proveedor de IA"
 
 msgid "No AI API key provided"
 msgstr "No se proporcionó ninguna clave de API de IA"
+
+msgid "AI-generated historical place data is currently disabled"
+msgstr "Datos históricos generados por la IA están inhabilitados actualmente"
+
+msgid "AI provider is unknown. Please check your AI provider settings."
+msgstr ""
+"El proveedor de IA es desconocido. Por favor, compruebe sus ajustes del "
+"proveedor de IA."
+
+msgid "⏳ Generating historical place data, please wait..."
+msgstr "⏳ Generando datos históricos del lugar, por favor espere..."
 
 msgid "Keys"
 msgstr "Claves"
@@ -83,14 +98,48 @@ msgstr "Editar atributo con el enlace"
 msgid "Edit Note with the Link"
 msgstr "Editar nota con el enlace"
 
+msgid "Edit Internet link"
+msgstr "Editar enlace de Internet"
+
 msgid "🔍 AI Suggestions"
 msgstr "🔍 Sugerencias de IA"
+
+msgid "Attribute no longer matches this WebSearch row"
+msgstr "El atributo ya no coincide más esta fila de WebSearch"
 
 msgid "Attribute no longer exists. The extra icon is removed"
 msgstr "El atributo ya no existe. Se quitará el icono adicional"
 
+msgid "Note no longer exists"
+msgstr "La nota ya no existe más"
+
 msgid "Note no longer exists. The extra icon is removed"
 msgstr "La nota ya no existe. Se quitará el icono adicional"
+
+msgid "Internet link no longer matches this WebSearch row"
+msgstr "El enlace de Internet ya no coincide con esta fila de WebSearch"
+
+#, python-brace-format
+msgid ""
+"📌 This '{title}' web link was archived for future reference by the "
+"WebSearch gramplet (v. {version}):\n"
+"\n"
+"🔗 {url}\n"
+"\n"
+"You can use this link to revisit the source and verify the information "
+"related to this entity."
+msgstr ""
+"📌 Este enlace web '{title} fue archivado para futuras referencias por el "
+"gramplet WebSearch (v. {version}):\n"
+"\n"
+"🔗 {url}\n"
+"\n"
+"Puede utilizar este enlace para revisar el origen y verificar la información "
+"relacionada con esta entidad."
+
+#, python-format
+msgid "Note #%(id)s has been successfully added"
+msgstr "Nota #%(id)s ha sido añadida correctamente"
 
 msgid "Error creating note"
 msgstr "Error al crear la nota"
@@ -98,9 +147,80 @@ msgstr "Error al crear la nota"
 msgid "URL is copied to the Clipboard"
 msgstr "El URL se copió en el portapapeles"
 
+msgid "WebSearch Link"
+msgstr "Enlace WebSearch"
+
+msgid "Attribute has been successfully added"
+msgstr "El atributo ha sido agregado correctamente"
+
 #, python-brace-format
 msgid "Title: {title}"
 msgstr "Título: {title}"
+
+#, python-brace-format
+msgid "Replaced: {keys}"
+msgstr "Remplazado: {keys}"
+
+#, python-brace-format
+msgid "Empty: {keys}"
+msgstr "Vacío: {keys}"
+
+#, python-brace-format
+msgid "Comment: {comment}"
+msgstr "Comentario: {comment}"
+
+msgid "Column - Icons"
+msgstr "Columna - Iconos"
+
+msgid "Column - Source Types (flags)"
+msgstr "Columna - Tipos de Origen (indicadores)"
+
+msgid "Column - Keys"
+msgstr "Columna - Teclas"
+
+msgid "Column - Title"
+msgstr "Columna - Título"
+
+msgid "Column - Website Url"
+msgstr "Columna - Url de Sitio Web"
+
+msgid "Column - Comment"
+msgstr "Columna - Comentario"
+
+msgid "Icon - Visited URLs (checkmark)"
+msgstr "Icono - URL visitadas (comprobante)"
+
+msgid "Icon - Saved URLs (floppy disk)"
+msgstr "Icono - URL guardadas (disquete)"
+
+msgid "Icon - URLs linked to UID attributes (UID badge)"
+msgstr "Icono - URL enlazadas a atributos UID (Insignia UID)"
+
+msgid "Icon - URLs from regional CSV files (flag)"
+msgstr "Icono - URL de archivos CSV regionales (indicador)"
+
+msgid "Icon - URLs from static CSV files (red pin)"
+msgstr "Icono - URL desde archivos CSV estáticos (perno rojo)"
+
+msgid "Icon - URLs from common CSV files (earth)"
+msgstr "Icono - URL de archivos CSV comunes (tierra)"
+
+msgid "Icon - URLs from cross CSV files (shuffle arrows)"
+msgstr "Icono: URL de archivos CSV cruzados (flechas de barajado)"
+
+msgid "Icon - URLs from custom user directory (spreadsheet icon)"
+msgstr ""
+"Icono - Las URL desde directorio de usuario específico (icono de hoja de "
+"cálculo)"
+
+msgid "Icon - URLs from the 'Attributes' tab ('A' icon)"
+msgstr "Icono - Las URL de la etiqueta 'Atributos' (Icono 'A')"
+
+msgid "Icon - URLs from the 'Internet' tab ('I' icon)"
+msgstr "Icono - Las URL de la etiqueta 'Internet' (Icono 'I')"
+
+msgid "Icon - URLs from the 'Notes' tab ('N' icon)"
+msgstr "Icono - Las URL de la etiqueta 'Notas' (Icono 'N')"
 
 msgid "QR-code"
 msgstr "Código QR"
@@ -127,6 +247,20 @@ msgstr "Enlace a nota (externa)"
 
 msgid "## 🧩 About WebSearch"
 msgstr "## 🧩 Acerca de WebSearch"
+
+msgid ""
+"WebSearch is a Gramplet for Gramps that helps you search genealogy-related "
+"websites."
+msgstr ""
+"WebSearch es un Gramplet para Gramps que le ayuda para buscar sitios web "
+"relacionados con la genealogía."
+
+msgid ""
+"It supports CSV-based link templates, AI-assisted site discovery, and direct "
+"integration with notes and attributes."
+msgstr ""
+"Admite plantillas de enlaces basadas en CSV, descubrimiento de sitios "
+"asistido por IA e integración directa con notas y atributos."
 
 msgid "## ⚙️ System Information"
 msgstr "## ⚙️ Información del sistema"
@@ -182,11 +316,44 @@ msgstr "💡 Normalmente se instala con: `pip install requests`"
 msgid "## 📂 Data File Locations"
 msgstr "## 📂 Ubicaciones de archivos de datos"
 
+msgid ""
+"Below are the paths to system and user-defined data files used by WebSearch."
+msgstr ""
+"A continuación se muestran las rutas a los archivos de datos del sistema y "
+"definidos por el usuario que utiliza WebSearch."
+
 msgid "#### CSV File Paths"
 msgstr "#### Rutas de archivos CSV"
 
+#, python-format
+msgid "- **System path:** `{dir|%s}` – contains the built-in CSV files"
+msgstr ""
+"- **Ruta del sistema:** `{dir|%s}` – contiene los archivos CSV integrados"
+
+#, python-format
+msgid "- **User-defined path:** `{dir|%s}` – for custom user-defined CSV files"
+msgstr ""
+"- **Ruta definida por el usuario:** `{dir|%s}` – para archivos CSV "
+"personalizados definidos por el usuario"
+
 msgid "#### JSON File Paths"
 msgstr "#### Rutas de archivos JSON"
+
+#, python-format
+msgid ""
+"- **System path:** `{dir|%s}` – contains the built-in attribute_mapping.json "
+"file"
+msgstr ""
+"- **Ruta del sistema:** `{dir|%s}` – contiene el archivo "
+"attribute_mapping.json integrado"
+
+#, python-format
+msgid ""
+"- **User-defined path:** `{dir|%s}` – for custom user-defined "
+"attribute_mapping.json file"
+msgstr ""
+"- **Ruta definida por el usuario:** `{dir|%s}` – para el archivo "
+"attribute_mapping.json personalizado definido por el usuario"
 
 msgid "  💡 *Tip: click any path above to open it in your file manager.*"
 msgstr ""
@@ -199,14 +366,66 @@ msgstr "📖 Ver uso detallado en: "
 msgid "## 💬 Support"
 msgstr "## 💬 Asistencia"
 
+msgid "👤 Created and maintained by Yurii Liubymyi"
+msgstr "👤 Creado y mantenido por Yurii Liubymyi"
+
+msgid ""
+"💬 For help or feedback, feel free to mention `@Urchello` on the Gramps "
+"forum:"
+msgstr ""
+"💬 Para obtener ayuda o enviar comentarios, no dudes en mencionar a "
+"`@Urchello` en el foro de Gramps:"
+
+msgid "Gramps Forum (Discourse)"
+msgstr "Foro de Gramps (Plática)"
+
+msgid "✅ Bug reports and feature requests are completely **free of charge**."
+msgstr ""
+"✅ Los partes de fallos y las solicitudes de funciones son completamente "
+"**gratuitos**."
+
+msgid "GitHub Issues"
+msgstr "Incidencias de GitHub"
+
+msgid "Gramps Bug Tracker"
+msgstr "Seguimiento de Incidencias del Gramps"
+
+#, python-format
+msgid "🧩 WebSearch Gramplet version: `%s`"
+msgstr "🧩 Versión de Gramplet WebSearch: `%s`"
+
+msgid "Middle Name Handling"
+msgstr "Manejo del segundo nombre"
+
 msgid "Leave alone"
 msgstr "Dejar tal cual"
 
 msgid "Separate"
 msgstr "Separar"
 
+msgid "URL Compactness Level"
+msgstr "Nivel de compacidad de la URL"
+
+msgid "Shortest - No Prefix, No Keys"
+msgstr "La versión más breve: sin prefijo, sin claves"
+
+msgid "Compact - No Prefix, Keys Without Attributes"
+msgstr "Compacto - Sin prefijo, claves sin atributos"
+
+msgid "Compact - No Prefix, Keys With Attributes"
+msgstr "Compacto - Sin prefijo, claves con atributos"
+
+msgid "Long - Without Prefix on the Left"
+msgstr "Largo - Sin prefijo a la izquierda"
+
+msgid "URL Prefix Replacement"
+msgstr "Sustitución de prefijos de URL"
+
 msgid "AI Provider"
 msgstr "Proveedor de IA"
+
+msgid "(Disabled)"
+msgstr "(Inhabilitado)"
 
 msgid "OpenAI"
 msgstr "OpenAI"
@@ -219,6 +438,36 @@ msgstr "Clave de API de OpenAI"
 
 msgid "OpenAI Model"
 msgstr "Modelo de OpenAI"
+
+msgid "Mistral API Key"
+msgstr "Clave API de Mistral"
+
+msgid "Mistral Model"
+msgstr "Modelo Mistral"
+
+msgid "Show Links From the 'Attributes' tab"
+msgstr "Mostrar Enlaces Desde la lengüeta de 'Atributos'"
+
+msgid "Show Links From the 'Internet' tab"
+msgstr "Mostrar Enlaces desde la lengüeta de 'Internet'"
+
+msgid "Show Links From the Notes"
+msgstr "Mostrar Enlaces Desde las Notas"
+
+msgid "Enable AI-generated historical place data"
+msgstr "Habilita datos de lugar histórico generado por IA"
+
+msgid "Custom country code for AI notes (optional)"
+msgstr "Código de país personalizado para notas de IA (opcional)"
+
+msgid "Enable CSV Files"
+msgstr "Habilitar archivos CSV"
+
+msgid "Display Columns"
+msgstr "Exhibir Columnas"
+
+msgid "Display Icons"
+msgstr "Exhibir Iconos"
 
 msgid "WebSearch"
 msgstr "WebSearch"
@@ -262,5 +511,37 @@ msgstr "Objeto: %s"
 msgid "Pattern: %s"
 msgstr "Patrón: %s"
 
+#, python-format
+msgid "Object Gramps ID: %s"
+msgstr "ID Gramps del objeto: %s"
+
+#, python-format
+msgid "%s: %s → %s: %s"
+msgstr "%s: %s → %s: %s"
+
+msgid "Link visited"
+msgstr "Enlace visitado"
+
+msgid "Link saved to Note"
+msgstr "Enlace guardado a la Nota"
+
+msgid "Link saved to Attribute"
+msgstr "Enlace guardado al Atributo"
+
 msgid "Place history loaded"
 msgstr "Lugar de historia cargado"
+
+msgid "Domain skipped"
+msgstr "Dominio omitido"
+
+msgid "Link hidden for object"
+msgstr "Enlace oculto para objeto"
+
+msgid "Link hidden for all objects"
+msgstr "Enlace oculto para todos los objetos"
+
+msgid "Attribute updated"
+msgstr "Atributo actualizado"
+
+msgid "Note updated"
+msgstr "Nota actualizada"

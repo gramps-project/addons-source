@@ -1,0 +1,227 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GRAMPS 3.2.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-09-08 13:30-0700\n"
+"PO-Revision-Date: 2026-12-03 09:51+0000\n"
+"Last-Translator: Vladimir Korichkov "
+"<vladimir.korichkov@users.noreply.hosted.weblate.org>\n"
+"Language-Team: Bulgarian <https://hosted.weblate.org/projects/gramps-project/"
+"addons/bg/>\n"
+"Language: bg\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2026.12.1.dev0\n"
+"X-Poedit-Language: Bulgarian\n"
+"X-Poedit-Country: BULGARIA\n"
+"X-Poedit-SourceCharset: utf-8\n"
+
+msgid "Gram.py Script"
+msgstr "Скрипт Gram.py"
+
+msgid "Run a special Gramps Python script"
+msgstr "Изпълнение на специален скрипт на Python за Gramps"
+
+msgid "List All People"
+msgstr "Списък на всички хора"
+
+msgid ""
+"Iterate over every person in the database and show their Gramps ID, given "
+"name, surname, and gender in the results table."
+msgstr ""
+"Обхожда всяко лице в базата данни и показва неговия Gramps ID, собствено "
+"име, фамилия и пол в таблицата с резултати."
+
+msgid "Filter By Surname"
+msgstr "Филтриране по фамилия"
+
+msgid ""
+"List only the people whose surname matches a given value — a starting point "
+"for narrowing any report down by a condition."
+msgstr ""
+"Показва само хората, чиято фамилия съвпада със зададена стойност — отправна "
+"точка за стесняване на всеки доклад по условие."
+
+msgid "Family Overview"
+msgstr "Преглед на семействата"
+
+msgid ""
+"List every family together with the father, the mother, and how many "
+"children they have — a quick way to spot families that look incomplete."
+msgstr ""
+"Показва всяко семейство заедно с бащата, майката и броя на децата им — бърз "
+"начин да откриете семейства, които изглеждат непълни."
+
+msgid "Gender Breakdown (Pie Chart)"
+msgstr "Разпределение по пол (кръгова диаграма)"
+
+msgid ""
+"Count how many people are male, female, or of unknown gender, then draw a "
+"pie chart of the totals. Check the Chart tab after running."
+msgstr ""
+"Преброява колко хора са мъже, жени или с неизвестен пол и чертае кръгова "
+"диаграма на общия брой. След изпълнение проверете раздела „Диаграма“."
+
+msgid "Age At Death Histogram"
+msgstr "Хистограма на възрастта при смърт"
+
+msgid ""
+"For everyone with both a birth and a death event recorded, compute their age "
+"in whole years and draw a histogram of the distribution. Check the Chart tab "
+"after running."
+msgstr ""
+"За всеки, който има записани събития за раждане и за смърт, изчислява "
+"възрастта в цели години и чертае хистограма на разпределението. След "
+"изпълнението вижте раздела „Диаграма“."
+
+msgid "Mark Unsourced People As Private"
+msgstr "Отбелязване на лицата без източници като поверителни"
+
+msgid ""
+"Batch-edit example: find every person who has no citations attached and flag "
+"them as private, wrapped in begin_changes()/end_changes() so the edits "
+"happen inside a single, undoable transaction."
+msgstr ""
+"Пример за групово редактиране: намира всяко лице без прикачени цитати и го "
+"отбелязва като поверително, като промените са обградени с begin_changes()/"
+"end_changes(), така че да се извършат в една-единствена транзакция, която "
+"може да се отмени."
+
+msgid "CSV-Ready People Report"
+msgstr "Доклад за хора, готов за CSV"
+
+msgid ""
+"Build a simple tabular report — ID, name, gender, birth year — for every "
+"person. Once it runs, use Data > Save as CSV or Copy to clipboard to export "
+"the Table tab's contents."
+msgstr ""
+"Създава прост табличен доклад — ID, име, пол, година на раждане — за всяко "
+"лице. След изпълнението използвайте „Данни > Запазване като CSV“ или "
+"„Копиране в буфера“, за да изнесете съдържанието на раздела „Таблица“."
+
+msgid "Active Person Summary"
+msgstr "Обобщение за активното лице"
+
+msgid ""
+"Show a compact family summary for the currently active person: their record, "
+"parents, spouse, and children."
+msgstr ""
+"Показва кратко семейно обобщение за текущото активно лице: записа му, "
+"родителите, съпруга/съпругата и децата."
+
+msgid "Report On Selected People"
+msgstr "Доклад за избраните лица"
+
+msgid ""
+"List just the people currently selected (highlighted) in the People view. "
+"Select some rows in the People view before running this script."
+msgstr ""
+"Изброява само лицата, които в момента са избрани (маркирани) в изгледа "
+"„Хора“. Преди да изпълните този скрипт, изберете няколко реда в изгледа "
+"„Хора“."
+
+msgid "Find People Missing A Birth Date"
+msgstr "Търсене на лица без дата на раждане"
+
+msgid ""
+"Data-quality check: list every person who has no recorded birth event, so "
+"you can prioritize research on those records."
+msgstr ""
+"Проверка на качеството на данните: изброява всяко лице, което няма записано "
+"събитие за раждане, за да можете да дадете приоритет на проучването на тези "
+"записи."
+
+msgid "Births Per Decade (Import Example)"
+msgstr "Раждания по десетилетия (пример за import)"
+
+msgid ""
+"Counts births by decade, using a decade() function imported from "
+"script_helpers.py in this same folder — a template for sharing helper code "
+"between your own scripts with a plain 'import' statement."
+msgstr ""
+"Брои ражданията по десетилетия с функцията decade(), внесена от "
+"script_helpers.py в същата папка — образец за споделяне на помощен код между "
+"собствените ви скриптове с обикновен оператор „import“."
+
+msgid "Custom Filter Example"
+msgstr "Пример за потребителски филтър"
+
+msgid ""
+"Runs one of your own custom filters (from the Filters gramplet/editor) by "
+"name using custom_filter(). Change 'example filter' to the name of a filter "
+"you've already created; if the name doesn't match one, a warning shows up in "
+"the Output tab instead."
+msgstr ""
+"Изпълнява по име един от вашите потребителски филтри (от грамплета или "
+"редактора „Филтри“) чрез custom_filter(). Заменете „example filter“ с името "
+"на филтър, който вече сте създали; ако името не съвпада с никой филтър, в "
+"раздела „Изход“ ще се покаже предупреждение."
+
+msgid "Delete Unused Repositories (Delete Example)"
+msgstr "Изтриване на неизползваните хранилища (пример за изтриване)"
+
+msgid ""
+"Demonstrates delete(): removes any Repository record that nothing else in "
+"the tree refers to. Most trees have no unused repositories, so this is "
+"unlikely to actually delete anything — it's meant to show the pattern, "
+"wrapped in begin_changes()/end_changes() as a single undoable transaction."
+msgstr ""
+"Демонстрира delete(): премахва всеки запис за хранилище, към който нищо "
+"друго в дървото не препраща. В повечето дървета няма неизползвани хранилища, "
+"така че е малко вероятно нещо действително да бъде изтрито — целта е да се "
+"покаже подходът, обграден с begin_changes()/end_changes() като една "
+"транзакция, която може да се отмени."
+
+msgid "Load query from a .script file"
+msgstr "Зареждане на заявка от файл .script"
+
+msgid "Save query to a .script file"
+msgstr "Запазване на заявката във файл .script"
+
+msgid "Save"
+msgstr "Запазване"
+
+msgid "Download results as a CSV file"
+msgstr "Изтегляне на резултатите като CSV файл"
+
+msgid "Open..."
+msgstr "Отваряне…"
+
+msgid "Save as..."
+msgstr "Запазване като…"
+
+msgid "Save as CSV"
+msgstr "Запазване като CSV"
+
+msgid "Copy to clipboard"
+msgstr "Копиране в буфера"
+
+msgid "Execute <Alt+Enter>"
+msgstr "Изпълнение <Alt+Enter>"
+
+msgid "Execute the script"
+msgstr "Изпълнение на скрипта"
+
+msgid "Table"
+msgstr "Таблица"
+
+msgid "Chart"
+msgstr "Диаграма"
+
+msgid "Ready... (Tab for completions)"
+msgstr "Готово… (Tab за допълване)"
+
+msgid "Untitled"
+msgstr "Без заглавие"
+
+msgid ""
+"If you continue without saving, the changes you have made to this script "
+"will be lost."
+msgstr ""
+"Ако продължите без запазване, промените, които сте направили в този скрипт, "
+"ще бъдат загубени."
+
+msgid "Gram.py Script Edited Data"
+msgstr "Данни, редактирани със скрипт Gram.py"

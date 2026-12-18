@@ -3,8 +3,8 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-06-02 12:49-0700\n"
-"PO-Revision-Date: 2026-06-02 18:04+0000\n"
-"Last-Translator: Pär Ekholm <github1@m.pekholm.org>\n"
+"PO-Revision-Date: 2026-12-03 09:51+0000\n"
+"Last-Translator: Pär Ekholm <pehlm@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/gramps-project/"
 "addons/sv/>\n"
 "Language: sv\n"
@@ -12,7 +12,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.6\n"
+"X-Generator: Weblate 2026.12.1.dev0\n"
 
 msgid "This Day in Family History"
 msgstr "Denna dag i släkthistorien"
@@ -132,11 +132,13 @@ msgstr "gifte sig %(year)s %(female_name)s i %(place)s."
 
 #, python-format
 msgid "%(male_name)s received an annulment in %(year)s at %(place)s."
-msgstr "upplöstes %(year)s äktenskapet för %(male_name)s i %(place)s."
+msgstr ""
+"ogiltigförklarades äktenskapet för %(male_name)s i %(place)s år %(year)s."
 
 #, python-format
 msgid "%(female_name)s received an annulment in %(year)s at %(place)s."
-msgstr "upplöstes %(year)s äktenskapet för %(female_name)s i %(place)s."
+msgstr ""
+"ogiltigförklarades äktenskapet för %(female_name)s i %(place)s år %(year)s."
 
 #, python-format
 msgid "%(male_name)s was baptized in %(year)s at %(place)s."
@@ -252,11 +254,11 @@ msgstr "valdes %(year)s %(female_name)s i %(place)s."
 
 #, python-format
 msgid "%(male_name)s emigrated in %(year)s at %(place)s."
-msgstr "utvandrade %(year)s %(male_name)s i %(place)s."
+msgstr "utvandrade %(male_name)s från %(place)s år %(year)s."
 
 #, python-format
 msgid "%(female_name)s emigrated in %(year)s at %(place)s."
-msgstr "utvandrade %(year)s %(female_name)s i %(place)s."
+msgstr "utvandrade %(female_name)s från %(place)s år %(year)s."
 
 #, python-format
 msgid "%(male_name)s became engaged in %(year)s at %(place)s."
@@ -284,11 +286,11 @@ msgstr "tog %(year)s %(female_name)s examen i %(place)s."
 
 #, python-format
 msgid "%(male_name)s immigrated in %(year)s at %(place)s."
-msgstr "invandrade %(year)s %(male_name)s i %(place)s."
+msgstr "invandrade %(male_name)s till %(place)s år %(year)s."
 
 #, python-format
 msgid "%(female_name)s immigrated in %(year)s at %(place)s."
-msgstr "invandrade %(year)s %(female_name)s i %(place)s."
+msgstr "invandrade %(female_name)s till %(place)s år %(year)s."
 
 #, python-format
 msgid "%(male_name)s got married in %(year)s at %(place)s."
@@ -373,11 +375,11 @@ msgstr "beviljades %(year)s %(female_name)s medborgarskap i %(place)s."
 
 #, python-format
 msgid "%(male_name)s had a title bestowed in %(year)s at %(place)s."
-msgstr "adlades %(year)s %(male_name)s i %(place)s."
+msgstr "tilldelades %(male_name)s en titel i %(place)s år %(year)s."
 
 #, python-format
 msgid "%(female_name)s had a title bestowed in %(year)s at %(place)s."
-msgstr "adlades %(year)s %(female_name)s i %(place)s."
+msgstr "tilldelades %(female_name)s en titel i %(place)s år %(year)s."
 
 #, python-format
 msgid "%(male_name)s was ordained in %(year)s at %(place)s."

@@ -3,8 +3,9 @@ msgstr ""
 "Project-Id-Version: GRAMPS 3.1\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-06-02 12:49-0700\n"
-"PO-Revision-Date: 2026-05-04 21:37+0000\n"
-"Last-Translator: Francisco Serrador <fserrador@gmail.com>\n"
+"PO-Revision-Date: 2026-12-18 12:51+0000\n"
+"Last-Translator: \"Fco. Javier F. Serrador\" "
+"<fserrador@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Spanish <https://hosted.weblate.org/projects/gramps-project/"
 "addons/es/>\n"
 "Language: es\n"
@@ -12,17 +13,17 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.17.1\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 msgid "Ancestry Table"
 msgstr "Tabla de Ancestros"
 
 msgid "Produces a table of ancestry about a person"
-msgstr "Produce una tabla de ancestros acerca de una persona"
+msgstr "Produce una tabla de ancestros acerca de un miembro"
 
 #, python-format
 msgid "Person %(name)s is not in the Database"
-msgstr "La persona %(name)s no está dentro de la base de datos"
+msgstr "El miembro %(name)s no está dentro de la base de datos"
 
 #, python-format
 msgid "Ancestry Table Report for %(name)s"
@@ -75,6 +76,14 @@ msgstr "El estilo usado para los datos de los femeninos."
 
 msgid "The style used for the marriage."
 msgstr "El estilo usado para el matrimonio."
+
+msgid ""
+"The style used for an empty row.\n"
+"To enlarge the height of the empty row, just increse the size of the police."
+msgstr ""
+"El estilo utilizado para una fila vacía.\n"
+"Para ampliar la altura de la fila vacía, tan solo incremente el tamaño de la "
+"normativa."
 
 msgid ""
 "The style used for the header table of the number of ancestors per "

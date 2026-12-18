@@ -2,9 +2,10 @@ msgid ""
 msgstr ""
 "Project-Id-Version: GRAMPS 3.1\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-06-24 01:13-0700\n"
-"PO-Revision-Date: 2026-06-27 05:51+0000\n"
-"Last-Translator: Libre <6n0n1m0s@proton.me>\n"
+"POT-Creation-Date: 2026-09-08 13:31-0700\n"
+"PO-Revision-Date: 2026-12-18 12:51+0000\n"
+"Last-Translator: \"Fco. Javier F. Serrador\" "
+"<fserrador@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Spanish <https://hosted.weblate.org/projects/gramps-project/"
 "addons/es/>\n"
 "Language: es\n"
@@ -12,7 +13,170 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.7.dev0\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
+
+msgid "Audit Given and Patronymic Names"
+msgstr "Auditoría de nombres de pila y patronímicos"
+
+msgid ""
+"Tools to rename given name, audit and infer patronymic (East Slavic) names."
+msgstr ""
+"Herramientas para cambiar el nombre de pila, auditar e inferir nombres "
+"patronímicos (eslavos orientales)."
+
+msgid "Patronymic Suggestion"
+msgstr "Sugerencia patronímica"
+
+msgid "Suggests (East Slavic) patronymic names in real-time as you navigate."
+msgstr ""
+"Sugiere nombres patronímicos (eslavos orientales) en tiempo real mientras "
+"navegas."
+
+msgid "Use"
+msgstr "Utiliza"
+
+#, python-brace-format
+msgid ""
+"Missing Patronymic Detected.\n"
+"Suggested: {0}\n"
+"Based on father: {1}"
+msgstr ""
+"Detectado patronímico ausente.\n"
+"Sugerido: {0}\n"
+"Basado en el padre: {1}"
+
+msgid "Navigate to an individual to check patronymic status."
+msgstr "Navegue hasta una persona para verificar su estado patronímico."
+
+msgid "No active person selected."
+msgstr "Ninguna persona activa seleccionada."
+
+msgid ""
+"Patronymic inference can't be inferred for non-binary or unknown genders."
+msgstr ""
+"No puede inferir el patronímico para géneros no binarios o desconocidos."
+
+msgid "Individual already has a recorded patronymic."
+msgstr "El individuo ya tiene un patronímico registrado."
+
+msgid "No attached father found in database family records."
+msgstr ""
+"No se encontró ningún padre adjuntado en los registros familiares de la base "
+"de datos."
+
+msgid "Father lacks a recorded first name."
+msgstr "El padre no tiene registrado su nombre de pila."
+
+msgid "Could not generate valid morphology patterns."
+msgstr "No se pudo generar patrones morfológicos válidos."
+
+msgid "Patronymic applied successfully!"
+msgstr "¡Patronymic se ha aplicado correctamente!"
+
+msgid "Apply Suggestion"
+msgstr "Aplicar Sugerencia"
+
+msgid "Infer East Slavic Patronymics"
+msgstr "Inferir patronímicos eslavos orientales"
+
+msgid "Rename Given Names"
+msgstr "Renombrar Nombres Dados"
+
+msgid "Audit Patronymics"
+msgstr "Auditoría Patronímica"
+
+msgid "Auditing Settings"
+msgstr "Auditando Ajustes"
+
+msgid "All Records"
+msgstr "Todos los Registros"
+
+msgid "Males Only"
+msgstr "Solo Masculino"
+
+msgid "Females Only"
+msgstr "Solo Femenino"
+
+msgid "Configure Rules..."
+msgstr "Configurar reglas…"
+
+msgid "Match Pre-Revolutionary Orthography"
+msgstr "Coincidencia con la ortografía prerrevolucionaria"
+
+msgid "Audit Database"
+msgstr "Base de Datos de Auditoría"
+
+msgid "Select All Safe Corrections"
+msgstr "Seleccionar todas las correcciones seguras"
+
+msgid "Apply Selected Corrections"
+msgstr "Aplicar correcciones seleccionadas"
+
+msgid "Configure Rules"
+msgstr "Configurar Reglas"
+
+msgid "Individual"
+msgstr "Individual"
+
+msgid "Current"
+msgstr "Actual"
+
+msgid "Correction"
+msgstr "Corrección"
+
+msgid "Conf"
+msgstr "Conf"
+
+msgid "Ref Year"
+msgstr "Año Ref"
+
+msgid "Explanation"
+msgstr "Explicación"
+
+msgid "Audit Complete!"
+msgstr "¡Auditoría completada!"
+
+msgid "No Results"
+msgstr "Ningún Resultado"
+
+msgid "No issues found."
+msgstr "Ninguna incidencia encontrada."
+
+msgid "Search and Replace Options"
+msgstr "Buscar y Remplazar Opciones"
+
+msgid "Source Name:"
+msgstr "Nombre origen:"
+
+msgid "e.g. Иоанн"
+msgstr "ej. Juan"
+
+msgid "Target Name:"
+msgstr "Nombre destino:"
+
+msgid "e.g. Иван"
+msgstr "ej. Iván"
+
+msgid "Match Mode:"
+msgstr "Modo coincidencia:"
+
+msgid "Exact Match"
+msgstr "Coincidencia Exacta"
+
+msgid "Substring"
+msgstr "Subcadena"
+
+msgid "Regular Expression"
+msgstr "Expresión Regular"
+
+msgid "Scan for Names"
+msgstr "Escanear por Nombres"
+
+msgid "Preserve original name as alternative"
+msgstr "Preservar nombre original como alternativo"
 
 msgid "Select All"
 msgstr "Seleccionar Todo"
+
+msgid "Proposed"
+msgstr "Propuesto"

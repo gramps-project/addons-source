@@ -3,7 +3,7 @@ msgstr ""
 "Project-Id-Version: GRAMPS 3.1.3\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-06-02 12:49-0700\n"
-"PO-Revision-Date: 2026-11-08 12:51+0000\n"
+"PO-Revision-Date: 2026-11-30 10:08+0000\n"
 "Last-Translator: Milan <milan@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Slovak <https://hosted.weblate.org/projects/gramps-project/"
 "addons/sk/>\n"
@@ -12,10 +12,10 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=((n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2);\n"
-"X-Generator: Weblate 2026.11.2.dev0\n"
+"X-Generator: Weblate 2026.12.dev0\n"
 
 msgid "Dynamic Web Report"
-msgstr "Dynamická webová správa"
+msgstr "Správa dynamického webu"
 
 msgid "Produces dynamic web pages for the database"
 msgstr "Produkuje dynamické webové stránky pre databázu"
@@ -62,7 +62,7 @@ msgid "Could not create the directory: %(path)s"
 msgstr "Nepodarilo sa vytvoriť adresár: %(path)s"
 
 msgid "Dynamic Web Site Report"
-msgstr "Správa dynamickej webovej stránky"
+msgstr "Správa sídla dynamického webu"
 
 msgid "Exporting family tree data ..."
 msgstr "Exportovanie údajov rodostromu ..."
@@ -130,7 +130,7 @@ msgid "Configure"
 msgstr "Konfigurovať"
 
 msgid "DynamicWeb_report#Help"
-msgstr "DynamicWeb_report#Pomoc"
+msgstr "DynamickýWeb_správa#Pomoc"
 
 msgid "Examples"
 msgstr "Príklady"
@@ -394,7 +394,7 @@ msgstr "Nie je možné pridať súbor \"%(file)s\" do archívu \"%(archive)s\""
 
 #, python-format
 msgid "DynamicWebReport ignoring link type '%(class)s'"
-msgstr "DynamicWebReport ignoruje odkaz typu '%(class)s'"
+msgstr "Správa dynamického webu ignoruje odkaz typu '%(class)s'"
 
 #, python-format
 msgid "Family of %(father)s"

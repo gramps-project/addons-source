@@ -2,9 +2,10 @@ msgid ""
 msgstr ""
 "Project-Id-Version: GRAMPS 3.1\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-05-03 15:05-0700\n"
-"PO-Revision-Date: 2026-05-04 21:37+0000\n"
-"Last-Translator: Francisco Serrador <fserrador@gmail.com>\n"
+"POT-Creation-Date: 2026-06-02 12:49-0700\n"
+"PO-Revision-Date: 2026-12-18 12:51+0000\n"
+"Last-Translator: \"Fco. Javier F. Serrador\" "
+"<fserrador@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Spanish <https://hosted.weblate.org/projects/gramps-project/"
 "addons/es/>\n"
 "Language: es\n"
@@ -12,11 +13,32 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.17.1\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 #, python-brace-format
 msgid "Object {obj_type}:{handle} was modified by another user"
 msgstr "El objeto {obj_type}:{handle} fue modificado por otro usuario"
+
+msgid "pg_trgm extension required for duplicate detection"
+msgstr "extensión pg_trgm requerida para detección duplicada"
+
+msgid ""
+"psycopg3 is required for PostgreSQL Enhanced support. Install with: pip "
+"install 'psycopg[binary]'"
+msgstr ""
+"psycopg3 es requisito para asistencia mejorada de PostgreSQL. Instálalo con: "
+"pip install 'psycopg[binary] '"
+
+#, python-format
+msgid ""
+"psycopg3 version %(installed)s is too old. Version %(required)s or newer is "
+"required."
+msgstr ""
+"psycopg3 v. %(installed)s es demasiado antigua. Es necesaria la versión "
+"%(required)s o más nueva."
+
+msgid "Database Backend"
+msgstr "Backend de base de datos"
 
 msgid "Database module"
 msgstr "Módulo de base de datos"
@@ -27,11 +49,31 @@ msgstr "Admitir JSONB"
 msgid "Version warning"
 msgstr "Aviso de versión"
 
+#, python-format
+msgid "PostgreSQL %(version)s is below recommended version %(recommended)s"
+msgstr ""
+"PostgreSQL %(version)s está debajo de la versión %(recommended)s recomendada"
+
 msgid "Extensions"
 msgstr "Extensiones"
 
 msgid "Database size"
 msgstr "Tamaño de base de datos"
+
+#, python-format
+msgid "%(persons)d persons, %(families)d families, %(events)d events"
+msgstr "%(persons)d personas, %(families)d familias, %(events)d eventos"
+
+msgid "Migration manager not initialized"
+msgstr "Director de migración no inicializado"
+
+msgid "Enhanced queries require JSONB support"
+msgstr "Las solicitudes mejoradas requieren asistencia de JSONB"
+
+msgid "Full-text search requires JSONB support or search capabilities"
+msgstr ""
+"La búsqueda de texto completo requiere asistencia con JSONB o capacidades de "
+"búsqueda"
 
 msgid "Starting migration..."
 msgstr "Iniciando migración…"

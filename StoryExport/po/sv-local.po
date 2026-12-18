@@ -1,0 +1,319 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 09:39-0700\n"
+"PO-Revision-Date: 2026-12-03 09:51+0000\n"
+"Last-Translator: Pär Ekholm <pehlm@users.noreply.hosted.weblate.org>\n"
+"Language-Team: Swedish <https://hosted.weblate.org/projects/gramps-project/"
+"addons/sv/>\n"
+"Language: sv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2026.12.1.dev0\n"
+
+msgid "Select the person whose story to generate, then try again."
+msgstr "Välj personen som berättelsen ska handla om och försök igen."
+
+msgid "Couldn't generate the story"
+msgstr "Det gick inte att skapa berättelsen"
+
+msgid "Story saved"
+msgstr "Berättelsen har sparats"
+
+#, python-format
+msgid ""
+"%(count)d slides saved to %(path)s.\n"
+"\n"
+"Open it in the Gramps Connect Story Viewer: https://dsblank.github.io/gramps-"
+"connect-stories/"
+msgstr ""
+"Bildspelet har sparats i %(path)s. Antal bilder: %(count)d.\n"
+"\n"
+"Öppna berättelsen i Gramps Connect Story Viewer: https://dsblank.github.io/"
+"gramps-connect-stories/"
+
+msgid "_Open in Browser"
+msgstr "_Öppna i webbläsaren"
+
+msgid "Story"
+msgstr "Berättelse"
+
+msgid "Generate Story"
+msgstr "Skapa berättelse"
+
+msgid "Generate the story of:"
+msgstr "Skapa en berättelse om:"
+
+#, python-format
+msgid "Family: %s"
+msgstr "Familj: %s"
+
+msgid "Include families"
+msgstr "Ta med familjer"
+
+msgid ""
+"Also draw on this person's own families: a spouse's and children's births "
+"and deaths, and their parents' and siblings'."
+msgstr ""
+"Ta även med födslar och dödsfall i personens egna familjer, för partner, "
+"barn, föräldrar och syskon."
+
+msgid "Include each person's own birth and death in this family's story:"
+msgstr "Ta med varje persons egen födelse och död i familjens berättelse:"
+
+msgid "Include living people (and photos they appear in)"
+msgstr "Ta med levande personer och foton där de är med"
+
+msgid "Stories (*.story.zip)"
+msgstr "Berättelser (*.story.zip)"
+
+msgid ""
+"This family is marked private. To generate its story, check \"Include data "
+"marked private\"."
+msgstr ""
+"Familjen är markerad som privat. Markera ”Ta med data markerade som privata” "
+"för att skapa berättelsen."
+
+#, python-format
+msgid ""
+"%s is marked private. To generate their story, check \"Include data marked "
+"private\"."
+msgstr ""
+"%s är markerad som privat. Markera ”Ta med data markerade som privata” för "
+"att skapa berättelsen."
+
+#, python-format
+msgid ""
+"%s is probably living. To generate their story, check \"Include living "
+"people\"."
+msgstr ""
+"%s är troligen i livet. Markera alternativet att ta med levande personer för "
+"att skapa berättelsen."
+
+#, python-format
+msgid "%(who)s was born"
+msgstr "%(who)s föddes"
+
+#, python-format
+msgid "%(who)s was stillborn"
+msgstr "%(who)s föddes utan livstecken"
+
+#, python-format
+msgid "%(who)s was baptized"
+msgstr "%(who)s döptes"
+
+#, python-format
+msgid "%(who)s was christened"
+msgstr "%(who)s döptes"
+
+#, python-format
+msgid "%(who)s was blessed"
+msgstr "%(who)s välsignades"
+
+#, python-format
+msgid "%(who)s was confirmed"
+msgstr "%(who)s konfirmerades"
+
+#, python-format
+msgid "%(who)s took First Communion"
+msgstr "%(who)s tog emot sin första nattvard"
+
+#, python-format
+msgid "%(who)s celebrated their Bar Mitzvah"
+msgstr "%(who)s firade sin bar mitzva"
+
+#, python-format
+msgid "%(who)s celebrated their Bas Mitzvah"
+msgstr "%(who)s firade sin bat mitzva"
+
+#, python-format
+msgid "%(who)s was adopted"
+msgstr "%(who)s adopterades"
+
+#, python-format
+msgid "%(who)s graduated"
+msgstr "%(who)s avslutade sin utbildning"
+
+#, python-format
+msgid "%(who)s was awarded a degree"
+msgstr "%(who)s tog examen"
+
+#, python-format
+msgid "%(who)s emigrated"
+msgstr "%(who)s utvandrade"
+
+#, python-format
+msgid "%(who)s immigrated"
+msgstr "%(who)s invandrade"
+
+#, python-format
+msgid "%(who)s was naturalized"
+msgstr "%(who)s beviljades medborgarskap"
+
+#, python-format
+msgid "%(who)s was ordained"
+msgstr "%(who)s prästvigdes"
+
+#, python-format
+msgid "%(who)s was elected"
+msgstr "%(who)s valdes"
+
+#, python-format
+msgid "%(who)s retired"
+msgstr "%(who)s gick i pension"
+
+#, python-format
+msgid "%(who)s died"
+msgstr "%(who)s dog"
+
+#, python-format
+msgid "%(who)s was buried"
+msgstr "%(who)s begravdes"
+
+#, python-format
+msgid "%(who)s was cremated"
+msgstr "%(who)s kremerades"
+
+#, python-format
+msgid "%(who)s had their estate probated"
+msgstr "Bouppteckningen efter %(who)s förrättades"
+
+#, python-format
+msgid "%(who)s were married"
+msgstr "%(who)s gifte sig"
+
+#, python-format
+msgid "%(who)s had their banns read"
+msgstr "Det lystes till äktenskap för %(who)s"
+
+#, python-format
+msgid "%(who)s signed a marriage contract"
+msgstr "%(who)s undertecknade ett äktenskapskontrakt"
+
+#, python-format
+msgid "%(who)s took out a marriage license"
+msgstr "%(who)s fick tillstånd att gifta sig"
+
+#, python-format
+msgid "%(who)s agreed a marriage settlement"
+msgstr "%(who)s ingick ett avtal om makarnas egendom"
+
+#, python-format
+msgid "%(who)s were engaged"
+msgstr "%(who)s förlovade sig"
+
+#, python-format
+msgid "%(who)s were divorced"
+msgstr "%(who)s skilde sig"
+
+#, python-format
+msgid "%(who)s filed for divorce"
+msgstr "%(who)s ansökte om skilsmässa"
+
+#, python-format
+msgid "%(who)s had their marriage annulled"
+msgstr "Äktenskapet mellan %(who)s annullerades"
+
+#, python-format
+msgid "%(who)s were recorded in the census"
+msgstr "%(who)s registrerades i folkräkningen"
+
+#, python-format
+msgid "%(who)s lived"
+msgstr "%(who)s bodde"
+
+#, python-format
+msgid "%(names)s and %(last)s"
+msgstr "%(names)s och %(last)s"
+
+#, python-format
+msgid "%(type)s (%(role)s)"
+msgstr "%(type)s (%(role)s)"
+
+#, python-format
+msgid "%(type)s of %(who)s"
+msgstr "%(type)s – %(who)s"
+
+#, python-format
+msgid "%(who)s took part in this %(type)s as %(role)s"
+msgstr "%(who)s deltog i händelsen ”%(type)s” i rollen som %(role)s"
+
+#, python-format
+msgid "%(moment)s on %(date)s"
+msgstr "%(moment)s den %(date)s"
+
+#, python-format
+msgid "%(moment)s in %(date)s"
+msgstr "%(moment)s %(date)s"
+
+#, python-format
+msgid "%(moment)s %(date)s"
+msgstr "%(moment)s %(date)s"
+
+#, python-format
+msgid "%(moment)s in %(place)s"
+msgstr "%(moment)s i %(place)s"
+
+#, python-format
+msgid "%d moment"
+msgid_plural "%d moments"
+msgstr[0] "%d händelse"
+msgstr[1] "%d händelser"
+
+msgid "This person isn't included with the chosen privacy settings."
+msgstr "Personen ingår inte med de valda sekretessinställningarna."
+
+#, python-format
+msgid "%s has no events to build a story from."
+msgstr "Det saknas händelser för att skapa en berättelse om %s."
+
+#, python-format
+msgid "The Story of %s"
+msgstr "Berättelsen om %s"
+
+#, python-format
+msgid "%(moments)s from %(name)s's recorded life."
+msgstr "%(moments)s ur det som finns dokumenterat om %(name)s."
+
+msgid "This family isn't included with the chosen privacy settings."
+msgstr "Familjen ingår inte med de valda sekretessinställningarna."
+
+msgid "this family"
+msgstr "den här familjen"
+
+msgid ""
+"This family has no events to build a story from: not on the family itself, "
+"and no births or deaths recorded for its members."
+msgstr ""
+"Det finns inga händelser att skapa en berättelse av. Varken familjehändelser "
+"eller födslar och dödsfall för familjens medlemmar har registrerats."
+
+#, python-format
+msgid "%(moments)s from the life of %(couple)s and %(children)s."
+msgstr "%(moments)s ur livet för %(couple)s och %(children)s."
+
+#, python-format
+msgid "their child"
+msgid_plural "their %(count)d children"
+msgstr[0] "deras barn"
+msgstr[1] "deras %(count)d barn"
+
+#, python-format
+msgid "%(moments)s from the life of %(couple)s."
+msgstr "%(moments)s ur livet för %(couple)s."
+
+#, python-format
+msgid "Family %s"
+msgstr "Familjen %s"
+
+msgid ""
+"Generates the story of a person or a family (.story.zip): a slideshow of "
+"their events with dates, places and photos, for the Gramps Connect Story "
+"Viewer"
+msgstr ""
+"Skapar en berättelse om en person eller en familj (.story.zip) för visning i "
+"Gramps Connect Story Viewer. Händelserna presenteras som ett bildspel med "
+"datum, platser och foton"

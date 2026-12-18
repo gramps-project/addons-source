@@ -2,9 +2,9 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-06-02 12:49-0700\n"
-"PO-Revision-Date: 2026-06-02 18:04+0000\n"
-"Last-Translator: Pär Ekholm <github1@m.pekholm.org>\n"
+"POT-Creation-Date: 2026-09-08 13:31-0700\n"
+"PO-Revision-Date: 2026-12-03 09:51+0000\n"
+"Last-Translator: Pär Ekholm <pehlm@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/gramps-project/"
 "addons/sv/>\n"
 "Language: sv\n"
@@ -12,13 +12,16 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.6\n"
+"X-Generator: Weblate 2026.12.1.dev0\n"
 
 msgid "No title"
 msgstr "Ingen titel"
 
 msgid "No data available."
 msgstr "Ingen data tillgänglig."
+
+msgid "HISTORICAL ADMINISTRATIVE DIVISIONS OF"
+msgstr "HISTORISK ADMINISTRATIV INDELNING AV"
 
 msgid "Foundation date:"
 msgstr "Grunddatum:"
@@ -28,6 +31,12 @@ msgstr "Notis:"
 
 msgid "Coordinates:"
 msgstr "Koordinater:"
+
+msgid "Administrative history"
+msgstr "Administrativ historik"
+
+msgid "Data provided to AI:"
+msgstr "Uppgifter som skickas till AI:"
 
 msgid "Full hierarchy"
 msgstr "Fullständig hierarki"
@@ -87,14 +96,26 @@ msgstr "Redigera attribut för länken"
 msgid "Edit Note with the Link"
 msgstr "Redigera anteckning med länken"
 
+msgid "Edit Internet link"
+msgstr "Redigera webblänk"
+
 msgid "🔍 AI Suggestions"
 msgstr "🔍 AI-förslag"
+
+msgid "Attribute no longer matches this WebSearch row"
+msgstr "Attributet motsvarar inte längre den här raden i WebSearch"
 
 msgid "Attribute no longer exists. The extra icon is removed"
 msgstr "Attributet finns inte längre. Den extra ikonen har tagits bort"
 
+msgid "Note no longer exists"
+msgstr "Notisen finns inte längre"
+
 msgid "Note no longer exists. The extra icon is removed"
 msgstr "Anteckningen finns inte längre. Den extra ikonen har tagits bort"
+
+msgid "Internet link no longer matches this WebSearch row"
+msgstr "Webblänken motsvarar inte längre den här raden i WebSearch"
 
 #, python-brace-format
 msgid ""
@@ -146,8 +167,218 @@ msgstr "Tom: {keys}"
 msgid "Comment: {comment}"
 msgstr "Kommentar: {comment}"
 
+msgid "Column - Icons"
+msgstr "Kolumn – ikoner"
+
+msgid "Column - Source Types (flags)"
+msgstr "Kolumn – källtyper (flaggor)"
+
+msgid "Column - Keys"
+msgstr "Kolumn – nycklar"
+
+msgid "Column - Title"
+msgstr "Kolumn – titel"
+
+msgid "Column - Website Url"
+msgstr "Kolumn – webbadress"
+
+msgid "Column - Comment"
+msgstr "Kolumn – kommentar"
+
+msgid "Icon - Visited URLs (checkmark)"
+msgstr "Ikon – besökta webbadresser (bock)"
+
+msgid "Icon - Saved URLs (floppy disk)"
+msgstr "Ikon – sparade webbadresser (diskett)"
+
+msgid "Icon - URLs linked to UID attributes (UID badge)"
+msgstr "Ikon – webbadresser kopplade till UID-attribut (UID-märke)"
+
+msgid "Icon - URLs from regional CSV files (flag)"
+msgstr "Ikon – webbadresser från regionala CSV-filer (flagga)"
+
+msgid "Icon - URLs from static CSV files (red pin)"
+msgstr "Ikon – webbadresser från statiska CSV-filer (röd kartnål)"
+
+msgid "Icon - URLs from common CSV files (earth)"
+msgstr "Ikon – webbadresser från gemensamma CSV-filer (jordglob)"
+
+msgid "Icon - URLs from cross CSV files (shuffle arrows)"
+msgstr "Ikon – webbadresser från korsvisa CSV-filer (korsade pilar)"
+
+msgid "Icon - URLs from custom user directory (spreadsheet icon)"
+msgstr "Ikon – webbadresser från användarens egen katalog (kalkylblad)"
+
+msgid "Icon - URLs from the 'Attributes' tab ('A' icon)"
+msgstr "Ikon – webbadresser från fliken Attribut (A)"
+
+msgid "Icon - URLs from the 'Internet' tab ('I' icon)"
+msgstr "Ikon – webbadresser från fliken Internet (I)"
+
+msgid "Icon - URLs from the 'Notes' tab ('N' icon)"
+msgstr "Ikon – webbadresser från fliken Notiser (N)"
+
+msgid "QR-code"
+msgstr "QR-kod"
+
+msgid "⚠ Missing dependency \"qrcode\""
+msgstr "⚠ Beroendet ”qrcode” saknas"
+
+#, python-brace-format
+msgid ""
+"⚠ Error generating QR code:\n"
+"Original error: “{}”"
+msgstr ""
+"⚠ Det gick inte att skapa QR-koden:\n"
+"Ursprungligt fel: ”{}”"
+
 msgid "Note Link (parsed)"
 msgstr "Anteckningslänk (tolkades)"
+
+msgid "Note Link (internal)"
+msgstr "Notislänk (intern)"
+
+msgid "Note Link (external)"
+msgstr "Notislänk (extern)"
+
+msgid "## 🧩 About WebSearch"
+msgstr "## 🧩 Om WebSearch"
+
+msgid ""
+"WebSearch is a Gramplet for Gramps that helps you search genealogy-related "
+"websites."
+msgstr "WebSearch är en Gramplet för sökning på släktforskningswebbplatser."
+
+msgid ""
+"It supports CSV-based link templates, AI-assisted site discovery, and direct "
+"integration with notes and attributes."
+msgstr ""
+"Du kan använda CSV-baserade länkmallar, få hjälp av AI att hitta webbplatser "
+"och arbeta direkt med notiser och attribut."
+
+msgid "## ⚙️ System Information"
+msgstr "## ⚙️ Systeminformation"
+
+msgid "🔻 **Missing:** `qrcode`"
+msgstr "🔻 **Saknas:** `qrcode`"
+
+msgid "ℹ️ This Python library is not available in your system."
+msgstr "ℹ️ Det här Python-biblioteket saknas på datorn."
+
+msgid "Without it, QR code generation will not work."
+msgstr "Utan biblioteket går det inte att skapa QR-koder."
+
+msgid "💡 Usually installed with: `pip install qrcode[pil]`"
+msgstr "💡 Installeras vanligtvis med `pip install qrcode[pil]`"
+
+msgid ""
+"*Note: Some operating systems or environments may require alternative "
+"installation methods.*"
+msgstr ""
+"*Vissa operativsystem eller miljöer kan kräva en annan installationsmetod.*"
+
+msgid "🔻 **Missing:** `openai`"
+msgstr "🔻 **Saknas:** `openai`"
+
+msgid "ℹ️ This library is required for accessing OpenAI-based features."
+msgstr "ℹ️ Biblioteket behövs för att använda funktioner som bygger på OpenAI."
+
+msgid ""
+"Without it, AI-generated site suggestions and place history will be disabled."
+msgstr ""
+"Utan biblioteket kan AI inte föreslå webbplatser eller ta fram platsers "
+"historia."
+
+msgid "💡 Usually installed with: `pip install openai`"
+msgstr "💡 Installeras vanligtvis med `pip install openai`"
+
+msgid "🔻 **Missing:** `requests`"
+msgstr "🔻 **Saknas:** `requests`"
+
+msgid "ℹ️ This library is used to communicate with web APIs."
+msgstr "ℹ️ Biblioteket används för att kommunicera med webb-API:er."
+
+msgid "Without it, external data sources may not be accessible."
+msgstr "Utan biblioteket kan vissa externa datakällor vara otillgängliga."
+
+msgid "💡 Usually installed with: `pip install requests`"
+msgstr "💡 Installeras vanligtvis med `pip install requests`"
+
+msgid "## 📂 Data File Locations"
+msgstr "## 📂 Datafilernas platser"
+
+msgid ""
+"Below are the paths to system and user-defined data files used by WebSearch."
+msgstr ""
+"Här visas sökvägarna till de systemfiler och egna datafiler som WebSearch "
+"använder."
+
+msgid "#### CSV File Paths"
+msgstr "#### Sökvägar till CSV-filer"
+
+#, python-format
+msgid "- **System path:** `{dir|%s}` – contains the built-in CSV files"
+msgstr "- **Systemets sökväg:** `{dir|%s}` – innehåller programmets CSV-filer"
+
+#, python-format
+msgid "- **User-defined path:** `{dir|%s}` – for custom user-defined CSV files"
+msgstr "- **Egen sökväg:** `{dir|%s}` – för egna CSV-filer"
+
+msgid "#### JSON File Paths"
+msgstr "#### Sökvägar till JSON-filer"
+
+#, python-format
+msgid ""
+"- **System path:** `{dir|%s}` – contains the built-in attribute_mapping.json "
+"file"
+msgstr ""
+"- **Systemets sökväg:** `{dir|%s}` – innehåller filen attribute_mapping.json "
+"som medföljer programmet"
+
+#, python-format
+msgid ""
+"- **User-defined path:** `{dir|%s}` – for custom user-defined "
+"attribute_mapping.json file"
+msgstr "- **Egen sökväg:** `{dir|%s}` – för en egen attribute_mapping.json"
+
+msgid "  💡 *Tip: click any path above to open it in your file manager.*"
+msgstr ""
+"  💡 *Tips: Klicka på en sökväg ovan för att öppna den i filhanteraren.*"
+
+msgid "📖 View detailed usage in: "
+msgstr "📖 Mer om hur du använder WebSearch: "
+
+msgid "## 💬 Support"
+msgstr "## 💬 Support"
+
+msgid "👤 Created and maintained by Yurii Liubymyi"
+msgstr "👤 Skapad och underhållen av Yurii Liubymyi"
+
+msgid ""
+"💬 For help or feedback, feel free to mention `@Urchello` on the Gramps "
+"forum:"
+msgstr ""
+"💬 Om du har frågor eller synpunkter kan du nämna `@Urchello` på Gramps "
+"forum:"
+
+msgid "Gramps Forum (Discourse)"
+msgstr "Gramps forum (Discourse)"
+
+msgid "✅ Bug reports and feature requests are completely **free of charge**."
+msgstr "✅ Det är helt **gratis** att rapportera fel och föreslå funktioner."
+
+msgid "GitHub Issues"
+msgstr "Ärenden på GitHub"
+
+msgid "Gramps Bug Tracker"
+msgstr "Gramps felrapporteringssystem"
+
+#, python-format
+msgid "🧩 WebSearch Gramplet version: `%s`"
+msgstr "🧩 Version av Grampleten WebSearch: `%s`"
+
+msgid "Middle Name Handling"
+msgstr "Hantering av övriga förnamn"
 
 msgid "Leave alone"
 msgstr "Lämna ifred"
@@ -155,14 +386,65 @@ msgstr "Lämna ifred"
 msgid "Separate"
 msgstr "Separera"
 
+msgid "URL Compactness Level"
+msgstr "Visning av webbadresser"
+
+msgid "Shortest - No Prefix, No Keys"
+msgstr "Kortast – utan prefix och nycklar"
+
+msgid "Compact - No Prefix, Keys Without Attributes"
+msgstr "Kompakt – utan prefix, nycklar utan attribut"
+
+msgid "Compact - No Prefix, Keys With Attributes"
+msgstr "Kompakt – utan prefix, nycklar med attribut"
+
+msgid "Long - Without Prefix on the Left"
+msgstr "Lång – utan prefix till vänster"
+
 msgid "URL Prefix Replacement"
 msgstr "Byte av URL-prefix"
+
+msgid "AI Provider"
+msgstr "AI-leverantör"
 
 msgid "(Disabled)"
 msgstr "(Handikappad)"
 
+msgid "OpenAI"
+msgstr "OpenAI"
+
+msgid "Mistral AI"
+msgstr "Mistral AI"
+
+msgid "OpenAI API Key"
+msgstr "API-nyckel för OpenAI"
+
+msgid "OpenAI Model"
+msgstr "OpenAI-modell"
+
+msgid "Mistral API Key"
+msgstr "API-nyckel för Mistral"
+
+msgid "Mistral Model"
+msgstr "Mistral-modell"
+
+msgid "Show Links From the 'Attributes' tab"
+msgstr "Visa länkar från fliken Attribut"
+
+msgid "Show Links From the 'Internet' tab"
+msgstr "Visa länkar från fliken Internet"
+
 msgid "Show Links From the Notes"
 msgstr "Visa länkar från anteckningarna"
+
+msgid "Enable AI-generated historical place data"
+msgstr "Aktivera AI-genererade historiska platsuppgifter"
+
+msgid "Custom country code for AI notes (optional)"
+msgstr "Egen landskod för AI-notiser (valfritt)"
+
+msgid "Enable CSV Files"
+msgstr "Aktivera CSV-filer"
 
 msgid "Display Columns"
 msgstr "Visa kolumner"
@@ -220,11 +502,26 @@ msgstr "Objektets Gramps-ID: %s"
 msgid "%s: %s → %s: %s"
 msgstr "%s: %s → %s: %s"
 
+msgid "Link visited"
+msgstr "Länken har besökts"
+
+msgid "Link saved to Note"
+msgstr "Länken har sparats i en notis"
+
 msgid "Link saved to Attribute"
 msgstr "Länk sparad till attribut"
 
 msgid "Place history loaded"
 msgstr "Platshistorik laddad"
+
+msgid "Domain skipped"
+msgstr "Domänen hoppades över"
+
+msgid "Link hidden for object"
+msgstr "Länken är dold för objektet"
+
+msgid "Link hidden for all objects"
+msgstr "Länken är dold för alla objekt"
 
 msgid "Attribute updated"
 msgstr "Attribut uppdaterat"

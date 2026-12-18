@@ -1,0 +1,223 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GRAMPS 3.2.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-06-02 12:49-0700\n"
+"PO-Revision-Date: 2026-12-03 09:51+0000\n"
+"Last-Translator: Vladimir Korichkov "
+"<vladimir.korichkov@users.noreply.hosted.weblate.org>\n"
+"Language-Team: Bulgarian <https://hosted.weblate.org/projects/gramps-project/"
+"addons/bg/>\n"
+"Language: bg\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2026.12.1.dev0\n"
+"X-Poedit-Language: Bulgarian\n"
+"X-Poedit-Country: BULGARIA\n"
+"X-Poedit-SourceCharset: utf-8\n"
+
+#, python-format
+msgid "sp. see  %(reference)s : %(spouse)s"
+msgstr "съпр. вж.  %(reference)s : %(spouse)s"
+
+#, python-format
+msgid "see report: %(report)s, ref: %(reference)s : %(person)s & %(spouse)s"
+msgstr "вж. доклад: %(report)s, реф.: %(reference)s : %(person)s и %(spouse)s"
+
+msgid "Descendants Report"
+msgstr "Доклад за потомците"
+
+#, python-format
+msgid "Writing %s reports..."
+msgstr "Записване на %s доклада…"
+
+#, python-brace-format
+msgid "{report_count}. Descendants of {name}"
+msgstr "{report_count}. Потомци на {name}"
+
+msgid "Select filter to restrict people that appear in the report"
+msgstr "Изберете филтър, за да ограничите хората, които се появяват в доклада"
+
+msgid "Whether to show duplicate family trees in the report."
+msgstr "Дали да се показват повтарящите се родословни дървета в доклада."
+
+msgid "The style used for the title of the page."
+msgstr "Стилът, използван за заглавието на страницата."
+
+msgid "The style used for the table of contents header."
+msgstr "Стилът, използван за заглавието на съдържанието."
+
+msgid "The style used for the table of contents detail."
+msgstr "Стилът, използван за редовете на съдържанието."
+
+msgid "Detailed Descendants Report"
+msgstr "Подробен доклад за потомците"
+
+#, python-format
+msgid "Generating %s report references..."
+msgstr "Създаване на препратки за %s доклада…"
+
+#, python-format
+msgid "%(report_count)s. Descendant Report for %(person_name)s"
+msgstr "%(report_count)s. Доклад за потомците на %(person_name)s"
+
+msgid "Index of Places"
+msgstr "Указател на местата"
+
+msgid "Index of Dates"
+msgstr "Указател на датите"
+
+msgid "Index of Names"
+msgstr "Указател на имената"
+
+msgid "Report, Generation, Person, Name"
+msgstr "Доклад, поколение, лице, име"
+
+#, python-brace-format
+msgid "See Report : {report}, Generation : {generation}, Person : {person}"
+msgstr "Вж. доклад: {report}, поколение: {generation}, лице: {person}"
+
+#, python-format
+msgid "Report appearances for %s"
+msgstr "Споменавания в доклада за %s"
+
+#, python-brace-format
+msgid "Spouse of: Report: {report}, Generation: {generation}, Person: {person}"
+msgstr "Съпруг/а на: доклад: {report}, поколение: {generation}, лице: {person}"
+
+#, python-brace-format
+msgid "Report: {report}, Generation: {generation}, Person: {person}"
+msgstr "Доклад: {report}, поколение: {generation}, лице: {person}"
+
+#, python-format
+msgid "%(event_name)s of %(name)s "
+msgstr "%(event_name)s на %(name)s "
+
+#, python-format
+msgid "%(event_name)s of %(name)s and %(mate)s "
+msgstr "%(event_name)s на %(name)s и %(mate)s "
+
+#, python-format
+msgid ". Ref: %(repno)s %(gen)s %(per)s "
+msgstr ". Реф.: %(repno)s %(gen)s %(per)s "
+
+#, python-brace-format
+msgid "Ref: {number}. {name}"
+msgstr "Реф.: {number}. {name}"
+
+msgid "List children"
+msgstr "Изброяване на децата"
+
+msgid "Add descendant reference in child list"
+msgstr "Добавяне на препратка към потомъка в списъка с деца"
+
+msgid "Include Index of Names"
+msgstr "Включване на указател на имената"
+
+msgid "Whether to include the index of Names at the end of the report."
+msgstr "Дали да се включи указател на имената в края на доклада."
+
+msgid "Include index of Dates"
+msgstr "Включване на указател на датите"
+
+msgid "Whether to include the index of Dates at the end of the report."
+msgstr "Дали да се включи указател на датите в края на доклада."
+
+msgid "Include index of Places"
+msgstr "Включване на указател на местата"
+
+msgid "Whether to include the index of Places at the end of the report."
+msgstr "Дали да се включи указател на местата в края на доклада."
+
+msgid "Include the 'Report appearances' section with each person"
+msgstr "Включване на раздела „Споменавания в доклада“ за всяко лице"
+
+msgid ""
+"The 'Report appearances' section shows other places in the report where the "
+"person is mentioned."
+msgstr ""
+"Разделът „Споменавания в доклада“ показва другите места в доклада, където се "
+"споменава лицето."
+
+msgid "The style used for the children list."
+msgstr "Стилът, използван за списъка с деца."
+
+msgid "The basic style used for Note header."
+msgstr "Основният стил, използван за заглавието на бележките."
+
+msgid "The style used for the first personal entry."
+msgstr "Стилът, използван за първия запис за лицето."
+
+msgid "The style used for the More About header and for headers of mates."
+msgstr ""
+"Стилът, използван за заглавието „Още за“ и за заглавията на партньорите."
+
+msgid "The style used for additional detail data."
+msgstr "Стилът, използван за допълнителните подробности."
+
+msgid "The style used for note detail data."
+msgstr "Стилът, използван за подробностите в бележките."
+
+msgid "The style used for the date in the Index of Dates."
+msgstr "Стилът, използван за датата в указателя на датите."
+
+msgid "The style used for the events in the Index of Dates."
+msgstr "Стилът, използван за събитията в указателя на датите."
+
+msgid "The style used for the header in the Index of Names."
+msgstr "Стилът, използван за заглавието в указателя на имената."
+
+msgid "The style used for the references in the Index of Names."
+msgstr "Стилът, използван за препратките в указателя на имената."
+
+msgid "The style used for the header in the Index of Places."
+msgstr "Стилът, използван за заглавието в указателя на местата."
+
+msgid "The style used for the references in the Index of Places."
+msgstr "Стилът, използван за препратките в указателя на местата."
+
+msgid "Descendant Book"
+msgstr "Книга за потомците"
+
+msgid "Produces one or more descendant reports based on a supplied query."
+msgstr ""
+"Създава един или повече доклада за потомците въз основа на зададена заявка."
+
+msgid "Detailed Descendant Book"
+msgstr "Подробна книга за потомците"
+
+msgid ""
+"Produces one or more detailed descendant reports based on a supplied query."
+msgstr ""
+"Създава един или повече подробни доклада за потомците въз основа на зададена "
+"заявка."
+
+#, python-format
+msgid "Deep pruning ascendants from %s people..."
+msgstr "Задълбочено отсяване на предците на %s лица…"
+
+#, python-format
+msgid "Pruning ascendants from %s people..."
+msgstr "Отсяване на предците на %s лица…"
+
+#, python-format
+msgid "Getting ascendants from %s people..."
+msgstr "Събиране на предците на %s лица…"
+
+#, python-format
+msgid "Verifying descendants from %s people..."
+msgstr "Проверка на потомците на %s лица…"
+
+#, python-format
+msgid "Getting missing descendants from %s people..."
+msgstr "Събиране на липсващите потомци на %s лица…"
+
+#, python-format
+msgid "Verifying descendants from %s people after pruning..."
+msgstr "Проверка на потомците на %s лица след отсяването…"
+
+#, python-format
+msgid "Getting missing descendants from %s people ..."
+msgstr "Събиране на липсващите потомци на %s лица …"

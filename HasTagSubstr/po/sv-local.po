@@ -3,8 +3,8 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-06-02 12:49-0700\n"
-"PO-Revision-Date: 2026-08-03 04:02+0000\n"
-"Last-Translator: Pär Ekholm <github1@m.pekholm.org>\n"
+"PO-Revision-Date: 2026-12-03 09:51+0000\n"
+"Last-Translator: Pär Ekholm <pehlm@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/gramps-project/"
 "addons/sv/>\n"
 "Language: sv\n"
@@ -12,7 +12,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.8.dev0\n"
+"X-Generator: Weblate 2026.12.1.dev0\n"
 
 msgid "People with a tag containing <substring>"
 msgstr "Personer med en tagg som innehåller <substring>"
@@ -31,6 +31,49 @@ msgstr ""
 msgid "Events with a tag containing <substring>"
 msgstr "Händelser med en tagg som innehåller <substring>"
 
+msgid "Matches events with a tag whose name contains the given substring"
+msgstr ""
+"Matchar händelser med en tagg vars namn innehåller den angivna delsträngen"
+
+msgid "Places with a tag containing <substring>"
+msgstr "Platser med en tagg som innehåller <delsträng>"
+
+msgid "Matches places with a tag whose name contains the given substring"
+msgstr ""
+"Matchar platser med en tagg vars namn innehåller den angivna delsträngen"
+
+msgid "Sources with a tag containing <substring>"
+msgstr "Källor med en tagg som innehåller <delsträng>"
+
 msgid "Matches sources with a tag whose name contains the given substring"
 msgstr ""
 "Matchar källor med en tagg vars namn innehåller den angivna delsträngen"
+
+msgid "Citations with a tag containing <substring>"
+msgstr "Citeringar med en tagg som innehåller <delsträng>"
+
+msgid "Matches citations with a tag whose name contains the given substring"
+msgstr ""
+"Matchar citeringar med en tagg vars namn innehåller den angivna delsträngen"
+
+msgid "Repositories with a tag containing <substring>"
+msgstr "Arkivplatser med en tagg som innehåller <delsträng>"
+
+msgid "Matches repositories with a tag whose name contains the given substring"
+msgstr ""
+"Matchar arkivplatser med en tagg vars namn innehåller den angivna delsträngen"
+
+msgid "Media objects with a tag containing <substring>"
+msgstr "Medieobjekt med en tagg som innehåller <delsträng>"
+
+msgid ""
+"Matches media objects with a tag whose name contains the given substring"
+msgstr ""
+"Matchar medieobjekt med en tagg vars namn innehåller den angivna delsträngen"
+
+msgid "Notes with a tag containing <substring>"
+msgstr "Notiser med en tagg som innehåller <delsträng>"
+
+msgid "Matches notes with a tag whose name contains the given substring"
+msgstr ""
+"Matchar notiser med en tagg vars namn innehåller den angivna delsträngen"

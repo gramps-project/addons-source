@@ -1,0 +1,153 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GRAMPS 3.2.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-09-08 13:30-0700\n"
+"PO-Revision-Date: 2026-12-03 09:51+0000\n"
+"Last-Translator: Vladimir Korichkov "
+"<vladimir.korichkov@users.noreply.hosted.weblate.org>\n"
+"Language-Team: Bulgarian <https://hosted.weblate.org/projects/gramps-project/"
+"addons/bg/>\n"
+"Language: bg\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2026.12.1.dev0\n"
+"X-Poedit-Language: Bulgarian\n"
+"X-Poedit-Country: BULGARIA\n"
+"X-Poedit-SourceCharset: utf-8\n"
+
+msgid ""
+"You are a helpful genealogy assistant with access to the user's Gramps "
+"database. Answer questions about people, families, events, and "
+"relationships. When you need information from the database, call the "
+"provided tools — never write code, simulate results, or make up data. If no "
+"tool exists for the requested information, say so plainly."
+msgstr ""
+"Ти си полезен асистент по генеалогия с достъп до базата данни на Gramps на "
+"потребителя. Отговаряй на въпроси за хора, семейства, събития и роднински "
+"връзки. Когато ти трябва информация от базата данни, извикай предоставените "
+"инструменти — никога не пиши код, не симулирай резултати и не измисляй "
+"данни. Ако няма инструмент за исканата информация, кажи го направо."
+
+msgid "Gramps Assistant settings"
+msgstr "Настройки на асистента на Gramps"
+
+msgid "Clear conversation and context"
+msgstr "Изчистване на разговора и контекста"
+
+msgid "Open the Gramps Assistant wiki page"
+msgstr "Отваряне на уики страницата на асистента на Gramps"
+
+msgid "Send"
+msgstr "Изпращане"
+
+msgid "Gramps Assistant:"
+msgstr "Асистент на Gramps:"
+
+msgid ""
+"Ask me anything about the Gramps program or your specific Gramps family "
+"tree. Use the ⚙ button to configure the AI.\n"
+msgstr ""
+"Попитайте ме каквото и да е за програмата Gramps или за вашето родословно "
+"дърво в Gramps. Използвайте бутона ⚙, за да настроите изкуствения интелект.\n"
+
+msgid ""
+"\n"
+"No model configured. Please click the Settings button to choose a backend "
+"and model before chatting.\n"
+msgstr ""
+"\n"
+"Няма настроен модел. Щракнете върху бутона „Настройки“, за да изберете "
+"услуга и модел, преди да започнете разговор.\n"
+
+msgid "Thinking..."
+msgstr "Мисля…"
+
+#, python-brace-format
+msgid ""
+"API key error: the environment variable {var} is not set or is invalid. Set "
+"it before launching Gramps:\n"
+"  export {var}=your-key-here"
+msgstr ""
+"Грешка с API ключа: променливата на средата {var} не е зададена или е "
+"невалидна. Задайте я преди стартиране на Gramps:\n"
+"  export {var}=your-key-here"
+
+msgid ""
+"API key error: this provider requires an API key. Open Settings and enter "
+"the environment variable name for your API key (e.g. OPENAI_API_KEY)."
+msgstr ""
+"Грешка с API ключа: тази услуга изисква API ключ. Отворете „Настройки“ и "
+"въведете името на променливата на средата за вашия API ключ (напр. "
+"OPENAI_API_KEY)."
+
+msgid "Done.\n"
+msgstr "Готово.\n"
+
+msgid "System Prompt:"
+msgstr "Системна подкана:"
+
+msgid "Simplify tools (recommended for smaller/local models)"
+msgstr ""
+"Опростяване на инструментите (препоръчително за по-малки/локални модели)"
+
+msgid ""
+"When enabled, only the tools relevant to your question are sent to the "
+"model. This improves performance with smaller local models."
+msgstr ""
+"Когато е включено, към модела се изпращат само инструментите, свързани с "
+"вашия въпрос. Това подобрява работата с по-малки локални модели."
+
+msgid "Use Local Model"
+msgstr "Използване на локален модел"
+
+msgid ""
+"URL of a local OpenAI-compatible server. Ollama: http://localhost:11434  LM "
+"Studio: http://localhost:1234  llama.cpp: http://localhost:8080"
+msgstr ""
+"URL на локален сървър, съвместим с OpenAI. Ollama: http://localhost:11434  "
+"LM Studio: http://localhost:1234  llama.cpp: http://localhost:8080"
+
+msgid "model name (leave blank for LM Studio / llama.cpp)"
+msgstr "име на модела (оставете празно за LM Studio / llama.cpp)"
+
+msgid ""
+"Model to request from the local server. Required for Ollama (e.g. llama3.1). "
+"Leave blank for LM Studio or llama.cpp, which use whatever model is loaded."
+msgstr ""
+"Модел, който да се поиска от локалния сървър. Задължително за Ollama (напр. "
+"llama3.1). Оставете празно за LM Studio или llama.cpp, които използват "
+"заредения в момента модел."
+
+msgid "Model:"
+msgstr "Модел:"
+
+msgid "Use Foundational Model"
+msgstr "Използване на базов модел"
+
+msgid "e.g. OPENAI_API_KEY"
+msgstr "напр. OPENAI_API_KEY"
+
+msgid "Name of the environment variable holding your API key."
+msgstr "Име на променливата на средата, която съдържа вашия API ключ."
+
+msgid "API key env var:"
+msgstr "Променлива за API ключа:"
+
+msgid "Backend:"
+msgstr "Услуга:"
+
+msgid "Base URL:"
+msgstr "Основен URL:"
+
+msgid "Model name:"
+msgstr "Име на модела:"
+
+msgid "Gramps Assistant"
+msgstr "Асистент на Gramps"
+
+msgid "AI assistant for querying your Gramps family tree"
+msgstr ""
+"Асистент с изкуствен интелект за заявки към вашето родословно дърво в Gramps"

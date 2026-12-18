@@ -3,7 +3,7 @@ msgstr ""
 "Project-Id-Version: MediaMerge 5.x\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-02 09:25-0800\n"
-"PO-Revision-Date: 2026-10-27 21:51+0000\n"
+"PO-Revision-Date: 2026-11-16 02:21+0000\n"
 "Last-Translator: Stephan Paternotte <stephan-"
 "p@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Dutch <https://hosted.weblate.org/projects/gramps-project/"
@@ -13,7 +13,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.11.dev0\n"
+"X-Generator: Weblate 2026.12.dev0\n"
 
 msgid "Deep Connections Gramplet"
 msgstr "Verre verwanten gramplet"
@@ -27,6 +27,12 @@ msgstr "Verre relaties"
 
 msgid "sibling"
 msgstr "broer/zus"
+
+msgid "parent"
+msgstr "ouder"
+
+msgid "spouse"
+msgstr "partner"
 
 msgid "mentioned in note"
 msgstr "vermeld in opmerking"
@@ -69,6 +75,9 @@ msgid ""
 msgstr ""
 "Zoekdiepte: {depth} | Verwerkte personen: {processed} | Wachtrij: "
 "{queue_size}"
+
+msgid "Loading family links..."
+msgstr "Familieverbanden laden…"
 
 #, python-format
 msgid ""

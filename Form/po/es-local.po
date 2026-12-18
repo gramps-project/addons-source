@@ -2,9 +2,10 @@ msgid ""
 msgstr ""
 "Project-Id-Version: GRAMPS 3.1\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-06-02 12:49-0700\n"
-"PO-Revision-Date: 2026-07-24 05:14+0000\n"
-"Last-Translator: Juan Saavedra <jcsaaver@gmail.com>\n"
+"POT-Creation-Date: 2026-09-08 13:30-0700\n"
+"PO-Revision-Date: 2026-12-18 12:51+0000\n"
+"Last-Translator: \"Fco. Javier F. Serrador\" "
+"<fserrador@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Spanish <https://hosted.weblate.org/projects/gramps-project/"
 "addons/es/>\n"
 "Language: es\n"
@@ -12,7 +13,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.8.dev0\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 #, python-format
 msgid "Form: %s"
@@ -59,8 +60,14 @@ msgstr "Error de sintaxis XML en el archivo de definición de la Forma"
 msgid "Failed to read Form definition file"
 msgstr "Falló al leer el archivo de definición de la Forma"
 
+msgid "Invalid Form definition file"
+msgstr "Archivo de definición del Formulario no válido"
+
 msgid "Select Form"
 msgstr "Seleccionar formulario"
+
+msgid "CensusCheck"
+msgstr "Comprobar Censo"
 
 msgid ""
 "Check whether any Census events are missing for a person and some of their "
@@ -69,6 +76,9 @@ msgstr ""
 "Revisar si hay eventos de Censo faltantes para una persona y algunos de sus "
 "descendientes"
 
+msgid "CensusCheckUp"
+msgstr "CensusCheckUp"
+
 msgid ""
 "Check whether any Census events are missing for a person and some of their "
 "ancestors"
@@ -76,14 +86,247 @@ msgstr ""
 "Revisar si hay eventos de Censo faltantes para una persona y algunos de sus "
 "ancestros"
 
+msgid "Total Area in Statute Acres"
+msgstr "Área Total en Acres Estatutarios"
+
+msgid "Signature of Head of Household"
+msgstr "Firma de la Cabecera de Hogar"
+
+msgid "Signature of Enumerator"
+msgstr "Firma de Enumerador"
+
 msgid "Persons"
 msgstr "Personas"
+
+msgid "Rooms"
+msgstr "Alojamiento"
+
+msgid "County or Co. Borough"
+msgstr "Provincia o municipio"
+
+msgid "District Electoral Division or Ward"
+msgstr "División de Distrito Electoral o Circunscripción"
+
+msgid "Townland"
+msgstr "Municipio"
+
+msgid "Urban Dist. Town or Village"
+msgstr "Distr. Urbano, Pueblo o Villa"
+
+msgid "Street etc with No. of House"
+msgstr "Calle, etc., con nº de Inmueble"
+
+msgid "No. of Schedule"
+msgstr "Nº de Planificación"
+
+msgid "Name of Public Institution"
+msgstr "Nombre de Institución Pública"
+
+msgid "Name and Surname"
+msgstr "Nombre y apellido"
 
 msgid "Relation"
 msgstr "Relación"
 
+msgid "Relationship to Head of Household"
+msgstr "Relación con Cabeza de Hogar"
+
+msgid "Year Age"
+msgstr "Año de edad"
+
+msgid "Age in years"
+msgstr "Edad en años"
+
+msgid "Month Age"
+msgstr "Mes de edad"
+
+msgid "Age in months"
+msgstr "Año en meses"
+
 msgid "Sex"
 msgstr "Sexo"
+
+msgid "Marriage or Orphanhood"
+msgstr "Matrimonio u orfandad"
+
+msgid "Birthplace"
+msgstr "Lugar de nacimiento"
+
+msgid "Irish Language"
+msgstr "Lengua irlandesa"
+
+msgid ""
+"\"Irish only\", \"Irish and English\", \"English and Irish\", \"Read but "
+"cannot speak Irish\""
+msgstr ""
+"\"Solo irlandés\", \"Irlandés e inglés\", \"Inglés e irlandés\", \"Leo pero "
+"no puedo hablar irlandés\""
+
+msgid "Personal Occupation"
+msgstr "Ocupación personal"
+
+msgid "Years Married"
+msgstr "Años casados"
+
+msgid "Years married in present Marriage"
+msgstr "Años de casados en el matrimonio actual"
+
+msgid "Months Married"
+msgstr "Meses casados/as"
+
+msgid "Months married in present Marriage"
+msgstr "Meses de casados en el matrimonio actual"
+
+msgid "Present Marriage Children"
+msgstr "Hijos/as del Matrimonio Actual"
+
+msgid "Children born alive to present marriage"
+msgstr "Hijos nacidos vivos hasta el matrimonio actual"
+
+msgid "Total Children Under 16 Living"
+msgstr "Número total de niños menores de 18 años que viven en la zona"
+
+msgid "(1.) Entry no."
+msgstr "(1.) Asiento nº."
+
+msgid "Superintendent Registrar's District"
+msgstr "Distrito del Registrador de Superintendente"
+
+msgid "Registrar's District"
+msgstr "Distrito del Registrador"
+
+msgid "Union"
+msgstr "Unión"
+
+msgid "(10.) Signature of Registrar"
+msgstr "(10.) Firma del Registrador"
+
+msgid "(11.) Baptismal Name if added after Registration of Birth, and Date"
+msgstr ""
+"(11.) Nombre de bautismo si se agregó tras registro de nacimiento, y fecha"
+
+msgid "(3.) Name (if any)"
+msgstr "(3.) Nombre (si lo hay)"
+
+msgid "Place of Birth"
+msgstr "Lugar de Nacimiento"
+
+msgid "(2.) Date and Place of Birth"
+msgstr "(2.) Fecha y lugar de nacimiento"
+
+msgid "Date of Birth"
+msgstr "Fecha de nacimiento"
+
+msgid "(4.) M or F for male or female"
+msgstr "(4.) M o F para masculino o femenino"
+
+msgid "(5.) Name and Surname and Dwelling-place of Father"
+msgstr "(5.) Nombre, apellidos y lugar de residencia del padre"
+
+msgid "(7.) Rank or Profession of Father"
+msgstr "(7.) Rango o profesión del padre"
+
+msgid "(6.) Name and Surname and Maiden Surname of Mother"
+msgstr "(6.) Nombre y apellidos y apellido de soltera de la madre"
+
+msgid "Maiden Surname"
+msgstr "Apellido de soltera"
+
+msgid "(8.) Signature, Qualification, and Residence of Informant"
+msgstr "(8.) Firma, cualificación y domicilio del informante"
+
+msgid "When Registered"
+msgstr "Cuando registrado"
+
+msgid "(9.) Date when birth was registered"
+msgstr "(9.) Fecha en que se registró el nacimiento"
+
+msgid "Year"
+msgstr "Año"
+
+msgid "Solemnized at the Catholic"
+msgstr "Solemnizado en el católico"
+
+msgid "Certificate number"
+msgstr "Número de certificado"
+
+msgid "Page number"
+msgstr "Número de página"
+
+msgid "(1.) Entry No."
+msgstr "(1.) Nº Asiento"
+
+msgid "(2.) When Married"
+msgstr "(2.) Fecha del Matrimonio"
+
+msgid "(3.) Name and Surname"
+msgstr "(3.) Nombre y Apellidos"
+
+msgid "(4.) Full or Minor"
+msgstr "(4.) Completo o menor"
+
+msgid "Condition"
+msgstr "Condición"
+
+msgid "(5.) Bachelor or Spinster"
+msgstr "(5.) Soltero o soltera"
+
+msgid "(6.) Rank or Profession"
+msgstr "(6.) Rango o profesión"
+
+msgid "Residence at the Time of Marriage"
+msgstr "Residencia en el momento del matrimonio"
+
+msgid "(8.) Father's Name and Surname"
+msgstr "(8.) Nombre y apellido del padre"
+
+msgid "(9.) Rank or Profession of Father"
+msgstr "(9.) Rango o profesión del padre"
+
+msgid "Signed"
+msgstr "Firmado"
+
+msgid "(10.) When Registered"
+msgstr "(10.) Cuando está registrado/a"
+
+msgid "(11.) Signature of Registrar"
+msgstr "(11.) Firma del Registrador"
+
+msgid "Date of Death"
+msgstr "Fecha de Fallecimiento"
+
+msgid "(2.) Date and Place of Death"
+msgstr "(2.) Fecha y lugar de fallecimiento"
+
+msgid "Place of Death"
+msgstr "Lugar de fallecimiento"
+
+msgid "(4.) M or F for Male or Female"
+msgstr "(4.) M o F para masculino o femenino"
+
+msgid "(5.) Widowed or Married"
+msgstr "(5.) Viudo o Casado"
+
+msgid "(6.) Age last Birthday"
+msgstr "(6.) Edad en su último cumpleaños"
+
+msgid "(7.) Rank, Profession, or Occupation"
+msgstr "(7.) Rango, profesión u ocupación"
+
+msgid "(8.) Certified Cause of Death and Duration of Illness"
+msgstr "(8.) Causa certificada del fallecimiento y duración de la enfermedad"
+
+msgid "Duration of Illness"
+msgstr "Duración de la enfermedad"
+
+msgid "Relation to deceased"
+msgstr "Relación con el fallecido"
+
+msgid "(9.) e.g. Son, Daughter"
+msgstr "(9.) p.ej. Hijo, Hija"
+
+msgid "(9.) e.g. Present at death"
+msgstr "(9.) p.ej. Presente en el fallecimiento"
 
 msgid "Schedule"
 msgstr "Planificación"
@@ -97,6 +340,9 @@ msgstr "Asentamiento"
 msgid "Comprising"
 msgstr "Que comprende"
 
+msgid "OfTheSaid"
+msgstr "OfTheSaid"
+
 msgid "Enumerator"
 msgstr "Enumerador"
 
@@ -105,6 +351,9 @@ msgstr "1. Nombres de los reclusos"
 
 msgid "2. Profession, Trade or Occupation"
 msgstr "2. Profesión, oficio u ocupación"
+
+msgid "BirthPlace"
+msgstr "LugarNacimiento"
 
 msgid "3. Place of Birth"
 msgstr "3. Lugar de nacimiento"
@@ -118,11 +367,20 @@ msgstr "5. Residencia si se Fuera de Límites"
 msgid "6. Age at Next Birthday"
 msgstr "6. Edad en el Próximo Cumpleaños"
 
+msgid "SexMale"
+msgstr "SexoMasculino"
+
 msgid "7. Sex: Male"
-msgstr "7. Sexo: Masculino"
+msgstr "7. Sexo: Varón"
+
+msgid "SexFemale"
+msgstr "SexoFemenino"
 
 msgid "8. Sex: Female"
-msgstr "8. Sexo: Femenino"
+msgstr "8. Sexo: Hembra"
+
+msgid "MaritalStatus"
+msgstr "EstadoCivil"
 
 msgid "9. Married or Single"
 msgstr "9. Casado o soltero"
@@ -139,86 +397,116 @@ msgstr "Indianos"
 msgid "11. Indians, if any"
 msgstr "11. Indianos, si los hubiera"
 
+msgid "ResidentsMale"
+msgstr "ResidentesMasculinos"
+
 msgid "12. Residents: Members, Male"
 msgstr "12. Residentes: Miembros, Masculino"
 
 msgid "ResidentsFemale"
-msgstr "ResidentsFemale"
+msgstr "ResidentesFemenino"
 
 msgid "13. Residents: Members, Female"
-msgstr "13. Residentes: Miembros, Mujeres"
+msgstr "13. Residentes: Miembros, Femenino"
+
+msgid "NonMembersMale"
+msgstr "NoMiembrosMasculinos"
 
 msgid "14. Residents: Not Members: Male"
 msgstr "14. Residentes: No miembros: Masculino"
 
 msgid "NonMembersFemale"
-msgstr "NonMembersFemale"
+msgstr "NoMiembrosFemenino"
 
 msgid "15. Residents: Not Members: Female"
-msgstr "15. Residentes: No miembros: Mujeres"
+msgstr "15. Residentes: No miembros: Femenino"
 
 msgid "AbsentMembersMale"
-msgstr "AbsentMembersMale"
+msgstr "MiembrosAusentesHombres"
 
 msgid "16. Members Absent: Male"
 msgstr "16. Miembros ausentes: Masculino"
 
 msgid "AbsentMembersFemale"
-msgstr "AbsentMembersFemale"
+msgstr "MiembrosAusentesMujeres"
 
 msgid "17. Members Absent: Female"
-msgstr "17. Miembros ausentes: Mujeres"
+msgstr "17. Miembros ausentes: Femenino"
+
+msgid "DeafDumbMale"
+msgstr "VarónSordoMudo"
 
 msgid "18. Deaf and Dumb: Male"
 msgstr "18. Sordomudo: Masculino"
 
 msgid "DeafDumbFemale"
-msgstr "DeafDumbFemale"
+msgstr "MujerSordaMuda"
 
 msgid "19. Deaf and Dumb: Female"
 msgstr "19. Sordomudo: Mujer"
 
+msgid "BlindMale"
+msgstr "CiegoMasculino"
+
 msgid "20. Blind: Male"
 msgstr "20. Ciego: Masculino"
+
+msgid "BlindFemale"
+msgstr "CiegaFemenina"
 
 msgid "21. Blind: Female"
 msgstr "21. Ciega: Femenino"
 
 msgid "LunaticMale"
-msgstr "LunaticMale"
+msgstr "LunaticoMasculino"
 
 msgid "22. Lunatics: Male"
 msgstr "22. Lunáticos: Masculino"
 
 msgid "LunaticFemale"
-msgstr "LunaticFemale"
+msgstr "MujerDemente"
 
 msgid "23. Lunatics: Female"
 msgstr "23. Lunáticos: Femenino"
 
 msgid "ScholarMale"
-msgstr "ScholarMale"
+msgstr "EruditoMasculino"
 
 msgid "24. Attending School: Male"
 msgstr "24. Asiste a la escuela: Masculino"
 
 msgid "ScholarFemale"
-msgstr "ScholarFemale"
+msgstr "EruditoFemenino"
 
 msgid "25. Attending School: Female"
 msgstr "25. Asiste a la escuela: Mujer"
 
+msgid "Birth1851Male"
+msgstr "Nacimiento1851Varón"
+
 msgid "26. Births During the Year 1851: Male"
 msgstr "26. Nacimientos durante el año 1851: Masculino"
+
+msgid "Birth1851Female"
+msgstr "Nacimiento1851Mujer"
 
 msgid "27. Births During the Year 1851: Female"
 msgstr "27. Nacimientos durante el año 1851: Femenino"
 
+msgid "Death1851Male"
+msgstr "Fallecimiento1851Hombre"
+
 msgid "28. Deaths During the Year 1851: Male"
 msgstr "28. Defunciones durante el año 1851: Masculino"
 
+msgid "Death1851Female"
+msgstr "Fallecimiento1851Mujer"
+
 msgid "29. Deaths During the Year 1851: Female"
 msgstr "29. Defunciones durante el año 1851: Femenino"
+
+msgid "DeathAgeCause"
+msgstr "DefunciónEdadCausa"
 
 msgid "30. Age and Cause of Deaths"
 msgstr "30. Edad y causa de la defunción"
@@ -233,22 +521,25 @@ msgstr ""
 "residencia"
 
 msgid "HousesStories"
-msgstr "HousesStories"
+msgstr "HistoriasCasas"
 
 msgid "32. Houses: No. of Stories"
 msgstr "32. Casas: Número de pisos"
 
 msgid "HousesFamilies"
-msgstr "HousesFamilies"
+msgstr "CasasFamilias"
 
 msgid "33. No. of Families Occupying"
 msgstr "33. Número de familias que ocupan"
 
 msgid "HousesVacant"
-msgstr "HousesVacant"
+msgstr "InmueblesVacantes"
 
 msgid "34. Houses: Vacant"
 msgstr "34. Viviendas: Vacantes"
+
+msgid "HousesBuilding"
+msgstr "InmueblesEdificios"
 
 msgid "35. Houses: Building"
 msgstr "35. Viviendas: Construcción"
@@ -260,19 +551,19 @@ msgid "36. Shops, Stores, Inns, Taverns etc."
 msgstr "36. Tiendas, comercios, posadas, tabernas, etc."
 
 msgid "PublicBuildings"
-msgstr "PublicBuildings"
+msgstr "PúblicoConstrucciones"
 
 msgid "37. Public Buildings"
 msgstr "37. Edificios públicos"
 
 msgid "WorshipPlaces"
-msgstr "Lugares de culto"
+msgstr "LugaresCulto"
 
 msgid "38. Places of Worship"
 msgstr "38. Lugares de culto"
 
 msgid "BuisnessInfo"
-msgstr "Información empresarial"
+msgstr "InformeEmpresarial"
 
 msgid ""
 "39. Information on Mills, Factories etc., their cost, power, produce, etc."
@@ -281,7 +572,7 @@ msgstr ""
 "producción, etc."
 
 msgid "NumEmployees"
-msgstr "NumEmployees"
+msgstr "NúmEmpleados"
 
 msgid "40. Number of Persons Usually Employed Therein"
 msgstr "40. Número de personas que suelen trabajar allí"
@@ -305,181 +596,343 @@ msgid "3. Lot or part of Lot"
 msgstr "3. Lote o parte de un lote"
 
 msgid "AcresHeld"
-msgstr "AcresHeld"
+msgstr "AcresPoseídos"
 
 msgid "4. Number of Acres of Land: Held by each person or family"
 msgstr "4. Número de acres de tierra: en posesión de cada persona o familia"
 
 msgid "AcresCultivation"
-msgstr "AcresCultivation"
+msgstr "AcresCultivación"
 
 msgid "5. Number of Acres of Land: Under Cultivation"
 msgstr "5. Número de acres de tierra: Cultivada"
 
 msgid "AcresCrops"
-msgstr "AcresCrops"
+msgstr "AcresCultivos"
 
 msgid "6. Number of Acres of Land: Under Crops in 1851"
 msgstr "6. Número de acres de tierra: cultivada en 1851"
 
 msgid "AcresPasture"
-msgstr "AcresPasture"
+msgstr "AcresPastizal"
 
 msgid "7. Number of Acres of Land: Under Pasture in 1851"
 msgstr "7. Número de acres de tierra: Dedicados a pastos en 1851"
 
 msgid "AcresGardens"
-msgstr "AcresGardens"
+msgstr "AcresJardines"
 
 msgid "8. Number of Acres of Land: Gardens or Orchards"
 msgstr "8. Número de acres de tierra: jardines o huertos"
 
 msgid "AcresWood"
-msgstr "AcresWood"
+msgstr "AcresBosque"
 
 msgid "9. Number of Acres of Land: Under Wood or Wild"
 msgstr "9. Número de acres de terreno: cubierto de bosque o salvaje"
 
 msgid "WheatAcres"
-msgstr "WheatAcres"
+msgstr "AcresTrigo"
 
 msgid "10. Wheat: Acres"
 msgstr "10. Trigo: Acres"
 
 msgid "WheatBsh"
-msgstr "WheatBsh"
+msgstr "FanegasTrigo"
 
 msgid "11. Wheat: Produce Bsh."
-msgstr "11. Trigo: Produce Bsh."
+msgstr "11. Trigo: Produce Fanegas."
 
 msgid "BarleyAcres"
-msgstr "BarleyAcres"
+msgstr "AcresCebada"
 
 msgid "12. Barley: Acres"
 msgstr "12. Cebada: Acres"
 
 msgid "BarleyBsh"
-msgstr "BarleyBsh"
+msgstr "FanegasCebada"
 
 msgid "13. Barley: Produce Bsh."
 msgstr "13. Cebada: Produce Bsh."
 
 msgid "RyeAcres"
-msgstr "RyeAcres"
+msgstr "AcresCenteno"
 
 msgid "14. Rye: Acres"
 msgstr "14. Centeno: Acres"
 
 msgid "RyeBsh"
-msgstr "RyeBsh"
+msgstr "FanegasCentego"
 
 msgid "15. Rye: Produce Bsh."
 msgstr "15. Centeno: Produce Bsh."
 
 msgid "PeasAcres"
-msgstr "PeasAcres"
+msgstr "AcresGuisantes"
 
 msgid "16. Peas: Acres"
 msgstr "16. Guisantes: Acres"
 
 msgid "PeasBush"
-msgstr "PeasBush"
+msgstr "PlantaGuisantes"
 
 msgid "17. Peas: Produce Bsh."
 msgstr "17. Guisantes: Produce Bsh."
 
 msgid "OatsAcres"
-msgstr "OatsAcres"
+msgstr "AcresAvena"
 
 msgid "18. Oats: Acres"
 msgstr "18. Avena: Acres"
 
 msgid "OatsBush"
-msgstr "OatsBush"
+msgstr "ArbustoAvena"
 
 msgid "19. Oats: Produce Bsh."
 msgstr "19. Avena: Produce Bsh."
 
 msgid "BWheatAcres"
-msgstr "BWheatAcres"
+msgstr "BTrigoAcres"
 
 msgid "20. B.Wheat: Acres"
 msgstr "20. B. Trigo: Acres"
 
 msgid "BWheatBush"
-msgstr "BWheatBush"
+msgstr "ArbustoTrigoB"
 
 msgid "21. B.Wheat: Produce Bsh."
 msgstr "21. B.Trigo: Producir Bsh."
 
 msgid "CornAcres"
-msgstr "CornAcres"
+msgstr "MaízAcres"
 
 msgid "22. Corn: Acres"
 msgstr "22. Maíz: Acres"
 
 msgid "CornBush"
-msgstr "CornBush"
+msgstr "MaízArbusto"
 
 msgid "23. Corn: Produce Bsh."
 msgstr "23. Maíz: Produce Bsh."
 
 msgid "PotatoesAcres"
-msgstr "PotatoesAcres"
+msgstr "PatatasAcres"
 
 msgid "24. Potatoes: Acres"
-msgstr "24. Papas: Acres"
+msgstr "24. Patatas: Acres"
 
 msgid "PotatoesBush"
-msgstr "PotatoesBush"
+msgstr "PatatasArbusto"
 
 msgid "25. Potatoes: Produce Bsh."
 msgstr "25. Papas: Produce Bsh."
 
 msgid "TurnipsAcres"
-msgstr "TurnipsAcres"
+msgstr "NabosAcres"
 
 msgid "26. Turnips: Acres"
 msgstr "26. Nabos: Acres"
 
 msgid "TurnipsBush"
-msgstr "TurnipsBush"
+msgstr "NaboArbusto"
 
 msgid "27. Turnips: Produce Bsh."
 msgstr "27. Nabos: Producen Bsh."
 
 msgid "CloverBush"
-msgstr "CloverBush"
+msgstr "ArbustoTrébol"
 
 msgid "28. Clover, Timothy or other grass seed - Bsh."
-msgstr "28. Semillas de trébol, fleo u otro pasto - Bsh."
+msgstr "28. Trébol, Timoteo u otras semillas de pasto - Bsh."
 
 msgid "CarrotsBush"
-msgstr "CarrotsBush"
+msgstr "ZanahoriaArbusto"
 
 msgid "29. Carrots - Bsh."
 msgstr "29. Zanahorias - Bsh."
 
+msgid "MangleWurtzel"
+msgstr "RemolachaForrajera"
+
+msgid "30. Mangle Wurtzel"
+msgstr "30: Remolacha Forrajera"
+
+msgid "BeansBush"
+msgstr "FrijolesMata"
+
+msgid "31. Beans Bush"
+msgstr "31. Arbusto de frijoles"
+
+msgid "HopsLbs"
+msgstr "LúpuloLibras"
+
+msgid "32. Hops Lbs."
+msgstr "32. Lúpulo en libras."
+
+msgid "HayQty"
+msgstr "CantidadHeno"
+
+msgid "33. Hay, Bundles or Tons"
+msgstr "33. Heno, manojos o toneladas"
+
+msgid "FlaxLbs"
+msgstr "FlaxLbs"
+
+msgid "34. Flax or Hemp, Lbs."
+msgstr "34. Lino o cáñamo, libras."
+
+msgid "TobaccoLbs"
+msgstr "LibrasTabaco"
+
+msgid "35. Tobacco Lbs."
+msgstr "35. Libras de tabaco."
+
+msgid "WoolLbs."
+msgstr "LanaLibras."
+
+msgid "36. Wool Lbs."
+msgstr "36. Libras de lana."
+
+msgid "Column37"
+msgstr "Columna37"
+
+msgid "37."
+msgstr "37."
+
+msgid "Column38"
+msgstr "Column38"
+
+msgid "38."
+msgstr "38."
+
+msgid "Column39"
+msgstr "Column39"
+
+msgid "39."
+msgstr "39."
+
+msgid "MapleSugarLbs"
+msgstr "ArceAzucarLibras"
+
+msgid "40. Maple Sugar Lbs."
+msgstr "40. Azúcar de arce en libras."
+
+msgid "CiderGalls"
+msgstr "AgallasSidra"
+
+msgid "41. Cider Galls."
+msgstr "41. Agallas de sidra."
+
+msgid "ClothYards"
+msgstr "TelaYardas"
+
+msgid "42. Fulled Cloth Yards"
+msgstr "42. Yardas de tela batanada"
+
+msgid "LinnenYards"
+msgstr "LinoYardas"
+
+msgid "43. Linnen - Yds."
+msgstr "43. Lino - Yardas."
+
+msgid "FlannelYds"
+msgstr "FranelaYardas"
+
+msgid "44. Flannel - Yds."
+msgstr "44. Franela - Yardas."
+
 msgid "Bulls"
 msgstr "Toros"
+
+msgid "45. Bulls, Oxen or Steers"
+msgstr "45. Toros, bueyes o novillos"
+
+msgid "Milch Cows"
+msgstr "Vacas lecheras"
+
+msgid "46. Milch Cows"
+msgstr "46. Vacas lecheras"
 
 msgid "Calves"
 msgstr "Terneros"
 
+msgid "47. Calves or Heifers"
+msgstr "47. Terneras o vaquillas"
+
 msgid "Horses"
 msgstr "Caballos"
+
+msgid "48. Horses of all ages"
+msgstr "48. Caballos de todas las edades"
 
 msgid "Sheep"
 msgstr "Ovejas"
 
+msgid "49. Sheep"
+msgstr "49. Oveja"
+
 msgid "Pigs"
 msgstr "Cerdos"
+
+msgid "50. Pigs"
+msgstr "50. Cerdos"
+
+msgid "ButterLbs"
+msgstr "MantecaLibras"
+
+msgid "51. Butter - Lbs."
+msgstr "51. Mantequilla - Libras."
+
+msgid "CheeseLbs"
+msgstr "QuesoLbs"
+
+msgid "52. Cheese - Lbs."
+msgstr "52. Queso - Libras."
+
+msgid "Beef"
+msgstr "Carne de res"
+
+msgid "53. Beef - Barrels or Cwts."
+msgstr "53. Carne de res - Barriles o quintales."
+
+msgid "Pork"
+msgstr "Cerdo"
+
+msgid "54. Pork - Barrels or Cwts."
+msgstr "54. Carne de cerdo - Barriles o quintales."
+
+msgid "Fish"
+msgstr "Pescado"
+
+msgid "55. Quantity of Fish Cured"
+msgstr "55. Cantidad de pescado curado"
+
+msgid "56. Remarks"
+msgstr "56. Observaciones"
+
+msgid "2. Profession, trade or occupation"
+msgstr "2. Profesión, oficio u ocupación"
+
+msgid "Married1851"
+msgstr "Casado1851"
+
+msgid "4. Married during the year"
+msgstr "4. Se casó durante el año"
+
+msgid "5. Religion"
+msgstr "5. Religión"
+
+msgid "6. Residence, if out of limits"
+msgstr "6. Residencia, si está fuera de los límites"
+
+msgid "7. Age next Birthday"
+msgstr "7. Edad en el próximo cumpleaños"
 
 msgid "8. Sex: Male"
 msgstr "8. Sexo: Masculino"
 
 msgid "SexFemail"
-msgstr "SexFemail"
+msgstr "SexoFemenino"
 
 msgid "9. Sex:Female"
 msgstr "9. Sexo:Femenino"
@@ -503,25 +956,46 @@ msgid "13. Coloured Persons, Mulato or Indians"
 msgstr "13. Personas de color, mulatos o indígenas"
 
 msgid "MemberMale"
-msgstr "MemberMale"
+msgstr "MiembroMasculino"
+
+msgid "14. Members: Male"
+msgstr "14. Miembros: Masculino"
 
 msgid "MemberFemale"
-msgstr "MemberFemale"
+msgstr "MiembroFemenino"
+
+msgid "15. Members: Female"
+msgstr "15. Miembros: Mujeres"
 
 msgid "NotMemberMale"
-msgstr "NotMemberMale"
+msgstr "HombreNoMiembro"
+
+msgid "16. Not Members: Male"
+msgstr "16. No miembros: Masculino"
 
 msgid "NotMemberFemale"
 msgstr "NotMemberFemale"
 
+msgid "17. Not Members: Female"
+msgstr "17. No miembros: Mujeres"
+
 msgid "MemberAbsentMale"
 msgstr "MemberAbsentMale"
+
+msgid "18. Members Absent: Male"
+msgstr "18. Miembros ausentes: Masculino"
 
 msgid "MemberAbsentFemale"
 msgstr "MemberAbsentFemale"
 
+msgid "19. Members Absent: Female"
+msgstr "19. Miembros ausentes: Mujeres"
+
 msgid "DeafDumb"
 msgstr "DeafDumb"
+
+msgid "20. Deaf and Dumb"
+msgstr "20. Sordomudo"
 
 msgid "Blind"
 msgstr "Ciego"
@@ -568,8 +1042,14 @@ msgstr "28. Nacimientos en 1860: Femenino"
 msgid "Death1860Male"
 msgstr "Death1860Male"
 
+msgid "29. Deaths in 1860: Male"
+msgstr "29. Muertes en 1860: Hombres"
+
 msgid "Death1860Female"
 msgstr "Death1860Female"
+
+msgid "30. Deaths in 1860: Female"
+msgstr "30. Muertes en 1860: Mujeres"
 
 msgid "31. Age and cause of death"
 msgstr "31. Edad y causa de la defunción"
@@ -617,7 +1097,7 @@ msgid "4. Dwelling houses unoccupied"
 msgstr "4. Casas de viviendas desocupadas"
 
 msgid "HousesInhabited"
-msgstr "HousesInhabited"
+msgstr "CasasInhabitadas"
 
 msgid "5. Dwelling houses inhabited"
 msgstr "5. Casas de vivienda inhabitada"
@@ -655,6 +1135,9 @@ msgstr "14. Profesión, ocupación u oficio"
 msgid "15. Married or Widowed"
 msgstr "15. Casado o viudo"
 
+msgid "Maried1871"
+msgstr "Matrimonio1871"
+
 msgid "16. Married within last twelve months"
 msgstr "16. Se casó en los últimos doce meses"
 
@@ -688,11 +1171,145 @@ msgstr "3. Inmuebles en construcción"
 msgid "4. Houses unoccupied"
 msgstr "4. Viviendas desocupadas"
 
+msgid "5. Houses inhabited"
+msgstr "5. Casas inhabitadas"
+
+msgid "6. Families"
+msgstr "6. Familias"
+
+msgid "Birth1881"
+msgstr "Nacimiento1881"
+
+msgid "16. Going to school"
+msgstr "16. Ir a la escuela"
+
+msgid "17. Deaf and Dumb"
+msgstr "17. Sordomudo"
+
+msgid "18. Blind"
+msgstr "18. Ciego"
+
+msgid "19. Unsound mind"
+msgstr "19. Incapacidad mental"
+
+msgid "20. Date of Operations and Remarks"
+msgstr "20. Fecha de las operaciones y observaciones"
+
+msgid "1. Vessels and Shanties"
+msgstr "1. Embarcaciones y canciones marineras"
+
 msgid "2. Houses in construction"
 msgstr "2. Inmuebles en construcción"
 
+msgid "3. Houses unoccupied"
+msgstr "3. Viviendas desocupadas"
+
+msgid "4. Houses inhabited"
+msgstr "4. Casas inhabitadas"
+
+msgid "5. Families"
+msgstr "5. Familias"
+
+msgid "6. Names"
+msgstr "6. Nombres"
+
+msgid "7. Sex"
+msgstr "7. Sexo"
+
+msgid "8. Age"
+msgstr "8. Edad"
+
+msgid "9. Married or Widowed"
+msgstr "9. Casado o viudo"
+
+msgid "10. Relationship to Head of Family"
+msgstr "10. Relación con el cabeza de familia"
+
+msgid "12. FrenchCanadian"
+msgstr "12. FrancésCanadiense"
+
+msgid "BirthPlaceFather"
+msgstr "NacimientoLugarPadre"
+
+msgid "13. Birth Place of Father"
+msgstr "13. Lugar de nacimiento del padre"
+
+msgid "BirthPlaceMother"
+msgstr "NacimientoLugarMadre"
+
+msgid "14. Birth Place of Mother"
+msgstr "14. Lugar de nacimiento de la madre"
+
+msgid "15. Religion"
+msgstr "15. Religión"
+
+msgid "16. Profession, Occupation or Trade"
+msgstr "16. Profesión, ocupación u oficio"
+
+msgid "Employer"
+msgstr "Empleador"
+
+msgid "17. Employers"
+msgstr "17. Empleadores"
+
+msgid "Employee"
+msgstr "Empleado"
+
+msgid "18. Wage Earner"
+msgstr "18. Trabajador asalariado"
+
+msgid "Unemployed"
+msgstr "Desempleado"
+
+msgid "19. Unemployed during week preceding Census"
+msgstr "19. Sin empleo durante la semana anterior al censo"
+
+msgid "Employees"
+msgstr "Empleados"
+
+msgid "20. Employer to state average number of hands employed during year"
+msgstr ""
+"20. El empleador deberá indicar el número promedio de personas empleadas "
+"durante el año"
+
+msgid "CanRead"
+msgstr "SabeLeer"
+
+msgid "21. Instruction: Read"
+msgstr "21. Instrucción: Leer"
+
+msgid "CanWrite"
+msgstr "SabeEscribir"
+
+msgid "22. Instruction: Write"
+msgstr "22. Instrucción: Escribir"
+
+msgid "23. Deaf and Dumb"
+msgstr "23. Sordomudo"
+
+msgid "24. Blind"
+msgstr "24. Ciego"
+
+msgid "25. Unsound mind"
+msgstr "25. Mente no sana"
+
+msgid "SubTitle"
+msgstr "SubTítulo"
+
 msgid "House"
 msgstr "Inmueble"
+
+msgid "1. Dwelling house"
+msgstr "1. Vivienda"
+
+msgid "2. Family or household"
+msgstr "2. Familia u hogar"
+
+msgid "3. Name of each person in family"
+msgstr "3. Nombre de cada persona de la familia"
+
+msgid "4. Sex"
+msgstr "4. Sexo"
 
 msgid "Colour"
 msgstr "Color"
@@ -700,35 +1317,1138 @@ msgstr "Color"
 msgid "5. Colour"
 msgstr "5. Color"
 
+msgid "6. Relation to head of family"
+msgstr "6. Parentesco con el cabeza de familia"
+
+msgid "7. Single, married, widowed, divorced or legally separated"
+msgstr "7. Soltero, casado, viudo, divorciado o legalmente separado"
+
+msgid "BirthMonth"
+msgstr "MesNacimiento"
+
+msgid "8. Month and Date of Birth"
+msgstr "8. Mes y fecha de nacimiento"
+
+msgid "BirthYear"
+msgstr "AñoNacimiento"
+
+msgid "9. Year of birth"
+msgstr "9. Año de nacimiento"
+
+msgid "10. Age at last birthday"
+msgstr "10. Edad al último cumpleaños"
+
+msgid "11. Country or place of birth"
+msgstr "11. País o lugar de nacimiento"
+
+msgid "12. Year of immigration to Canada, if an immigrant"
+msgstr "12. Año de inmigración a Canadá, si es inmigrante"
+
+msgid "13. Year of naturalization, if formerly an alien"
+msgstr "13. Año de naturalización, si anteriormente era extranjero"
+
+msgid "Race"
+msgstr "Raza"
+
+msgid "14. Racial or tribal origin"
+msgstr "14. Origen racial o tribal"
+
 msgid "Nationality"
 msgstr "Nacionalidad"
 
+msgid "15. Nationality"
+msgstr "15. Nacionalidad"
+
+msgid "16. Religion"
+msgstr "16. Religión"
+
+msgid "17. Profession, occupation, trade or means of living of each person"
+msgstr "17. Profesión, ocupación, oficio o medio de vida de cada persona"
+
+msgid "18. Living on own means"
+msgstr "18. Vivir con los propios medios"
+
+msgid "19. Employer"
+msgstr "19. Empleador"
+
+msgid "20. Employee"
+msgstr "20. Empleado"
+
+msgid "SelfEmployed"
+msgstr "Autónomo"
+
+msgid "21. Working on own account"
+msgstr "21. Trabajar por cuenta propia"
+
+msgid "WhereEmployed"
+msgstr "DondeEmpleado"
+
+msgid "22. Working at trade in factory or in home"
+msgstr "22. Trabajar en un oficio, ya sea en una fábrica o en el hogar"
+
+msgid "MonthsFactory"
+msgstr "FábricaMeses"
+
+msgid "23. Months employed at trade in factory"
+msgstr "23. Meses empleados en el sector de la fabricación"
+
+msgid "MonthsHome"
+msgstr "HogarMeses"
+
+msgid "24. Months employed at trade in home"
+msgstr "24. Meses de empleo en el oficio en el hogar"
+
+msgid "MonthsOther"
+msgstr "OtroMeses"
+
+msgid "25. Months employed in other occupation than trace in factory or home"
+msgstr ""
+"25. Meses de empleo en una ocupación distinta a la de operario en fábrica o "
+"en el hogar"
+
+msgid "EarningsOccupation"
+msgstr "IngresosOcupación"
+
+msgid "26. Earnings from occupation or trade"
+msgstr "26. Ingresos provenientes de una ocupación u oficio"
+
+msgid "EarningsOther"
+msgstr "OtrosIngresos"
+
+msgid "27. Extra earning (From other than chief occupation or trade)"
+msgstr ""
+"27. Ingresos adicionales (provenientes de una fuente distinta a la ocupación "
+"u oficio principal)"
+
+msgid "SchoolMonths"
+msgstr "MesesEscuela"
+
+msgid "28. Months at school in 1910"
+msgstr "28. Meses en la escuela en 1910"
+
+msgid "Read"
+msgstr "Leer"
+
+msgid "29. Can read"
+msgstr "29. Puede leer"
+
+msgid "Write"
+msgstr "Escribir"
+
+msgid "30. Can write"
+msgstr "30. Puede escribir"
+
+msgid "SpeakEnglish"
+msgstr "InglésHablante"
+
+msgid "31. Can speak English"
+msgstr "31. Puede hablar en inglés"
+
+msgid "SpeakFrench"
+msgstr "FrancésHablante"
+
+msgid "32. Can speak French"
+msgstr "32. Puede hablar en francés"
+
+msgid "33. Mother tongue (If spoken)"
+msgstr "33. Idioma de madre (si hablado)"
+
+msgid "Infirmities"
+msgstr "Afecciones"
+
+msgid "34. Infirmities: a. Deaf and dumb; b. Blind; c. Unsound mind"
+msgstr "34. Afecciones: a. Sordomudez; b. Ceguera; c. Trastorno mental"
+
+msgid "Name from Schedule 1"
+msgstr "Nombre que figura en el Anexo 1"
+
+msgid "Line on Schedule 2"
+msgstr "Línea en el Anexo 2"
+
+msgid "PageRef"
+msgstr "RefPág"
+
+msgid "2. Page from Schedule 1"
+msgstr "2. Página del Anexo 1"
+
+msgid "LineRef"
+msgstr "RefLínea"
+
+msgid "3. Line from Schedule 1"
+msgstr "3. Renglón del Anexo 1"
+
+msgid "3. Place of Habitation"
+msgstr "3. Lugar de residencia"
+
+msgid "HousesConst"
+msgstr "ConstCasas"
+
+msgid "4. Houses: In construction"
+msgstr "4. Viviendas: En construcción"
+
+msgid "5. Houses: Vacant"
+msgstr "5. Viviendas: Desocupadas"
+
+msgid "6. Houses: Inhabited"
+msgstr "6. Viviendas: Habitadas"
+
+msgid "Institution"
+msgstr "Institución"
+
+msgid "7. Institution: Special or legal name"
+msgstr "7. Institución: Nombre específico o legal"
+
+msgid "Buildings"
+msgstr "Edificios"
+
+msgid "8. Institution: Number of buildings"
+msgstr "8. Institución: Número de edificios"
+
+msgid "9. Number of families in house or institution"
+msgstr "9. Número de familias en la vivienda o institución"
+
+msgid "10. Number of rooms in house or institution for each famiy"
+msgstr ""
+"10. Número de habitaciones en la vivienda o institución para cada familia"
+
+msgid "Inmates"
+msgstr "Reclusos"
+
+msgid "11. Number of inmates in institution"
+msgstr "11. Número de internos en la institución"
+
+msgid "OwnedAcres"
+msgstr "AcresProp"
+
+msgid "12. Real Estate Owned: Grand total of acres"
+msgstr "12. Bienes inmuebles en propiedad: Total general de acres"
+
+msgid "OwnedLots"
+msgstr "PérdLotes"
+
+msgid "13. Real Estate Owned: Number of town or village lots"
+msgstr "13. Bienes inmuebles en propiedad: Número de lotes urbanos o de pueblo"
+
+msgid "OwnedHouses"
+msgstr "CasasPert"
+
+msgid "14. Real Estate Owned: Number of dwelling houses"
+msgstr "14. Bienes inmuebles en propiedad: Número de viviendas"
+
+msgid "OwnedStores"
+msgstr "AlmacPert"
+
+msgid "15. Real Estate Owned: Number of stores, warehouses, etc."
+msgstr "15. Bienes inmuebles en propiedad: número de tiendas, almacenes, etc."
+
+msgid "OwnedBars"
+msgstr "BarsPert"
+
+msgid "16. Real Estate Owned: Number of barns, stables and other outbuildings"
+msgstr ""
+"16. Bienes inmuebles: número de graneros, establos y otras construcciones "
+"auxiliares"
+
+msgid "OwnedSilos"
+msgstr "SilosPert"
+
+msgid "17. Real Estate Owned: Number of silos and capacity in cubic feet"
+msgstr ""
+"17. Bienes inmuebles en propiedad: número de silos y capacidad en pies "
+"cúbicos"
+
+msgid "OwnedFactories"
+msgstr "FábriPert"
+
+msgid "18. Real Estate Owned: Number of manufacturing establishments"
+msgstr ""
+"18. Bienes inmuebles en propiedad: Número de establecimientos manufactureros"
+
+msgid "LeasedAcres"
+msgstr "AcreaAlq"
+
+msgid "19. Real Estate Leased: Grand total of acres"
+msgstr "19. Bienes inmuebles arrendados: Total general de acres"
+
+msgid "LeasedLots"
+msgstr "LotesAlq"
+
+msgid "20. Real Estate Leased: Number of town or village lots"
+msgstr "20. Bienes inmuebles arrendados: Número de lotes urbanos o de pueblo"
+
+msgid "LeasedHouses"
+msgstr "CasasAlq"
+
+msgid "21. Real Estate Leased: Number of dwelling houses"
+msgstr "21. Bienes inmuebles arrendados: Número de viviendas"
+
+msgid "LeasedStores"
+msgstr "AlmacAlq"
+
+msgid "22. Real Estate Leased: Number of stores, warehouses, etc."
+msgstr ""
+"22. Bienes inmuebles arrendados: Número de establecimientos, almacenes, etc."
+
+msgid "LeasedBarns"
+msgstr "BarsAlq"
+
+msgid "23. Real Estate Leased: Number of barns, stables and other outbuildings"
+msgstr ""
+"23. Bienes inmuebles arrendados: número de graneros, establos y otras "
+"dependencias"
+
+msgid "LeasedSilos"
+msgstr "SilosAlq"
+
+msgid "24. Real Estate Leased: Number of silos and capacity in cubic feet"
+msgstr ""
+"24. Bienes inmuebles arrendados: número de silos y capacidad en pies cúbicos"
+
+msgid "LeasedFactories"
+msgstr "FábrAlq"
+
+msgid "25. Real Estate Leased: Number of manufacturing establishments"
+msgstr ""
+"25. Bienes inmuebles arrendados: Número de establecimientos manufactureros"
+
+msgid "Denomination"
+msgstr "Denominación"
+
+msgid "26. Church or place of worship: Religious denomination"
+msgstr "26. Iglesia o lugar de culto: Confesión religiosa"
+
+msgid "Communicants"
+msgstr "Comulgantes"
+
+msgid "27. Church or place of worship: Number of communicants"
+msgstr "27. Iglesia o lugar de culto: Número de comulgantes"
+
 msgid "Seating"
-msgstr "Distribuir"
+msgstr "Asientos"
+
+msgid "28. Church or place of worship: Seating capacity"
+msgstr "28. Iglesia o lugar de culto: Capacidad de asientos"
+
+msgid "SSDenomination"
+msgstr "SSDenominación"
+
+msgid "29. Sunday School: Religious Denomination"
+msgstr "29. Escuela dominical: denominación religiosa"
+
+msgid "SSTeachers"
+msgstr "SSMaestros"
+
+msgid "30. Sunday School: Number of officers and teachers"
+msgstr "30. Escuela dominical: Número de oficiales y maestros"
+
+msgid "SSScholars"
+msgstr "SSEscuelas"
+
+msgid "31. Sunday School: Number of Scholars"
+msgstr "31. Escuela dominical: Número de alumnos"
+
+msgid "SchoolRooms"
+msgstr "HabEscuela"
+
+msgid "32. School: Number of rooms"
+msgstr "32. Escuela: Número de aulas"
+
+msgid "SchoolTeachers"
+msgstr "ProfesEscuela"
+
+msgid "33. School: Number of teachers"
+msgstr "33. Escuela: Número de maestros"
+
+msgid "SchoolStudents"
+msgstr "EstudiantesEscuela"
+
+msgid "34. School: Number of Scholars"
+msgstr "34. Escuela: Número de alumnos"
+
+msgid "DateVisit"
+msgstr "FechaVisita"
+
+msgid "35. Date of visit"
+msgstr "35. Fecha de visita"
 
 msgid "Reason"
 msgstr "Razón"
 
+msgid "36. The reason, if not enumerated on first visit"
+msgstr "36. El motivo, si no se especificó en la primera visita"
+
+msgid "DateEnum"
+msgstr "EnumFecha"
+
+msgid "37. Date when enumerated"
+msgstr "37. Fecha de empadronamiento"
+
+msgid "1. No. of family in order of visitation"
+msgstr "1. N.º de familia, según el orden de visita"
+
+msgid "2. Name of each person in the family"
+msgstr "2. Nombre de cada persona de la familia"
+
+msgid "3.Relation to head of family"
+msgstr "3. Relación con el jefe de familia"
+
+msgid "5. Married, single, widowed or divorced"
+msgstr "5. Casado, soltero, viudo o divorciado"
+
+msgid "6. Age"
+msgstr "6. Edad"
+
+msgid "7. Country or place of birth"
+msgstr "7. País o lugar de nacimiento"
+
+msgid "8. Year of immigration to Canada"
+msgstr "8. Año de inmigración a Canadá"
+
+msgid "PostOffice"
+msgstr "Oficina de correos"
+
+msgid "9. Post office address"
+msgstr "9. Dirección postal"
+
 msgid "Section"
 msgstr "Sección"
+
+msgid "10. Location: Section"
+msgstr "10. Ubicación: Sección"
+
+msgid "11. Location: Township"
+msgstr "11. Ubicación: Municipio"
+
+msgid "12. Location: Range"
+msgstr "12. Ubicación: Rango"
+
+msgid "Meridian"
+msgstr "Meridiano"
+
+msgid "13. Location: Meridian"
+msgstr "13. Ubicación: Meridiano"
+
+msgid "14. Livestock: Horses, all ages"
+msgstr "14. Ganado: Caballos, todas las edades"
+
+msgid "Cows"
+msgstr "Vacas"
+
+msgid "15. Livestock: Milch cows"
+msgstr "15. Ganado: Vacas lecheras"
+
+msgid "16. Other horned or meat cattle, all ages"
+msgstr "16. Otros bovinos (ganado vacuno), de cualquier edad"
+
+msgid "17. Sheep and lambs, all ages"
+msgstr "17. Ovejas y corderos, de todas las edades"
+
+msgid "18. Hogs and pigs, all ages"
+msgstr "18. Porcinos y cerdos, de todas las edades"
+
+msgid "4. Place of habitation"
+msgstr "4. Lugar de residencia"
+
+msgid "5. Sex"
+msgstr "5. Sexo"
+
+msgid "8. Month of birth"
+msgstr "8. Mes de nacimiento"
+
+msgid "16. Chief occupation or trade"
+msgstr "16. Ocupación u oficio principal"
+
+msgid "OtherEmployment"
+msgstr "OtroEmpleo"
+
+msgid "18. Employment other than at chief trade or occupation, if any"
+msgstr ""
+"18. Empleo distinto al de la ocupación u oficio principal, si lo hubiera"
+
+msgid "22. State where person employed"
+msgstr "22. Indique dónde trabaja la persona"
+
+msgid "WeeksOccupation"
+msgstr "SemanOcuipación"
+
+msgid "23. Weeks employed in 1910 at chief occupation or trade"
+msgstr "23. Semanas trabajadas en 1910 en la ocupación u oficio principal"
+
+msgid "WeeksOther"
+msgstr "OtraSemanas"
+
+msgid "24. Weeks employed in 1910 at other than chief occupation or trade"
+msgstr ""
+"24. Semanas trabajadas en 1910 en una ocupación u oficio distinto al "
+"principal"
+
+msgid "HoursOccupation"
+msgstr "HorasOcupación"
+
+msgid "25. Hours of working time per week at chief occupation"
+msgstr "25. Horas de trabajo semanal en la ocupación principal"
+
+msgid "HoursOther"
+msgstr "OtraHoras"
+
+msgid "26. Hours of working time per week at other occupation, if any"
+msgstr "26. Horas de trabajo semanal en otra ocupación, si la hubiera"
+
+msgid "27. Total earnings in 1910 from chief occupation or trade"
+msgstr ""
+"27. Ingresos totales en 1910 provenientes de la ocupación u oficio principal"
+
+msgid "28. Total earnings in 1910 from other than chief occupation or trade"
+msgstr ""
+"28. Ingresos totales en 1910 provenientes de fuentes distintas a la "
+"ocupación u oficio principal"
+
+msgid "Wages"
+msgstr "Salarios"
+
+msgid "29. Rate of earnings per hour when employed by the hour-Cents"
+msgstr "29. Tasa de ingresos por hora cuando se trabaja por horas - Centavos"
+
+msgid "InsuranceLife"
+msgstr "SeguroVida"
+
+msgid "30. Insurance: Upon life"
+msgstr "30. Seguro: Sobre la vida"
+
+msgid "InsuranceAccident"
+msgstr "SeguroAccidente"
+
+msgid "31. Insurance: Against accident or illness"
+msgstr "31. Seguros: Contra accidentes o enfermedades"
+
+msgid "InsuranceCost"
+msgstr "SeguroCoste"
+
+msgid "32. Insurance: Cost of insurance in census year"
+msgstr "32. Seguros: Costo de los seguros en el año censal"
+
+msgid "33. Months at school in 1910"
+msgstr "33. Meses en la escuela en 1910"
+
+msgid "34. Can Read"
+msgstr "34. Sabe leer"
+
+msgid "35. Can Write"
+msgstr "35. Sabe escribir"
+
+msgid "36. Language commonly spoken"
+msgstr "36. Idioma que se habla habitualmente"
+
+msgid "SchoolCost"
+msgstr "EscuelaCoste"
+
+msgid ""
+"37. Cost of education in 1910 for persons over 16 years of age at College, "
+"Convent or University"
+msgstr ""
+"37. Coste de la educación en 1910 para personas mayores de 16 años en "
+"centros de enseñanza superior, conventos o universidades"
+
+msgid "38. Blind"
+msgstr "38. Ciego"
+
+msgid "39. Deaf and dumb"
+msgstr "39. Sordomudo"
+
+msgid "40. Crazy or lunatic"
+msgstr "40. Loco o demente"
+
+msgid "Idiotic"
+msgstr "Idiota"
+
+msgid "41. Idiotic or silly"
+msgstr "41. Idiótico o tonto"
 
 msgid "1. House"
 msgstr "1. Inmueble"
 
+msgid "Dwelling house"
+msgstr "Casa vivienda"
+
+msgid "2. Family"
+msgstr "2. Familia"
+
+msgid "Family or household"
+msgstr "Familia u hogar"
+
+msgid "3. Name"
+msgstr "3. Nombre"
+
+msgid "Name of each person in family"
+msgstr "Nombre de cada persona en la familia"
+
+msgid "5. Relation to head of family"
+msgstr "5. Parentesco con el jefe de familia"
+
+msgid "6. Single, married, widowed, divorced or legally separated"
+msgstr "6. Soltero, casado, viudo, divorciado o legalmente separado"
+
+msgid "7. Month of birth"
+msgstr "7. Mes de nacimiento"
+
+msgid "8. Age at last birthday"
+msgstr "8. Edad al último cumpleaños"
+
+msgid "9. Country or place of birth"
+msgstr "9. País o lugar de nacimiento"
+
+msgid "10. Racial or tribal origin"
+msgstr "10. Origen racial o tribal"
+
+msgid "11. Religion"
+msgstr "11. Religión"
+
+msgid "12. Months at school in 1910"
+msgstr "12. Meses en la escuela en 1910"
+
+msgid "13. Can Read"
+msgstr "13. Sabe leer"
+
+msgid "14. Can Write"
+msgstr "14. Sabe escribir"
+
+msgid "15. Language commonly spoken"
+msgstr "15. Idioma que se habla habitualmente"
+
+msgid ""
+"16. Infirmities: a. blind; b. deaf and dumb; c. idotic or silly; d. crazy or "
+"lunatic"
+msgstr ""
+"16. Enfermedades: a. ciego; b. sordo y mudo; do. idotico o tonto; d. loco o "
+"lunático"
+
+msgid "1. Dwelling House"
+msgstr "1. Vivienda"
+
+msgid "2. Family, Household or Institution"
+msgstr "2. Familia, hogar o institución"
+
+msgid "3. Name of each person in family, household or institution"
+msgstr "3. Nombre de cada persona en la familia, el hogar o la institución"
+
+msgid "MilitaryService"
+msgstr "ServicioMilitar"
+
+msgid "4. Military Service"
+msgstr "4. Servicio militar"
+
+msgid "5. Place of Habitation: Township"
+msgstr "5. Lugar de residencia: Municipio"
+
+msgid "6. Place of Habitation: Range"
+msgstr "6. Lugar de residencia: Rango"
+
+msgid "7. Place of Habitation: Meridian"
+msgstr "7. Lugar de habitación: Meridiano"
+
+msgid "8. Place of Habitation: Municipality"
+msgstr "8. Lugar de residencia: Municipio"
+
+msgid "9. Relationship to head of family or household"
+msgstr "9. Parentesco con el jefe de familia o del hogar"
+
+msgid "10. Sex"
+msgstr "10. Sexo"
+
+msgid "11. Single, married, widowed, divorced or legally separated"
+msgstr "11. Soltero, casado, viudo, divorciado o legalmente separado"
+
+msgid "12. Age at last birthday"
+msgstr "12. Edad en último cumpleaño"
+
+msgid "13. Country or place of birth"
+msgstr "13. País o lugar de nacimiento"
+
+msgid "14. Religion"
+msgstr "14. Religión"
+
+msgid "15. Year of immigration to Canada"
+msgstr "15. Año de inmigración a Canadá"
+
+msgid "16. Year of naturalization"
+msgstr "16. Año de naturalización"
+
+msgid "17. Nationality"
+msgstr "17. Nacionalidad"
+
+msgid "18. Race or tribal origin"
+msgstr "18. Raza u origen tribal"
+
+msgid "19. Can speak English"
+msgstr "19. Puede hablar inglés"
+
+msgid "20. Can speak French"
+msgstr "20. Puede hablar francés"
+
+msgid "OtherLanguage"
+msgstr "OtroIdioma"
+
+msgid "21. Other language spoken as mother tongue"
+msgstr "21. Otro idioma hablado como lengua madre"
+
+msgid "22. Can Read"
+msgstr "22. Puede leer"
+
+msgid "23. Can Write"
+msgstr "23. Puede escribir"
+
+msgid "24. Chief occupation or trade"
+msgstr "24. Jefe de ocupación o viaje"
+
+msgid "25. Employer, \"E\", Employee, \"W\""
+msgstr "25. Empleador, \"E\", Empleado, \"W\""
+
+msgid "26. State where person is employed"
+msgstr "26. Indique dónde trabaja la persona"
+
 msgid "NARA publication"
-msgstr "Publicación de la NARA"
+msgstr "Publicación de NARA"
 
 msgid "Roll No."
-msgstr "N.º de censo"
+msgstr "Nº de censo"
 
 msgid "Page No."
-msgstr "N.º de página"
+msgstr "Nº de página"
 
 msgid "Sheet No."
-msgstr "N.º de foja"
+msgstr "Nº de hoja"
+
+msgid "Minor Civil Division"
+msgstr "División Civil de Menores"
+
+msgid "County of"
+msgstr "Condado de"
+
+msgid "District (or Territory) of"
+msgstr "Distrito (o Territorio)"
+
+msgid "Free white males 16 & up"
+msgstr "Masculinos blancos libres de 16 o más"
+
+msgid "Free white males under 16"
+msgstr "Masculinos blancos libres interiores a 16"
+
+msgid "Free white females"
+msgstr "Femeninos blancos libres"
+
+msgid "All other free persons"
+msgstr "Todas las demás personas libres"
+
+msgid "Slaves"
+msgstr "Esclavos"
+
+msgid "Enumeration Date"
+msgstr "Fecha de incorporación"
+
+msgid "Free white males under 10"
+msgstr "Hombres blancos libres bajo 10"
+
+msgid "Free white males 10-15"
+msgstr "Hombres blancos libres 10-15"
+
+msgid "Free white males 16-25"
+msgstr "Hombres blancos libres 16-25"
+
+msgid "Free white males 26-44"
+msgstr "Hombres blancos libres 26-44"
+
+msgid "Free white males 45 and over"
+msgstr "Hombres blancos gratis 45 y más"
+
+msgid "Free white females under 10"
+msgstr "Mujeres blancas gratis menores de 10 años"
+
+msgid "Free white females 10-15"
+msgstr "Mujeres blancas libres 10-15"
+
+msgid "Free white females 16-25"
+msgstr "Mujeres blancas libres 16-25"
+
+msgid "Free white females 26-44"
+msgstr "Mujeres blancas libres 26-44"
+
+msgid "Free white females 45 and over"
+msgstr "Mujeres blancas gratis 45 y más"
+
+msgid "Free white males 16-18"
+msgstr "Hombres blancos libres 16-18"
+
+msgid "Foreigners not naturalized"
+msgstr "Extranjeros no naturalizados"
+
+msgid "Persons engaged in Agriculture"
+msgstr "Personas dedicadas a la agricultura"
+
+msgid "Persons engaged in Commerce"
+msgstr "Personas dedicadas al comercio"
+
+msgid "Persons engaged in Manufactures"
+msgstr "Personas dedicadas a las manufacturas"
+
+msgid "Slave males under 14"
+msgstr "Hombres esclavos menores de 14 años"
+
+msgid "Slave males 14-25"
+msgstr "Hombres esclavos 14-25"
+
+msgid "Slave males 26-44"
+msgstr "Hombres esclavos 26-44"
+
+msgid "Slave males 45 and over"
+msgstr "Hombres esclavos 45 y más"
+
+msgid "Slave females under 14"
+msgstr "Mujeres esclavas menores de 14 años"
+
+msgid "Slave females 14-25"
+msgstr "Mujeres esclavas 14-25"
+
+msgid "Slave females 26-44"
+msgstr "Mujeres esclavas 26-44"
+
+msgid "Slave females 45 and over"
+msgstr "Mujeres esclavas 45 y más"
+
+msgid "Free colored males under 14"
+msgstr "Hombres de color libre bajo 14"
+
+msgid "Free colored males 14-25"
+msgstr "Hombres de color libre 14-25"
+
+msgid "Free colored males 26-44"
+msgstr "Hombres de color libre 26-44"
+
+msgid "Free colored males 45 and over"
+msgstr "Hombres de colores gratis 45 y más"
+
+msgid "Free colored females under 14"
+msgstr "Mujeres de color libre bajo 14"
+
+msgid "Free colored females 14-25"
+msgstr "Mujeres de color libre 14-25"
+
+msgid "Free colored females 26-44"
+msgstr "Mujeres de color libre 26-44"
+
+msgid "Free colored females 45 and over"
+msgstr "Mujeres de color libre 45 y más"
+
+msgid "Free white males under 5"
+msgstr "Hombres blancos gratis bajo 5"
+
+msgid "Free white males 5-9"
+msgstr "Hombres blancos gratis 5-9"
+
+msgid "Free white males 10-14"
+msgstr "Hombres blancos libres 10-14"
+
+msgid "Free white males 15-20"
+msgstr "Hombres blancos gratis 15-20"
+
+msgid "Free white males 20-29"
+msgstr "Hombres blancos libres 20-29"
+
+msgid "Free white males 30-39"
+msgstr "Hombres blancos gratis 30-39"
+
+msgid "Free white males 40-49"
+msgstr "Hombres blancos gratis 40-49"
+
+msgid "Free white males 50-59"
+msgstr "Machos blancos libres 50-59"
+
+msgid "Free white males 60-69"
+msgstr "Hombres blancos libres 60-69"
+
+msgid "Free white males 70-79"
+msgstr "Hombres blancos libres 70-79"
+
+msgid "Free white males 80-89"
+msgstr "Hombres blancos libres 80-89"
+
+msgid "Free white males 90-99"
+msgstr "Hombres blancos libres 90-99"
+
+msgid "Free white males 100 and over"
+msgstr "Hombres blancos libres 100 y más"
+
+msgid "Free white females under 5"
+msgstr "Mujeres blancas libres bajo 5"
+
+msgid "Free white females 5-9"
+msgstr "Mujeres blancas libres 5-9"
+
+msgid "Free white females 10-14"
+msgstr "Mujeres blancas libres 10-14"
+
+msgid "Free white females 15-20"
+msgstr "Mujeres blancas libres 15-20"
+
+msgid "Free white females 20-29"
+msgstr "Mujeres blancas libres 20-29"
+
+msgid "Free white females 30-39"
+msgstr "Mujeres blancas libres 30-39"
+
+msgid "Free white females 40-49"
+msgstr "Mujeres blancas libres 40-49"
+
+msgid "Free white females 50-59"
+msgstr "Mujeres blancas libres 50-59"
+
+msgid "Free white females 60-69"
+msgstr "Mujeres blancas libres 60-69"
+
+msgid "Free white females 70-79"
+msgstr "Mujeres blancas libres 70-79"
+
+msgid "Free white females 80-89"
+msgstr "Mujeres blancas libres 80-89"
+
+msgid "Free white females 90-99"
+msgstr "Mujeres blancas libres 90-99"
+
+msgid "Free white females 100 and over"
+msgstr "Mujeres blancas libres 100 y más"
+
+msgid "Slave males under 10"
+msgstr "Hombres esclavos menores de 10 años"
+
+msgid "Slave males 10-23"
+msgstr "Hombres esclavos 10-23"
+
+msgid "Slave males 24-35"
+msgstr "Hombres esclavos 24-35"
+
+msgid "Slave males 36-54"
+msgstr "Hombres esclavos 36-54"
+
+msgid "Slave males 55-99"
+msgstr "Hombres esclavos 55-99"
+
+msgid "Slave males 100 and over"
+msgstr "Hombres esclavos 100 y más"
+
+msgid "Slave females under 10"
+msgstr "Mujeres esclavas menores de 10 años"
+
+msgid "Slave females 10-23"
+msgstr "Mujeres esclavas 10-23"
+
+msgid "Slave females 24-35"
+msgstr "Mujeres esclavas 24-35"
+
+msgid "Slave females 36-54"
+msgstr "Mujeres esclavas 36-54"
+
+msgid "Slave females 55-99"
+msgstr "Mujeres esclavas 55-99"
+
+msgid "Slave females 100 and over"
+msgstr "Mujeres esclavas 100 y más"
+
+msgid "Free colored males under 10"
+msgstr "Hombres de color libre bajo 10"
+
+msgid "Free colored males 10-23"
+msgstr "Hombres de color libre 10-23"
+
+msgid "Free colored males 24-35"
+msgstr "Hombres de color libre 24-35"
+
+msgid "Free colored males 36-54"
+msgstr "Hombres de color libre 36-54"
+
+msgid "Free colored males 55-99"
+msgstr "Hombres de color libre 55-99"
+
+msgid "Free colored males 100 and over"
+msgstr "Hombres de colores libres de 100 y más"
+
+msgid "Free colored females under 10"
+msgstr "Mujeres de color libre bajo 10"
+
+msgid "Free colored females 10-23"
+msgstr "Mujeres de color libre 10-23"
+
+msgid "Free colored females 24-35"
+msgstr "Mujeres de color libre 24-35"
+
+msgid "Free colored females 36-54"
+msgstr "Mujeres de color libre 36-54"
+
+msgid "Free colored females 55-99"
+msgstr "Mujeres de color libre 55-99"
+
+msgid "Free colored females 100 and over"
+msgstr "Mujeres de color libre 100 y más"
+
+msgid "White persons deaf/dumb under 14"
+msgstr "Personas blancas sordo/dumb menores de 14 años"
+
+msgid "White persons deaf/dumb 14-24"
+msgstr "Personas blancas sordo/dumb 14-24"
+
+msgid "White persons deaf/dumb 25 and over"
+msgstr "Personas blancas sordo/mudo 25 y más"
+
+msgid "White persons blind"
+msgstr "Personas blancas ciegas"
+
+msgid "Aliens"
+msgstr "Extranjeros"
+
+msgid "Slaves and colored persons deaf/dumb under 14"
+msgstr "Eslavos y personas de color sordos/mudas menores de 14 años"
+
+msgid "Slaves and colored persons deaf/dumb 14-24"
+msgstr "Eslavos y personas de color sordos/mudos 14-24"
+
+msgid "Slaves and colored persons deaf/dumb 25 and over"
+msgstr "Eslavos y personas de color sordos/mudos de 25 y más"
+
+msgid "Slaves and colored persons blind"
+msgstr "Esclavos y personas de color ciegas"
+
+msgid "Persons employed in Mining"
+msgstr "Personas empleadas en Minería"
+
+msgid "Persons employed in Agriculture"
+msgstr "Personas empleadas en Agricultura"
+
+msgid "Persons employed in Commerce"
+msgstr "Personas empleadas en Comercio"
+
+msgid "Persons employed in Manufacture and trade"
+msgstr "Personas empleadas en Manufactura y comercio"
+
+msgid "Persons employed in Navigation of the ocean"
+msgstr "Personas empleadas en Navegación del océano"
+
+msgid "Persons employed in Navigation of canals, lakes, rivers"
+msgstr "Personas empleadas en Navegación de canales, lagos, ríos"
+
+msgid "Learned professional engineers"
+msgstr "Ingenieros profesionales capacitados"
+
+msgid "Names of pensioners for Revolutionary or military services"
+msgstr "Nombres de pensionistas para servicios revolucionarios o militares"
+
+msgid "Ages"
+msgstr "Edades"
+
+msgid "White persons insane and idiots at public charge"
+msgstr "Personas blancas locas e idiotas a cargo público"
+
+msgid "White persons insane and idiots at private charge"
+msgstr "Personas blancas locas e idiotas a cargo privado"
+
+msgid "Colored persons deaf/dumb"
+msgstr "Personas de color sordo/mudos"
+
+msgid "Colored persons blind"
+msgstr "Persianas de color ciegas"
+
+msgid "Colored persons insane and idiots at private charge"
+msgstr "Personas de color dementes e idiotas a cargo privado"
+
+msgid "Colored persons insane and idiots at public charge"
+msgstr "Personas de color dementes e idiotas a cargo público"
+
+msgid "Universities or college"
+msgstr "Universidades o centros de educación superior"
+
+msgid "Number of students"
+msgstr "Número de estudiantes"
+
+msgid "Academies and Grammar Schools"
+msgstr "Academias y Escuelas de Gramática"
+
+msgid "No. of scholars"
+msgstr "Número de académicos"
+
+msgid "Primary and Common Schools"
+msgstr "Escuelas primarias y comunes"
+
+msgid "No. of scholars at public charge"
+msgstr "Número de académicos a cargo público"
+
+msgid "White persons illiterate over 20"
+msgstr "Personas blancas analfabetas más de 20"
+
+msgid "State of"
+msgstr "Estatal de"
+
+msgid "Line No."
+msgstr "Núm. de línea"
+
+msgid "Family No."
+msgstr "Familia No."
+
+msgid "Value of real estate"
+msgstr "Valor de las propiedades inmobiliarias"
+
+msgid "Place of birth"
+msgstr "Lugar de nacimiento"
+
+msgid "Married within the year"
+msgstr "Casado dentro del año"
+
+msgid "Attended school within the year"
+msgstr "Escuela asistida dentro del año"
+
+msgid "Illiterate and over 20"
+msgstr "Analfabeto y más de 20"
+
+msgid "Deaf, dumb, blind, insane, idiotic, pauper or convict"
+msgstr "Sordo, mudo, ciego, demente, idiota, indigente o convicto"
+
+msgid "Production of Agriculture in"
+msgstr "Producción de Agricultura en"
+
+msgid "in the County of"
+msgstr "en la Comunidad de"
+
+msgid "Owner, Agent, or Manager"
+msgstr "Propietario, agente o gerente"
+
+msgid "Acres Improved"
+msgstr "Acres mejorados"
+
+msgid "Acres Unimproved"
+msgstr "Acres Empeorados"
+
+msgid "Cash Value of Farm"
+msgstr "Valor efectivo de la granja"
+
+msgid "Value of Farming Implements and Machinery"
+msgstr "Valor de implementos de agricultura y maquinaria"
+
+msgid "Asses and Mules"
+msgstr "Asnos y mulas"
+
+msgid "Working Oxen"
+msgstr "Bueyes de trabajo"
+
+msgid "Other Cattle"
+msgstr "Otros bovinos"
+
+msgid "Swine"
+msgstr "Puerco"
+
+msgid "Value of Live Stock"
+msgstr "Valor de Ganado"
 
 msgid "Wheat"
 msgstr "Trigo"
+
+msgid "Indian Corn"
+msgstr "Maíz indio"
 
 msgid "Oats"
 msgstr "Avena"
@@ -739,8 +2459,20 @@ msgstr "Arroz"
 msgid "Tobacco"
 msgstr "Tabaco"
 
+msgid "Ginned Cotton"
+msgstr "Algodón desmotado"
+
 msgid "Wool"
 msgstr "Lana"
+
+msgid "Peas and Beans"
+msgstr "Guisantes y judías"
+
+msgid "Irish Potatoes"
+msgstr "Patatas irlandesas"
+
+msgid "Sweet Potatoes"
+msgstr "Batatas"
 
 msgid "Barley"
 msgstr "Cebada"
@@ -748,11 +2480,17 @@ msgstr "Cebada"
 msgid "Buckwheat"
 msgstr "Alforfón"
 
+msgid "Value of Orchard Products"
+msgstr "Valor de los productos del huerto"
+
 msgid "Wine"
 msgstr "Vino"
 
+msgid "Value of Market Gardens"
+msgstr "Valor de Jardines de Lonja"
+
 msgid "Butter"
-msgstr "Manteca"
+msgstr "Mantequilla"
 
 msgid "Cheese"
 msgstr "Queso"
@@ -760,14 +2498,425 @@ msgstr "Queso"
 msgid "Hay"
 msgstr "Heno"
 
+msgid "Clover Seed"
+msgstr "Semilla de trébol"
+
+msgid "Other Grass Seeds"
+msgstr "Otras semillas de hierba"
+
+msgid "Hops"
+msgstr "Lúpulo"
+
+msgid "Hemp Dew Rotted"
+msgstr "Cáñamo enriado por el rocío"
+
+msgid "Hemp Water Rotted"
+msgstr "Cáñamo enriado por agua"
+
+msgid "Flax"
+msgstr "Lino"
+
+msgid "Flaxseed"
+msgstr "Semilla de lino"
+
+msgid "Silk Cocoons"
+msgstr "Capullos de seda"
+
+msgid "Maple Sugar"
+msgstr "Azúcar de arce"
+
+msgid "Cane Sugar"
+msgstr "Azúcar de caña"
+
+msgid "Molasses"
+msgstr "Melaza"
+
+msgid "Beeswax"
+msgstr "Cera de abejas"
+
+msgid "Value of Homemade Manufactures"
+msgstr "Valor de las manufacturas caseras"
+
+msgid "Value of Animals Slaughtered"
+msgstr "Valor de los animales sacrificados"
+
+msgid "Post Office"
+msgstr "Oficina de correos"
+
+msgid "Value of personal estate"
+msgstr "Valor del patrimonio personal"
+
+msgid "Live Stock June 1, 1860"
+msgstr "Ganado, 1 de junio de 1860"
+
+msgid "Produce during the year ending June 1, 1860"
+msgstr ""
+"Productos agrícolas obtenidos durante el año que finalizó el 1 de junio de "
+"1860"
+
+msgid "Wheat, bushels of"
+msgstr "Trigo, arbustos"
+
+msgid "Rye, bushels of"
+msgstr "Centeno, arbustos de"
+
+msgid "Indian Corn, bushels of"
+msgstr "Maíz indio, arbustos de"
+
+msgid "Oats, bushels of"
+msgstr "Avena, arbustos de"
+
+msgid "Rice, pounds of"
+msgstr "Arroz, libras de"
+
+msgid "Tobacco, pounds of"
+msgstr "Tabaco, libras de"
+
+msgid "Ginned Cotton, bales of 400 lbs."
+msgstr "Algodón desmotado, bales de 400 libras."
+
+msgid "Wool, pounds of"
+msgstr "Lana, libras de"
+
+msgid "Peas and Beans, bushels of"
+msgstr "Guisantes y frijoles, arbustos de"
+
+msgid "Irish Potatoes, bushels of"
+msgstr "Patatas irlandesas, arbustos de"
+
+msgid "Sweet Potatoes, bushels of"
+msgstr "Batatas, arbustos de"
+
+msgid "Barley, bushels of"
+msgstr "Cebada, arbustos de"
+
+msgid "Buckwheat, bushels of"
+msgstr "Alforfón, arbustos de"
+
+msgid "Value of Orchard Products in $"
+msgstr "Valor de los productos del huerto en $"
+
+msgid "Wine, gallons of"
+msgstr "Vino, galones de"
+
+msgid "Value of products of market gardens"
+msgstr "Valor de productos de jardines de lonja"
+
+msgid "Butter, pounds of"
+msgstr "Mantequilla, libras de"
+
+msgid "Cheese, pounds of"
+msgstr "Queso, libras de"
+
+msgid "Hay, tons of"
+msgstr "Heno, toneladas de"
+
+msgid "Clover Seed, bushels of"
+msgstr "Semilla de trébol, arbustos de"
+
+msgid "Other Grass Seeds, bushels of"
+msgstr "Otras semillas de hierba, arbustos de"
+
+msgid "Hops, pounds of"
+msgstr "Lúpulo, en libras"
+
+msgid "Hemp Dew Rotted, tons of"
+msgstr "Rocío de cáñamo podrido, en toneladas"
+
+msgid "Hemp Water Rotted, tons of"
+msgstr "Agua de cáñamo podrida, en toneladas"
+
+msgid "Flax, pounds of"
+msgstr "Lino, en libras"
+
+msgid "Flaxseed, bushels of"
+msgstr "Semilla de lino, fanegas de"
+
+msgid "Silk Cocoons, pounds of"
+msgstr "Capullos de seda, libras de"
+
+msgid "Maple Sugar, pounds of"
+msgstr "Azúcar de arce, en libras"
+
+msgid "Cane sugar, hogshead of 1,000 pounds"
+msgstr "Azúcar de caña, barril de 1.000 libras"
+
+msgid "Molasses, gallons of"
+msgstr "Melaza, galones de"
+
+msgid "Beeswax, pounds of"
+msgstr "Cera de abejas, libras de"
+
+msgid "Honey, pounds of"
+msgstr "Miel, libras de"
+
+msgid "Value of home-made manufactures"
+msgstr "Valor de los productos de fabricación casera"
+
+msgid "Persons who Died during the Year ending 1 June 1860 in"
+msgstr ""
+"Personas que fallecieron durante el año que finalizó el 1 de junio de 1860 en"
+
+msgid "Free or slave"
+msgstr "Libre o esclavo"
+
+msgid "Married or widowed"
+msgstr "Casado o viudo"
+
+msgid "Month in which person died"
+msgstr "Mes en el cual la persona falleció"
+
+msgid "Cause of death"
+msgstr "Causa de fallecimiento"
+
+msgid "Number of days ill"
+msgstr "Número de días enfermo"
+
+msgid "Father of foreign birth"
+msgstr "Padre de nacimiento extranjero"
+
+msgid "Mother of foreign birth"
+msgstr "Madre de nacimiento extranjero"
+
+msgid "Month, if born within the year"
+msgstr "Mes, si nace dentro del año"
+
+msgid "Month, if married within the year"
+msgstr "Mes, si casado dentro del año"
+
+msgid "Cannot read"
+msgstr "No se puede leer"
+
+msgid "Cannot write"
+msgstr "No se puede escribir"
+
+msgid "Deaf, dumb, blind, insane or idiotic"
+msgstr "Sordo, mudo, ciego, demente o idiota"
+
+msgid "Male citizen 21 and over"
+msgstr "Hombre ciudadano de 21 y superior"
+
+msgid ""
+"Male citizen 21 and over where right to vote is denied on grounds other than "
+"rebellion or other crime"
+msgstr ""
+"Ciudadano masculino de 21 y más dónde derecho al voto está negado en tierras "
+"otro que rebelión u otro delito"
+
+msgid "Supervisor's Dist. No."
+msgstr "Supervisor del Nº de dist."
+
+msgid "Enumeration Dist. No."
+msgstr "Enumeración Nº de Dist."
+
+msgid "Month, if born within the census year"
+msgstr "Mes, si nace dentro del año del censo"
+
+msgid "Relationship to head"
+msgstr "Relación con cabecera"
+
+msgid "Single"
+msgstr "Soltero"
+
+msgid "Widowed, divorced"
+msgstr "Separado, divorciado"
+
+msgid "Married during the census year"
+msgstr "Casado durante el año del censo"
+
+msgid "Number of months unemployed during the census year"
+msgstr "Número de meses sin empleo durante el año del censo"
+
+msgid "Illness on day of enumeration"
+msgstr "Enfermedad en el día de enumeración"
+
+msgid "Deaf and dumb"
+msgstr "Sordomudo"
+
+msgid "Insane"
+msgstr "Demente"
+
+msgid "Maimed, crippled, bedridden, or otherwise disabled"
+msgstr ""
+"Mutilado, lisiado, postrado en cama o con algún otro tipo de discapacidad"
+
+msgid "Attended school within the census year"
+msgstr "Asistió a la escuela durante el año del censo"
+
+msgid "Place of birth of father"
+msgstr "Lugar de nacimiento del padre"
+
+msgid "Place of birth of mother"
+msgstr "Lugar de nacimiento de la madre"
+
+msgid "Owner"
+msgstr "Propietario"
+
+msgid "Rents for fixed money"
+msgstr "Alquileres por dinero fijo"
+
+msgid "Rents for share of products"
+msgstr "Alquileres para compartir productos"
+
+msgid "Acres Tilled"
+msgstr "Acres cultivados"
+
+msgid "Acres Permanent Meadows, Pastures, Orchards, Vineyards"
+msgstr "Acres de prados permanentes, pastizales, huertos y viñedos"
+
+msgid "Acres Woodland and forest"
+msgstr "Acres de terreno boscoso y forestal"
+
+msgid "Acres Other unimproved land"
+msgstr "Acres de otros terrenos sin mejoras"
+
+msgid "Value of Farm"
+msgstr "Valor de granja"
+
+msgid "Value of Implements and Machinery"
+msgstr "Valor de los aperos y la maquinaria"
+
+msgid "Cost of building and repairing fences in 1879"
+msgstr "Costo de la construcción y reparación de cercas en 1879"
+
+msgid "Cost of Fertilizers purchased in 1879"
+msgstr "Costo de los fertilizantes adquiridos en 1879"
+
+msgid "Farm Labor Hiring 1879"
+msgstr "Contratación de mano de obra agrícola, 1879"
+
+msgid "Weeks hired labor in 1879"
+msgstr "Semanas contratadas de mano de obra en 1879"
+
+msgid "Estimated value of all farm productions for 1879"
+msgstr "Valor estimado de todas las producciones agrícolas en 1879"
+
+msgid "Acreage Grass Lands Mown in 1879"
+msgstr "Superficie de pastizales segados en 1879"
+
+msgid "Acreage Grass Lands Not Mown in 1879"
+msgstr "Superficie de pastizales no segados en 1879"
+
+msgid "Tons Hay Harvested in 1879"
+msgstr "Toneladas de heno cosechadas en 1879"
+
+msgid "Bushels Clover Seed Harvested in 1879"
+msgstr "Fanegas de semilla de trébol cosechadas en 1879"
+
+msgid "Bushels Grass Seed Harvested in 1879"
+msgstr "Fanegas de semillas de pasto cosechadas en 1879"
+
+msgid "Horses on hand"
+msgstr "Caballos en existencia"
+
+msgid "Mules and Asses on hand"
+msgstr "Mulas y asnos en existencia"
+
+msgid "Working Oxen on hand"
+msgstr "Bueyes de trabajo en existencia"
+
+msgid "Milch Cows on hand"
+msgstr "Vacas lecheras en existencia"
+
+msgid "Other Cattle on hand"
+msgstr "Otros bovinos en existencia"
+
+msgid "Calves Dropped in 1879"
+msgstr "Terneros nacidos en 1879"
+
+msgid "Cattle Purchased in 1879"
+msgstr "Ganado adquirido en 1879"
+
+msgid "Cattle Sold living in 1879"
+msgstr "Ganado vendido vivo en 1879"
+
+msgid "Cattle Slaughtered in 1879"
+msgstr "Ganado sacrificado en 1879"
+
+msgid "Cattle Died, strayed, or stolen in 1879"
+msgstr "Ganado muerto, extraviado o robado en 1879"
+
+msgid "Gallons Milk Sold or sent to butter or cheese factories in 1879"
+msgstr ""
+"Galones de leche vendidos o enviados a fábricas de mantequilla o queso en "
+"1879"
+
+msgid "Pounds Butter made on farm in 1879"
+msgstr "Libras de mantequilla elaboradas en la granja en 1879"
+
+msgid "Pounds Cheese made on farm in 1879"
+msgstr "Libras de queso elaborado en la granja en 1879"
+
+msgid "Sheep on hand"
+msgstr "Ovejas disponibles"
+
+msgid "Lambs Dropped in 1879"
+msgstr "Corderos nacidos en 1879"
+
+msgid "Sheep and Lambs Purchased in 1879"
+msgstr "Ovejas y corderos comprados en 1879"
+
+msgid "Sheep and Lambs Sold living in 1879"
+msgstr "Ovejas y corderos vendidos vivos en 1879"
+
+msgid "Sheep and Lambs Slaughtered in 1879"
+msgstr "Ovejas y corderos sacrificados en 1879"
+
+msgid "Sheep and Lambs Killed by dogs in 1879"
+msgstr "Ovejas y corderos muertos por perros en 1879"
+
+msgid "Sheep and Lambs Died of Disease in 1879"
+msgstr "Ovejas y corderos muertos a causa de una enfermedad en 1879"
+
+msgid "Sheep and Lambs Died of stress or weather in 1879"
+msgstr ""
+"Ovejas y corderos muertos a causa del estrés o de las condiciones "
+"meteorológicas en 1879"
+
+msgid "Barnyard Poultry on hand"
+msgstr "Aves de corral disponibles"
+
+msgid "Other Poultry on hand"
+msgstr "Otras aves de corral disponibles"
+
+msgid "Acres Barley in 1879"
+msgstr "Acres de cebada en 1879"
+
+msgid "Bushels Barley in 1879"
+msgstr "Bushels de cebada en 1879"
+
+msgid "Acres Buckwheat in 1879"
+msgstr "Acres de alforfón en 1879"
+
+msgid "Bushels Buckwheat in 1879"
+msgstr "Bushels de alforfón en 1879"
+
+msgid "Acres Indian Corn in 1879"
+msgstr "Acres de maíz indígena en 1879"
+
+msgid "Bushels Indian Corn in 1879"
+msgstr "Fanegas de maíz indio en 1879"
+
+msgid "Acres Oats in 1879"
+msgstr "Cultivo de avena en 1879"
+
+msgid "Bushels Oats in 1879"
+msgstr "Bushels de avena en 1879"
+
 msgid "Date Enlisted"
 msgstr "Fecha Compromiso"
+
+msgid "Year of birth"
+msgstr "Año de nacimiento"
 
 msgid "Farm or house"
 msgstr "Granja o inmueble"
 
 msgid "Industry"
 msgstr "Industria"
+
+msgid "Employed"
+msgstr "Empleada/o"
 
 msgid "Color/Race"
 msgstr "Color/Raza"
@@ -794,14 +2943,41 @@ msgstr "Servicio militar: Infantería"
 msgid "House Number"
 msgstr "Número de inmueble"
 
+msgid "Father's Name"
+msgstr "Nombre del padre"
+
+msgid "Mother's Name"
+msgstr "Nombre de madre"
+
+msgid "Disabled"
+msgstr "Inhabilitado"
+
 msgid "Enumerated date from"
 msgstr "Fecha enumerada desde"
 
 msgid "Enumerated date to"
 msgstr "Fecha enumerada a"
 
+msgid "Ancestry"
+msgstr "Ascendencia"
+
+msgid "Graduate of"
+msgstr "Grado de"
+
+msgid "Maiden name of wife"
+msgstr "Apellido de soltera de la esposa"
+
+msgid "Year married"
+msgstr "Año casado"
+
+msgid "Town/City"
+msgstr "Pueblo/Ciudad"
+
 msgid "Colored males"
 msgstr "Colores masculinos"
+
+msgid "Deaf & Dumb"
+msgstr "Sordo y mudo"
 
 msgid "in"
 msgstr "en"
@@ -809,38 +2985,1112 @@ msgstr "en"
 msgid "of"
 msgstr "de"
 
+msgid "State or Vessel"
+msgstr "Estado o Buque"
+
+msgid "Free/Mortgaged"
+msgstr "Libre/Hipotecado"
+
+msgid "Farm/House"
+msgstr "Cortijo"
+
+msgid "Certificate Number"
+msgstr "Número de Certificado"
+
+msgid "Entry Number"
+msgstr "Número de apunte"
+
+msgid "Date Registered"
+msgstr "Fecha de registro"
+
+msgid "Registrar"
+msgstr "Registrador"
+
+msgid "Date of birth"
+msgstr "Fecha de nacimiento"
+
 msgid "Race/Color"
 msgstr "Color/Raza"
+
+msgid "Married by"
+msgstr "Casado por"
+
+msgid "Place of Marriage"
+msgstr "Lugar de Matrimonio"
+
+msgid "Spouse's Name"
+msgstr "Nombre del cónyuge"
+
+msgid "Date last worked"
+msgstr "Fecha del último trabajo"
 
 msgid "Burial Date"
 msgstr "Fecha Entierro"
 
+msgid "Burial Place"
+msgstr "Lugar de entierro"
+
+msgid "Congressional District"
+msgstr "Distrito de Congreso"
+
+msgid "in the month of"
+msgstr "en el mes de"
+
+msgid "Age 1 July 1863"
+msgstr "Edad 1 julio 1863"
+
+msgid "White or Colored"
+msgstr "Blanco o de color"
+
+msgid "Former Military Service"
+msgstr "Servicio Militar Anterior"
+
+msgid "Station Headquarters"
+msgstr "Cuartel General de Estación"
+
+msgid "Card (A, B, or C)"
+msgstr "Carnet (A, B o C)"
+
+msgid "Serial No."
+msgstr "Nº Serial"
+
+msgid "Registration No."
+msgstr "Nº Matriculación"
+
+msgid "Order No."
+msgstr "Nº de orden"
+
+msgid "Age in yrs."
+msgstr "Edad (años)"
+
+msgid "Home Address"
+msgstr "Dirección de domicilio"
+
+msgid "Natural-born, Naturalized Citizen, Alien, Noncitizen or citizen Indian"
+msgstr ""
+"Ciudadano por nacimiento, ciudadano naturalizado, extranjero, no ciudadano o "
+"ciudadano indio"
+
+msgid "If not a citizen, of what nation are you a citizen or subject?"
+msgstr "Si no es ciudadano, ¿de qué nación es ciudadano o súbdito?"
+
+msgid "Employer's Name & address"
+msgstr "Nombre y dirección del empleador"
+
 msgid "Nearest Relative"
-msgstr "Relativo más cercano"
+msgstr "Pariente más cercano"
+
+msgid "Dependants & Address"
+msgstr "Dependientes y dirección"
+
+msgid ""
+"Have you a father, mother, wife, child under 12, or a sister or brother "
+"under 12, solely dependent on your support (specify which)?"
+msgstr ""
+"¿Tiene usted un padre, una madre, una esposa, un hijo menor de 12 años, o un "
+"hermano o hermana menor de 12 años, que dependa exclusivamente de su "
+"manutención (especifique cuál)?"
+
+msgid "What military service have you had? (Branch, Years, Nation or State)"
+msgstr ""
+"¿En qué rama de las fuerzas armadas ha prestado servicio? (Rama, años, "
+"nación o estado)"
+
+msgid "Do you claim exemption from draft (specify grounds)"
+msgstr ""
+"¿Solicita usted la exención del servicio militar obligatorio? (especifique "
+"los motivos)"
+
+msgid "Race "
+msgstr "Raza "
+
+msgid "Build / Weight"
+msgstr "Constitución / Peso"
 
 msgid "Hair Color"
 msgstr "Color de cabello"
 
+msgid "Bald"
+msgstr "Calva"
+
+msgid "Disability"
+msgstr "Discapacidad"
+
+msgid "Place of Registration"
+msgstr "Lugar de inscripción"
+
+msgid "Date of Registration"
+msgstr "Fecha de inscripción"
+
+msgid "Serial Number"
+msgstr "Número de serie"
+
+msgid "Order Number"
+msgstr "Número de pedido"
+
+msgid "Registration Card"
+msgstr "Tarjeta de registro"
+
+msgid ""
+"Found in lower left corner\n"
+"      D.S.S. Form 1\n"
+"        (Men 21 - 31)\n"
+"      D.S.S. Form 1 (Rev. 6-9-41)\n"
+"        (Men who turned 21 since 1st registration)\n"
+"      D.S.S. Form 1 (Rev. 1/1/42)\n"
+"        (Men born Feb 17, 1897 to Dec 31 1921)\n"
+"      D.S.S. Form 1 (Rev. 4/1/42)\n"
+"        (Men 45-64)\n"
+"      D.S.S. Form 1 (Rev. 6/1/42)\n"
+"        (Men 18-20)\n"
+"      D.S.S. Form 1 (Rev. 11/16/42)\n"
+"        (Men who turned 18 since\n"
+"         previous registration)"
+msgstr ""
+"Se encuentra en la esquina inferior izquierda\n"
+"\tFormulario D.S.S. 1\n"
+"\t(Hombres de 21 a 31 años)\n"
+"\tFormulario D.S.S. 1 (Rev. 6-9-41)\n"
+"\t(Hombres que cumplieron 21 años desde la primera inscripción)\n"
+"\tFormulario D.S.S. 1 (Rev. 1/1/42)\n"
+"\t(Hombres nacidos entre el 17 de febrero de 1897 y el 31 de diciembre de "
+"1921)\n"
+"\tFormulario D.S.S. 1 (Rev. 4/1/42)\n"
+"\t(Hombres de 45 a 64 años)\n"
+"\tFormulario D.S.S. 1 (Rev. 6/1/42)\n"
+"\t(Hombres de 18 a 20 años)\n"
+"\tFormulario D.S.S. 1 (Rev. 11/16/42)\n"
+"\t(Hombres que cumplieron 18 años desde la\n"
+"\tinscripción anterior)"
+
+msgid "(1) First, Middle, Last"
+msgstr "(1) Primero, Central, Último"
+
+msgid "Place of Residence"
+msgstr "Domicilio"
+
+msgid ""
+"(2) Address or Place of Residence\n"
+" No. and street or R.F.D. No., Town, County, State"
+msgstr ""
+"(2) Domicilio o lugar de residencia\n"
+" Número y calle o número de R.F.D., ciudad, condado, estado"
+
+msgid "Mailing Address"
+msgstr "Dirección de correo"
+
+msgid ""
+" Not used on D.S.S. Form 1\n"
+" (3) Used on all other forms"
+msgstr ""
+" No se utiliza en el Formulario 1 del D.S.S.\n"
+" (3) Se utiliza en todos los demás formularios"
+
+msgid "Telephone"
+msgstr "Teléfono"
+
+msgid ""
+"(3) On D.S.S. Form 1\n"
+"(4) On all other forms"
+msgstr ""
+"(3) En el formulario 1 del D.S.S.\n"
+"(4) En todos los demás formularios"
+
+msgid ""
+"(4) On D.S.S. Form 1\n"
+"(5) On all other forms"
+msgstr ""
+"(4) En el formulario 1 del D.S.S.\n"
+"(5) En todos los demás formularios"
+
+msgid "(Below Age in Years)"
+msgstr "(Edad en años a continuación)"
+
+msgid ""
+"(5) On D.S.S. Form 1\n"
+"(6) On all other forms"
+msgstr ""
+"(5) En el formulario 1 del D.S.S.\n"
+"(6) En todos los demás formularios"
+
+msgid "Country of Citizenship"
+msgstr "País de ciudadanía"
+
+msgid ""
+"(6) On D.S.S. Form 1\n"
+"Not used on other forms"
+msgstr ""
+"(6) En el formulario 1 del D.S.S.\n"
+"No se utiliza en otros formularios"
+
+msgid "Who will always know your address (Name & Address)"
+msgstr "¿Quién siempre conocerá su dirección (Nombre y Dirección)"
+
+msgid ""
+"(7 & 9) On D.S.S. Form 1\n"
+"(7) On all but D.S.S. Form 1 (Rev. 6-9-41)\n"
+"(8) On D.S.S. Form 1 (Rev. 6-9-41)"
+msgstr ""
+"(7 y 9) En el Formulario 1 del D.S.S.\n"
+"(7) En todos los Formularios excepto el Formulario 1 del D.S.S. (Rev. "
+"6-9-41)\n"
+"(8) En el Formulario 1 del D.S.S. (Rev. 6-9-41)"
+
+msgid "Relationship "
+msgstr "Relación "
+
+msgid "(8) Only on D.S.S. Form 1"
+msgstr "(8) Solo en el formulario 1 del D.S.S."
+
+msgid "Occupation "
+msgstr "Ocupación "
+
+msgid "(7) Only on D.S.S. Form 1 (Rev. 6-9-41)"
+msgstr "(7) Solo en el formulario D.S.S. 1 (Rev. 6-9-41)"
+
+msgid ""
+"(10) On D.S.S. Form 1\n"
+"(9) On D.S.S. Form 1 (Rev. 6-9-41)\n"
+"(8) on all others forms"
+msgstr ""
+"(10) En el formulario 1 del D.S.S.\n"
+"(9) En el formulario 1 del D.S.S. (Rev. 6-9-41)\n"
+"(8) En todos los demás formularios"
+
+msgid "Place of employment or business"
+msgstr "Lugar del empleo o negocio"
+
+msgid ""
+"(11) On D.S.S. Form 1\n"
+"(10) On D.S.S. Form 1 (Rev. 6-9-41)\n"
+"(9) on all others forms"
+msgstr ""
+"(11) En el formulario 1 del D.S.S.\n"
+"(10) En el formulario 1 del D.S.S. (Rev. 6-9-41)\n"
+"(9) En todos los demás formularios"
+
+msgid ""
+"White\n"
+"Negro\n"
+"Oriental\n"
+"Indian\n"
+"Filipino"
+msgstr ""
+"Blanco\n"
+"Negro\n"
+"Oriental\n"
+"Indio\n"
+"Filipino"
+
+msgid "Complexion"
+msgstr "Tez"
+
+msgid ""
+"Sallow\n"
+"Light\n"
+"Ruddy\n"
+"Dark\n"
+"Freckled\n"
+"Light brown\n"
+"Dark brown\n"
+"Black"
+msgstr ""
+"Cetrino\n"
+"Claro\n"
+"Rojizo\n"
+"Oscuro\n"
+"Pecas\n"
+"Marrón claro\n"
+"Marrón oscuro\n"
+"Negro"
+
+msgid "Eyes"
+msgstr "Ojos"
+
+msgid ""
+"Blue\n"
+"Gray\n"
+"Hazel\n"
+"Brown\n"
+"Black"
+msgstr ""
+"Azul\n"
+"Gris\n"
+"Avellana\n"
+"Marrón\n"
+"Negro"
+
+msgid "Hair"
+msgstr "Cabello"
+
+msgid ""
+"Blonde\n"
+"Red\n"
+"Brown\n"
+"Black\n"
+"Gray\n"
+"Bald"
+msgstr ""
+"Rubio\n"
+"Pelirrojo\n"
+"Castaño\n"
+"Negro\n"
+"Gris\n"
+"Calvo"
+
+msgid "Other characteristics"
+msgstr "Otras características"
+
+msgid "Date entered"
+msgstr "Fecha introducida"
+
+msgid "Place entered"
+msgstr "Lugar introducido"
+
+msgid "Term of enlistment"
+msgstr "Duración del alistamiento"
+
+msgid "Eye color"
+msgstr "Color del ojo"
+
+msgid "Hair color"
+msgstr "Color del pelo"
+
+msgid "Rank in"
+msgstr "Grado en"
+
+msgid "Branch"
+msgstr "Rama"
+
+msgid "Regiment/Unit/Ship"
+msgstr "Regimiento/Unidad/Barco"
+
+msgid "Service Number"
+msgstr "Número de servicio"
+
+msgid "No. of enlistment"
+msgstr "Nº de alistamientos"
+
+msgid "Date discharged"
+msgstr "Fecha de alta"
+
+msgid "Place discharged"
+msgstr "Lugar de alta"
+
+msgid "Rank out"
+msgstr "Clasificación de salida"
+
+msgid "Industry/Employer"
+msgstr "Industria/Empleador"
+
 msgid "Residents Status"
 msgstr "Estatus de Residente"
+
+msgid "Amt"
+msgstr "Ctdad"
+
+msgid "Town or City"
+msgstr "Pueblo o Ciudad"
+
+msgid "Herred eller By"
+msgstr "Distrito o ciudad"
+
+msgid "Sogn"
+msgstr "Parroquia"
+
+msgid "Gade"
+msgstr "Calle"
+
+msgid "Gift"
+msgstr "Casado"
+
+msgid "Alder"
+msgstr "Aliso"
+
+msgid "Stilling i familien"
+msgstr "Posición en la familia"
+
+msgid "Titel, Embed, Forretning, Håndværk"
+msgstr "Título, Puesto, Negocio, Oficio"
+
+msgid "Stilling, embede eller erhverv"
+msgstr "Cargo, puesto o profesión"
+
+msgid "Where Born"
+msgstr "Lugar de nacimiento"
+
+msgid "Fødested"
+msgstr "Lugar de nacimiento"
+
+msgid "Erhverv"
+msgstr "Ocupación"
+
+msgid "Trossamfund"
+msgstr "Comunidad religiosa"
+
+msgid "Sted"
+msgstr "Lugar"
+
+msgid "Comments"
+msgstr "Comentarios"
+
+msgid "Bemærkninger"
+msgstr "Notas"
+
+msgid "Place of Work"
+msgstr "Lugar de trabajo"
+
+msgid "Arbejdssted"
+msgstr "Lugar de trabajo"
+
+msgid "Fødselsdato"
+msgstr "Fecha de nacimiento"
+
+msgid "Years at current residence"
+msgstr "Años en la residencia actual"
+
+msgid "År tilflyttet"
+msgstr "Año de mudanza"
+
+msgid "Previous residence"
+msgstr "Residencia anterior"
+
+msgid "Tilflyttet fra"
+msgstr "Me mudé desde"
+
+msgid "År gift"
+msgstr "Años de casados"
+
+msgid "Children Living"
+msgstr "Vida infantil"
+
+msgid "Levende børn"
+msgstr "Niños vivos"
+
+msgid "Children Dead"
+msgstr "Hijo Fallecido"
+
+msgid "Døde børn"
+msgstr "Niños muertos"
+
+msgid "Køn"
+msgstr "Género"
+
+msgid "Year stayed in parish"
+msgstr "Año permanecí en la parroquia"
+
+msgid "Hvilket aar taget ophold i sognet"
+msgstr "¿En qué año te instalaste en la parroquia?"
+
+msgid "Previous Residence"
+msgstr "Residencia Anterior"
+
+msgid "Sidste bopæl inden tilflytning"
+msgstr "Último lugar de residencia antes de mudarse"
+
+msgid "Bemærkning"
+msgstr "Observación"
+
+msgid "Income"
+msgstr "Ingreso"
+
+msgid "Indkomst"
+msgstr "Ingreso"
+
+msgid "Assets"
+msgstr "Activos"
+
+msgid "Formue"
+msgstr "Activos"
+
+msgid "State Tax"
+msgstr "Impuesto estatal"
+
+msgid "Statsskat"
+msgstr "Impuesto estatal"
+
+msgid "Council"
+msgstr "Concejo"
+
+msgid "Kommuneskat"
+msgstr "Impuesto municipal"
+
+msgid "Residence on 5 Nov 1924"
+msgstr "Residencia el 5 nov 1924"
+
+msgid "Bopæl 5 nov 1924"
+msgstr "Residencia el 5 nov 1924"
+
+msgid "Stay on 5 Nov 1929"
+msgstr "Estancia el 5 de noviembre de 1929"
+
+msgid "Ophold 5 nov 1929"
+msgstr "Estancia, 5 de noviembre de 1929"
 
 msgid "Date Married"
 msgstr "Fecha del Matrimonio"
 
+msgid "Dato gift"
+msgstr "Regalo de Dato"
+
+msgid "Event Place (Original)"
+msgstr "Lugar de evento (Original)"
+
+msgid "Birth Year (Estimated)"
+msgstr "Año de nacimiento (estimado)"
+
+msgid "Spouse's Gender"
+msgstr "Género de cónyuge"
+
+msgid "Spouse's Age"
+msgstr "Edad del cónyuge"
+
+msgid "Spouse's Birth Year (Estimated)"
+msgstr "Año de nacimiento del cónyuge (estimado)"
+
+msgid "Spouse's Father's Name"
+msgstr "Nombre del padre del cónyuge"
+
+msgid "Spouse's Mother's Name"
+msgstr "Nombre de la madre del cónyuge"
+
+msgid "Record Number"
+msgstr "Número de registro"
+
 msgid "Volume"
 msgstr "Volumen"
+
+msgid "Volume Beginning Year"
+msgstr "Año de comienzo del volumen"
+
+msgid "Volume Ending Year"
+msgstr "Año del final del volumen"
+
+msgid "Can read and write"
+msgstr "Poder leer y escribir"
+
+msgid "Military"
+msgstr "Militar"
+
+msgid "Taxes"
+msgstr "Imposiciones"
+
+msgid "Type of roof"
+msgstr "Tipo de techo"
+
+msgid "Arrived since"
+msgstr "Llegó desde"
+
+msgid "Registration District"
+msgstr "Distrito de registro"
+
+msgid "Administrative Area"
+msgstr "Área administrativa"
+
+msgid "County/Administrative Area"
+msgstr "Condado/Área administrativa"
+
+msgid "Banns/Licence"
+msgstr "Amonestaciones/Licencia"
+
+msgid "Deceased"
+msgstr "Fallecido"
+
+msgid "Maiden surname of woman who was married"
+msgstr ""
+"Apellido de soltera de una mujer que estuvo casada (no existe en España)"
+
+msgid "Usual Address"
+msgstr "Dirección usual"
+
+msgid "City or Borough"
+msgstr "Ciudad o municipio"
+
+msgid "Parish or Township"
+msgstr "Parroquia o municipio"
+
+msgid "NAMES of each Person who abode therein the preceding Night."
+msgstr "NOMBRES de cada Persona quienes permanecieron allí la noche anterior."
+
+msgid ""
+"AGE, rounded down to the nearest five years for those aged fifteen or over."
+msgstr ""
+"EDAD, redondeada hacia abajo al múltiplo de cinco años más cercano para "
+"quienes tengan quince años o más."
+
+msgid "PROFESSION, TRADE, EMPLOYMENT or of INDEPENDENT MEANS."
+msgstr "Profesión, oficio, empleo o medios de vida propios."
+
+msgid ""
+"Whether Born in same County (Y or N), Scotland (S), Ireland (I) or Foreign "
+"Parts (P)."
+msgstr ""
+"Si nació en el mismo condado (S o N), en Escocia (S), en Irlanda (I) o en el "
+"extranjero (P)."
+
+msgid "Ecclesiastical District"
+msgstr "Distrito eclesiástico"
+
+msgid ""
+"Name and Surname of each Person who abode in the house, on the Night of the "
+"30th March, 1851"
+msgstr ""
+"Nombre y apellidos de cada persona que residía en la casa la noche del 30 de "
+"marzo de 1851"
+
+msgid "Relation to Head of Family"
+msgstr "Parentesco con el cabeza de familia"
+
+msgid "Rank, Profession or Occupation"
+msgstr "Rango, profesión u ocupación"
+
+msgid "Whether Blind or Deaf and Dumb"
+msgstr "Ya sea ciego o sordo y mudo"
+
+msgid "City or Municipal Borough"
+msgstr "Ciudad o Distrito Municipal"
+
+msgid "Municipal Ward"
+msgstr "Distrito municipal"
+
+msgid "Parliamentary Borough"
+msgstr "Distrito electoral parlamentario"
+
+msgid "Hamlet or Tything"
+msgstr "Hamlet o Tything"
+
+msgid "Name and Surname of each Person"
+msgstr "Nombre y apellidos de cada persona"
+
+msgid "Rank, Profession of Occupation"
+msgstr "Rango, profesión u ocupación"
+
+msgid "Whether Blind, or Deaf-and-Dumb"
+msgstr "Si es ciego, o sordo-mudo"
+
+msgid "Civil Parish or Township"
+msgstr "Parroquia civil o municipio"
+
+msgid "Village or Hamlet"
+msgstr "Aldea o caserío"
+
+msgid "Local Board or Improvement Commissioners District"
+msgstr "Junta Local o Distrito de Comisionados de Mejoras"
+
+msgid "NAME and Surname of each Person"
+msgstr "Nombre y apellidos de cada persona"
+
+msgid "RELATION to Head of Family"
+msgstr "Parentesco con el cabeza de familia"
+
+msgid "CONDITION"
+msgstr "CONDICIÓN"
+
+msgid "AGE of"
+msgstr "Edad de"
+
+msgid "Rank, Profession or OCCUPATION"
+msgstr "Rango, profesión u ocupación"
+
+msgid ""
+"Whether\n"
+"1. Deaf-and-Dumb\n"
+"2. Blind\n"
+"3. Imbecile or Idiot\n"
+"4. Lunatic"
+msgstr ""
+"Si es\n"
+"1. Sordomudo\n"
+"2. Ciego\n"
+"3. Imbécil o idiota\n"
+"4. Demente"
+
+msgid "Town, Village or Hamlet"
+msgstr "Ciudad, pueblo o aldea"
+
+msgid "Urban Sanitary District"
+msgstr "Distrito sanitario urbano"
+
+msgid "Rural Sanitary District"
+msgstr "Distrito sanitario rural"
+
+msgid "Ecclesiastical Parish or District"
+msgstr "Parroquia o distrito eclesiástico"
+
+msgid "CONDITION as to Marriage"
+msgstr "Condición relativa al matrimonio"
+
+msgid "AGE last Birthday of"
+msgstr "Edad al último cumpleaños de"
+
+msgid ""
+"If\n"
+"(1) Deaf-and-Dumb\n"
+"(2) Blind\n"
+"(3) Imbecile or Idiot\n"
+"(4) Lunatic"
+msgstr ""
+"Si\n"
+"(1) Sordomudo\n"
+"(2) Ciego\n"
+"(3) Imbécil o idiota\n"
+"(4) Demente"
+
+msgid "Administrative County"
+msgstr "Comunidad administrativa"
+
+msgid "Civil Parish"
+msgstr "Parroquia civil"
+
+msgid "Municipal Borough"
+msgstr "Distrito municipal"
+
+msgid "Parliamentary Borough or Division"
+msgstr "Circunscripción o división parlamentaria"
+
+msgid "PROFESSION or OCCUPATION"
+msgstr "PROFESIÓN u OCUPACIÓN"
+
+msgid "Neither"
+msgstr "Ninguno"
+
+msgid "Neither Employer nor Employed"
+msgstr "Ni empleador ni empleado"
+
+msgid ""
+"If\n"
+"(1) Deaf-and-Blind\n"
+"(2) Blind\n"
+"(3) Lunatic, Imbecile or Idiot"
+msgstr ""
+"si\n"
+"(1) Sordos y ciegos\n"
+"(2) Ciego\n"
+"(3) Lunático, Imbécil o Idiota"
+
+msgid "Ecclesiastical Parish"
+msgstr "Parroquia eclesiástica"
+
+msgid "County Borough, Municipal Borough, or Urban District"
+msgstr "Municipio condal, municipio municipal o distrito urbano"
+
+msgid "Ward of Municipal Borough or of Urban District"
+msgstr "Circunscripción de un municipio o de un distrito urbano"
+
+msgid "Rural District"
+msgstr "Distrito rural"
+
+msgid "Town or Village or Hamlet"
+msgstr "Pueblo, aldea o caserío"
+
+msgid "Condition as to Marriage"
+msgstr "Condición relativa al matrimonio"
+
+msgid "Age last Birthday of"
+msgstr "Edad al último cumpleaños de"
+
+msgid "PROFESSION OR OCCUPATION"
+msgstr "PROFESIÓN U OCUPACIÓN"
+
+msgid "Work Type"
+msgstr "Tipo de trabajo"
+
+msgid "Employer, Worker or Own Account"
+msgstr "Empleador, trabajador o cuenta propia"
+
+msgid "At Home"
+msgstr "En casa"
+
+msgid "If Working at Home"
+msgstr "Si Trabaja en Casa"
+
+msgid ""
+"If\n"
+"(1) Deaf and Dumb\n"
+"(2) Blind\n"
+"(3) Lunatic\n"
+"(4) Imbecile, feeble-minded"
+msgstr ""
+"Si\n"
+"(1) Sordomudo\n"
+"(2) Ciego\n"
+"(3) Demente\n"
+"(4) Imbécil, deficiente mental"
+
+msgid "Registration Sub-District"
+msgstr "Subdistrito de registro"
+
+msgid "Enumeration District"
+msgstr "Distrito de enumeración"
+
+msgid "Number of Rooms"
+msgstr "Número de habitaciones"
+
+msgid "NAME AND SURNAME"
+msgstr "NOMBRE Y APELLIDOS"
+
+msgid "RELATIONSHIP to Head of Family"
+msgstr "PARENTESCO con el cabeza de familia"
+
+msgid "AGE (last Birthday)"
+msgstr "EDAD (último cumpleaños)"
+
+msgid ""
+"\"Single,\" \"Married,\" \"Widower,\" or \"Widow,\" for all persons aged 15 "
+"years and upwards."
+msgstr ""
+"\"Soltero,\" \"Casado,\" \"Viudo,\" o \"Viuda,\" para todas las personas de "
+"15 años en adelante."
+
+msgid "Completed Years the present Marriage has lasted."
+msgstr "Años completados el presente Matrimonio ha durado."
+
+msgid "Children Total"
+msgstr "Total de hijos"
+
+msgid "Total Children Born Alive."
+msgstr "Total de hijos nacidos vivos."
+
+msgid "Children still Living."
+msgstr "Hijos que aún viven."
+
+msgid "Children Died"
+msgstr "Niños fallecidos"
+
+msgid "Children who have Died."
+msgstr "Niños que han fallecido."
+
+msgid "Industry or Service with which worker is connected."
+msgstr "Industria o Servicio con el cual el trabajador está conectado."
+
+msgid "Whether Employer, Worker or Working on Own Account"
+msgstr "Ya sea empleador, trabajador o autónomo"
+
+msgid "Whether Working at Home"
+msgstr "Ya sea trabajando en casa"
+
+msgid "BIRTHPLACE of every Person."
+msgstr "BIRTHPLACE de cada persona."
+
+msgid "NATIONALITY of every Person born in a Foreign Country."
+msgstr "NACIONALIDAD de cada Persona nacida en un País Extranjero."
+
+msgid "INFIRMITY"
+msgstr "DOLENCIA"
+
+msgid "NAME and SURNAME"
+msgstr "NOMBRE y APELLIDO"
+
+msgid "RELATIONSHIP to Head of Household"
+msgstr "RELACIÓN con el Jefe de Hogar"
+
+msgid "AGE years"
+msgstr "EDAD (años)"
+
+msgid "Age Months"
+msgstr "Edad en meses"
+
+msgid "AGE months"
+msgstr "EDAD (meses)"
+
+msgid "SEX"
+msgstr "GÉNERO"
+
+msgid "MARRIAGE or ORPHANHOOD"
+msgstr "MATRIMONIO u ORFANDAD"
+
+msgid ""
+"If attending a School or any kind of Educational Institution for the purpose "
+"of receiving Instruction"
+msgstr ""
+"Si se asiste a una escuela o a cualquier tipo de institución educativa con "
+"el fin de recibir instrucción"
+
+msgid ""
+"State here the precise branch of Profession, Trade, Manufacture, Service, &c."
+msgstr ""
+"Indique aquí la rama específica de la profesión, el oficio, la manufactura, "
+"el servicio, etc."
+
+msgid "Number of living children"
+msgstr "Número de niños vivos"
+
+msgid "Total number under sixteen years of age. If none write \"None.\""
+msgstr "Número total de menores de 16 años. Si ninguno escribe \"None\""
+
+msgid "Ages of living children"
+msgstr "Edades de los niños vivos"
+
+msgid "For each child place a X in the column corresponding to its age."
+msgstr "Para cada niño coloca una X en la columna correspondiente a su edad."
+
+msgid "E.D. Letter Code"
+msgstr "E.D. Código de letra"
+
+msgid "Borough, U.D. or R.D."
+msgstr "Burgo, U.D. O R.D."
+
+msgid "Registration District and Sub-district"
+msgstr "Distrito de inscripción y subdistritos"
+
+msgid "SURNAMES and OTHER NAMES."
+msgstr "APELLIDOS y OTROS NOMBRES."
+
+msgid "O, V, S, P or I"
+msgstr "O, V, S, P o I"
+
+msgid "M or F"
+msgstr "M o F"
+
+msgid "S, M, W or D."
+msgstr "S, M, W o D."
+
+msgid "PERSONAL OCCUPATION"
+msgstr "OCUPACIÓN personal"
+
+msgid "Instructions"
+msgstr "Instrucciones"
+
+msgid "See INSTRUCTIONS"
+msgstr "Consultar INSTRUCCIONES"
+
+msgid "Language Spoken"
+msgstr "Idioma hablado"
+
+msgid "LANGUAGE SPOKEN."
+msgstr "IDIOMA HABLADO."
+
+msgid "GROS Data"
+msgstr "Datos en BRUTO"
+
+msgid "Born in County"
+msgstr "Nacido en la comunidad"
+
+msgid "Foreigner, Born England or Ireland"
+msgstr "Extranjero, Nacimiento en Irlanda o Inglaterra"
+
+msgid "Quoad Sacra Parish"
+msgstr "Respecto a la Sagrada Parroquia"
+
+msgid "Parliamentary Burgh"
+msgstr "Burgo parlamentario"
+
+msgid "Royal Burgh"
+msgstr "Burgo real"
+
+msgid "Town or Village"
+msgstr "Pueblo o aldea"
+
+msgid "House Schedule No"
+msgstr "Calendario de la Cámara n.º"
+
+msgid "Relation to Head"
+msgstr "Relación con el jefe"
+
+msgid "Blind, or Deaf and Dumb"
+msgstr "Ciego, o sordo y mudo"
+
+msgid "No. Of Schedule"
+msgstr "N.º de anexo"
 
 msgid "Road, Street, etc, and No. or Name of House"
 msgstr "Vía, calle, etc., y número o nombre de inmueble"
 
+msgid "House Inhabited"
+msgstr "Casa habitada"
+
+msgid "House U or B"
+msgstr "Casa U o B"
+
+msgid "Rank, Profession, or Occupation"
+msgstr "Rango, profesión u ocupación"
+
+msgid "Whether Blind, or Deaf and Dumb"
+msgstr "Ya sea ciego, o sordo y mudo"
+
+msgid "No. of Children from 5 to 13 attending School"
+msgstr "Número de niños de 5 a 13 años que asisten a la escuela"
+
+msgid "WindowRooms"
+msgstr "VentanaHabitaciones"
+
+msgid "No. of Rooms with one or more Windows"
+msgstr "Núm. de Salas con uno o más Ventanas"
+
+msgid "Police Burgh"
+msgstr "Municipio con cuerpo de policía propio"
+
+msgid "Whether 1. Deaf and Dumb, 2. Blind, 3. Imbecile or Idiot 4. Lunatic"
+msgstr "Ya sea 1. Sordomudo, 2. Ciego, 3. Imbécil o idiota, 4. Lunático"
+
+msgid "School Board District"
+msgstr "Distrito de la Junta Escolar"
+
+msgid "School board District"
+msgstr "Distrito de la junta escolar"
+
 msgid "Parliamentary Division"
-msgstr "División parlamentaria"
+msgstr "División Parlamentaria"
+
+msgid "Municipal Burgh"
+msgstr "Burgo Municipal"
+
+msgid "Burgh Ward"
+msgstr "Distrito de Burgo"
 
 msgid "Island"
 msgstr "Isla"
 
+msgid "Gaellic or G. & E."
+msgstr "Gaélico o G. y E."
+
+msgid "Parish Ward"
+msgstr "Distrito parroquial"
+
 msgid "Profession or Occupation"
 msgstr "Profesión u ocupación"
 
+msgid "Employer, Worker or on Own Account"
+msgstr "Empleador, trabajador o por cuenta propia"
+
+msgid "Working at Home"
+msgstr "Trabajar desde casa"
+
+msgid "District Electoral Division"
+msgstr "División electoral de distrito"
+
+msgid "No. on Form B"
+msgstr "N.º en el formulario B"
+
+msgid "\"Read and Write\", \"Read\" or \"Cannot Read\""
+msgstr "«Leer y escribir», «leer» o «no puede leer»"
+
+msgid ""
+"\"Irish\" or \"Irish & English\", in other cases no entry should be made"
+msgstr ""
+"\"Irish\" o \"Irish\" Inglés, en otros casos no se debe hacer ninguna entrada"
+
+msgid ""
+"\"Deaf and Dumb\", \"Dumb only\", \"Blind\", \"Imbecile or Idiot\", or "
+"\"Lunatic\""
+msgstr ""
+"\"Sordo y Mudo\", \"Solo mudo\", \"Ciego\", \"Imbécil o Idiota\", o "
+"\"Lunático\""
+
+msgid "Poor Law Union"
+msgstr "Unión de la Ley de Pobres"
+
+msgid "Barony"
+msgstr "Baronía"
+
 msgid "Urban District"
 msgstr "Distrito urbano"
+
+msgid "Head of Family"
+msgstr "Cabeza de familia"
+
+msgid "Total Children"
+msgstr "Total de niños"
+
+msgid "Children born alive to present Marriage"
+msgstr "Niños nacidos vivos para presentar matrimonio"

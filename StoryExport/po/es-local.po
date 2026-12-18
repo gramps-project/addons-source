@@ -1,0 +1,326 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GRAMPS 3.1\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 09:39-0700\n"
+"PO-Revision-Date: 2026-12-18 12:51+0000\n"
+"Last-Translator: \"Fco. Javier F. Serrador\" "
+"<fserrador@users.noreply.hosted.weblate.org>\n"
+"Language-Team: Spanish <https://hosted.weblate.org/projects/gramps-project/"
+"addons/es/>\n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
+
+msgid "Select the person whose story to generate, then try again."
+msgstr ""
+"Seleccione la persona cuyo historial va a generar, después intente de nuevo."
+
+msgid "Couldn't generate the story"
+msgstr "No pudo generar la historia"
+
+msgid "Story saved"
+msgstr "Historial guardado"
+
+#, python-format
+msgid ""
+"%(count)d slides saved to %(path)s.\n"
+"\n"
+"Open it in the Gramps Connect Story Viewer: https://dsblank.github.io/gramps-"
+"connect-stories/"
+msgstr ""
+"%(count)d diapositivas guardadas en %(path)s.\n"
+"\n"
+"Ábrelo en el visor de historias de Gramps Connect: https://dsblank.github.io/"
+"gramps-connect-stories/"
+
+msgid "_Open in Browser"
+msgstr "_Abrir en Explorador"
+
+msgid "Story"
+msgstr "Historial"
+
+msgid "Generate Story"
+msgstr "Generar Historia"
+
+msgid "Generate the story of:"
+msgstr "Genera el historial de:"
+
+#, python-format
+msgid "Family: %s"
+msgstr "Familia: %s"
+
+msgid "Include families"
+msgstr "Incluir familias"
+
+msgid ""
+"Also draw on this person's own families: a spouse's and children's births "
+"and deaths, and their parents' and siblings'."
+msgstr ""
+"También conviene recurrir a la propia familia de esta persona: los "
+"nacimientos y fallecimientos de su cónyuge e hijos, así como los de sus "
+"padres y hermanos."
+
+msgid "Include each person's own birth and death in this family's story:"
+msgstr ""
+"Incluye cada propio cumpleaños de la persona y fallecimiento en esta "
+"historia de la familia:"
+
+msgid "Include living people (and photos they appear in)"
+msgstr "Incluir gente viva (y fotos que aprecien)"
+
+msgid "Stories (*.story.zip)"
+msgstr "Historiales (*.story.zip)"
+
+msgid ""
+"This family is marked private. To generate its story, check \"Include data "
+"marked private\"."
+msgstr ""
+"Esta familia está marcada privada. Para generar su historia, marque «Incluir "
+"datos marcados en privado»."
+
+#, python-format
+msgid ""
+"%s is marked private. To generate their story, check \"Include data marked "
+"private\"."
+msgstr ""
+"%s está marcado privado. Para generar su historia, compruebe «Incluir datos "
+"marcados privados»."
+
+#, python-format
+msgid ""
+"%s is probably living. To generate their story, check \"Include living "
+"people\"."
+msgstr ""
+"%s probablemente está vivo. Para generar su historia, marque «Incluir gente "
+"viva»."
+
+#, python-format
+msgid "%(who)s was born"
+msgstr "%(who)s hubo nacido"
+
+#, python-format
+msgid "%(who)s was stillborn"
+msgstr "%(who)s nació pero muerto"
+
+#, python-format
+msgid "%(who)s was baptized"
+msgstr "%(who)s fue bautizado"
+
+#, python-format
+msgid "%(who)s was christened"
+msgstr "%(who)s fue cristianizado"
+
+#, python-format
+msgid "%(who)s was blessed"
+msgstr "%(who)s fue bendecido"
+
+#, python-format
+msgid "%(who)s was confirmed"
+msgstr "%(who)s fue confirmado"
+
+#, python-format
+msgid "%(who)s took First Communion"
+msgstr "%(who)s tomó la Primera Comunión"
+
+#, python-format
+msgid "%(who)s celebrated their Bar Mitzvah"
+msgstr "%(who)s celebro su Bar Mitzvah"
+
+#, python-format
+msgid "%(who)s celebrated their Bas Mitzvah"
+msgstr "%(who)s celebró su Bas Mitzvah"
+
+#, python-format
+msgid "%(who)s was adopted"
+msgstr "%(who)s fue adoptado"
+
+#, python-format
+msgid "%(who)s graduated"
+msgstr "%(who)s fue graduado"
+
+#, python-format
+msgid "%(who)s was awarded a degree"
+msgstr "%(who)s le fue otorgado un grado"
+
+#, python-format
+msgid "%(who)s emigrated"
+msgstr "%(who)s fue emigrado"
+
+#, python-format
+msgid "%(who)s immigrated"
+msgstr "%(who)s fue inmigrado"
+
+#, python-format
+msgid "%(who)s was naturalized"
+msgstr "%(who)s fue naturalizado"
+
+#, python-format
+msgid "%(who)s was ordained"
+msgstr "%(who)s fue ordenado"
+
+#, python-format
+msgid "%(who)s was elected"
+msgstr "%(who)s fue elegido"
+
+#, python-format
+msgid "%(who)s retired"
+msgstr "%(who)s fue retirado"
+
+#, python-format
+msgid "%(who)s died"
+msgstr "%(who)s fallecido"
+
+#, python-format
+msgid "%(who)s was buried"
+msgstr "%(who)s fue enterrado"
+
+#, python-format
+msgid "%(who)s was cremated"
+msgstr "%(who)s fue incinerado"
+
+#, python-format
+msgid "%(who)s had their estate probated"
+msgstr "%(who)s tuvo su estado probado"
+
+#, python-format
+msgid "%(who)s were married"
+msgstr "%(who)s estuvo casado"
+
+#, python-format
+msgid "%(who)s had their banns read"
+msgstr "%(who)s tuvo sus amonestaciones leídas"
+
+#, python-format
+msgid "%(who)s signed a marriage contract"
+msgstr "%(who)s firmó un contrato matrimonial"
+
+#, python-format
+msgid "%(who)s took out a marriage license"
+msgstr "%(who)s sacó una licencia de matrimonio"
+
+#, python-format
+msgid "%(who)s agreed a marriage settlement"
+msgstr "%(who)s acordó un acuerdo de matrimonio"
+
+#, python-format
+msgid "%(who)s were engaged"
+msgstr "%(who)s estuvo comprometido"
+
+#, python-format
+msgid "%(who)s were divorced"
+msgstr "%(who)s fue divorciado"
+
+#, python-format
+msgid "%(who)s filed for divorce"
+msgstr "%(who)s presentó el divorcio"
+
+#, python-format
+msgid "%(who)s had their marriage annulled"
+msgstr "%(who)s anularon su matrimonio"
+
+#, python-format
+msgid "%(who)s were recorded in the census"
+msgstr "%(who)s fue registrado en el censo"
+
+#, python-format
+msgid "%(who)s lived"
+msgstr "%(who)s vivió"
+
+#, python-format
+msgid "%(names)s and %(last)s"
+msgstr "%(names)s y %(last)s"
+
+#, python-format
+msgid "%(type)s (%(role)s)"
+msgstr "%(type)s (%(role)s)"
+
+#, python-format
+msgid "%(type)s of %(who)s"
+msgstr "%(type)s de %(who)s"
+
+#, python-format
+msgid "%(who)s took part in this %(type)s as %(role)s"
+msgstr "%(who)s participó en este %(type)s como %(role)s"
+
+#, python-format
+msgid "%(moment)s on %(date)s"
+msgstr "%(moment)s el %(date)s"
+
+#, python-format
+msgid "%(moment)s in %(date)s"
+msgstr "%(moment)s el %(date)s"
+
+#, python-format
+msgid "%(moment)s %(date)s"
+msgstr "%(moment)s %(date)s"
+
+#, python-format
+msgid "%(moment)s in %(place)s"
+msgstr "%(moment)s en %(place)s"
+
+#, python-format
+msgid "%d moment"
+msgid_plural "%d moments"
+msgstr[0] "%d momento"
+msgstr[1] "%d momentos"
+
+msgid "This person isn't included with the chosen privacy settings."
+msgstr ""
+"Esta persona no está incluida en los parámetros de privacidad seleccionada."
+
+#, python-format
+msgid "%s has no events to build a story from."
+msgstr "%s no tiene eventos a partir de los cuales construir una historia."
+
+#, python-format
+msgid "The Story of %s"
+msgstr "La Historia de %s"
+
+#, python-format
+msgid "%(moments)s from %(name)s's recorded life."
+msgstr "%(moments)s desde vida registrada de %(name)s."
+
+msgid "This family isn't included with the chosen privacy settings."
+msgstr "Esta familia no incluida con el ejecutor de ajustes de privacidad."
+
+msgid "this family"
+msgstr "esta familia"
+
+msgid ""
+"This family has no events to build a story from: not on the family itself, "
+"and no births or deaths recorded for its members."
+msgstr ""
+"Esta familia no tiene acontecimientos que permitan construir una historia: "
+"ni sobre la propia familia, ni sobre nacimientos o defunciones registrados "
+"entre sus miembros."
+
+#, python-format
+msgid "%(moments)s from the life of %(couple)s and %(children)s."
+msgstr "%(moments)s de la vida de %(couple)s y %(children)s."
+
+#, python-format
+msgid "their child"
+msgid_plural "their %(count)d children"
+msgstr[0] "su hijo/a"
+msgstr[1] "sus %(count)d hijos/as"
+
+#, python-format
+msgid "%(moments)s from the life of %(couple)s."
+msgstr "%(moments)s desde la vida de %(couple)s."
+
+#, python-format
+msgid "Family %s"
+msgstr "Familia %s"
+
+msgid ""
+"Generates the story of a person or a family (.story.zip): a slideshow of "
+"their events with dates, places and photos, for the Gramps Connect Story "
+"Viewer"
+msgstr ""
+"Genera la historia de una persona o una familia (.story.zip): una "
+"presentación de diapositivas de sus eventos con fechas, lugares y fotos, "
+"para el visor de historias de Gramps Connect"

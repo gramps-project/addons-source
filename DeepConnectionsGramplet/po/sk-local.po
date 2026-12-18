@@ -3,7 +3,7 @@ msgstr ""
 "Project-Id-Version: GRAMPS 3.1.3\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-02 09:25-0800\n"
-"PO-Revision-Date: 2026-11-08 12:51+0000\n"
+"PO-Revision-Date: 2026-11-30 10:08+0000\n"
 "Last-Translator: Milan <milan@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Slovak <https://hosted.weblate.org/projects/gramps-project/"
 "addons/sk/>\n"
@@ -12,7 +12,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=((n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2);\n"
-"X-Generator: Weblate 2026.11.2.dev0\n"
+"X-Generator: Weblate 2026.12.dev0\n"
 
 msgid "Deep Connections Gramplet"
 msgstr "Gramplet Hlboké vzťahy"
@@ -25,6 +25,12 @@ msgstr "Hlbšie vzťahy"
 
 msgid "sibling"
 msgstr "súrodenec"
+
+msgid "parent"
+msgstr "rodič"
+
+msgid "spouse"
+msgstr "manžel/-ka"
 
 msgid "mentioned in note"
 msgstr "spomenutý/á v poznámke"
@@ -67,6 +73,9 @@ msgid ""
 msgstr ""
 "Hĺbka vyhľadávania: {depth} | Spracovaných osôb: {processed} | Veľkosť "
 "fronty: {queue_size}"
+
+msgid "Loading family links..."
+msgstr "Načítanie rodinných väzieb..."
 
 #, python-format
 msgid ""

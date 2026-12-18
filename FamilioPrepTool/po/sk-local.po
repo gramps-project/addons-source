@@ -1,0 +1,125 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GRAMPS 3.1.3\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-14 11:54-0800\n"
+"PO-Revision-Date: 2026-11-30 10:08+0000\n"
+"Last-Translator: Milan <milan@users.noreply.hosted.weblate.org>\n"
+"Language-Team: Slovak <https://hosted.weblate.org/projects/gramps-project/"
+"addons/sk/>\n"
+"Language: sk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=((n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2);\n"
+"X-Generator: Weblate 2026.12.dev0\n"
+
+msgid "_UID attribute"
+msgstr "Atribút _UID"
+
+msgid "Add _UID attribute to persons who don't have one"
+msgstr "Pridať atribút _UID osobám, ktoré ho nemajú"
+
+msgid "Existing _UID attributes are never modified or overwritten"
+msgstr "Existujúce atribúty _UID sa nikdy nemenia ani neprepisujú"
+
+msgid "Attribute type"
+msgstr "Typ atribútu"
+
+msgid "Name of the attribute type to add"
+msgstr "Názov typu atribútu, ktorý sa má pridať"
+
+msgid "Value template"
+msgstr "Šablóna hodnoty"
+
+#, python-brace-format
+msgid ""
+"Supported macros: ${GUID} - a new random GUID, ${NAME} - the person's name"
+msgstr "Podporované makrá: ${GUID} - nový náhodný GUID, ${NAME} - meno osoby"
+
+msgid "Marriage events"
+msgstr "Udalosti manželstva"
+
+msgid "Add missing 'Marriage' events to families"
+msgstr "Pridať chýbajúce udalosti „Manželstvo“ k rodinám"
+
+msgid ""
+"Gramps only writes the required MARR tags on GEDCOM export if the family has "
+"an explicit 'Marriage' event"
+msgstr ""
+"Gramps zapisuje požadované štítky MARR pri exporte GEDCOM iba vtedy, ak "
+"rodina má explicitnú udalosť „Manželstvo“"
+
+msgid "Fallback for unknown status (Unknown)"
+msgstr "Náhradná hodnota pre neznámy stav (Neznámy)"
+
+msgid "marriage (legally married)"
+msgstr "manželstvo (zákonne zosobášení)"
+
+msgid "not married (unmarried)"
+msgstr "nezosobášení (slobodní)"
+
+msgid "civil (civil union)"
+msgstr "civilné (registrované partnerstvo)"
+
+msgid "unknown (unknown)"
+msgstr "neznámy (neznáme)"
+
+msgid ""
+"This value is written to MARR.TYPE when the family's relationship status in "
+"Gramps is 'Unknown'"
+msgstr ""
+"Táto hodnota sa zapíše do MARR.TYPE, keď je stav rodinného vzťahu rodiny v "
+"Gramps nastavený na „Neznámy“"
+
+msgid "Prepare for Familio export"
+msgstr "Pripraviť export pre Familio"
+
+msgid "Prepare Familio export"
+msgstr "Pripraviť export Familio"
+
+msgid "No attribute type set for _UID, skipping this step.\n"
+msgstr "Nie je nastavený typ atribútu pre _UID, tento krok sa vynecháva.\n"
+
+#, python-format
+msgid "Adding attribute '%s'...\n"
+msgstr "Pridávanie atribútu „%s“...\n"
+
+msgid "Processing people..."
+msgstr "Spracovávanie ľudí..."
+
+#, python-format
+msgid ""
+"Added '%(attr_type)s' attributes: %(count)d\n"
+"\n"
+msgstr ""
+"Pridané atribúty „%(attr_type)s“: %(count)d\n"
+"\n"
+
+msgid "Adding 'Marriage' events...\n"
+msgstr "Pridávanie udalostí „Manželstvo“...\n"
+
+msgid "Processing families..."
+msgstr "Spracovávanie rodín..."
+
+#, python-format
+msgid "Added new 'Marriage' events: %d\n"
+msgstr "Pridané nové udalosti „Manželstvo“: %d\n"
+
+#, python-format
+msgid ""
+"\n"
+"Done. _UID added: %(uid_count)d, marriage events added: %(marriage_count)d\n"
+msgstr ""
+"\n"
+"Hotovo. Pridané _UID: %(uid_count)d, pridané udalosti manželstva: "
+"%(marriage_count)d\n"
+
+msgid ""
+"Adds a missing _UID attribute to persons (without overwriting existing ones) "
+"and adds missing 'Marriage' events to families, so that GEDCOM export "
+"produces the tags Familio expects."
+msgstr ""
+"Pridá chýbajúci atribút _UID osobám (bez prepísania existujúcich) a "
+"chýbajúce udalosti „Manželstvo“ rodinám tak, aby export GEDCOM obsahoval "
+"štítky, ktoré Familio očakáva."

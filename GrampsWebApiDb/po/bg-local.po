@@ -1,0 +1,195 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GRAMPS 3.2.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-09-08 13:30-0700\n"
+"PO-Revision-Date: 2026-12-03 09:51+0000\n"
+"Last-Translator: Vladimir Korichkov "
+"<vladimir.korichkov@users.noreply.hosted.weblate.org>\n"
+"Language-Team: Bulgarian <https://hosted.weblate.org/projects/gramps-project/"
+"addons/bg/>\n"
+"Language: bg\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2026.12.1.dev0\n"
+"X-Poedit-Language: Bulgarian\n"
+"X-Poedit-Country: BULGARIA\n"
+"X-Poedit-SourceCharset: utf-8\n"
+
+msgid "Generate Gramps Web API key"
+msgstr "Създаване на API ключ за Gramps Web"
+
+msgid "Server URL"
+msgstr "URL на сървъра"
+
+msgid "e.g. https://your-server/api"
+msgstr "напр. https://your-server/api"
+
+msgid "Username"
+msgstr "Потребителско име"
+
+msgid "Password"
+msgstr "Парола"
+
+msgid "Generate API Key"
+msgstr "Създаване на API ключ"
+
+msgid ""
+"Enter your server URL, username, and password, then click Generate API Key."
+msgstr ""
+"Въведете URL на сървъра, потребителското име и паролата, след което щракнете "
+"върху „Създаване на API ключ“."
+
+msgid "Copy"
+msgstr "Копиране"
+
+msgid "Create Synced Family Tree for this key"
+msgstr "Създаване на синхронизирано родословно дърво за този ключ"
+
+#, python-format
+msgid ""
+"Found an existing %s for this session. Click Create Synced Family Tree to "
+"use it directly, or fill in the form above to generate a different key."
+msgstr ""
+"Намерен е съществуващ %s за тази сесия. Щракнете върху „Създаване на "
+"синхронизирано родословно дърво“, за да го използвате директно, или "
+"попълнете формуляра по-горе, за да създадете друг ключ."
+
+msgid "Please fill in the server URL, username, and password."
+msgstr "Попълнете URL на сървъра, потребителското име и паролата."
+
+msgid "Generating API key…"
+msgstr "Създаване на API ключ…"
+
+#, python-format
+msgid "Login failed (HTTP %d): check your username and password."
+msgstr "Неуспешно влизане (HTTP %d): проверете потребителското име и паролата."
+
+#, python-format
+msgid "Server returned an error (HTTP %d %s): check the Server URL."
+msgstr "Сървърът върна грешка (HTTP %d %s): проверете URL на сървъра."
+
+#, python-format
+msgid "Could not reach the server: check the Server URL. (%s)"
+msgstr "Сървърът е недостъпен: проверете URL на сървъра. (%s)"
+
+#, python-format
+msgid "Unexpected response from the server: %s"
+msgstr "Неочакван отговор от сървъра: %s"
+
+#, python-format
+msgid "Error: %s"
+msgstr "Грешка: %s"
+
+#, python-format
+msgid ""
+"Success. %s is now set for this Gramps session -- no restart needed. Copy "
+"the key below to also set it in your shell environment for next time."
+msgstr ""
+"Успешно. %s вече е зададен за тази сесия на Gramps — не е нужно "
+"рестартиране. Копирайте ключа по-долу, за да го зададете и в средата на "
+"обвивката си за следващия път."
+
+msgid "Looking up account identity…"
+msgstr "Проверка на самоличността на профила…"
+
+#, python-format
+msgid ""
+"A Family Tree named \"%s\" already exists. Open it from Family Trees -> "
+"Manage Family Trees instead of creating another one."
+msgstr ""
+"Вече съществува родословно дърво с име \"%s\". Отворете го от Родословни "
+"дървета -> Управление на родословните дървета, вместо да създавате ново."
+
+#, python-format
+msgid "Error creating Family Tree: %s"
+msgstr "Грешка при създаване на родословното дърво: %s"
+
+#, python-format
+msgid ""
+"Created Family Tree \"%s\". Open it from Family Trees -> Manage Family Trees "
+"to start syncing."
+msgstr ""
+"Създадено е родословно дърво \"%s\". Отворете го от Родословни дървета -> "
+"Управление на родословните дървета, за да започне синхронизацията."
+
+msgid ""
+"Turn a Gramps Web API server URL, username, and password into a "
+"GRAMPS_WEB_API_KEY value for GrampsWebApiDb, and optionally create a "
+"matching, correctly-named GrampsWebApiDb Family Tree for it."
+msgstr ""
+"Превръща URL адрес на сървър с Gramps Web API, потребителско име и парола в "
+"стойност на GRAMPS_WEB_API_KEY за GrampsWebApiDb и по желание създава "
+"съответстващо, правилно наименувано родословно дърво GrampsWebApiDb за него."
+
+msgid ""
+"The account authenticating via GRAMPS_WEB_API_KEY does not have permission "
+"on the server for this operation (HTTP 403 Forbidden). Generate a key for an "
+"account with sufficient permissions, or ask the server administrator to "
+"grant this one access."
+msgstr ""
+"Профилът, удостоверен чрез GRAMPS_WEB_API_KEY, няма права на сървъра за тази "
+"операция (HTTP 403 Forbidden). Създайте ключ за профил с достатъчно права "
+"или помолете администратора на сървъра да даде достъп на този."
+
+#, python-format
+msgid ""
+"This Family Tree is named \"%(actual)s\", but GRAMPS_WEB_API_KEY currently "
+"authenticates as \"%(expected)s\". Rename this Family Tree to "
+"\"%(expected_typeable)s\" (Family Trees -> Manage Family Trees) if it's "
+"meant to mirror that account, or open/create the Family Tree already named "
+"that -- reusing this one would mix its existing local data with the other "
+"account's."
+msgstr ""
+"Това родословно дърво се казва \"%(actual)s\", но GRAMPS_WEB_API_KEY в "
+"момента удостоверява като \"%(expected)s\". Преименувайте това родословно "
+"дърво на \"%(expected_typeable)s\" (Родословни дървета -> Управление на "
+"родословните дървета), ако то трябва да е огледало на този профил, или "
+"отворете/създайте родословното дърво, което вече се казва така — повторното "
+"използване на това би смесило съществуващите му локални данни с тези на "
+"другия профил."
+
+#, python-format
+msgid ""
+"The account authenticating via GRAMPS_WEB_API_KEY is missing server "
+"permission(s) this addon requires: %(missing)s. Grant it at least the "
+"\"%(role)s\" role on the server (or ask an administrator to), then reopen "
+"this Family Tree. Opening it as-is would leave the local mirror silently "
+"incomplete or unable to save changes back."
+msgstr ""
+"На профила, удостоверен чрез GRAMPS_WEB_API_KEY, липсват права на сървъра, "
+"които тази добавка изисква: %(missing)s. Дайте му поне ролята \"%(role)s\" "
+"на сървъра (или помолете администратор за това), след което отворете отново "
+"това родословно дърво. Ако го отворите в сегашния вид, локалното огледало ще "
+"остане незабелязано непълно или няма да може да записва промените обратно."
+
+#, python-format
+msgid ""
+"This server runs Gramps %(actual)s, but this addon needs a server running "
+"Gramps %(required)s or newer: older servers serialize their transaction "
+"history in a format it cannot read. Upgrade the Gramps installation behind "
+"the Gramps Web API server (or ask its administrator to)."
+msgstr ""
+"Този сървър работи с Gramps %(actual)s, но тази добавка изисква сървър с "
+"Gramps %(required)s или по-нов: по-старите сървъри записват историята на "
+"транзакциите си във формат, който тя не може да прочете. Обновете "
+"инсталацията на Gramps зад сървъра с Gramps Web API (или помолете "
+"администратора му за това)."
+
+msgid "Retry local change after server conflict"
+msgstr "Повторен опит за локалната промяна след конфликт със сървъра"
+
+msgid "Clear local mirror before full resync"
+msgstr "Изчистване на локалното огледало преди пълна повторна синхронизация"
+
+msgid "Gramps _Web API Database"
+msgstr "База данни през Gramps _Web API"
+
+msgid ""
+"Use a Gramps Web API server (e.g. gramps-connect or Gramps Web) as a live "
+"database, mirrored locally for speed."
+msgstr ""
+"Използване на сървър с Gramps Web API (напр. gramps-connect или Gramps Web) "
+"като жива база данни с локално огледално копие за бързина."

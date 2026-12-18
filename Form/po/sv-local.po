@@ -2,9 +2,9 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-06-02 12:49-0700\n"
-"PO-Revision-Date: 2026-08-03 04:02+0000\n"
-"Last-Translator: Pär Ekholm <github1@m.pekholm.org>\n"
+"POT-Creation-Date: 2026-09-08 13:30-0700\n"
+"PO-Revision-Date: 2026-12-03 09:51+0000\n"
+"Last-Translator: Pär Ekholm <pehlm@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/gramps-project/"
 "addons/sv/>\n"
 "Language: sv\n"
@@ -12,7 +12,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.8.dev0\n"
+"X-Generator: Weblate 2026.12.1.dev0\n"
 
 #, python-format
 msgid "Form: %s"
@@ -96,11 +96,17 @@ msgstr "Uppräknarens underskrift"
 msgid "Persons"
 msgstr "Personer"
 
+msgid "Rooms"
+msgstr "Rum"
+
 msgid "County or Co. Borough"
 msgstr "Län eller kommun"
 
 msgid "District Electoral Division or Ward"
 msgstr "Valdistrikt eller valkrets"
+
+msgid "Townland"
+msgstr "Irländskt landområde (townland)"
 
 msgid "Urban Dist. Town or Village"
 msgstr "Stadsdistrikt Stad eller by"
@@ -126,17 +132,26 @@ msgstr "Förhållande till hushållets överhuvud"
 msgid "Year Age"
 msgstr "År Ålder"
 
+msgid "Age in years"
+msgstr "Ålder i år"
+
 msgid "Month Age"
 msgstr "Månad Ålder"
 
 msgid "Age in months"
 msgstr "Ålder i månader"
 
+msgid "Sex"
+msgstr "Kön"
+
 msgid "Marriage or Orphanhood"
 msgstr "Äktenskap eller föräldralöshet"
 
 msgid "Birthplace"
 msgstr "Födelseort"
+
+msgid "Irish Language"
+msgstr "Iriska"
 
 msgid ""
 "\"Irish only\", \"Irish and English\", \"English and Irish\", \"Read but "
@@ -196,6 +211,9 @@ msgstr "Födelseort"
 msgid "(2.) Date and Place of Birth"
 msgstr "(2.) Födelsedatum och födelseort"
 
+msgid "Date of Birth"
+msgstr "Födelsedatum"
+
 msgid "(4.) M or F for male or female"
 msgstr "(4.) M eller K för man eller kvinna"
 
@@ -245,7 +263,7 @@ msgid "(4.) Full or Minor"
 msgstr "(4.) Fullständig eller mindre"
 
 msgid "Condition"
-msgstr "Kondition"
+msgstr "Civilstånd"
 
 msgid "(5.) Bachelor or Spinster"
 msgstr "(5.) Ungkarl eller ungmö"
@@ -262,14 +280,23 @@ msgstr "(8.) Fars namn och efternamn"
 msgid "(9.) Rank or Profession of Father"
 msgstr "(9.) Fars rang eller yrke"
 
+msgid "Signed"
+msgstr "Undertecknat"
+
 msgid "(10.) When Registered"
 msgstr "(10.) Vid registrering"
 
 msgid "(11.) Signature of Registrar"
 msgstr "(11.) Registratorns underskrift"
 
+msgid "Date of Death"
+msgstr "Dödsdatum"
+
 msgid "(2.) Date and Place of Death"
 msgstr "(2.) Dödsdatum och -ort"
+
+msgid "Place of Death"
+msgstr "Dödsort"
 
 msgid "(4.) M or F for Male or Female"
 msgstr "(4.) M eller K för man eller kvinna"
@@ -792,11 +819,288 @@ msgstr "GallonsCider"
 msgid "41. Cider Galls."
 msgstr "41. Cider Gallons."
 
+msgid "ClothYards"
+msgstr "Tyg (yard)"
+
+msgid "42. Fulled Cloth Yards"
+msgstr "42. Valkat tyg (yard)"
+
+msgid "LinnenYards"
+msgstr "Linneväv (yard)"
+
+msgid "43. Linnen - Yds."
+msgstr "43. Linneväv (yard)."
+
+msgid "FlannelYds"
+msgstr "Flanell (yard)"
+
+msgid "44. Flannel - Yds."
+msgstr "44. Flanell (yard)."
+
+msgid "Bulls"
+msgstr "Tjurar"
+
+msgid "45. Bulls, Oxen or Steers"
+msgstr "45. Tjurar, oxar eller stutar"
+
+msgid "Milch Cows"
+msgstr "Mjölkkor"
+
+msgid "46. Milch Cows"
+msgstr "46. Mjölkkor"
+
+msgid "Calves"
+msgstr "Kalvar"
+
+msgid "47. Calves or Heifers"
+msgstr "47. Kalvar eller kvigor"
+
+msgid "Horses"
+msgstr "Hästar"
+
+msgid "48. Horses of all ages"
+msgstr "48. Hästar i alla åldrar"
+
+msgid "Sheep"
+msgstr "Får"
+
+msgid "49. Sheep"
+msgstr "49. Får"
+
+msgid "Pigs"
+msgstr "Grisar"
+
+msgid "50. Pigs"
+msgstr "50. Grisar"
+
+msgid "ButterLbs"
+msgstr "Smör (lb)"
+
+msgid "51. Butter - Lbs."
+msgstr "51. Smör (lb)."
+
+msgid "CheeseLbs"
+msgstr "Ost (lb)"
+
+msgid "52. Cheese - Lbs."
+msgstr "52. Ost (lb)."
+
+msgid "Beef"
+msgstr "Nötkött"
+
+msgid "53. Beef - Barrels or Cwts."
+msgstr "53. Nötkött (fat eller hundredweight, cwt)."
+
+msgid "Pork"
+msgstr "Fläskkött"
+
+msgid "54. Pork - Barrels or Cwts."
+msgstr "54. Fläskkött (fat eller hundredweight, cwt)."
+
+msgid "Fish"
+msgstr "Fisk"
+
+msgid "55. Quantity of Fish Cured"
+msgstr "55. Mängd konserverad fisk"
+
+msgid "56. Remarks"
+msgstr "56. Anmärkningar"
+
+msgid "2. Profession, trade or occupation"
+msgstr "2. Yrke, näring eller sysselsättning"
+
 msgid "Married1851"
 msgstr "Gifta1851"
 
+msgid "4. Married during the year"
+msgstr "4. Ingått äktenskap under året"
+
+msgid "5. Religion"
+msgstr "5. Religion"
+
+msgid "6. Residence, if out of limits"
+msgstr "6. Bostadsort om personen bor utanför distriktet"
+
+msgid "7. Age next Birthday"
+msgstr "7. Ålder vid nästa födelsedag"
+
+msgid "8. Sex: Male"
+msgstr "8. Kön: manligt"
+
+msgid "SexFemail"
+msgstr "Kvinnligt kön"
+
+msgid "9. Sex:Female"
+msgstr "9. Kön: kvinnligt"
+
+msgid "10. Married or Single"
+msgstr "10. Gift eller ogift"
+
+msgid "Widowers"
+msgstr "Änklingar"
+
+msgid "11. Widowers"
+msgstr "11. Änklingar"
+
+msgid "Widows"
+msgstr "Änkor"
+
+msgid "12. Widows"
+msgstr "12. Änkor"
+
+msgid "13. Coloured Persons, Mulato or Indians"
+msgstr ""
+"13. Personer klassade som ”färgade”, personer med blandad svart och vit "
+"härkomst eller personer ur ursprungsbefolkningen"
+
+msgid "MemberMale"
+msgstr "Manliga hushållsmedlemmar"
+
+msgid "14. Members: Male"
+msgstr "14. Hushållsmedlemmar: manliga"
+
+msgid "MemberFemale"
+msgstr "Kvinnliga hushållsmedlemmar"
+
+msgid "15. Members: Female"
+msgstr "15. Hushållsmedlemmar: kvinnliga"
+
+msgid "NotMemberMale"
+msgstr "Män och pojkar som inte ingår i hushållet"
+
+msgid "16. Not Members: Male"
+msgstr "16. Tillhör inte hushållet: män och pojkar"
+
+msgid "NotMemberFemale"
+msgstr "Kvinnor och flickor som inte ingår i hushållet"
+
+msgid "17. Not Members: Female"
+msgstr "17. Tillhör inte hushållet: kvinnor och flickor"
+
+msgid "MemberAbsentMale"
+msgstr "Frånvarande manliga hushållsmedlemmar"
+
+msgid "18. Members Absent: Male"
+msgstr "18. Frånvarande hushållsmedlemmar: manliga"
+
+msgid "MemberAbsentFemale"
+msgstr "Frånvarande kvinnliga hushållsmedlemmar"
+
+msgid "19. Members Absent: Female"
+msgstr "19. Frånvarande hushållsmedlemmar: kvinnliga"
+
+msgid "DeafDumb"
+msgstr "Döv utan talförmåga"
+
+msgid "20. Deaf and Dumb"
+msgstr "20. Döv utan talförmåga"
+
+msgid "Blind"
+msgstr "Blind"
+
+msgid "21. Blind"
+msgstr "21. Blind"
+
+msgid "Lunatic"
+msgstr "Psykisk sjukdom"
+
+msgid "22. Lunatics or Idiots"
+msgstr ""
+"22. Personer som uppgavs ha psykisk sjukdom eller intellektuell "
+"funktionsnedsättning"
+
+msgid "23. Attending School within the year: Male"
+msgstr "23. Gått i skolan under året: pojkar och män"
+
+msgid "24. Attending School within the year: Female"
+msgstr "24. Gått i skolan under året: flickor och kvinnor"
+
+msgid "CantReadMale"
+msgstr "Män som inte kan läsa"
+
+msgid "25. Persons over 20, who cannot read or write: Male"
+msgstr "25. Män över 20 år som varken kan läsa eller skriva"
+
+msgid "CantReadFemale"
+msgstr "Kvinnor som inte kan läsa"
+
+msgid "26. Persons over 20, who cannot read or write: Female"
+msgstr "26. Kvinnor över 20 år som varken kan läsa eller skriva"
+
+msgid "Birth1860Male"
+msgstr "Pojkar födda 1860"
+
+msgid "27. Births in 1860: Male"
+msgstr "27. Födda 1860: pojkar"
+
+msgid "Birth1860Female"
+msgstr "Flickor födda 1860"
+
+msgid "28. Births in 1860: Female"
+msgstr "28. Födda 1860: flickor"
+
+msgid "Death1860Male"
+msgstr "Avlidna av manligt kön 1860"
+
+msgid "29. Deaths in 1860: Male"
+msgstr "29. Avlidna 1860: män och pojkar"
+
+msgid "Death1860Female"
+msgstr "Avlidna av kvinnligt kön 1860"
+
+msgid "30. Deaths in 1860: Female"
+msgstr "30. Avlidna 1860: kvinnor och flickor"
+
+msgid "31. Age and cause of death"
+msgstr "31. Ålder och dödsorsak"
+
+msgid "32. Houses: Brick, Stone, Frame, Log, etc."
+msgstr "32. Hus: tegel, sten, trästomme, timmer osv."
+
+msgid "33. Houses: No. of Stories"
+msgstr "33. Hus: antal våningar"
+
+msgid "34. Houses: No. of families living in the house"
+msgstr "34. Hus: antal familjer som bor i huset"
+
+msgid "35. Houses: Vacant"
+msgstr "35. Hus: obebodda"
+
+msgid "HouseBeingBuilt"
+msgstr "Hus under uppförande"
+
+msgid "36. Houses: Being built"
+msgstr "36. Hus: under uppförande"
+
+msgid "SubDistrict"
+msgstr "Underdistrikt"
+
 msgid "Vessels"
 msgstr "Fartyg"
+
+msgid "1. Vessels"
+msgstr "1. Fartyg"
+
+msgid "Shanties"
+msgstr "Hyddor"
+
+msgid "2. Shanties"
+msgstr "2. Hyddor"
+
+msgid "HousesBeingBuilt"
+msgstr "Hus under uppförande"
+
+msgid "3. Dwelling houses in construction"
+msgstr "3. Bostadshus under uppförande"
+
+msgid "4. Dwelling houses unoccupied"
+msgstr "4. Obebodda bostadshus"
+
+msgid "HousesInhabited"
+msgstr "Bebodda hus"
+
+msgid "5. Dwelling houses inhabited"
+msgstr "5. Bebodda bostadshus"
 
 msgid "6.Families"
 msgstr "6.Familjer"
@@ -804,11 +1108,104 @@ msgstr "6.Familjer"
 msgid "7. Names"
 msgstr "7. Namn"
 
+msgid "8. Sex"
+msgstr "8. Kön"
+
+msgid "9. Age"
+msgstr "9. Ålder"
+
+msgid "Birth1871"
+msgstr "Född under året före folkräkningen 1871"
+
+msgid "10. Born within last twelve months"
+msgstr "10. Född under de senaste tolv månaderna"
+
+msgid "11. Country or Province of Birth"
+msgstr "11. Födelseland eller födelseprovins"
+
+msgid "12. Religion"
+msgstr "12. Religion"
+
 msgid "13. Origin"
 msgstr "13. Ursprung"
 
+msgid "14. Profession, Occupation or Trade"
+msgstr "14. Yrke, sysselsättning eller näring"
+
+msgid "15. Married or Widowed"
+msgstr "15. Gift eller änka/änkling"
+
+msgid "Maried1871"
+msgstr "Ingått äktenskap under året före folkräkningen 1871"
+
+msgid "16. Married within last twelve months"
+msgstr "16. Ingått äktenskap under de senaste tolv månaderna"
+
+msgid "Scholar"
+msgstr "Elev"
+
+msgid "17. Going to school"
+msgstr "17. Går i skolan"
+
+msgid "CantRead"
+msgstr "Kan inte läsa"
+
+msgid "18. Over 20 unable to read"
+msgstr "18. Över 20 år och kan inte läsa"
+
+msgid "CantWrite"
+msgstr "Kan inte skriva"
+
+msgid "19. Over 20 unable to write"
+msgstr "19. Över 20 år och kan inte skriva"
+
+msgid "22. Unsound mind"
+msgstr "22. Uppges ha en psykisk funktionsnedsättning"
+
+msgid "23. Date of Operations and Remarks"
+msgstr "23. Datum för förrättningen och anmärkningar"
+
+msgid "3. Houses in construction"
+msgstr "3. Hus under uppförande"
+
+msgid "4. Houses unoccupied"
+msgstr "4. Obebodda hus"
+
+msgid "5. Houses inhabited"
+msgstr "5. Bebodda hus"
+
 msgid "6. Families"
 msgstr "6. Familjer"
+
+msgid "Birth1881"
+msgstr "Född under året före folkräkningen 1881"
+
+msgid "16. Going to school"
+msgstr "16. Går i skolan"
+
+msgid "17. Deaf and Dumb"
+msgstr "17. Döv utan talförmåga"
+
+msgid "18. Blind"
+msgstr "18. Blind"
+
+msgid "19. Unsound mind"
+msgstr "19. Uppges ha en psykisk funktionsnedsättning"
+
+msgid "20. Date of Operations and Remarks"
+msgstr "20. Datum för förrättningen och anmärkningar"
+
+msgid "1. Vessels and Shanties"
+msgstr "1. Fartyg och hyddor"
+
+msgid "2. Houses in construction"
+msgstr "2. Hus under uppförande"
+
+msgid "3. Houses unoccupied"
+msgstr "3. Obebodda hus"
+
+msgid "4. Houses inhabited"
+msgstr "4. Bebodda hus"
 
 msgid "5. Families"
 msgstr "5. Familjer"
@@ -816,8 +1213,20 @@ msgstr "5. Familjer"
 msgid "6. Names"
 msgstr "6. Namn"
 
+msgid "7. Sex"
+msgstr "7. Kön"
+
+msgid "8. Age"
+msgstr "8. Ålder"
+
+msgid "9. Married or Widowed"
+msgstr "9. Gift eller änka/änkling"
+
 msgid "10. Relationship to Head of Family"
 msgstr "10. Släktskap med familjeöverhuvud"
+
+msgid "12. FrenchCanadian"
+msgstr "12. Franskkanadensare"
 
 msgid "BirthPlaceFather"
 msgstr "FödelseplatsFar"
@@ -828,8 +1237,80 @@ msgstr "13. Födelseplats för far"
 msgid "BirthPlaceMother"
 msgstr "FödelseplatsMor"
 
+msgid "14. Birth Place of Mother"
+msgstr "14. Moderns födelseort"
+
+msgid "15. Religion"
+msgstr "15. Religion"
+
+msgid "16. Profession, Occupation or Trade"
+msgstr "16. Yrke, sysselsättning eller näring"
+
+msgid "Employer"
+msgstr "Arbetsgivare"
+
+msgid "17. Employers"
+msgstr "17. Arbetsgivare"
+
+msgid "Employee"
+msgstr "Anställd"
+
+msgid "18. Wage Earner"
+msgstr "18. Löntagare"
+
+msgid "Unemployed"
+msgstr "Arbetslös"
+
+msgid "19. Unemployed during week preceding Census"
+msgstr "19. Arbetslös under veckan före folkräkningen"
+
+msgid "Employees"
+msgstr "Anställda"
+
+msgid "20. Employer to state average number of hands employed during year"
+msgstr "20. För arbetsgivare: genomsnittligt antal anställda under året"
+
+msgid "CanRead"
+msgstr "Kan läsa"
+
+msgid "21. Instruction: Read"
+msgstr "21. Läskunnighet"
+
+msgid "CanWrite"
+msgstr "Kan skriva"
+
+msgid "22. Instruction: Write"
+msgstr "22. Skrivkunnighet"
+
+msgid "23. Deaf and Dumb"
+msgstr "23. Döv utan talförmåga"
+
+msgid "24. Blind"
+msgstr "24. Blind"
+
+msgid "25. Unsound mind"
+msgstr "25. Uppges ha en psykisk funktionsnedsättning"
+
 msgid "SubTitle"
 msgstr "Undertitel"
+
+msgid "PollSub"
+msgstr "Valdistriktets underavdelning"
+
+msgid "House"
+msgstr "Hus"
+
+msgid "1. Dwelling house"
+msgstr "1. Bostadshus"
+
+msgid "2. Family or household"
+msgstr "2. Familj eller hushåll"
+
+msgid "3. Name of each person in family"
+msgstr "3. Namn på varje person i familjen"
+
+msgid "4. Sex"
+msgstr "4. Kön"
 
 msgid "Colour"
 msgstr "Färg"
@@ -837,71 +1318,693 @@ msgstr "Färg"
 msgid "5. Colour"
 msgstr "5. Färg"
 
+msgid "6. Relation to head of family"
+msgstr "6. Relation till familjeöverhuvudet"
+
+msgid "7. Single, married, widowed, divorced or legally separated"
+msgstr "7. Ogift, gift, änka/änkling, frånskild eller hemskild"
+
 msgid "BirthMonth"
 msgstr "Födelsemånad"
+
+msgid "8. Month and Date of Birth"
+msgstr "8. Födelsemånad och dag"
 
 msgid "BirthYear"
 msgstr "Födelseår"
 
+msgid "9. Year of birth"
+msgstr "9. Födelseår"
+
+msgid "10. Age at last birthday"
+msgstr "10. Ålder vid senaste födelsedagen"
+
+msgid "11. Country or place of birth"
+msgstr "11. Födelseland eller födelseort"
+
+msgid "12. Year of immigration to Canada, if an immigrant"
+msgstr "12. Invandringsår till Kanada för invandrare"
+
+msgid "13. Year of naturalization, if formerly an alien"
+msgstr "13. År för naturalisation, om tidigare utländsk medborgare"
+
+msgid "Race"
+msgstr "Historisk raskategori"
+
+msgid "14. Racial or tribal origin"
+msgstr "14. Ursprung enligt folkräkningens ras- eller stamindelning"
+
+msgid "Nationality"
+msgstr "Nationalitet"
+
+msgid "15. Nationality"
+msgstr "15. Nationalitet"
+
+msgid "16. Religion"
+msgstr "16. Religion"
+
+msgid "17. Profession, occupation, trade or means of living of each person"
+msgstr "17. Varje persons yrke, sysselsättning, näring eller försörjning"
+
+msgid "OwnMeans"
+msgstr "Egna medel"
+
+msgid "18. Living on own means"
+msgstr "18. Lever på egna medel"
+
+msgid "19. Employer"
+msgstr "19. Arbetsgivare"
+
+msgid "20. Employee"
+msgstr "20. Anställd"
+
+msgid "SelfEmployed"
+msgstr "Egenföretagare"
+
+msgid "21. Working on own account"
+msgstr "21. Arbetar för egen räkning"
+
+msgid "WhereEmployed"
+msgstr "Arbetsplats"
+
+msgid "22. Working at trade in factory or in home"
+msgstr "22. Utövar sitt yrke i fabrik eller i hemmet"
+
+msgid "MonthsFactory"
+msgstr "Månader i fabrik"
+
+msgid "23. Months employed at trade in factory"
+msgstr "23. Antal månader i yrket på fabrik"
+
+msgid "MonthsHome"
+msgstr "Månader i hemmet"
+
+msgid "24. Months employed at trade in home"
+msgstr "24. Antal månader i yrket i hemmet"
+
+msgid "MonthsOther"
+msgstr "Månader i annat arbete"
+
+msgid "25. Months employed in other occupation than trace in factory or home"
+msgstr "25. Antal månader i annat arbete än yrket på fabrik eller i hemmet"
+
 msgid "EarningsOccupation"
 msgstr "FörtjänstYrke"
+
+msgid "26. Earnings from occupation or trade"
+msgstr "26. Inkomst av yrke eller näring"
+
+msgid "EarningsOther"
+msgstr "Övriga inkomster"
+
+msgid "27. Extra earning (From other than chief occupation or trade)"
+msgstr "27. Extra inkomster utöver det huvudsakliga yrket eller näringen"
+
+msgid "SchoolMonths"
+msgstr "Månader i skolan"
+
+msgid "28. Months at school in 1910"
+msgstr "28. Antal månader i skolan 1910"
+
+msgid "Read"
+msgstr "Läsa"
+
+msgid "29. Can read"
+msgstr "29. Kan läsa"
+
+msgid "Write"
+msgstr "Skriva"
+
+msgid "30. Can write"
+msgstr "30. Kan skriva"
 
 msgid "SpeakEnglish"
 msgstr "TalarEngelska"
 
+msgid "31. Can speak English"
+msgstr "31. Kan tala engelska"
+
+msgid "SpeakFrench"
+msgstr "Talar franska"
+
+msgid "32. Can speak French"
+msgstr "32. Kan tala franska"
+
+msgid "33. Mother tongue (If spoken)"
+msgstr "33. Modersmål (om det talas)"
+
+msgid "Infirmities"
+msgstr "Funktionsnedsättningar"
+
+msgid "34. Infirmities: a. Deaf and dumb; b. Blind; c. Unsound mind"
+msgstr ""
+"34. Funktionsnedsättningar: a. döv utan talförmåga, b. blind, c. uppgiven "
+"psykisk funktionsnedsättning"
+
+msgid "Name from Schedule 1"
+msgstr "Namn från blankett 1"
+
+msgid "Line on Schedule 2"
+msgstr "Rad på blankett 2"
+
 msgid "PageRef"
 msgstr "SidoRef"
+
+msgid "2. Page from Schedule 1"
+msgstr "2. Sida på blankett 1"
+
+msgid "LineRef"
+msgstr "Radhänvisning"
+
+msgid "3. Line from Schedule 1"
+msgstr "3. Rad på blankett 1"
+
+msgid "3. Place of Habitation"
+msgstr "3. Bostadsort"
+
+msgid "HousesConst"
+msgstr "Hus under uppförande"
+
+msgid "4. Houses: In construction"
+msgstr "4. Hus: under uppförande"
+
+msgid "5. Houses: Vacant"
+msgstr "5. Hus: obebodda"
+
+msgid "6. Houses: Inhabited"
+msgstr "6. Hus: bebodda"
 
 msgid "Institution"
 msgstr "Institution"
 
+msgid "7. Institution: Special or legal name"
+msgstr "7. Institution: särskilt eller officiellt namn"
+
 msgid "Buildings"
 msgstr "Byggnader"
+
+msgid "8. Institution: Number of buildings"
+msgstr "8. Institution: antal byggnader"
+
+msgid "9. Number of families in house or institution"
+msgstr "9. Antal familjer i huset eller på institutionen"
+
+msgid "10. Number of rooms in house or institution for each famiy"
+msgstr "10. Antal rum per familj i huset eller på institutionen"
+
+msgid "Inmates"
+msgstr "Intagna"
+
+msgid "11. Number of inmates in institution"
+msgstr "11. Antal intagna på institutionen"
+
+msgid "OwnedAcres"
+msgstr "Ägd mark (acres)"
+
+msgid "12. Real Estate Owned: Grand total of acres"
+msgstr "12. Egna fastigheter: total areal i acres"
+
+msgid "OwnedLots"
+msgstr "Egna tomter"
+
+msgid "13. Real Estate Owned: Number of town or village lots"
+msgstr "13. Egna fastigheter: antal tomter i städer eller byar"
+
+msgid "OwnedHouses"
+msgstr "Egna bostadshus"
+
+msgid "14. Real Estate Owned: Number of dwelling houses"
+msgstr "14. Egna fastigheter: antal bostadshus"
+
+msgid "OwnedStores"
+msgstr "Egna butiks- och lagerlokaler"
+
+msgid "15. Real Estate Owned: Number of stores, warehouses, etc."
+msgstr "15. Egna fastigheter: antal butiker, magasin osv."
+
+msgid "OwnedBars"
+msgstr "Egna ladugårdar och uthus"
+
+msgid "16. Real Estate Owned: Number of barns, stables and other outbuildings"
+msgstr "16. Egna fastigheter: antal lador, stall och andra uthus"
+
+msgid "OwnedSilos"
+msgstr "Egna silor"
+
+msgid "17. Real Estate Owned: Number of silos and capacity in cubic feet"
+msgstr "17. Egna fastigheter: antal silor och deras kapacitet i kubikfot"
+
+msgid "OwnedFactories"
+msgstr "Egna fabriker"
+
+msgid "18. Real Estate Owned: Number of manufacturing establishments"
+msgstr "18. Egna fastigheter: antal tillverkningsanläggningar"
+
+msgid "LeasedAcres"
+msgstr "Arrenderad mark (acres)"
+
+msgid "19. Real Estate Leased: Grand total of acres"
+msgstr "19. Hyrda eller arrenderade fastigheter: total areal i acres"
+
+msgid "LeasedLots"
+msgstr "Hyrda eller arrenderade tomter"
+
+msgid "20. Real Estate Leased: Number of town or village lots"
+msgstr ""
+"20. Hyrda eller arrenderade fastigheter: antal tomter i städer eller byar"
 
 msgid "LeasedHouses"
 msgstr "Hyreshus"
 
+msgid "21. Real Estate Leased: Number of dwelling houses"
+msgstr "21. Hyrda eller arrenderade fastigheter: antal bostadshus"
+
 msgid "LeasedStores"
 msgstr "HyrdaButiker"
+
+msgid "22. Real Estate Leased: Number of stores, warehouses, etc."
+msgstr "22. Hyrda eller arrenderade fastigheter: antal butiker, magasin osv."
+
+msgid "LeasedBarns"
+msgstr "Hyrda lador och uthus"
+
+msgid "23. Real Estate Leased: Number of barns, stables and other outbuildings"
+msgstr ""
+"23. Hyrda eller arrenderade fastigheter: antal lador, stall och andra uthus"
+
+msgid "LeasedSilos"
+msgstr "Hyrda silor"
+
+msgid "24. Real Estate Leased: Number of silos and capacity in cubic feet"
+msgstr ""
+"24. Hyrda eller arrenderade fastigheter: antal silor och deras kapacitet i "
+"kubikfot"
+
+msgid "LeasedFactories"
+msgstr "Hyrda fabriker"
+
+msgid "25. Real Estate Leased: Number of manufacturing establishments"
+msgstr ""
+"25. Hyrda eller arrenderade fastigheter: antal tillverkningsanläggningar"
 
 msgid "Denomination"
 msgstr "Benämning"
 
+msgid "26. Church or place of worship: Religious denomination"
+msgstr "26. Kyrka eller gudstjänstlokal: trossamfund"
+
+msgid "Communicants"
+msgstr "Nattvardsgäster"
+
+msgid "27. Church or place of worship: Number of communicants"
+msgstr "27. Kyrka eller gudstjänstlokal: antal nattvardsgäster"
+
 msgid "Seating"
 msgstr "Sittplatser"
+
+msgid "28. Church or place of worship: Seating capacity"
+msgstr "28. Kyrka eller gudstjänstlokal: antal sittplatser"
 
 msgid "SSDenomination"
 msgstr "SSBenämning"
 
+msgid "29. Sunday School: Religious Denomination"
+msgstr "29. Söndagsskola: trossamfund"
+
+msgid "SSTeachers"
+msgstr "Lärare i söndagsskolan"
+
+msgid "30. Sunday School: Number of officers and teachers"
+msgstr "30. Söndagsskola: antal funktionärer och lärare"
+
+msgid "SSScholars"
+msgstr "Söndagsskoleelever"
+
+msgid "31. Sunday School: Number of Scholars"
+msgstr "31. Söndagsskola: antal elever"
+
+msgid "SchoolRooms"
+msgstr "Skolrum"
+
+msgid "32. School: Number of rooms"
+msgstr "32. Skola: antal rum"
+
+msgid "SchoolTeachers"
+msgstr "Lärare"
+
 msgid "33. School: Number of teachers"
 msgstr "33. Skola: Antal lärare"
+
+msgid "SchoolStudents"
+msgstr "Elever"
+
+msgid "34. School: Number of Scholars"
+msgstr "34. Skola: antal elever"
+
+msgid "DateVisit"
+msgstr "Besöksdatum"
+
+msgid "35. Date of visit"
+msgstr "35. Besöksdatum"
+
+msgid "Reason"
+msgstr "Orsak"
+
+msgid "36. The reason, if not enumerated on first visit"
+msgstr "36. Orsak till att personen inte registrerades vid första besöket"
+
+msgid "DateEnum"
+msgstr "Registreringsdatum"
+
+msgid "37. Date when enumerated"
+msgstr "37. Datum för registrering i folkräkningen"
+
+msgid "1. No. of family in order of visitation"
+msgstr "1. Familjens nummer i besöksordning"
+
+msgid "2. Name of each person in the family"
+msgstr "2. Namn på varje person i familjen"
+
+msgid "3.Relation to head of family"
+msgstr "3. Relation till familjeöverhuvudet"
+
+msgid "5. Married, single, widowed or divorced"
+msgstr "5. Gift, ogift, änka/änkling eller frånskild"
+
+msgid "6. Age"
+msgstr "6. Ålder"
+
+msgid "7. Country or place of birth"
+msgstr "7. Födelseland eller födelseort"
+
+msgid "8. Year of immigration to Canada"
+msgstr "8. Invandringsår till Kanada"
+
+msgid "PostOffice"
+msgstr "Postkontor"
+
+msgid "9. Post office address"
+msgstr "9. Postadress"
 
 msgid "Section"
 msgstr "Sektion"
 
+msgid "10. Location: Section"
+msgstr "10. Läge: sektion (section)"
+
+msgid "11. Location: Township"
+msgstr "11. Läge: lantmäteridistrikt (township)"
+
+msgid "12. Location: Range"
+msgstr "12. Läge: kolumn i lantmäteriets rutnät (range)"
+
+msgid "Meridian"
+msgstr "Meridian"
+
+msgid "13. Location: Meridian"
+msgstr "13. Läge: meridian"
+
+msgid "14. Livestock: Horses, all ages"
+msgstr "14. Husdjur: hästar i alla åldrar"
+
+msgid "Cows"
+msgstr "Kor"
+
+msgid "15. Livestock: Milch cows"
+msgstr "15. Husdjur: mjölkkor"
+
+msgid "16. Other horned or meat cattle, all ages"
+msgstr "16. Övriga nötkreatur med horn eller för köttproduktion, i alla åldrar"
+
+msgid "17. Sheep and lambs, all ages"
+msgstr "17. Får och lamm i alla åldrar"
+
+msgid "18. Hogs and pigs, all ages"
+msgstr "18. Svin och smågrisar i alla åldrar"
+
+msgid "4. Place of habitation"
+msgstr "4. Bostadsort"
+
+msgid "5. Sex"
+msgstr "5. Kön"
+
+msgid "8. Month of birth"
+msgstr "8. Födelsemånad"
+
+msgid "16. Chief occupation or trade"
+msgstr "16. Huvudsakligt yrke eller näringsfång"
+
+msgid "OtherEmployment"
+msgstr "Annan sysselsättning"
+
+msgid "18. Employment other than at chief trade or occupation, if any"
+msgstr ""
+"18. Eventuellt annat arbete utöver det huvudsakliga yrket eller näringsfånget"
+
+msgid "22. State where person employed"
+msgstr "22. Ange personens arbetsplats"
+
 msgid "WeeksOccupation"
 msgstr "VeckorBefattning"
+
+msgid "23. Weeks employed in 1910 at chief occupation or trade"
+msgstr "23. Antal veckor i huvudyrket under 1910"
 
 msgid "WeeksOther"
 msgstr "VeckorÖvrigt"
 
+msgid "24. Weeks employed in 1910 at other than chief occupation or trade"
+msgstr "24. Antal veckor i annat arbete under 1910"
+
 msgid "HoursOccupation"
 msgstr "TimmarBefattning"
+
+msgid "25. Hours of working time per week at chief occupation"
+msgstr "25. Antal arbetstimmar per vecka i huvudyrket"
 
 msgid "HoursOther"
 msgstr "TimmarÖvrigt"
 
+msgid "26. Hours of working time per week at other occupation, if any"
+msgstr "26. Antal arbetstimmar per vecka i eventuellt annat arbete"
+
+msgid "27. Total earnings in 1910 from chief occupation or trade"
+msgstr "27. Total inkomst av huvudyrket under 1910"
+
+msgid "28. Total earnings in 1910 from other than chief occupation or trade"
+msgstr "28. Total inkomst av annat arbete under 1910"
+
 msgid "Wages"
 msgstr "Löner"
+
+msgid "29. Rate of earnings per hour when employed by the hour-Cents"
+msgstr "29. Timlön i cent för timavlönade"
+
+msgid "InsuranceLife"
+msgstr "Livförsäkring"
+
+msgid "30. Insurance: Upon life"
+msgstr "30. Försäkring: livförsäkring"
+
+msgid "InsuranceAccident"
+msgstr "Olycksfallsförsäkring"
+
+msgid "31. Insurance: Against accident or illness"
+msgstr "31. Försäkring: mot olycksfall eller sjukdom"
+
+msgid "InsuranceCost"
+msgstr "Försäkringskostnad"
+
+msgid "32. Insurance: Cost of insurance in census year"
+msgstr "32. Försäkring: kostnad under folkräkningsåret"
+
+msgid "33. Months at school in 1910"
+msgstr "33. Antal månader i skolan 1910"
+
+msgid "34. Can Read"
+msgstr "34. Kan läsa"
+
+msgid "35. Can Write"
+msgstr "35. Kan skriva"
+
+msgid "36. Language commonly spoken"
+msgstr "36. Språk som vanligen talas"
+
+msgid "SchoolCost"
+msgstr "Utbildningskostnad"
+
+msgid ""
+"37. Cost of education in 1910 for persons over 16 years of age at College, "
+"Convent or University"
+msgstr ""
+"37. Utbildningskostnad under 1910 för personer över 16 år vid college, "
+"kloster eller universitet"
+
+msgid "38. Blind"
+msgstr "38. Blind"
+
+msgid "39. Deaf and dumb"
+msgstr "39. Döv utan talförmåga"
+
+msgid "40. Crazy or lunatic"
+msgstr "40. Uppges ha en psykisk sjukdom"
+
+msgid "Idiotic"
+msgstr "Uppgiven intellektuell funktionsnedsättning"
+
+msgid "41. Idiotic or silly"
+msgstr "41. Uppges ha en intellektuell funktionsnedsättning"
+
+msgid "1. House"
+msgstr "1. Hus"
+
+msgid "Dwelling house"
+msgstr "Bostadshus"
 
 msgid "2. Family"
 msgstr "2. Familj"
 
+msgid "Family or household"
+msgstr "Familj eller hushåll"
+
 msgid "3. Name"
 msgstr "3. Namn"
 
+msgid "Name of each person in family"
+msgstr "Namn på varje person i familjen"
+
+msgid "5. Relation to head of family"
+msgstr "5. Relation till familjeöverhuvudet"
+
+msgid "6. Single, married, widowed, divorced or legally separated"
+msgstr "6. Ogift, gift, änka/änkling, frånskild eller hemskild"
+
+msgid "7. Month of birth"
+msgstr "7. Födelsemånad"
+
+msgid "8. Age at last birthday"
+msgstr "8. Ålder vid senaste födelsedagen"
+
+msgid "9. Country or place of birth"
+msgstr "9. Födelseland eller födelseort"
+
+msgid "10. Racial or tribal origin"
+msgstr "10. Ursprung enligt folkräkningens ras- eller stamindelning"
+
+msgid "11. Religion"
+msgstr "11. Religion"
+
+msgid "12. Months at school in 1910"
+msgstr "12. Antal månader i skolan 1910"
+
+msgid "13. Can Read"
+msgstr "13. Kan läsa"
+
+msgid "14. Can Write"
+msgstr "14. Kan skriva"
+
+msgid "15. Language commonly spoken"
+msgstr "15. Språk som vanligen talas"
+
+msgid ""
+"16. Infirmities: a. blind; b. deaf and dumb; c. idotic or silly; d. crazy or "
+"lunatic"
+msgstr ""
+"16. Funktionsnedsättningar: a. blind, b. döv utan talförmåga, c. uppgiven "
+"intellektuell funktionsnedsättning, d. uppgiven psykisk sjukdom"
+
+msgid "1. Dwelling House"
+msgstr "1. Bostadshus"
+
+msgid "2. Family, Household or Institution"
+msgstr "2. Familj, hushåll eller institution"
+
+msgid "3. Name of each person in family, household or institution"
+msgstr "3. Namn på varje person i familjen, hushållet eller institutionen"
+
+msgid "MilitaryService"
+msgstr "Militärtjänst"
+
+msgid "4. Military Service"
+msgstr "4. Militärtjänst"
+
+msgid "5. Place of Habitation: Township"
+msgstr "5. Bostadsort: lantmäteridistrikt (township)"
+
+msgid "6. Place of Habitation: Range"
+msgstr "6. Bostadsort: kolumn i lantmäteriets rutnät (range)"
+
+msgid "7. Place of Habitation: Meridian"
+msgstr "7. Bostadsort: meridian"
+
+msgid "8. Place of Habitation: Municipality"
+msgstr "8. Bostadsort: kommun"
+
+msgid "9. Relationship to head of family or household"
+msgstr "9. Relation till familjeöverhuvudet eller hushållsföreståndaren"
+
+msgid "10. Sex"
+msgstr "10. Kön"
+
+msgid "11. Single, married, widowed, divorced or legally separated"
+msgstr "11. Ogift, gift, änka/änkling, frånskild eller hemskild"
+
+msgid "12. Age at last birthday"
+msgstr "12. Ålder vid senaste födelsedagen"
+
+msgid "13. Country or place of birth"
+msgstr "13. Födelseland eller födelseort"
+
+msgid "14. Religion"
+msgstr "14. Religion"
+
+msgid "15. Year of immigration to Canada"
+msgstr "15. Invandringsår till Kanada"
+
+msgid "16. Year of naturalization"
+msgstr "16. År för naturalisation"
+
+msgid "17. Nationality"
+msgstr "17. Nationalitet"
+
+msgid "18. Race or tribal origin"
+msgstr "18. Ursprung enligt folkräkningens ras- eller stamindelning"
+
+msgid "19. Can speak English"
+msgstr "19. Kan tala engelska"
+
+msgid "20. Can speak French"
+msgstr "20. Kan tala franska"
+
+msgid "OtherLanguage"
+msgstr "Annat språk"
+
+msgid "21. Other language spoken as mother tongue"
+msgstr "21. Annat språk som talas som modersmål"
+
+msgid "22. Can Read"
+msgstr "22. Kan läsa"
+
+msgid "23. Can Write"
+msgstr "23. Kan skriva"
+
+msgid "24. Chief occupation or trade"
+msgstr "24. Huvudsakligt yrke eller näringsfång"
+
+msgid "25. Employer, \"E\", Employee, \"W\""
+msgstr "25. Arbetsgivare (E) eller löntagare (W)"
+
+msgid "EmploymentPlace"
+msgstr "Arbetsplats"
+
+msgid "26. State where person is employed"
+msgstr "26. Ange personens arbetsplats"
+
 msgid "NARA publication"
 msgstr "NARA-publikation"
+
+msgid "Roll No."
+msgstr "Rullnummer"
 
 msgid "Page No."
 msgstr "Sida nr."
@@ -909,41 +2012,422 @@ msgstr "Sida nr."
 msgid "Sheet No."
 msgstr "Blad nr."
 
+msgid "Minor Civil Division"
+msgstr "Mindre administrativt område (minor civil division)"
+
 msgid "County of"
 msgstr "Län"
+
+msgid "District (or Territory) of"
+msgstr "Distrikt eller territorium"
+
+msgid "Free white males 16 & up"
+msgstr "Fria vita pojkar och män, 16 år och äldre"
+
+msgid "Free white males under 16"
+msgstr "Fria vita pojkar, under 16 år"
+
+msgid "Free white females"
+msgstr "Fria vita kvinnor och flickor"
 
 msgid "All other free persons"
 msgstr "Alla andra fria personer"
 
+msgid "Slaves"
+msgstr "Förslavade personer"
+
 msgid "Enumeration Date"
 msgstr "Uppräkning datum"
+
+msgid "Free white males under 10"
+msgstr "Fria vita pojkar, under 10 år"
+
+msgid "Free white males 10-15"
+msgstr "Fria vita pojkar, 10–15 år"
+
+msgid "Free white males 16-25"
+msgstr "Fria vita pojkar och män, 16–25 år"
+
+msgid "Free white males 26-44"
+msgstr "Fria vita män, 26–44 år"
+
+msgid "Free white males 45 and over"
+msgstr "Fria vita män, 45 år och äldre"
+
+msgid "Free white females under 10"
+msgstr "Fria vita flickor, under 10 år"
+
+msgid "Free white females 10-15"
+msgstr "Fria vita flickor, 10–15 år"
+
+msgid "Free white females 16-25"
+msgstr "Fria vita flickor och kvinnor, 16–25 år"
+
+msgid "Free white females 26-44"
+msgstr "Fria vita kvinnor, 26–44 år"
+
+msgid "Free white females 45 and over"
+msgstr "Fria vita kvinnor, 45 år och äldre"
+
+msgid "Free white males 16-18"
+msgstr "Fria vita pojkar och män, 16–18 år"
+
+msgid "Foreigners not naturalized"
+msgstr "Utlänningar som inte har naturaliserats"
+
+msgid "Persons engaged in Agriculture"
+msgstr "Personer sysselsatta inom jordbruk"
+
+msgid "Persons engaged in Commerce"
+msgstr "Personer sysselsatta inom handel"
+
+msgid "Persons engaged in Manufactures"
+msgstr "Personer sysselsatta inom tillverkning"
 
 msgid "Slave males under 14"
 msgstr "Slavmän under 14 år"
 
+msgid "Slave males 14-25"
+msgstr "Förslavade pojkar och män, 14–25 år"
+
+msgid "Slave males 26-44"
+msgstr "Förslavade män, 26–44 år"
+
+msgid "Slave males 45 and over"
+msgstr "Förslavade män, 45 år och äldre"
+
 msgid "Slave females under 14"
 msgstr "Slavkvinnor under 14 år"
+
+msgid "Slave females 14-25"
+msgstr "Förslavade flickor och kvinnor, 14–25 år"
+
+msgid "Slave females 26-44"
+msgstr "Förslavade kvinnor, 26–44 år"
+
+msgid "Slave females 45 and over"
+msgstr "Förslavade kvinnor, 45 år och äldre"
+
+msgid "Free colored males under 14"
+msgstr "Fria pojkar klassade som ”färgade”, under 14 år"
+
+msgid "Free colored males 14-25"
+msgstr "Fria pojkar och män klassade som ”färgade”, 14–25 år"
+
+msgid "Free colored males 26-44"
+msgstr "Fria män klassade som ”färgade”, 26–44 år"
+
+msgid "Free colored males 45 and over"
+msgstr "Fria män klassade som ”färgade”, 45 år och äldre"
+
+msgid "Free colored females under 14"
+msgstr "Fria flickor klassade som ”färgade”, under 14 år"
+
+msgid "Free colored females 14-25"
+msgstr "Fria flickor och kvinnor klassade som ”färgade”, 14–25 år"
+
+msgid "Free colored females 26-44"
+msgstr "Fria kvinnor klassade som ”färgade”, 26–44 år"
+
+msgid "Free colored females 45 and over"
+msgstr "Fria kvinnor klassade som ”färgade”, 45 år och äldre"
+
+msgid "Free white males under 5"
+msgstr "Fria vita pojkar, under 5 år"
+
+msgid "Free white males 5-9"
+msgstr "Fria vita pojkar, 5–9 år"
+
+msgid "Free white males 10-14"
+msgstr "Fria vita pojkar, 10–14 år"
+
+msgid "Free white males 15-20"
+msgstr "Fria vita pojkar och män, 15–20 år"
+
+msgid "Free white males 20-29"
+msgstr "Fria vita män, 20–29 år"
+
+msgid "Free white males 30-39"
+msgstr "Fria vita män, 30–39 år"
+
+msgid "Free white males 40-49"
+msgstr "Fria vita män, 40–49 år"
+
+msgid "Free white males 50-59"
+msgstr "Fria vita män, 50–59 år"
+
+msgid "Free white males 60-69"
+msgstr "Fria vita män, 60–69 år"
+
+msgid "Free white males 70-79"
+msgstr "Fria vita män, 70–79 år"
+
+msgid "Free white males 80-89"
+msgstr "Fria vita män, 80–89 år"
+
+msgid "Free white males 90-99"
+msgstr "Fria vita män, 90–99 år"
+
+msgid "Free white males 100 and over"
+msgstr "Fria vita män, 100 år och äldre"
+
+msgid "Free white females under 5"
+msgstr "Fria vita flickor, under 5 år"
+
+msgid "Free white females 5-9"
+msgstr "Fria vita flickor, 5–9 år"
+
+msgid "Free white females 10-14"
+msgstr "Fria vita flickor, 10–14 år"
+
+msgid "Free white females 15-20"
+msgstr "Fria vita flickor och kvinnor, 15–20 år"
+
+msgid "Free white females 20-29"
+msgstr "Fria vita kvinnor, 20–29 år"
+
+msgid "Free white females 30-39"
+msgstr "Fria vita kvinnor, 30–39 år"
+
+msgid "Free white females 40-49"
+msgstr "Fria vita kvinnor, 40–49 år"
+
+msgid "Free white females 50-59"
+msgstr "Fria vita kvinnor, 50–59 år"
+
+msgid "Free white females 60-69"
+msgstr "Fria vita kvinnor, 60–69 år"
+
+msgid "Free white females 70-79"
+msgstr "Fria vita kvinnor, 70–79 år"
+
+msgid "Free white females 80-89"
+msgstr "Fria vita kvinnor, 80–89 år"
+
+msgid "Free white females 90-99"
+msgstr "Fria vita kvinnor, 90–99 år"
+
+msgid "Free white females 100 and over"
+msgstr "Fria vita kvinnor, 100 år och äldre"
 
 msgid "Slave males under 10"
 msgstr "Slavmän under 10 år"
 
+msgid "Slave males 10-23"
+msgstr "Förslavade pojkar och män, 10–23 år"
+
+msgid "Slave males 24-35"
+msgstr "Förslavade män, 24–35 år"
+
+msgid "Slave males 36-54"
+msgstr "Förslavade män, 36–54 år"
+
+msgid "Slave males 55-99"
+msgstr "Förslavade män, 55–99 år"
+
+msgid "Slave males 100 and over"
+msgstr "Förslavade män, 100 år och äldre"
+
 msgid "Slave females under 10"
 msgstr "Slavkvinnor under 10 år"
+
+msgid "Slave females 10-23"
+msgstr "Förslavade flickor och kvinnor, 10–23 år"
+
+msgid "Slave females 24-35"
+msgstr "Förslavade kvinnor, 24–35 år"
+
+msgid "Slave females 36-54"
+msgstr "Förslavade kvinnor, 36–54 år"
+
+msgid "Slave females 55-99"
+msgstr "Förslavade kvinnor, 55–99 år"
+
+msgid "Slave females 100 and over"
+msgstr "Förslavade kvinnor, 100 år och äldre"
+
+msgid "Free colored males under 10"
+msgstr "Fria pojkar klassade som ”färgade”, under 10 år"
+
+msgid "Free colored males 10-23"
+msgstr "Fria pojkar och män klassade som ”färgade”, 10–23 år"
+
+msgid "Free colored males 24-35"
+msgstr "Fria män klassade som ”färgade”, 24–35 år"
+
+msgid "Free colored males 36-54"
+msgstr "Fria män klassade som ”färgade”, 36–54 år"
+
+msgid "Free colored males 55-99"
+msgstr "Fria män klassade som ”färgade”, 55–99 år"
+
+msgid "Free colored males 100 and over"
+msgstr "Fria män klassade som ”färgade”, 100 år och äldre"
+
+msgid "Free colored females under 10"
+msgstr "Fria flickor klassade som ”färgade”, under 10 år"
+
+msgid "Free colored females 10-23"
+msgstr "Fria flickor och kvinnor klassade som ”färgade”, 10–23 år"
+
+msgid "Free colored females 24-35"
+msgstr "Fria kvinnor klassade som ”färgade”, 24–35 år"
+
+msgid "Free colored females 36-54"
+msgstr "Fria kvinnor klassade som ”färgade”, 36–54 år"
+
+msgid "Free colored females 55-99"
+msgstr "Fria kvinnor klassade som ”färgade”, 55–99 år"
+
+msgid "Free colored females 100 and over"
+msgstr "Fria kvinnor klassade som ”färgade”, 100 år och äldre"
+
+msgid "White persons deaf/dumb under 14"
+msgstr "Döva vita personer utan talförmåga, under 14 år"
+
+msgid "White persons deaf/dumb 14-24"
+msgstr "Döva vita personer utan talförmåga, 14–24 år"
+
+msgid "White persons deaf/dumb 25 and over"
+msgstr "Döva vita personer utan talförmåga, 25 år och äldre"
 
 msgid "White persons blind"
 msgstr "Vita personer blinda"
 
+msgid "Aliens"
+msgstr "Utländska medborgare"
+
+msgid "Slaves and colored persons deaf/dumb under 14"
+msgstr ""
+"Döva utan talförmåga bland förslavade personer och personer klassade som "
+"”färgade”, under 14 år"
+
+msgid "Slaves and colored persons deaf/dumb 14-24"
+msgstr ""
+"Döva utan talförmåga bland förslavade personer och personer klassade som "
+"”färgade”, 14–24 år"
+
+msgid "Slaves and colored persons deaf/dumb 25 and over"
+msgstr ""
+"Döva utan talförmåga bland förslavade personer och personer klassade som "
+"”färgade”, 25 år och äldre"
+
+msgid "Slaves and colored persons blind"
+msgstr "Blinda bland förslavade personer och personer klassade som ”färgade”"
+
+msgid "Persons employed in Mining"
+msgstr "Personer sysselsatta inom gruvdrift"
+
+msgid "Persons employed in Agriculture"
+msgstr "Personer sysselsatta inom jordbruk"
+
+msgid "Persons employed in Commerce"
+msgstr "Personer sysselsatta inom handel"
+
+msgid "Persons employed in Manufacture and trade"
+msgstr "Personer sysselsatta inom tillverkning och hantverk"
+
+msgid "Persons employed in Navigation of the ocean"
+msgstr "Personer sysselsatta inom sjöfart till havs"
+
+msgid "Persons employed in Navigation of canals, lakes, rivers"
+msgstr "Personer sysselsatta inom sjöfart på kanaler, sjöar och floder"
+
+msgid "Learned professional engineers"
+msgstr "Personer inom akademiska yrken samt ingenjörer"
+
+msgid "Names of pensioners for Revolutionary or military services"
+msgstr ""
+"Namn på personer med pension för tjänstgöring i amerikanska frihetskriget "
+"eller annan militärtjänst"
+
+msgid "Ages"
+msgstr "Åldrar"
+
+msgid "White persons insane and idiots at public charge"
+msgstr ""
+"Vita personer med uppgiven psykisk sjukdom eller intellektuell "
+"funktionsnedsättning som försörjs med allmänna medel"
+
+msgid "White persons insane and idiots at private charge"
+msgstr ""
+"Vita personer med uppgiven psykisk sjukdom eller intellektuell "
+"funktionsnedsättning som försörjs med privata medel"
+
+msgid "Colored persons deaf/dumb"
+msgstr "Döva utan talförmåga bland personer klassade som ”färgade”"
+
 msgid "Colored persons blind"
 msgstr "Färgade personer blinda"
+
+msgid "Colored persons insane and idiots at private charge"
+msgstr ""
+"Personer klassade som ”färgade”, med uppgiven psykisk sjukdom eller "
+"intellektuell funktionsnedsättning, som försörjs med privata medel"
+
+msgid "Colored persons insane and idiots at public charge"
+msgstr ""
+"Personer klassade som ”färgade”, med uppgiven psykisk sjukdom eller "
+"intellektuell funktionsnedsättning, som försörjs med allmänna medel"
+
+msgid "Universities or college"
+msgstr "Universitet eller college"
 
 msgid "Number of students"
 msgstr "Antal elever"
 
+msgid "Academies and Grammar Schools"
+msgstr "Akademier och läroverk"
+
+msgid "No. of scholars"
+msgstr "Antal elever vid läroverken"
+
+msgid "Primary and Common Schools"
+msgstr "Grundläggande skolor och allmänna folkskolor"
+
+msgid "No. of scholars at public charge"
+msgstr "Antal elever vars skolgång bekostas med allmänna medel"
+
+msgid "White persons illiterate over 20"
+msgstr "Vita personer över 20 år som inte kan läsa och skriva"
+
+msgid "State of"
+msgstr "Delstat"
+
+msgid "Line No."
+msgstr "Radnummer"
+
 msgid "Family No."
 msgstr "Familj nr."
 
+msgid "Value of real estate"
+msgstr "Fastighetsvärde"
+
 msgid "Place of birth"
 msgstr "Födelseort"
+
+msgid "Married within the year"
+msgstr "Ingått äktenskap under året"
+
+msgid "Attended school within the year"
+msgstr "Gått i skolan under året"
+
+msgid "Illiterate and over 20"
+msgstr "Över 20 år och kan inte läsa och skriva"
+
+msgid "Deaf, dumb, blind, insane, idiotic, pauper or convict"
+msgstr ""
+"Angiven kategori: döv, utan talförmåga, blind, psykiskt sjuk, intellektuell "
+"funktionsnedsättning, fattighjon eller straffånge"
+
+msgid "Production of Agriculture in"
+msgstr "Jordbruksproduktion i"
+
+msgid "in the County of"
+msgstr "i countyt"
+
+msgid "Owner, Agent, or Manager"
+msgstr "Ägare, ombud eller förvaltare"
 
 msgid "Acres Improved"
 msgstr "Åkrar förbättrade"
@@ -951,44 +2435,652 @@ msgstr "Åkrar förbättrade"
 msgid "Acres Unimproved"
 msgstr "Åkrar oförbättrade"
 
+msgid "Cash Value of Farm"
+msgstr "Gårdens kontantvärde"
+
+msgid "Value of Farming Implements and Machinery"
+msgstr "Värdet av jordbruksredskap och maskiner"
+
+msgid "Asses and Mules"
+msgstr "Åsnor och mulor"
+
+msgid "Working Oxen"
+msgstr "Dragoxar"
+
 msgid "Other Cattle"
 msgstr "Andra nötkreatur"
+
+msgid "Swine"
+msgstr "Svin"
+
+msgid "Value of Live Stock"
+msgstr "Kreaturens värde"
+
+msgid "Wheat"
+msgstr "Vete"
 
 msgid "Indian Corn"
 msgstr "Indianska majs"
 
+msgid "Oats"
+msgstr "Havre"
+
+msgid "Rice"
+msgstr "Ris"
+
+msgid "Tobacco"
+msgstr "Tobak"
+
+msgid "Ginned Cotton"
+msgstr "Rensad bomull"
+
+msgid "Wool"
+msgstr "Ull"
+
 msgid "Peas and Beans"
 msgstr "Ärtor och bönor"
+
+msgid "Irish Potatoes"
+msgstr "Potatis"
+
+msgid "Sweet Potatoes"
+msgstr "Sötpotatis"
+
+msgid "Barley"
+msgstr "Korn"
+
+msgid "Buckwheat"
+msgstr "Bovete"
+
+msgid "Value of Orchard Products"
+msgstr "Värdet av fruktodlingens produkter"
+
+msgid "Wine"
+msgstr "Vin"
+
+msgid "Value of Market Gardens"
+msgstr "Handelsodlingarnas värde"
+
+msgid "Butter"
+msgstr "Smör"
+
+msgid "Cheese"
+msgstr "Ost"
+
+msgid "Hay"
+msgstr "Hö"
+
+msgid "Clover Seed"
+msgstr "Klöverfrö"
+
+msgid "Other Grass Seeds"
+msgstr "Andra gräsfrön"
+
+msgid "Hops"
+msgstr "Humle"
+
+msgid "Hemp Dew Rotted"
+msgstr "Daggrötad hampa"
+
+msgid "Hemp Water Rotted"
+msgstr "Vattenrötad hampa"
+
+msgid "Flax"
+msgstr "Lin"
+
+msgid "Flaxseed"
+msgstr "Linfrö"
+
+msgid "Silk Cocoons"
+msgstr "Silkesmaskskokonger"
+
+msgid "Maple Sugar"
+msgstr "Lönnsocker"
+
+msgid "Cane Sugar"
+msgstr "Rörsocker"
+
+msgid "Molasses"
+msgstr "Melass"
+
+msgid "Beeswax"
+msgstr "Bivax"
+
+msgid "Value of Homemade Manufactures"
+msgstr "Värdet av hemmaproducerade varor"
+
+msgid "Value of Animals Slaughtered"
+msgstr "Värdet av slaktade djur"
+
+msgid "Post Office"
+msgstr "Postkontor"
 
 msgid "Value of personal estate"
 msgstr "Värdet av personlig egendom"
 
+msgid "Live Stock June 1, 1860"
+msgstr "Kreatur den 1 juni 1860"
+
+msgid "Produce during the year ending June 1, 1860"
+msgstr "Produktion under året som slutade den 1 juni 1860"
+
+msgid "Wheat, bushels of"
+msgstr "Vete (bushel)"
+
+msgid "Rye, bushels of"
+msgstr "Råg (bushel)"
+
+msgid "Indian Corn, bushels of"
+msgstr "Majs (bushel)"
+
+msgid "Oats, bushels of"
+msgstr "Havre (bushel)"
+
+msgid "Rice, pounds of"
+msgstr "Ris (lb)"
+
+msgid "Tobacco, pounds of"
+msgstr "Tobak (lb)"
+
+msgid "Ginned Cotton, bales of 400 lbs."
+msgstr "Rensad bomull (balar om 400 lb)."
+
+msgid "Wool, pounds of"
+msgstr "Ull (lb)"
+
+msgid "Peas and Beans, bushels of"
+msgstr "Ärter och bönor (bushel)"
+
+msgid "Irish Potatoes, bushels of"
+msgstr "Potatis (bushel)"
+
+msgid "Sweet Potatoes, bushels of"
+msgstr "Sötpotatis (bushel)"
+
+msgid "Barley, bushels of"
+msgstr "Korn (bushel)"
+
+msgid "Buckwheat, bushels of"
+msgstr "Bovete (bushel)"
+
+msgid "Value of Orchard Products in $"
+msgstr "Värdet av fruktodlingens produkter i dollar ($)"
+
+msgid "Wine, gallons of"
+msgstr "Vin (US-gallon)"
+
+msgid "Value of products of market gardens"
+msgstr "Värdet av produkter från handelsodlingar"
+
+msgid "Butter, pounds of"
+msgstr "Smör (lb)"
+
+msgid "Cheese, pounds of"
+msgstr "Ost (lb)"
+
+msgid "Hay, tons of"
+msgstr "Hö (amerikanska ton)"
+
+msgid "Clover Seed, bushels of"
+msgstr "Klöverfrö (bushel)"
+
+msgid "Other Grass Seeds, bushels of"
+msgstr "Andra gräsfrön (bushel)"
+
+msgid "Hops, pounds of"
+msgstr "Humle (lb)"
+
+msgid "Hemp Dew Rotted, tons of"
+msgstr "Daggrötad hampa (amerikanska ton)"
+
+msgid "Hemp Water Rotted, tons of"
+msgstr "Vattenrötad hampa (amerikanska ton)"
+
+msgid "Flax, pounds of"
+msgstr "Lin (lb)"
+
+msgid "Flaxseed, bushels of"
+msgstr "Linfrö (bushel)"
+
+msgid "Silk Cocoons, pounds of"
+msgstr "Silkesmaskskokonger (lb)"
+
 msgid "Maple Sugar, pounds of"
 msgstr "Lönnsocker, pounds av"
+
+msgid "Cane sugar, hogshead of 1,000 pounds"
+msgstr "Rörsocker (hogsheadfat om 1 000 lb)"
+
+msgid "Molasses, gallons of"
+msgstr "Melass (US-gallon)"
+
+msgid "Beeswax, pounds of"
+msgstr "Bivax (lb)"
+
+msgid "Honey, pounds of"
+msgstr "Honung (lb)"
+
+msgid "Value of home-made manufactures"
+msgstr "Värdet av hemmaproducerade varor"
+
+msgid "Persons who Died during the Year ending 1 June 1860 in"
+msgstr "Personer som avled under året som slutade den 1 juni 1860 i"
+
+msgid "Free or slave"
+msgstr "Fri eller förslavad"
+
+msgid "Married or widowed"
+msgstr "Gift eller änka/änkling"
+
+msgid "Month in which person died"
+msgstr "Dödsmånad"
+
+msgid "Cause of death"
+msgstr "Dödsorsak"
 
 msgid "Number of days ill"
 msgstr "Antal sjukdagar"
 
+msgid "Father of foreign birth"
+msgstr "Far född utomlands"
+
+msgid "Mother of foreign birth"
+msgstr "Mor född utomlands"
+
+msgid "Month, if born within the year"
+msgstr "Födelsemånad, om född under året"
+
+msgid "Month, if married within the year"
+msgstr "Vigselmånad, om gift under året"
+
+msgid "Cannot read"
+msgstr "Kan inte läsa"
+
+msgid "Cannot write"
+msgstr "Kan inte skriva"
+
+msgid "Deaf, dumb, blind, insane or idiotic"
+msgstr ""
+"Angiven kategori: döv, utan talförmåga, blind, psykiskt sjuk eller "
+"intellektuell funktionsnedsättning"
+
+msgid "Male citizen 21 and over"
+msgstr "Manliga medborgare som fyllt 21 år"
+
+msgid ""
+"Male citizen 21 and over where right to vote is denied on grounds other than "
+"rebellion or other crime"
+msgstr ""
+"Manliga medborgare som fyllt 21 år och saknar rösträtt av andra skäl än "
+"uppror eller annat brott"
+
+msgid "Supervisor's Dist. No."
+msgstr "Tillsynsdistriktets nummer"
+
+msgid "Enumeration Dist. No."
+msgstr "Folkräkningsdistriktets nummer"
+
+msgid "Month, if born within the census year"
+msgstr "Födelsemånad, om född under folkräkningsåret"
+
 msgid "Relationship to head"
 msgstr "Släktskap till huvud"
+
+msgid "Single"
+msgstr "Ogift"
 
 msgid "Widowed, divorced"
 msgstr "Änka/änkling, frånskild"
 
+msgid "Married during the census year"
+msgstr "Ingått äktenskap under folkräkningsåret"
+
+msgid "Number of months unemployed during the census year"
+msgstr "Antal månader utan arbete under folkräkningsåret"
+
 msgid "Illness on day of enumeration"
 msgstr "Sjukdom på uppräkningsdagen"
+
+msgid "Deaf and dumb"
+msgstr "Döv utan talförmåga"
+
+msgid "Insane"
+msgstr "Uppges ha en psykisk sjukdom"
+
+msgid "Maimed, crippled, bedridden, or otherwise disabled"
+msgstr ""
+"Lemstympad, rörelsehindrad, sängliggande eller med annan funktionsnedsättning"
+
+msgid "Attended school within the census year"
+msgstr "Gått i skolan under folkräkningsåret"
+
+msgid "Place of birth of father"
+msgstr "Faderns födelseort"
+
+msgid "Place of birth of mother"
+msgstr "Moderns födelseort"
 
 msgid "Owner"
 msgstr "Ägare"
 
+msgid "Rents for fixed money"
+msgstr "Arrenderar mot en fast avgift"
+
+msgid "Rents for share of products"
+msgstr "Arrenderar mot en andel av avkastningen"
+
+msgid "Acres Tilled"
+msgstr "Brukad åkerareal (acres)"
+
+msgid "Acres Permanent Meadows, Pastures, Orchards, Vineyards"
+msgstr ""
+"Areal med permanenta ängar, betesmarker, fruktodlingar och vingårdar (acres)"
+
+msgid "Acres Woodland and forest"
+msgstr "Skogsareal (acres)"
+
+msgid "Acres Other unimproved land"
+msgstr "Annan ouppodlad mark (acres)"
+
+msgid "Value of Farm"
+msgstr "Gårdens värde"
+
+msgid "Value of Implements and Machinery"
+msgstr "Värdet av redskap och maskiner"
+
+msgid "Cost of building and repairing fences in 1879"
+msgstr "Kostnad för att bygga och reparera stängsel 1879"
+
+msgid "Cost of Fertilizers purchased in 1879"
+msgstr "Kostnad för inköpta gödselmedel 1879"
+
+msgid "Farm Labor Hiring 1879"
+msgstr "Lönekostnad för anställd arbetskraft på gården 1879"
+
+msgid "Weeks hired labor in 1879"
+msgstr "Antal arbetsveckor för anställd arbetskraft 1879"
+
+msgid "Estimated value of all farm productions for 1879"
+msgstr "Uppskattat värde av gårdens hela produktion 1879"
+
+msgid "Acreage Grass Lands Mown in 1879"
+msgstr "Areal gräsmark som slogs 1879 (acres)"
+
+msgid "Acreage Grass Lands Not Mown in 1879"
+msgstr "Areal gräsmark som inte slogs 1879 (acres)"
+
+msgid "Tons Hay Harvested in 1879"
+msgstr "Höskörd 1879 (amerikanska ton)"
+
+msgid "Bushels Clover Seed Harvested in 1879"
+msgstr "Skörd av klöverfrö 1879 (bushel)"
+
+msgid "Bushels Grass Seed Harvested in 1879"
+msgstr "Skörd av gräsfrö 1879 (bushel)"
+
 msgid "Horses on hand"
 msgstr "Hästar till hands"
+
+msgid "Mules and Asses on hand"
+msgstr "Antal mulor och åsnor på gården"
+
+msgid "Working Oxen on hand"
+msgstr "Antal dragoxar på gården"
+
+msgid "Milch Cows on hand"
+msgstr "Antal mjölkkor på gården"
+
+msgid "Other Cattle on hand"
+msgstr "Antal övriga nötkreatur på gården"
+
+msgid "Calves Dropped in 1879"
+msgstr "Antal kalvar födda 1879"
+
+msgid "Cattle Purchased in 1879"
+msgstr "Antal inköpta nötkreatur 1879"
+
+msgid "Cattle Sold living in 1879"
+msgstr "Antal levande nötkreatur sålda 1879"
+
+msgid "Cattle Slaughtered in 1879"
+msgstr "Antal slaktade nötkreatur 1879"
+
+msgid "Cattle Died, strayed, or stolen in 1879"
+msgstr "Antal nötkreatur som dog, försvann eller stals 1879"
+
+msgid "Gallons Milk Sold or sent to butter or cheese factories in 1879"
+msgstr ""
+"Mjölk som såldes eller skickades till smör- eller osttillverkning 1879 (US-"
+"gallon)"
+
+msgid "Pounds Butter made on farm in 1879"
+msgstr "Smör tillverkat på gården 1879 (lb)"
+
+msgid "Pounds Cheese made on farm in 1879"
+msgstr "Ost tillverkad på gården 1879 (lb)"
+
+msgid "Sheep on hand"
+msgstr "Antal får på gården"
+
+msgid "Lambs Dropped in 1879"
+msgstr "Antal lamm födda 1879"
+
+msgid "Sheep and Lambs Purchased in 1879"
+msgstr "Antal inköpta får och lamm 1879"
+
+msgid "Sheep and Lambs Sold living in 1879"
+msgstr "Antal levande får och lamm sålda 1879"
+
+msgid "Sheep and Lambs Slaughtered in 1879"
+msgstr "Antal slaktade får och lamm 1879"
+
+msgid "Sheep and Lambs Killed by dogs in 1879"
+msgstr "Antal får och lamm dödade av hundar 1879"
+
+msgid "Sheep and Lambs Died of Disease in 1879"
+msgstr "Antal får och lamm som dog av sjukdom 1879"
+
+msgid "Sheep and Lambs Died of stress or weather in 1879"
+msgstr ""
+"Antal får och lamm som dog av påfrestningar eller väderförhållanden 1879"
+
+msgid "Number of Fleece, Spring 1880"
+msgstr "Antal klippta ullfällar våren 1880"
+
+msgid "Pounds Wool, Spring 1880"
+msgstr "Ull våren 1880 (lb)"
 
 msgid "Swine on hand"
 msgstr "Svin till hands"
 
+msgid "Barnyard Poultry on hand"
+msgstr "Antal höns på gården"
+
+msgid "Other Poultry on hand"
+msgstr "Antal övriga fjäderfän på gården"
+
+msgid "Dozen eggs produced in 1879"
+msgstr "Äggproduktion 1879 (dussin)"
+
+msgid "Acres Barley in 1879"
+msgstr "Kornareal 1879 (acres)"
+
+msgid "Bushels Barley in 1879"
+msgstr "Kornskörd 1879 (bushel)"
+
+msgid "Acres Buckwheat in 1879"
+msgstr "Boveteareal 1879 (acres)"
+
+msgid "Bushels Buckwheat in 1879"
+msgstr "Boveteskörd 1879 (bushel)"
+
+msgid "Acres Indian Corn in 1879"
+msgstr "Majsareal 1879 (acres)"
+
+msgid "Bushels Indian Corn in 1879"
+msgstr "Majsskörd 1879 (bushel)"
+
+msgid "Acres Oats in 1879"
+msgstr "Havreareal 1879 (acres)"
+
+msgid "Bushels Oats in 1879"
+msgstr "Havreskörd 1879 (bushel)"
+
+msgid "Acres Rye in 1879"
+msgstr "Rågareal 1879 (acres)"
+
+msgid "Bushels Rye in 1879"
+msgstr "Rågskörd 1879 (bushel)"
+
+msgid "Acres Wheat in 1879"
+msgstr "Veteareal 1879 (acres)"
+
+msgid "Bushels Wheat in 1879"
+msgstr "Veteskörd 1879 (bushel)"
+
+msgid "Bushels Canadian Peas in 1879"
+msgstr "Skörd av kanadensiska ärter 1879 (bushel)"
+
+msgid "Bushels Beans in 1879"
+msgstr "Bönskörd 1879 (bushel)"
+
+msgid "Acres Flax in 1879"
+msgstr "Linareal 1879 (acres)"
+
+msgid "Bushels Flax Sued in 1879"
+msgstr "Linfröskörd 1879 (bushel)"
+
+msgid "Tons Flax Straw in 1879"
+msgstr "Linhalm 1879 (amerikanska ton)"
+
+msgid "Pounds Flax Fiber in 1879"
+msgstr "Linfiber 1879 (lb)"
+
+msgid "Acres Hemp in 1879"
+msgstr "Hampareal 1879 (acres)"
+
+msgid "Tons Hemp in 1879"
+msgstr "Hampaskörd 1879 (amerikanska ton)"
+
+msgid "Acres Sorghum in 1879"
+msgstr "Sorghumareal 1879 (acres)"
+
+msgid "Pounds Sorghum Sugar in 1879"
+msgstr "Sorghumsocker 1879 (lb)"
+
+msgid "Gallons Sorghum Molasses in 1879"
+msgstr "Sorghummelass 1879 (US-gallon)"
+
+msgid "Pounds Maple Sugar in 1879"
+msgstr "Lönnsocker 1879 (lb)"
+
+msgid "Gallons Maple Molasses in 1879"
+msgstr "Lönnmelass 1879 (US-gallon)"
+
+msgid "Acres Broom Corn in 1879"
+msgstr "Areal med kvastsorghum 1879 (acres)"
+
+msgid "Pounds Broom Corn in 1879"
+msgstr "Skörd av kvastsorghum 1879 (lb)"
+
+msgid "Acres Hops in 1879"
+msgstr "Humleareal 1879 (acres)"
+
+msgid "Pounds Hops in 1879"
+msgstr "Humleskörd 1879 (lb)"
+
+msgid "Acres Potatoes (Irish) in 1879"
+msgstr "Areal med vanlig potatis 1879 (acres)"
+
+msgid "Bushels Potatoes (Irish) in 1879"
+msgstr "Skörd av vanlig potatis 1879 (bushel)"
+
+msgid "Acres Potatoes (Sweet) in 1879"
+msgstr "Sötpotatisareal 1879 (acres)"
+
+msgid "Bushels Potatoes (Sweet) in 1879"
+msgstr "Sötpotatisskörd 1879 (bushel)"
+
+msgid "Acres Tobacco in 1879"
+msgstr "Tobaksareal 1879 (acres)"
+
+msgid "Pounds Tobacco in 1879"
+msgstr "Tobaksskörd 1879 (lb)"
+
+msgid "Acres Apple Orchards in 1879"
+msgstr "Äppelodlingarnas areal 1879 (acres)"
+
+msgid "Number of Bearing Apple Trees in 1879"
+msgstr "Antal fruktbärande äppelträd 1879"
+
+msgid "Bushels Apples in 1879"
+msgstr "Äppelskörd 1879 (bushel)"
+
+msgid "Acres Peach Orchards in 1879"
+msgstr "Persikoodlingarnas areal 1879 (acres)"
+
+msgid "Number of Bearing Peach Trees in 1879"
+msgstr "Antal fruktbärande persikoträd 1879"
+
+msgid "Bushels Peaches in 1879"
+msgstr "Persikoskörd 1879 (bushel)"
+
+msgid "Total value of Orchard Products Sold or Consumed in 1879"
+msgstr "Sammanlagt värde av sålda eller förbrukade fruktodlingsprodukter 1879"
+
+msgid "Acres Nurseries"
+msgstr "Plantskolornas areal (acres)"
+
+msgid "Value of Nursery Products Sold"
+msgstr "Värdet av sålda plantskoleprodukter"
+
+msgid "Acres Vineyards"
+msgstr "Vinodlingarnas areal (acres)"
+
+msgid "Grapes sold in 1879"
+msgstr "Vindruvor sålda 1879"
+
+msgid "Wine made in 1879"
+msgstr "Vin framställt 1879"
+
+msgid "Value of Market Garden Produce Sold in 1879"
+msgstr "Värdet av sålda produkter från handelsträdgårdar 1879"
+
+msgid "Pounds Honey in 1879"
+msgstr "Honung 1879 (lb)"
+
+msgid "Pounds Beeswax in 1879"
+msgstr "Bivax 1879 (lb)"
+
+msgid "Cords of Wood cut in 1879"
+msgstr "Avverkad ved 1879 (cord)"
+
+msgid "Value of forest products sold or consumed in 1879"
+msgstr "Värdet av sålda eller förbrukade skogsprodukter 1879"
+
+msgid "Street and No."
+msgstr "Gata och husnummer"
+
+msgid "Ward"
+msgstr "Stadsdistrikt"
+
+msgid "Veteran of Civil War or widow of a veteran"
+msgstr "Veteran från amerikanska inbördeskriget eller änka efter en veteran"
+
+msgid "Single, married, widowed or divorced"
+msgstr "Ogift, gift, änka/änkling eller frånskild"
+
+msgid "Mother of how many children and number of children living"
+msgstr "Antal barn som modern fött och antal barn som ännu lever"
+
 msgid "Number of years in US"
 msgstr "Antal år i USA"
+
+msgid "Naturalized"
+msgstr "Naturaliserad"
+
+msgid "Naturalization papers taken out"
+msgstr "Har tagit ut medborgarskapshandlingar"
 
 msgid "Able to read"
 msgstr "Läskunnig"
@@ -996,8 +3088,35 @@ msgstr "Läskunnig"
 msgid "Able to write"
 msgstr "Skrivkunnig"
 
+msgid "Able to speak English; if not, the language spoken"
+msgstr "Kan personen tala engelska? Ange annars vilket språk personen talar"
+
+msgid "Suffering from disease"
+msgstr "Sjukdom som personen lider av"
+
+msgid "Whether defective and name of defect"
+msgstr "Har personen en funktionsnedsättning och i så fall vilken?"
+
+msgid "Prisoner, convict, homeless child or pauper"
+msgstr "Fånge, straffånge, hemlöst barn eller fattighjon"
+
+msgid "Supplemental schedule and page"
+msgstr "Tilläggsformulär och sida"
+
+msgid "Supervisor's District No."
+msgstr "Tillsynsdistriktets nummer"
+
+msgid "Enumeration District No."
+msgstr "Folkräkningsdistriktets nummer"
+
 msgid "Rank"
 msgstr "Rang"
+
+msgid "Company"
+msgstr "Kompani"
+
+msgid "Regiment/Vessel"
+msgstr "Regemente/fartyg"
 
 msgid "Date Enlisted"
 msgstr "Datum för värvning"
@@ -1005,11 +3124,44 @@ msgstr "Datum för värvning"
 msgid "Date Discharged"
 msgstr "Datum urladdat"
 
+msgid "Length of Service"
+msgstr "Tjänstgöringstid"
+
+msgid "Disability Incurred"
+msgstr "Funktionsnedsättning som uppkom under tjänstgöringen"
+
+msgid "State (or Territory) of"
+msgstr "Delstat (eller territorium)"
+
+msgid "Division of County"
+msgstr "Del av county"
+
+msgid "Name of Institution"
+msgstr "Institutionens namn"
+
+msgid "City, Town, Village"
+msgstr "Stad, mindre stad eller by"
+
+msgid "Ward of city"
+msgstr "Stadsdistrikt"
+
 msgid "Street Address"
 msgstr "Gatuadress"
 
 msgid "Relation to head"
 msgstr "Släktskap till huvud"
+
+msgid "Month of birth"
+msgstr "Födelsemånad"
+
+msgid "Year of birth"
+msgstr "Födelseår"
+
+msgid "Years of present marriage"
+msgstr "Antal år i nuvarande äktenskap"
+
+msgid "Mother of how many children"
+msgstr "Antal barn som modern fött"
 
 msgid "Number of children living"
 msgstr "Antal barn som lever"
@@ -1017,11 +3169,83 @@ msgstr "Antal barn som lever"
 msgid "Year of immigration"
 msgstr "År för immigration"
 
+msgid "Months not employed"
+msgstr "Antal månader utan arbete"
+
+msgid "Attended school"
+msgstr "Gick i skolan"
+
+msgid "Can read"
+msgstr "Kan läsa"
+
+msgid "Can write"
+msgstr "Kan skriva"
+
+msgid "Can speak English"
+msgstr "Kan tala engelska"
+
+msgid "Home owned or rented"
+msgstr "Ägd eller hyrd bostad"
+
+msgid "Owned free or mortgaged"
+msgstr "Obelånad eller intecknad"
+
+msgid "Farm or house"
+msgstr "Gård eller hus"
+
 msgid "Number of farm schedule"
 msgstr "Antal gårdsschema"
 
+msgid "Naturalized or alien"
+msgstr "Naturaliserad eller utländsk medborgare"
+
+msgid "Able to speak English; if not, language spoken"
+msgstr "Kan personen tala engelska? Ange annars vilket språk personen talar"
+
+msgid "Nature of industry"
+msgstr "Näringsgren"
+
+msgid "Employer, employee or working on own account"
+msgstr "Arbetsgivare, anställd eller egenföretagare"
+
+msgid "Out of work"
+msgstr "Arbetslös"
+
+msgid "Weeks out of work in 1909"
+msgstr "Antal veckor utan arbete 1909"
+
+msgid "Attended school since Sept. 1, 1909"
+msgstr "Gått i skolan sedan den 1 september 1909"
+
+msgid "Civil War veteran"
+msgstr "Veteran från amerikanska inbördeskriget"
+
+msgid "If owned, free or mortgaged"
+msgstr "Om bostaden ägs, är den obelånad eller intecknad?"
+
+msgid "Year of naturalization"
+msgstr "År för naturalisation"
+
+msgid "Attended school since Sept. 1, 1919"
+msgstr "Gått i skolan sedan den 1 september 1919"
+
+msgid "Mother tongue"
+msgstr "Modersmål"
+
+msgid "Father mother tongue"
+msgstr "Faderns modersmål"
+
+msgid "Mother's mother tongue"
+msgstr "Moderns modersmål"
+
+msgid "Able to speak English"
+msgstr "Kan tala engelska"
+
 msgid "Industry"
 msgstr "Industri"
+
+msgid "Employer, worker or working on own account"
+msgstr "Arbetsgivare, anställd eller egenföretagare"
 
 msgid "Incorporated place"
 msgstr "Inbyggd plats"
@@ -1029,8 +3253,14 @@ msgstr "Inbyggd plats"
 msgid "Unincorporated place"
 msgstr "Ej införlivad plats"
 
+msgid "Value of home or monthly rental"
+msgstr "Bostadens värde eller månadshyra"
+
 msgid "Radio set"
 msgstr "Radioapparat"
+
+msgid "Farm?"
+msgstr "Jordbruk?"
 
 msgid "Marital condition"
 msgstr "Äktenskapligt tillstånd"
@@ -1038,26 +3268,382 @@ msgstr "Äktenskapligt tillstånd"
 msgid "Age at first marriage"
 msgstr "Ålder vid första äktenskapet"
 
+msgid "Attended school since Sept. 1, 1929"
+msgstr "Gått i skolan sedan den 1 september 1929"
+
+msgid "Able to read and write"
+msgstr "Kan läsa och skriva"
+
+msgid "Language before coming to US"
+msgstr "Språk före ankomsten till USA"
+
+msgid "Class of worker"
+msgstr "Ställning i yrket"
+
+msgid "Employed"
+msgstr "Anställd"
+
+msgid "Line number for unemployed"
+msgstr "Radnummer för arbetslös person"
+
+msgid "Veteran"
+msgstr "Veteran"
+
+msgid "What war"
+msgstr "Vilket krig"
+
+msgid "Home Owned/Rented"
+msgstr "Ägd eller hyrd bostad"
+
+msgid "Home value/monthly rental"
+msgstr "Bostadens värde/månadshyra"
+
 msgid "Color/Race"
 msgstr "Färg/ras"
+
+msgid "Age at Last Birthday"
+msgstr "Ålder vid senaste födelsedagen"
 
 msgid "Marital Status"
 msgstr "Civilstånd"
 
+msgid "Attended school/college since March 1, 1940"
+msgstr "Gått i skolan eller på college sedan den 1 mars 1940"
+
+msgid "Highest grade completed"
+msgstr "Högsta avslutade årskurs"
+
+msgid "Citizenship if foreign born"
+msgstr "Medborgarskap för utrikes född"
+
+msgid "City (April 1, 1935)"
+msgstr "Stad den 1 april 1935"
+
+msgid "State (Territory/Country)"
+msgstr "Delstat (territorium/land)"
+
+msgid "On a Farm (Y/N)"
+msgstr "På en gård (Y/N)"
+
+msgid "At Work during week March 24-30"
+msgstr "I arbete under veckan 24–30 mars"
+
+msgid "public Emergency Work?"
+msgstr "Offentligt nödhjälpsarbete?"
+
+msgid "Seeking work?"
+msgstr "Arbetssökande?"
+
+msgid "Have a Job?"
+msgstr "Har ett arbete?"
+
+msgid "housework (H), school (S), unable to work (U) or other (Ot)"
+msgstr "Hushållsarbete (H), skolgång (S), arbetsoförmögen (U) eller annat (Ot)"
+
+msgid "# hours worked during week March 24-30, 1940"
+msgstr "Antal arbetade timmar under veckan 24–30 mars 1940"
+
+msgid "Weeks unemployed up to March 30, 1940"
+msgstr "Antal veckor utan arbete fram till den 30 mars 1940"
+
+msgid "# weeks worked in 1939"
+msgstr "Antal arbetsveckor 1939"
+
+msgid "Amount of money, wages, salary in 1939"
+msgstr "Löneinkomst 1939"
+
+msgid "Income of more than $50 from other sources?"
+msgstr "Inkomst över 50 dollar från andra källor?"
+
 msgid "Number of Farm Schedule"
 msgstr "Antal gårdsschema"
+
+msgid "Veteran?"
+msgstr "Veteran?"
+
+msgid "If child, veteran-father dead?"
+msgstr "För barn till veteraner, är fadern avliden?"
+
+msgid "War/Military Service"
+msgstr "Krig/militärtjänst"
+
+msgid "Have Federal SSN?"
+msgstr "Har personen ett federalt socialförsäkringsnummer (SSN)?"
+
+msgid "Deductions made in 1939?"
+msgstr "Gjordes löneavdrag 1939?"
+
+msgid "If so, made from all, 1/2 or more, less from wages in 1939?"
+msgstr ""
+"Om ja, gjordes avdrag på hela lönen, på minst hälften (1/2) eller på mindre "
+"än hälften av lönen 1939?"
 
 msgid "Usual Occupation"
 msgstr "Vanlig sysselsättning"
 
+msgid "Usual Industry"
+msgstr "Vanlig näringsgren"
+
+msgid "Usual Class of Work"
+msgstr "Vanlig ställning i yrket"
+
+msgid "If woman, married more than once?"
+msgstr "För kvinnor, gift mer än en gång?"
+
+msgid "Number of children ever born"
+msgstr "Antal barn som personen har fött"
+
+msgid "Incorporated place or township"
+msgstr "Kommun med eget styre eller township"
+
+msgid "E. D. Number"
+msgstr "Folkräkningsdistriktets nummer"
+
 msgid "Hotel, large rooming house, institution, military installation, etc."
-msgstr "Hotel, veľká ubytovňa, inštitúcia, vojenské zariadenie a pod."
+msgstr ""
+"Hotell, större hus med rum för uthyrning, institution, militäranläggning m.m."
+
+msgid "Is this house on a farm (or ranch)?"
+msgstr "Ligger huset på ett jordbruk eller en ranch?"
+
+msgid "On 3+ acres of land?"
+msgstr "På minst 3 acres mark?"
+
+msgid "Is this house on a place of three or more acres?"
+msgstr "Ligger huset på en fastighet om minst tre acres?"
+
+msgid "Agricultural Questionnaire Number"
+msgstr "Jordbruksformulärets nummer"
+
+msgid "Age at last birthday"
+msgstr "Ålder vid senaste födelsedagen"
+
+msgid "How old was he on his last birthday?"
+msgstr "Hur gammal var personen på sin senaste födelsedag?"
 
 msgid "Marital status"
 msgstr "Civilstånd"
 
+msgid "Is he now married, widowed, divorced, separated, or never married?"
+msgstr ""
+"Är personen nu gift, änka/änkling, frånskild eller separerad, eller har "
+"personen aldrig varit gift?"
+
+msgid "What State (or foreign country) was he born in?"
+msgstr "I vilken delstat (eller vilket annat land) föddes personen?"
+
+msgid "Is he naturalized?"
+msgstr "Har personen blivit amerikansk medborgare genom naturalisation?"
+
+msgid "housework (H), work (W), unable to work (U) or other (Ot)"
+msgstr ""
+"Hushållsarbete (H), förvärvsarbete (W), arbetsoförmögen (U) eller annat (Ot)"
+
+msgid ""
+"What was this person doing most of last week—working, keeping house, or "
+"something else?"
+msgstr ""
+"Vad ägnade personen sig huvudsakligen åt förra veckan – förvärvsarbete, "
+"hushållsarbete eller något annat?"
+
+msgid "Worked last week? (Y/N)"
+msgstr "Arbetade förra veckan (J/N)"
+
+msgid ""
+"Did this person do any work at all last week, not counting work around the "
+"house?"
+msgstr ""
+"Utförde personen något arbete alls förra veckan, förutom hushållsarbete?"
+
+msgid "Looking for work?"
+msgstr "Söker arbete?"
+
+msgid "Was this person looking for work?"
+msgstr "Sökte personen arbete?"
+
+msgid "Has a job or business?"
+msgstr "Har personen ett arbete eller ett eget företag?"
+
+msgid "Even though he didn’t work last week, does he have a job or business?"
+msgstr ""
+"Har personen ett arbete eller ett eget företag, även om personen inte "
+"arbetade förra veckan?"
+
+msgid "# hours worked last week"
+msgstr "Antal arbetade timmar förra veckan"
+
+msgid "How many hours did he work last week?"
+msgstr "Hur många timmar arbetade personen förra veckan?"
+
 msgid "Type of work"
 msgstr "Typ av arbete"
+
+msgid "What kind of work was he doing?"
+msgstr "Vilket slags arbete utförde personen?"
+
+msgid "Business or industry"
+msgstr "Verksamhet eller näringsgren"
+
+msgid "What kind of business or industry was he working in?"
+msgstr "Inom vilken verksamhet eller näringsgren arbetade personen?"
+
+msgid "Same house in Apr 1949?"
+msgstr "Samma bostad i april 1949?"
+
+msgid "Was he living in this same house a year ago?"
+msgstr "Bodde personen i samma hus för ett år sedan?"
+
+msgid "Farm in Apr 1949?"
+msgstr "På en gård i april 1949?"
+
+msgid "Was he living on a farm a year ago?"
+msgstr "Bodde personen på en gård för ett år sedan?"
+
+msgid "Same county in Apr 1949?"
+msgstr "Samma county i april 1949?"
+
+msgid "Was he living in this same county a year ago?"
+msgstr "Bodde personen i samma county för ett år sedan?"
+
+msgid "State or foreign country"
+msgstr "Delstat eller annat land"
+
+msgid "What country was his father born in?"
+msgstr "I vilket land föddes personens far?"
+
+msgid "What country was his mother born in?"
+msgstr "I vilket land föddes personens mor?"
+
+msgid "Highest grade attended"
+msgstr "Högsta påbörjade årskurs"
+
+msgid "What is the highest grade of school that he has attended?"
+msgstr "Vilken är den högsta årskurs personen har gått i?"
+
+msgid "Completed?"
+msgstr "Avslutad?"
+
+msgid "Did he finish this grade?"
+msgstr "Fullföljde personen årskursen?"
+
+msgid "Attended school since Feb 1, 1950?"
+msgstr "Gått i skolan sedan den 1 februari 1950?"
+
+msgid "Has he attended school at any time since February 1st?"
+msgstr "Har personen gått i skolan någon gång sedan den 1 februari?"
+
+msgid "How many weeks has he been looking for work?"
+msgstr "Hur många veckor har personen sökt arbete?"
+
+msgid "# weeks worked in 1949"
+msgstr "Antal arbetsveckor 1949"
+
+msgid ""
+"Last year, in how many weeks did this person do any work at all, not "
+"counting work around the house?"
+msgstr ""
+"Under hur många veckor förra året utförde personen något arbete alls, "
+"förutom hushållsarbete?"
+
+msgid "Amount of wages/salary in 1949"
+msgstr "Löneinkomst 1949"
+
+msgid ""
+"Last year, how much money did he earn working as an employee for wages or "
+"salary?"
+msgstr "Hur mycket tjänade personen förra året som löneanställd?"
+
+msgid "Amount of money from own business in 1949"
+msgstr "Inkomst från egen verksamhet 1949"
+
+msgid ""
+"Last year, how much money did he earn working in his own business, "
+"professional practice, or farm?"
+msgstr ""
+"Hur mycket tjänade personen förra året på eget företag, egen yrkespraktik "
+"eller eget jordbruk?"
+
+msgid "Amount of other income in 1949"
+msgstr "Övriga inkomster 1949"
+
+msgid ""
+"Last year, how much money did he receive from interest, dividends, veteran’s "
+"allowances, pensions, rents, or other income?"
+msgstr ""
+"Hur mycket fick personen förra året i räntor, utdelningar, "
+"veteranersättningar, pensioner, hyror eller andra inkomster?"
+
+msgid "Relatives in household wages/salary in 1949"
+msgstr "Löneinkomster 1949 för släktingar i hushållet"
+
+msgid ""
+"Last year, how much money did his relatives in this household earn working "
+"for wages or salary?"
+msgstr ""
+"Hur mycket tjänade personens släktingar i hushållet förra året som "
+"löneanställda?"
+
+msgid "Relatives in household earnings from own business in 1949"
+msgstr "Inkomster från egen verksamhet 1949 för släktingar i hushållet"
+
+msgid ""
+"Last year, how much money did his relatives in this household earn in own "
+"business, professional practice, or farm?"
+msgstr ""
+"Hur mycket tjänade personens släktingar i hushållet förra året på eget "
+"företag, egen yrkespraktik eller eget jordbruk?"
+
+msgid "Relatives in household other income in 1949"
+msgstr "Övriga inkomster 1949 för släktingar i hushållet"
+
+msgid ""
+"Last year, how much money did his relatives in this household receive from "
+"interest, dividends, veteran’s allowances, pensions, rents, or other income?"
+msgstr ""
+"Hur mycket fick personens släktingar i hushållet förra året i räntor, "
+"utdelningar, veteranersättningar, pensioner, hyror eller andra inkomster?"
+
+msgid "WWII Veteran?"
+msgstr "Veteran från andra världskriget?"
+
+msgid "Did he ever serve in the U. S. Armed Forces during World War II?"
+msgstr ""
+"Tjänstgjorde personen någon gång i USA:s väpnade styrkor under andra "
+"världskriget?"
+
+msgid "WWI Veteran?"
+msgstr "Veteran från första världskriget?"
+
+msgid "World War I?"
+msgstr "Under första världskriget?"
+
+msgid "Any other time, including present service?"
+msgstr "Vid någon annan tidpunkt, inklusive pågående tjänstgöring?"
+
+msgid "What kind of work did this person do in his last job?"
+msgstr "Vilket slags arbete utförde personen på sitt senaste jobb?"
+
+msgid "What kind of business or industry did he work in?"
+msgstr "Inom vilken verksamhet eller näringsgren arbetade personen?"
+
+msgid "Class of worker [last job]"
+msgstr "Ställning i yrket vid den senaste anställningen"
+
+msgid "Has this person been married more than once?"
+msgstr "Har personen varit gift mer än en gång?"
+
+msgid "# years since marriage ended"
+msgstr "Antal år sedan äktenskapet upphörde"
+
+msgid ""
+"How many years since this person was married, widowed, divorced, or "
+"separated?"
+msgstr ""
+"Hur många år har gått sedan personen gifte sig, blev änka eller änkling, "
+"skilde sig eller separerade?"
+
+msgid "How many children has she ever borne, not counting stillbirths?"
+msgstr "Hur många barn har hon fött, bortsett från dödfödda?"
 
 msgid "Census Date"
 msgstr "Folkräkningsdatum"
@@ -1074,23 +3660,131 @@ msgstr "Makarnas ålder"
 msgid "File No."
 msgstr "Fil nr."
 
+msgid "Post Office Address"
+msgstr "Postadress"
+
+msgid "Entered service as (rank)"
+msgstr "Grad vid tjänstens början"
+
+msgid "Date Entered"
+msgstr "Datum för inträde i tjänst"
+
 msgid "Place of Enlistment"
 msgstr "Plats för mönstring"
+
+msgid "Name, Letter of Co., Number of Regiment"
+msgstr "Namn, kompaniets bokstav och regementets nummer"
+
+msgid "Continued until"
+msgstr "Fortsatte till"
+
+msgid "Re-enlisted as"
+msgstr "Tog värvning på nytt som"
 
 msgid "On date"
 msgstr "På datum"
 
+msgid "and continued until"
+msgstr "och fortsatte till"
+
+msgid "3rd enlistment"
+msgstr "3:e värvningen"
+
+msgid "Enlisted on"
+msgstr "Värvningsdatum"
+
 msgid "Enlistment Place"
 msgstr "Värvningsplats"
+
+msgid "in the command of"
+msgstr "under befäl av"
 
 msgid "Other service, if any"
 msgstr "Eventuell annan tjänst"
 
+msgid "No. on pension roll"
+msgstr "Nummer i pensionsrullan"
+
+msgid "County lived in when first placed on roll"
+msgstr "County där personen bodde när pensionen först beviljades"
+
+msgid "Other states lived in and when"
+msgstr "Andra delstater där personen bott och när"
+
+msgid "Moved to Alabama"
+msgstr "Flyttade till Alabama"
+
+msgid "Branch of service"
+msgstr "Försvarsgren"
+
+msgid "Letter of Company"
+msgstr "Kompaniets bokstav"
+
 msgid "Number of Regiment"
 msgstr "Regementets nummer"
 
+msgid "Was it an Alabama Regiment"
+msgstr "Var det ett regemente från Alabama?"
+
+msgid "If not, give name of state"
+msgstr "Om inte, ange delstatens namn"
+
+msgid "Name of your Captain"
+msgstr "Vad hette din kapten?"
+
+msgid "Name of your Colonel"
+msgstr "Vad hette din överste?"
+
+msgid "By what other name was your Company called"
+msgstr "Vilket annat namn hade ditt kompani?"
+
+msgid "By what other name was your Regiment called"
+msgstr "Vilket annat namn hade ditt regemente?"
+
+msgid "Battles in which you took part"
+msgstr "Slag som du deltog i"
+
+msgid "Ever wounded"
+msgstr "Blev du någon gång sårad?"
+
+msgid "When wounded"
+msgstr "När blev du sårad?"
+
+msgid "In what battles"
+msgstr "I vilka slag?"
+
+msgid "Were you captured"
+msgstr "Togs du till fånga?"
+
+msgid "When captured"
+msgstr "När togs du till fånga?"
+
+msgid "Where captured"
+msgstr "Var togs du till fånga?"
+
+msgid "Were you imprisoned"
+msgstr "Hölls du fängslad?"
+
+msgid "When imprisoned"
+msgstr "När hölls du fängslad?"
+
 msgid "Where imprisoned"
 msgstr "Fängslad"
+
+msgid "How were you discharged"
+msgstr "Hur lämnade du tjänsten?"
+
+msgid "Did you transfer to another Company or Command"
+msgstr "Överfördes du till ett annat kompani eller förband?"
+
+msgid "If so, give Company and Regiment"
+msgstr "Ange i så fall kompani och regemente"
+
+msgid "What branch of service and date of transfer"
+msgstr "Försvarsgren och datum för förflyttningen"
+
+msgid "Captains name"
+msgstr "Kaptenens namn"
 
 msgid "Colonels name"
 msgstr "Överstens namn"
@@ -1101,6 +3795,9 @@ msgstr "Tjänstens längd"
 msgid "Are you married"
 msgstr "Är du gift"
 
+msgid "Age of wife"
+msgstr "Hustruns ålder"
+
 msgid "Birthplace of wife"
 msgstr "Hustruns födelseplats"
 
@@ -1110,11 +3807,91 @@ msgstr "Datum gift"
 msgid "Place married"
 msgstr "Plats gift"
 
+msgid "When, where and circumstances you quit the service"
+msgstr "När, var och under vilka omständigheter lämnade du tjänsten?"
+
+msgid "Paroled at close of war"
+msgstr "Frigiven på hedersord vid krigsslutet"
+
+msgid "If so, when"
+msgstr "Om ja, när?"
+
+msgid "and where"
+msgstr "och var?"
+
+msgid "Have you your parole"
+msgstr "Har du kvar ditt intyg om frigivning på hedersord?"
+
+msgid "Voting Precinct and County"
+msgstr "Valdistrikt och county"
+
+msgid "With whom are you living"
+msgstr "Vem bor du med?"
+
+msgid "Regularly received your pension warrant"
+msgstr "Har du fått dina pensionsanvisningar regelbundet?"
+
+msgid "If No give information regarding the same"
+msgstr "Om nej, lämna närmare uppgifter"
+
+msgid "Witness name and P.O Address"
+msgstr "Vittnets namn och postadress"
+
+msgid "Widow of"
+msgstr "Änka efter"
+
+msgid "Her age"
+msgstr "Hennes ålder"
+
+msgid "Her date of birth"
+msgstr "Hennes födelsedatum"
+
 msgid "Date of marriage"
 msgstr "Datum för giftermål"
 
+msgid "Born within census year"
+msgstr "Född under folkräkningsåret"
+
+msgid "Married during census year"
+msgstr "Gift under folkräkningsåret"
+
+msgid "Months unemployed during census year"
+msgstr "Antal månader utan arbete under folkräkningsåret"
+
+msgid "(Day of the Enumerator's visit) sick or temporarily disabled"
+msgstr ""
+"Sjuk eller tillfälligt arbetsoförmögen när folkräknaren besökte hushållet"
+
+msgid "Deaf and Dumb"
+msgstr "Döv utan talförmåga"
+
+msgid "Maimed, Crippled, Bedridden, or otherwise disabled."
+msgstr ""
+"Lemskadad, rörelsehindrad, sängliggande eller med annan funktionsnedsättning."
+
+msgid "Can not read"
+msgstr "Kan inte läsa"
+
+msgid "Can not write"
+msgstr "Kan inte skriva"
+
 msgid "Street Name"
 msgstr "Gatunamn"
+
+msgid "House No."
+msgstr "Husnummer"
+
+msgid "Precinct No."
+msgstr "Distriktsnummer"
+
+msgid "Inside or Outside City Limits"
+msgstr "Inom eller utanför stadsgränsen"
+
+msgid "Age Male"
+msgstr "Ålder, man"
+
+msgid "Age Female"
+msgstr "Ålder, kvinna"
 
 msgid "Relation to Family"
 msgstr "Släktskap till familjen"
@@ -1122,11 +3899,92 @@ msgstr "Släktskap till familjen"
 msgid "Degree of Education"
 msgstr "Utbildningsexamen"
 
+msgid "Owner or Renter"
+msgstr "Ägare eller hyresgäst"
+
+msgid "In or Out"
+msgstr "Innanför eller utanför"
+
+msgid "White Males Under 10"
+msgstr "Vita pojkar under 10 år"
+
+msgid "White Males 10 to 20"
+msgstr "Vita pojkar och män 10–20 år"
+
+msgid "White Males 20 to 30"
+msgstr "Vita män 20–30 år"
+
+msgid "White Males 30 to 40"
+msgstr "Vita män 30–40 år"
+
+msgid "White Males 40 to 50"
+msgstr "Vita män 40–50 år"
+
+msgid "White Males 50 to 60"
+msgstr "Vita män 50–60 år"
+
+msgid "White Males 60 to 70"
+msgstr "Vita män 60–70 år"
+
+msgid "White Males 70 to 80"
+msgstr "Vita män 70–80 år"
+
+msgid "White Males 80 to 90"
+msgstr "Vita män 80–90 år"
+
+msgid "White Males Over 90"
+msgstr "Vita män över 90 år"
+
+msgid "White Females Under 10"
+msgstr "Vita flickor under 10 år"
+
+msgid "White Females 10 to 20"
+msgstr "Vita flickor och kvinnor 10–20 år"
+
+msgid "White Females 20 to 30"
+msgstr "Vita kvinnor 20–30 år"
+
+msgid "White Females 30 to 40"
+msgstr "Vita kvinnor 30–40 år"
+
+msgid "White Females 40 to 50"
+msgstr "Vita kvinnor 40–50 år"
+
+msgid "White Females 50 to 60"
+msgstr "Vita kvinnor 50–60 år"
+
+msgid "White Females 60 to 70"
+msgstr "Vita kvinnor 60–70 år"
+
+msgid "White Females 70 to 80"
+msgstr "Vita kvinnor 70–80 år"
+
+msgid "White Females 80 to 90"
+msgstr "Vita kvinnor 80–90 år"
+
+msgid "White Females Over 90"
+msgstr "Vita kvinnor över 90 år"
+
 msgid "Male Negroes and Mulattoes"
 msgstr "Manliga svarta och mulatter"
 
 msgid "Female Negroes and Mulattoes"
 msgstr "Kvinnliga svarta och mulatter"
+
+msgid "Militia"
+msgstr "Milis"
+
+msgid "Manufactories of All Kinds"
+msgstr "Fabriker av alla slag"
+
+msgid "Value of products of manufactories"
+msgstr "Värdet av fabrikernas produkter"
+
+msgid "Value of products of Coal Mines"
+msgstr "Värdet av kolgruvornas produktion"
+
+msgid "Pounds of Wool"
+msgstr "Ull (lb)"
 
 msgid "Number of Colleges"
 msgstr "Antal högskolor"
@@ -1137,29 +3995,257 @@ msgstr "Antal elever"
 msgid "Number of Common Schools"
 msgstr "Antal gemensamma skolor"
 
+msgid "Males over 21 years"
+msgstr "Män över 21 år"
+
+msgid "Males under 21 years"
+msgstr "Pojkar och män under 21 år"
+
 msgid "Total number"
 msgstr "Totalt antal"
+
+msgid "Widowed"
+msgstr "Änka eller änkling"
+
+msgid "Years resident in the state"
+msgstr "Antal år bosatt i delstaten"
 
 msgid "Native voters"
 msgstr "Infödda väljare"
 
+msgid "Naturalized voters"
+msgstr "Naturaliserade röstberättigade"
+
+msgid "Owners of land"
+msgstr "Markägare"
+
+msgid "Paupers"
+msgstr "Fattighjon"
+
+msgid "Acres of improved land"
+msgstr "Iordningställd jordbruksmark (acres)"
+
+msgid "Acres of unimproved land"
+msgstr "Obrukad mark (acres)"
+
+msgid "Acres in meadow"
+msgstr "Ängsmark (acres)"
+
+msgid "Tons of hay"
+msgstr "Hö (amerikanska ton)"
+
+msgid "Bushels of grass seed"
+msgstr "Gräsfrö (bushel)"
+
+msgid "Acres of spring wheat"
+msgstr "Vårveteareal (acres)"
+
+msgid "Bushels harvested (spring wheat)"
+msgstr "Skörd av vårvete (bushel)"
+
+msgid "Acres of winter wheat"
+msgstr "Höstveteareal (acres)"
+
+msgid "Bushels harvested (winter wheat)"
+msgstr "Skörd av höstvete (bushel)"
+
+msgid "Acres of oats"
+msgstr "Havreareal (acres)"
+
+msgid "Bushels harvested (oats)"
+msgstr "Havreskörd (bushel)"
+
+msgid "Acres of corn"
+msgstr "Majsareal (acres)"
+
+msgid "Bushels harvested (corn)"
+msgstr "Majsskörd (bushel)"
+
+msgid "Acres of potatoes"
+msgstr "Potatisareal (acres)"
+
+msgid "Bushels harvested (potatoes)"
+msgstr "Potatisskörd (bushel)"
+
 msgid "Number of hogs sold"
 msgstr "Antal sålda svin"
+
+msgid "Value of hogs sold"
+msgstr "Värdet av sålda svin"
 
 msgid "Number of cattle sold"
 msgstr "Antal sålda nötkreatur"
 
+msgid "Value of cattle sold"
+msgstr "Värdet av sålda nötkreatur"
+
+msgid "Pounds of butter manufactured"
+msgstr "Tillverkat smör (lb)"
+
+msgid "Pounds of cheese"
+msgstr "Ost (lb)"
+
+msgid "Pounds of wool"
+msgstr "Ull (lb)"
+
+msgid "Value of domestic manufactures"
+msgstr "Värdet av produkter tillverkade i hemmet"
+
+msgid "Value of general manufactures"
+msgstr "Värdet av den övriga industriproduktionen"
+
+msgid "Town of"
+msgstr "Ort (town)"
+
 msgid "City of"
 msgstr "Staden"
+
+msgid "Township of"
+msgstr "Kommunområde (township)"
+
+msgid "Street and Number"
+msgstr "Gata och husnummer"
+
+msgid "Place of birth, county"
+msgstr "Födelseort, county"
+
+msgid "Place of birth, state or territory"
+msgstr "Födelseort, delstat eller territorium"
+
+msgid "Place of birth, country"
+msgstr "Födelseland"
+
+msgid "Father (N, Native; F, Foreign)"
+msgstr "Far (N = inrikes född, F = utrikes född)"
+
+msgid "Mother (N, Native; F, Foreign)"
+msgstr "Mor (N = inrikes född, F = utrikes född)"
+
+msgid "Subject to military duty"
+msgstr "Värnpliktig"
+
+msgid "Entitled to vote"
+msgstr "Röstberättigad"
+
+msgid "Alien who has taken out first papers"
+msgstr ""
+"Utländsk medborgare som lämnat in avsiktsförklaring om att bli amerikansk "
+"medborgare"
+
+msgid "Alien who has not taken out first papers"
+msgstr ""
+"Utländsk medborgare som inte lämnat in avsiktsförklaring om att bli "
+"amerikansk medborgare"
+
+msgid "Over 10 and cannot read or write"
+msgstr "Över 10 år och kan varken läsa eller skriva"
+
+msgid "Over 10 and can read but not write"
+msgstr "Över 10 år och kan läsa men inte skriva"
+
+msgid "Deaf and dumb, blind, insane, or idiotic"
+msgstr ""
+"Döv utan talförmåga, blind, psykiskt sjuk eller med intellektuell "
+"funktionsnedsättning"
+
+msgid "Age 18 or older"
+msgstr "18 år eller äldre"
+
+msgid "Age 5 to 18"
+msgstr "5–18 år"
+
+msgid "Age under 5"
+msgstr "Under 5 år"
+
+msgid "White Male"
+msgstr "Vit man"
 
 msgid "White Female"
 msgstr "Vit kvinna"
 
+msgid "Colored Male"
+msgstr "Man klassad som ”färgad”"
+
+msgid "Colored Female"
+msgstr "Kvinna klassad som ”färgad”"
+
+msgid "Single, Widowed, or Divorced"
+msgstr "Ogift, änka/änkling eller frånskild"
+
+msgid "Father (N,Native; F,Foreign)"
+msgstr "Far (N = inrikes född, F = utrikes född)"
+
+msgid "Mother (N,Native; F,Foreign)"
+msgstr "Mor (N = inrikes född, F = utrikes född)"
+
+msgid "Religious belief"
+msgstr "Trosuppfattning"
+
+msgid "Can read but not write, over 10 years old"
+msgstr "Kan läsa men inte skriva, över 10 år"
+
+msgid "Cannot read or write, over 10 years old"
+msgstr "Kan varken läsa eller skriva, över 10 år"
+
+msgid "Children over 6 and under 17 not attending school in 1894"
+msgstr "Barn över 6 och under 17 år som inte gick i skolan 1894"
+
+msgid "Births in 1894"
+msgstr "Födslar 1894"
+
+msgid "Deaths in 1894"
+msgstr "Dödsfall 1894"
+
+msgid "Deaf and dumb not in State School for Deaf"
+msgstr "Döva utan talförmåga som inte går i delstatens dövskola"
+
+msgid "Blind not in State College for Blind"
+msgstr "Blinda som inte går på delstatens college för blinda"
+
+msgid "Insane not in State Hospital for Insane"
+msgstr "Psykiskt sjuka som inte vårdas på delstatens psykiatriska sjukhus"
+
+msgid "Company if in Civil War"
+msgstr "Kompani vid tjänstgöring i amerikanska inbördeskriget"
+
+msgid "Regiment if in Civil War"
+msgstr "Regemente vid tjänstgöring i amerikanska inbördeskriget"
+
+msgid "State if in Civil War"
+msgstr "Delstat vid tjänstgöring i amerikanska inbördeskriget"
+
+msgid "Arm of service and rank if in Civil War"
+msgstr "Truppslag och grad vid tjänstgöring i amerikanska inbördeskriget"
+
+msgid "Regiment if in Mexican War"
+msgstr "Regemente vid tjänstgöring i mexikansk-amerikanska kriget"
+
+msgid "State if in Mexican War"
+msgstr "Delstat vid tjänstgöring i mexikansk-amerikanska kriget"
+
 msgid "Card No."
 msgstr "Kort nr."
 
+msgid "P.O. Address"
+msgstr "Postadress"
+
+msgid "P. O. Address"
+msgstr "Postadress"
+
+msgid "Can you read?"
+msgstr "Kan du läsa?"
+
+msgid "Can you write?"
+msgstr "Kan du skriva?"
+
+msgid "Color, White-Black-Yellow-Red"
+msgstr "Hudfärg enligt formuläret (vit, svart, gul eller röd)"
+
 msgid "Place of Birth-Self"
 msgstr "Födelseort-Själv"
+
+msgid "Place of birth, Self"
+msgstr "Personens födelseort"
 
 msgid "Place of Birth-Mother"
 msgstr "Födelseort-mor"
@@ -1173,11 +4259,210 @@ msgstr "Födelseort-far"
 msgid "Place of birth, Father"
 msgstr "Födelseort, far"
 
+msgid "Own home or farm"
+msgstr "Äger bostaden eller gården"
+
+msgid "Do you own your home or farm?"
+msgstr "Äger du din bostad eller gård?"
+
+msgid "Value of home or farm"
+msgstr "Bostadens eller gårdens värde"
+
+msgid "Entire value of home or farm?"
+msgstr "Vad är det sammanlagda värdet av bostaden eller gården?"
+
+msgid "How much incumberance on home or farm"
+msgstr "Belåning på bostaden eller gården"
+
+msgid "How much incumberance on your home or farm?"
+msgstr "Hur mycket är din bostad eller gård belånad till?"
+
+msgid "If foreign born, are you naturalized"
+msgstr "För utrikes födda, naturaliserad?"
+
+msgid "If you are foreign born, are you naturalized?"
+msgstr ""
+"Om du är född utomlands, har du blivit amerikansk medborgare genom "
+"naturalisation?"
+
+msgid "Years in U.S."
+msgstr "Antal år i USA"
+
+msgid "Years in Iowa"
+msgstr "Antal år i Iowa"
+
+msgid "Years in Iowa>"
+msgstr "Antal år i Iowa"
+
+msgid "Conjugal condition; Single-Married-Widowed-Divorced-Separated"
+msgstr "Civilstånd (ogift, gift, änka/änkling, frånskild eller separerad)"
+
+msgid "Months in school in 1904-Public"
+msgstr "Månader i offentlig skola 1904"
+
+msgid "Months in school in 1904; Public"
+msgstr "Månader i offentlig skola 1904"
+
+msgid "Months in school in 1904-High"
+msgstr "Månader i high school 1904"
+
+msgid "Months in school in 1904; High"
+msgstr "Månader i high school 1904"
+
+msgid "Months in school in 1904-Private"
+msgstr "Månader i privatskola 1904"
+
+msgid "Months in school in 1904; Private"
+msgstr "Månader i privatskola 1904"
+
+msgid "Months in school in 1904-College"
+msgstr "Månader på college 1904"
+
+msgid "Months in school in 1904; College"
+msgstr "Månader på college 1904"
+
+msgid "Months unemployed in 1904"
+msgstr "Antal månader utan arbete 1904"
+
+msgid "Military-Service in which war"
+msgstr "Militärtjänst – i vilket krig?"
+
+msgid "Military Service in; Civil War-Mexican War-Spanish War"
+msgstr ""
+"Militärtjänst i amerikanska inbördeskriget, mexikansk-amerikanska kriget "
+"eller spansk-amerikanska kriget"
+
+msgid "Military-Company"
+msgstr "Militärtjänst – kompani"
+
+msgid "Military Service; Company"
+msgstr "Militärtjänst – kompani"
+
+msgid "Military-Regiment"
+msgstr "Militärtjänst – regemente"
+
+msgid "Military Service; Regiment"
+msgstr "Militärtjänst – regemente"
+
+msgid "Military-State"
+msgstr "Militärtjänst – delstat"
+
+msgid "Military Service; State"
+msgstr "Militärtjänst – delstat"
+
+msgid "Military-Class of service"
+msgstr "Militärtjänst – tjänstegren"
+
+msgid "Military Service; Class of service; Cavalry-Infantry-Artillery-Navy"
+msgstr "Militärtjänst – kavalleri, infanteri, artilleri eller flotta"
+
+msgid "Military-Date of enlistment"
+msgstr "Militärtjänst – värvningsdatum"
+
+msgid "Military Service; Date of enlistment"
+msgstr "Militärtjänst – värvningsdatum"
+
+msgid "Military-Date of discharge"
+msgstr "Militärtjänst – avgångsdatum"
+
+msgid "Military Service; Date of discharge"
+msgstr "Militärtjänst – avgångsdatum"
+
+msgid "Military-Remarks"
+msgstr "Militärtjänst – anmärkningar"
+
+msgid "Military Service; Remarks"
+msgstr "Militärtjänst – anmärkningar"
+
+msgid "Town or Township"
+msgstr "Ort (town) eller kommunområde (township)"
+
+msgid "Months in 1914 Unemployed"
+msgstr "Antal månader utan arbete 1914"
+
+msgid "Earnings for 1914 from occupation"
+msgstr "Arbetsinkomst 1914"
+
+msgid "Extent of Education Common"
+msgstr "Skolgångens längd i allmän folkskola (common school)"
+
+msgid "Extent of Education Grammar"
+msgstr "Skolgångens längd i grundskola (grammar school)"
+
+msgid "Extent of Education High School"
+msgstr "Skolgångens längd i high school"
+
+msgid "Extent of Education College"
+msgstr "Studietid på college"
+
+msgid "Own house or farm"
+msgstr "Äger huset eller gården"
+
+msgid "Incumbrance on farm or home"
+msgstr "Belåning på gården eller bostaden"
+
+msgid "Value of farm or home"
+msgstr "Gårdens eller bostadens värde"
+
+msgid "Military Service: Civil War"
+msgstr "Militärtjänst i amerikanska inbördeskriget"
+
+msgid "Military Service: Mexican"
+msgstr "Militärtjänst i mexikansk-amerikanska kriget"
+
+msgid "Military Service: Spanish"
+msgstr "Militärtjänst i spansk-amerikanska kriget"
+
+msgid "Military Service: Infantry"
+msgstr "Militärtjänst i infanteriet"
+
+msgid "Military Service: Cavalry"
+msgstr "Militärtjänst i kavalleriet"
+
+msgid "Military Service: Artillery"
+msgstr "Militärtjänst i artilleriet"
+
+msgid "Military Service: Navy"
+msgstr "Militärtjänst i flottan"
+
+msgid "Military Service: State"
+msgstr "Militärtjänst – delstat"
+
+msgid "Military Service: Regiment"
+msgstr "Militärtjänst – regemente"
+
+msgid "Military Service: Company"
+msgstr "Militärtjänst – kompani"
+
+msgid "Church Affiliation"
+msgstr "Samfundstillhörighet"
+
 msgid "Father's Birthplace"
 msgstr "Fars födelseort"
 
 msgid "Mother's Birthplace"
 msgstr "Mors födelseort"
+
+msgid "Months in School 1914: Public"
+msgstr "Månader i offentlig skola 1914"
+
+msgid "Months in School 1914: High"
+msgstr "Månader i high school 1914"
+
+msgid "Months in School 1914: Private"
+msgstr "Månader i privatskola 1914"
+
+msgid "Months in School 1914: College"
+msgstr "Månader på college 1914"
+
+msgid "Deaf"
+msgstr "Döv"
+
+msgid "Idiot"
+msgstr "Intellektuell funktionsnedsättning (formulärets historiska kategori)"
+
+msgid "Naturalized if foreign born?"
+msgstr "För utrikes födda, naturaliserad?"
 
 msgid "House Number"
 msgstr "Husnummer"
@@ -1185,8 +4470,56 @@ msgstr "Husnummer"
 msgid "Color or Race"
 msgstr "Färg eller ras"
 
+msgid "Home Owned or Rented"
+msgstr "Ägd eller hyrd bostad"
+
+msgid "Home Owned Free or Mortgaged"
+msgstr "Ägd bostad, obelånad eller intecknad"
+
+msgid "Home Value"
+msgstr "Bostadens värde"
+
+msgid "Mortgage Debt"
+msgstr "Bolåneskuld"
+
+msgid "Monthly Rent"
+msgstr "Månadshyra"
+
+msgid "Insurance on Home"
+msgstr "Försäkring på bostaden"
+
 msgid "Years in US"
 msgstr "År i USA"
+
+msgid "Attended Rural School"
+msgstr "Gått i landsbygdsskola"
+
+msgid "Attended Grade School"
+msgstr "Gått i grundskola"
+
+msgid "Attended High School"
+msgstr "Gått i high school"
+
+msgid "Attended College"
+msgstr "Studerat på college"
+
+msgid "Highest Grade Rural School"
+msgstr "Högsta årskurs i landsbygdsskola"
+
+msgid "Highest Grade Grammar School"
+msgstr "Högsta årskurs i grundskola (grammar school)"
+
+msgid "Highest Grade High School"
+msgstr "Högsta årskurs i high school"
+
+msgid "No. Years College"
+msgstr "Antal år på college"
+
+msgid "Months in School 1924"
+msgstr "Månader i skolan 1924"
+
+msgid "Able to Read"
+msgstr "Kan läsa"
 
 msgid "Able to Write"
 msgstr "Kan skriva"
@@ -1194,14 +4527,89 @@ msgstr "Kan skriva"
 msgid "Father's Name"
 msgstr "Fars namn"
 
+msgid "Father's Place of Birth"
+msgstr "Faderns födelseort"
+
+msgid "Mother's Name"
+msgstr "Moderns namn"
+
+msgid "Mother's Place of Birth"
+msgstr "Moderns födelseort"
+
 msgid "Parents Place of Marriage"
 msgstr "Föräldrars giftermålsort"
+
+msgid "Civil War Veteran"
+msgstr "Veteran från amerikanska inbördeskriget"
+
+msgid "Civil War Service Branch"
+msgstr "Försvarsgren under amerikanska inbördeskriget"
+
+msgid "Civil War State"
+msgstr "Delstat vid värvning eller inkallelse till amerikanska inbördeskriget"
+
+msgid "Spanish-American War Veteran"
+msgstr "Veteran från spansk-amerikanska kriget"
+
+msgid "Spanish-American War Service Branch"
+msgstr "Försvarsgren under spansk-amerikanska kriget"
+
+msgid "Spanish-American War State"
+msgstr "Delstat vid värvning eller inkallelse till spansk-amerikanska kriget"
+
+msgid "World War Veteran"
+msgstr "Veteran från första världskriget"
+
+msgid "World War Service Branch"
+msgstr "Försvarsgren under första världskriget"
+
+msgid "World War State"
+msgstr "Delstat vid värvning eller inkallelse till första världskriget"
+
+msgid "Agricultural Pursuits"
+msgstr "Jordbruksarbete"
 
 msgid "Professional Services"
 msgstr "Professionella tjänster"
 
+msgid "Domestic/Personal Services"
+msgstr "Hushållsarbete och personliga tjänster"
+
+msgid "Trade and Transportation"
+msgstr "Handel och transport"
+
+msgid "Manufacturing and Mechanical"
+msgstr "Tillverkning och mekaniskt arbete"
+
+msgid "Unclassified Laborer"
+msgstr "Arbetare utan närmare klassificering"
+
+msgid "Months unemployed due to illness"
+msgstr "Antal månader utan arbete på grund av sjukdom"
+
+msgid "Income lost due to illness"
+msgstr "Inkomstbortfall på grund av sjukdom"
+
+msgid "Months unemployed"
+msgstr "Antal månader utan arbete"
+
+msgid "Free Inhabitants in"
+msgstr "Fria invånare i"
+
+msgid "Regiment"
+msgstr "Regemente"
+
+msgid "Real Estate"
+msgstr "Fast egendom"
+
 msgid "Personal Estate"
 msgstr "Lösöre"
+
+msgid "Attended School"
+msgstr "Gått i skolan"
+
+msgid "Illiterate"
+msgstr "Kan varken läsa eller skriva"
 
 msgid "Disabled"
 msgstr "Handikappad"
@@ -1212,14 +4620,181 @@ msgstr "Personlig egendom"
 msgid "Where From"
 msgstr "Varifrån"
 
+msgid "School"
+msgstr "Skola"
+
+msgid "Cannot Read 10-15"
+msgstr "Kan inte läsa, 10–15 år"
+
+msgid "Cannot Read 15-21"
+msgstr "Kan inte läsa, 15–21 år"
+
+msgid "Cannot Read 21+"
+msgstr "Kan inte läsa, 21 år eller äldre"
+
+msgid "Cannot Write 10-15"
+msgstr "Kan inte skriva, 10–15 år"
+
+msgid "Cannot Write 15-21"
+msgstr "Kan inte skriva, 15–21 år"
+
+msgid "Cannot Write 21+"
+msgstr "Kan inte skriva, 21 år eller äldre"
+
+msgid "Cannot Read/Write 10-15"
+msgstr "Kan varken läsa eller skriva, 10–15 år"
+
+msgid "Cannot Read/Write 15-21"
+msgstr "Kan varken läsa eller skriva, 15–21 år"
+
+msgid "Cannot Read/Write 21+"
+msgstr "Kan varken läsa eller skriva, 21 år eller äldre"
+
+msgid "Widow(er)"
+msgstr "Änka eller änkling"
+
+msgid "Learning"
+msgstr "Yrke under inlärning"
+
+msgid "Illiteracy 10-15"
+msgstr "Analfabetism, 10–15 år"
+
+msgid "Illiteracy 15-21"
+msgstr "Analfabetism, 15–21 år"
+
+msgid "Illiteracy 21+"
+msgstr "Analfabetism, 21 år eller äldre"
+
+msgid "Honorably discharged"
+msgstr "Hedersamt avsked från tjänsten"
+
+msgid "State Enlisted"
+msgstr "Delstat där personen tog värvning"
+
+msgid "Arm of Service"
+msgstr "Truppslag"
+
+msgid "Prison"
+msgstr "Fängelse"
+
+msgid "Where from Kansas"
+msgstr "Varifrån personen flyttade till Kansas"
+
+msgid "Trade or profession being learned"
+msgstr "Hantverk eller yrke som personen håller på att lära sig"
+
+msgid "Illiterate and 10 to 15 years old"
+msgstr "Kan varken läsa eller skriva, 10–15 år"
+
+msgid "Illiterate and 16 to 21 years old"
+msgstr "Kan varken läsa eller skriva, 16–21 år"
+
+msgid "Illiterate and over 21"
+msgstr "Kan varken läsa eller skriva, över 21 år"
+
+msgid "Honorably discharged from military service"
+msgstr "Hedersamt avsked från militärtjänsten"
+
+msgid "State in which enlisted"
+msgstr "Delstat där personen tog värvning"
+
+msgid "Company or command"
+msgstr "Kompani eller förband"
+
+msgid "Regiment or other organization"
+msgstr "Regemente eller annan enhet"
+
+msgid "Arm of service"
+msgstr "Truppslag"
+
+msgid "Prison in which confined as a prisoner of war"
+msgstr "Fängelse där personen satt som krigsfånge"
+
+msgid "Home owned free or mortgaged"
+msgstr "Ägd bostad, obelånad eller intecknad"
+
+msgid "Where from to Kansas"
+msgstr "Varifrån personen flyttade till Kansas"
+
 msgid "Number of months unemployed"
 msgstr "Antal arbetslösa månader"
+
+msgid "Illiterate and 15 to 21 years old"
+msgstr "Kan varken läsa eller skriva, 15–21 år"
+
+msgid "Number of volumes in home library"
+msgstr "Antal volymer i hemmets boksamling"
 
 msgid "Number of house"
 msgstr "Antal hus"
 
+msgid "Year of immigration to the United States"
+msgstr "Invandringsår till USA"
+
+msgid "Naturalized, alien or first papers"
+msgstr ""
+"Naturaliserad, utländsk medborgare eller avsiktsförklaring om medborgarskap "
+"inlämnad"
+
+msgid "Attended school within year"
+msgstr "Gått i skolan under året"
+
+msgid "Nativity"
+msgstr "Födelseort"
+
+msgid "Father's Nativity"
+msgstr "Faderns födelseort"
+
+msgid "Mother's Nativity"
+msgstr "Moderns födelseort"
+
+msgid "Inhabitants in"
+msgstr "Invånare i"
+
+msgid "Served in Federal army during rebellion"
+msgstr "Tjänstgjorde i nordstatsarmén under inbördeskriget"
+
+msgid "Residence in State - Years"
+msgstr "Bosatt i delstaten – år"
+
+msgid "Residence in State - Months"
+msgstr "Bosatt i delstaten – månader"
+
+msgid "Residence in District - Years"
+msgstr "Bosatt i distriktet – år"
+
+msgid "Residence in District - Months"
+msgstr "Bosatt i distriktet – månader"
+
+msgid "Months Employed"
+msgstr "Antal månader i arbete"
+
+msgid "Solder/Sailor"
+msgstr "Soldat/sjöman"
+
+msgid "Foreign father"
+msgstr "Utrikes född far"
+
+msgid "Foreign mother"
+msgstr "Utrikes född mor"
+
+msgid "Organized Township"
+msgstr "Township med kommunalt självstyre"
+
+msgid "Unorganized Township"
+msgstr "Township utan kommunalt självstyre"
+
 msgid "Name of Village"
 msgstr "Byns namn"
+
+msgid "Name of City"
+msgstr "Stadens namn"
+
+msgid "Sub-division"
+msgstr "Underindelning"
+
+msgid "Precincts"
+msgstr "Distrikt"
 
 msgid "Enumerated date from"
 msgstr "Uppräknat datum från"
@@ -1236,32 +4811,271 @@ msgstr "Fars födelseort"
 msgid "Mothers birthplace"
 msgstr "Mors födelseort"
 
+msgid "Residence in District - years"
+msgstr "Bosatt i distriktet – år"
+
+msgid "Residence in District - months"
+msgstr "Bosatt i distriktet – månader"
+
+msgid "Army service"
+msgstr "Armétjänst"
+
+msgid "Wars"
+msgstr "Krig"
+
+msgid "White males under 10"
+msgstr "Vita pojkar under 10 år"
+
+msgid "White males 10-17"
+msgstr "Vita pojkar 10–17 år"
+
+msgid "White males 18-20"
+msgstr "Vita män 18–20 år"
+
+msgid "White males 21-44"
+msgstr "Vita män 21–44 år"
+
+msgid "White males 45 and over"
+msgstr "Vita män 45 år och äldre"
+
 msgid "Total White Males"
 msgstr "Totalt antal vita män"
+
+msgid "White females under 10"
+msgstr "Vita flickor under 10 år"
+
+msgid "White females 10-17"
+msgstr "Vita flickor 10–17 år"
+
+msgid "White females 18-20"
+msgstr "Vita kvinnor 18–20 år"
+
+msgid "White females 21-44"
+msgstr "Vita kvinnor 21–44 år"
+
+msgid "White females 45 and over"
+msgstr "Vita kvinnor 45 år och äldre"
+
+msgid "Total White Females"
+msgstr "Totalt antal vita kvinnor"
+
+msgid "Total White Population"
+msgstr "Totalt antal vita invånare"
+
+msgid "White persons between 6 and 18"
+msgstr "Vita personer mellan 6 och 18 år"
+
+msgid "No. White persons who can read and write"
+msgstr "Antal vita personer som kan läsa och skriva"
 
 msgid "Colored males under 10"
 msgstr "Manliga färgade under 10 år"
 
+msgid "Colored males 10-17"
+msgstr "Pojkar klassade som ”färgade”, 10–17 år"
+
+msgid "Colored males 18-20"
+msgstr "Män klassade som ”färgade”, 18–20 år"
+
+msgid "Colored males 21-44"
+msgstr "Män klassade som ”färgade”, 21–44 år"
+
 msgid "Colored males 45 and over"
 msgstr "Manliga färgade 45 år och äldre"
+
+msgid "Total Colored Males"
+msgstr "Totalt antal män klassade som ”färgade”"
 
 msgid "Colored females under 10"
 msgstr "Kvinnliga färgade under 10 år"
 
+msgid "Colored females 10-17"
+msgstr "Flickor klassade som ”färgade”, 10–17 år"
+
+msgid "Colored females 18-20"
+msgstr "Kvinnor klassade som ”färgade”, 18–20 år"
+
+msgid "Colored females 21-44"
+msgstr "Kvinnor klassade som ”färgade”, 21–44 år"
+
+msgid "Colored females 45 and over"
+msgstr "Kvinnor klassade som ”färgade”, 45 år och äldre"
+
+msgid "Total Colored Females"
+msgstr "Totalt antal kvinnor klassade som ”färgade”"
+
+msgid "Total Colored Population"
+msgstr "Totalt antal personer klassade som ”färgade”"
+
+msgid "Colored persons between 6 and 18"
+msgstr "Personer klassade som ”färgade”, mellan 6 och 18 år"
+
+msgid "No. Colored persons who can read and write"
+msgstr "Antal personer klassade som ”färgade” som kan läsa och skriva"
+
+msgid "Deaf and Dumb Males"
+msgstr "Döva män utan talförmåga"
+
+msgid "Deaf and Dumb Males Age"
+msgstr "Ålder för döva män utan talförmåga"
+
+msgid "Deaf and Dumb Females"
+msgstr "Döva kvinnor utan talförmåga"
+
+msgid "Deaf and Dumb Females Age"
+msgstr "Ålder för döva kvinnor utan talförmåga"
+
+msgid "Deaf and Dumb White"
+msgstr "Vita personer som är döva och saknar talförmåga"
+
+msgid "Deaf and Dumb Colored"
+msgstr "Personer klassade som ”färgade” som är döva och saknar talförmåga"
+
+msgid "No. Deaf and Dumb taught to read and write"
+msgstr "Antal döva utan talförmåga som fått lära sig läsa och skriva"
+
+msgid "Blind Males"
+msgstr "Blinda män"
+
+msgid "Blind Males Age"
+msgstr "Blinda mäns ålder"
+
 msgid "Blind Females"
 msgstr "Blinda kvinnor"
+
+msgid "Blind Females Age"
+msgstr "Blinda kvinnors ålder"
+
+msgid "Blind White"
+msgstr "Blinda vita personer"
+
+msgid "Blind Colored"
+msgstr "Blinda personer klassade som ”färgade”"
+
+msgid "No. Blind taught to read and write"
+msgstr "Antal blinda som fått lära sig läsa och skriva"
+
+msgid "Insane Males"
+msgstr "Män med psykisk sjukdom"
+
+msgid "Insane Males Age"
+msgstr "Ålder för män med psykisk sjukdom"
 
 msgid "Insane Females"
 msgstr "Galna kvinnor"
 
+msgid "Insane Females Age"
+msgstr "Ålder för kvinnor med psykisk sjukdom"
+
+msgid "Insane White"
+msgstr "Vita personer med psykisk sjukdom"
+
+msgid "Insane Colored"
+msgstr "Personer klassade som ”färgade” med psykisk sjukdom"
+
+msgid "No. Insane taught to read and write"
+msgstr "Antal personer med psykisk sjukdom som fått lära sig läsa och skriva"
+
+msgid "Live Stock Horses"
+msgstr "Husdjur – hästar"
+
+msgid "Live Stock Mules"
+msgstr "Husdjur – mulor"
+
+msgid "Live Stock Jacks"
+msgstr "Husdjur – åsnehingstar"
+
+msgid "Live Stock Jennies"
+msgstr "Husdjur – åsneston"
+
+msgid "Live Stock Cattle"
+msgstr "Husdjur – nötkreatur"
+
+msgid "Live Stock Sheep"
+msgstr "Husdjur – får"
+
+msgid "Live Stock Hogs"
+msgstr "Husdjur – svin"
+
 msgid "Products Bushels Wheat"
 msgstr "Produkter bushels vete"
+
+msgid "Products Bushels Corn"
+msgstr "Produktion av majs (bushel)"
+
+msgid "Products Bushels Oats"
+msgstr "Produktion av havre (bushel)"
+
+msgid "Products Bushels Barley"
+msgstr "Produktion av korn (bushel)"
+
+msgid "Products Bushels Rye"
+msgstr "Produktion av råg (bushel)"
+
+msgid "Products Lbs. Tobacco"
+msgstr "Produktion av tobak (lb)"
+
+msgid "Products Lbs. Wool"
+msgstr "Produktion av ull (lb)"
+
+msgid "Products Lbs. Sugar"
+msgstr "Produktion av socker (lb)"
+
+msgid "Products Tons Hay"
+msgstr "Produktion av hö (amerikanska ton)"
+
+msgid "Products Tons Hemp"
+msgstr "Produktion av hampa (amerikanska ton)"
+
+msgid "Products Galls. Whiskey"
+msgstr "Produktion av whisky (US-gallon)"
+
+msgid "Products Galls. Wine"
+msgstr "Produktion av vin (US-gallon)"
+
+msgid "Products Galls. Molasses"
+msgstr "Produktion av melass (US-gallon)"
+
+msgid "Total Population"
+msgstr "Total folkmängd"
+
+msgid "Building Material"
+msgstr "Byggnadsmaterial"
+
+msgid "Dwelling Value"
+msgstr "Bostadens värde"
+
+msgid "Birthplace (NY County or other)"
+msgstr "Födelseort (county i delstaten New York eller annan ort)"
+
+msgid "Years resident in this city or town"
+msgstr "Antal år bosatt i denna stad eller ort"
 
 msgid "Native Voter"
 msgstr "Infödd väljare"
 
+msgid "Naturalized Voter"
+msgstr "Naturaliserad röstberättigad"
+
+msgid "Alien"
+msgstr "Utländsk medborgare"
+
+msgid "Persons of color not taxed"
+msgstr "Personer klassade som ”färgade” som inte beskattas"
+
+msgid "Over 21/Illiterate"
+msgstr "Över 21 år och kan varken läsa eller skriva"
+
 msgid "Landowner"
 msgstr "Jordägare"
+
+msgid "Deaf, Dumb, Blind, Insane, Idiotic"
+msgstr ""
+"Döv, utan talförmåga, blind, psykiskt sjuk eller med intellektuell "
+"funktionsnedsättning"
+
+msgid "Inhabitants in the"
+msgstr "Invånare i"
 
 msgid "Parent of how many children"
 msgstr "Förälder till hur många barn"
@@ -1272,17 +5086,152 @@ msgstr "Antal gånger gift"
 msgid "Place of Occupation"
 msgstr "Yrkesort"
 
+msgid "Land owner"
+msgstr "Markägare"
+
+msgid "Now in army"
+msgstr "Tjänstgör nu i armén"
+
 msgid "Now in navy"
 msgstr "Nu i marinen"
+
+msgid "Formerly in army"
+msgstr "Har tidigare tjänstgjort i armén"
+
+msgid "Formerly in navy"
+msgstr "Har tidigare tjänstgjort i flottan"
+
+msgid "Usual place of employment (if not same city/town)"
+msgstr "Vanlig arbetsort (om annan än bostadsorten)"
+
+msgid "Election District of the Town of"
+msgstr "Valdistrikt i kommunen"
+
+msgid "the County of"
+msgstr "i följande county"
 
 msgid "Birth Country"
 msgstr "Födelseland"
 
+msgid "Citizen or Alien"
+msgstr "Medborgare eller utländsk medborgare"
+
+msgid "Inhabitants living in"
+msgstr "Personer bosatta i"
+
+msgid "Election District, Ward"
+msgstr "Valdistrikt, stadsdistrikt"
+
 msgid "Number of years in the US"
 msgstr "Antal år i USA"
 
+msgid "Class"
+msgstr "Kategori"
+
+msgid "Inmate: Residence given when admitted"
+msgstr "Intagens bostadsort enligt uppgift vid intagningen"
+
+msgid "Inhabitants of Block No."
+msgstr "Invånare i kvarter nr"
+
+msgid "Election District No."
+msgstr "Valdistrikt nr"
+
+msgid "Ward No."
+msgstr "Stadsdistrikt nr"
+
+msgid "City or Village"
+msgstr "Stad eller by"
+
+msgid "Assembly District No."
+msgstr "Valdistrikt nr för delstatens representanthus"
+
+msgid "Where and When Naturalized"
+msgstr "Ort och datum för naturalisation"
+
+msgid "WM 21-60"
+msgstr "Vita män 21–60 år"
+
+msgid "WM under 21 above 60 "
+msgstr "Vita pojkar och män under 21 år samt vita män över 60 år "
+
+msgid "WF all ages"
+msgstr "Vita kvinnor, alla åldrar"
+
+msgid "Blacks 12-50"
+msgstr "Svarta personer 12–50 år"
+
+msgid "Blacks under 12 above 50"
+msgstr "Svarta personer under 12 eller över 50 år"
+
+msgid "Native White Males"
+msgstr "Inrikes födda vita män"
+
+msgid "Native White Females"
+msgstr "Inrikes födda vita kvinnor"
+
+msgid "Native Colored Males"
+msgstr "Inrikes födda män klassade som ”färgade”"
+
 msgid "Native Colored Females"
 msgstr "Infödda färgade kvinnor"
+
+msgid "Foreign Males"
+msgstr "Utrikes födda män"
+
+msgid "Foreign Females"
+msgstr "Utrikes födda kvinnor"
+
+msgid "Male Children 5 and Under"
+msgstr "Pojkar 5 år eller yngre"
+
+msgid "Female Children 5 and Under"
+msgstr "Flickor 5 år eller yngre"
+
+msgid "Males 5 to 20 Years of Age"
+msgstr "Män och pojkar 5–20 år"
+
+msgid "Females 5 to 20 Years of Age"
+msgstr "Kvinnor och flickor 5–20 år"
+
+msgid "Males 20 to 60 Years of Age"
+msgstr "Män 20–60 år"
+
+msgid "Females 20 to 60 Years of Age"
+msgstr "Kvinnor 20–60 år"
+
+msgid "Males Over 60 Years of Age"
+msgstr "Män över 60 år"
+
+msgid "Females Over 60 Years of Age"
+msgstr "Kvinnor över 60 år"
+
+msgid "P.O."
+msgstr "Postkontor"
+
+msgid "Sec."
+msgstr "Sektion (Sec.)"
+
+msgid "T."
+msgstr "Township (T.)"
+
+msgid "R."
+msgstr "Range (R.)"
+
+msgid "No."
+msgstr "Nr"
+
+msgid "St./Ave "
+msgstr "Gata/aveny "
+
+msgid "Hotel or Institution"
+msgstr "Hotell eller institution"
+
+msgid "Years in South Dakota"
+msgstr "Antal år i South Dakota"
+
+msgid "Years in United States"
+msgstr "Antal år i USA"
 
 msgid "Birthplace of Father"
 msgstr "Fars födelseort"
@@ -1290,23 +5239,73 @@ msgstr "Fars födelseort"
 msgid "Birthplace of Mother"
 msgstr "Mors födelseort"
 
+msgid "Black"
+msgstr "Svart"
+
 msgid "Red"
 msgstr "Red"
+
+msgid "Yellow"
+msgstr "Gul"
 
 msgid "Divorced"
 msgstr "Skild"
 
+msgid "Can Read"
+msgstr "Kan läsa"
+
+msgid "Can't Read"
+msgstr "Kan inte läsa"
+
+msgid "Can Write"
+msgstr "Kan skriva"
+
+msgid "Can't Write"
+msgstr "Kan inte skriva"
+
+msgid "Do you own your home or farm"
+msgstr "Äger du din bostad eller gård?"
+
 msgid "Ancestry"
 msgstr "Anor"
+
+msgid "Father's birthplace"
+msgstr "Faderns födelseort"
+
+msgid "Mother's birthplace"
+msgstr "Moderns födelseort"
 
 msgid "Extent of Education"
 msgstr "Utbildningens omfattning"
 
+msgid "Graduate of"
+msgstr "Examinerad från"
+
+msgid "Maiden name of wife"
+msgstr "Hustruns efternamn som ogift"
+
 msgid "Year married"
 msgstr "Gift år"
 
+msgid "Church affiliation"
+msgstr "Samfundstillhörighet"
+
+msgid "If Foreign Born, are you Naturalized"
+msgstr ""
+"Om du är född utomlands, har du blivit amerikansk medborgare genom "
+"naturalisation?"
+
+msgid "Years in S.D."
+msgstr "Antal år i South Dakota"
+
+msgid "Division"
+msgstr "Indelning"
+
 msgid "Male under 21"
 msgstr "Man under 21 år"
+
+msgid "Male over 21"
+msgstr "Man över 21 år"
 
 msgid "Female under 21"
 msgstr "Kvinna under 21 år"
@@ -1314,8 +5313,14 @@ msgstr "Kvinna under 21 år"
 msgid "Female over 21"
 msgstr "Kvinna över 21 år"
 
+msgid "Town/City"
+msgstr "Ort/stad"
+
 msgid "Heads of Families"
 msgstr "Familjeöverhuvuden"
+
+msgid "White males"
+msgstr "Vita män"
 
 msgid "White females"
 msgstr "Vita kvinnor"
@@ -1326,17 +5331,92 @@ msgstr "Färgade män"
 msgid "Colored females"
 msgstr "Färgade kvinnor"
 
+msgid "Deaf & Dumb"
+msgstr "Döv utan talförmåga"
+
+msgid "Foreign Birth"
+msgstr "Född utomlands"
+
+msgid "Inhabitants of"
+msgstr "Invånare i"
+
 msgid "in"
 msgstr "i"
 
 msgid "of"
 msgstr "av"
 
+msgid "Nativity - United States"
+msgstr "Födda i USA"
+
+msgid "Nativity - Germany"
+msgstr "Födda i Tyskland"
+
+msgid "Nativity - Great Britain"
+msgstr "Födda i Storbritannien"
+
+msgid "Nativity - Ireland"
+msgstr "Födda i Irland"
+
+msgid "Nativity - France"
+msgstr "Födda i Frankrike"
+
+msgid "Nativity - British America"
+msgstr "Födda i Brittiska Amerika"
+
+msgid "Nativity - Scandinavian"
+msgstr "Födda i Skandinavien"
+
+msgid "Nativity - Holland"
+msgstr "Födda i Holland"
+
+msgid "Nativity - All other countries"
+msgstr "Födda i övriga länder"
+
 msgid "Residing in the"
 msgstr "Bosatt i"
 
+msgid "Co."
+msgstr "Kompani"
+
+msgid "Reg't."
+msgstr "Regemente"
+
+msgid "State or Vessel"
+msgstr "Delstat eller fartyg"
+
 msgid "Parents place of birth"
 msgstr "Föräldrarnas födelseort"
+
+msgid "Owned/Rented"
+msgstr "Ägd/hyrd"
+
+msgid "Free/Mortgaged"
+msgstr "Obelånad/intecknad"
+
+msgid "Farm/House"
+msgstr "Gård/hus"
+
+msgid "Certificate Number"
+msgstr "Intygets nummer"
+
+msgid "Entry Number"
+msgstr "Postens löpnummer i registret"
+
+msgid "Date Registered"
+msgstr "Registreringsdatum"
+
+msgid "Registrar"
+msgstr "Registrator"
+
+msgid "Twin, triplet or other"
+msgstr "Tvilling, trilling eller annat"
+
+msgid "No. in order of birth"
+msgstr "Ordningsnummer vid födelsen"
+
+msgid "Legitimate"
+msgstr "Född inom äktenskapet"
 
 msgid "Date of birth"
 msgstr "Födelsedatum"
@@ -1350,11 +5430,24 @@ msgstr "Bok/volym"
 msgid "Race/Color"
 msgstr "Ras/färg"
 
+msgid ""
+"STOP! If you want this record to be attached to the Parents move to Father."
+msgstr "Stopp! Gå till fadern om du vill knyta posten till föräldrarna."
+
 msgid "Mother (Maiden Name)"
 msgstr "Mor (flicknamn)"
 
 msgid "Residence of Parents"
 msgstr "Föräldrarnas bostad"
+
+msgid "By Whom Reported"
+msgstr "Anmält av"
+
+msgid "Date Recorded"
+msgstr "Registreringsdatum"
+
+msgid "License No."
+msgstr "Vigseltillståndets nummer"
 
 msgid "Date of Marriage"
 msgstr "Datum för giftermål"
@@ -1368,8 +5461,14 @@ msgstr "Plats för giftermål"
 msgid "Consent given by"
 msgstr "Samtycke gavs av"
 
+msgid "Bond/Licence"
+msgstr "Borgensförbindelse/vigseltillstånd"
+
 msgid "Length of Residence"
 msgstr "Bostadslängd"
+
+msgid "Served in U.S. Military"
+msgstr "Tjänstgjort i USA:s väpnade styrkor"
 
 msgid "Spouse's Name"
 msgstr "Namn på make/maka"
@@ -1377,14 +5476,23 @@ msgstr "Namn på make/maka"
 msgid "Birth date of deceased"
 msgstr "Den avlidnes födelsedatum"
 
+msgid "Industry or Business"
+msgstr "Näringsgren eller verksamhet"
+
 msgid "Name of employer"
 msgstr "Namn på arbetsgivare"
 
 msgid "Date last worked"
 msgstr "Arbetade senast"
 
+msgid "Years in this occupation"
+msgstr "Antal år i yrket"
+
 msgid "Education Level"
 msgstr "Utbildningsnivå"
+
+msgid "Social Security No."
+msgstr "Socialförsäkringsnummer"
 
 msgid "Place of Burial"
 msgstr "Begravningsplats"
@@ -1392,20 +5500,69 @@ msgstr "Begravningsplats"
 msgid "Date of Burial"
 msgstr "Datum för begravning"
 
+msgid "Residence Place"
+msgstr "Bostadsort"
+
 msgid "Burial Date"
 msgstr "Begravningsdatum"
 
 msgid "Burial Place"
 msgstr "Begravningsplats"
 
+msgid "Congressional District"
+msgstr "Kongressvaldistrikt"
+
 msgid "in the Counties of"
 msgstr "i länen"
+
+msgid "in the month of"
+msgstr "i månaden"
+
+msgid "Age 1 July 1863"
+msgstr "Ålder den 1 juli 1863"
+
+msgid "White or Colored"
+msgstr "Vit eller klassad som ”färgad”"
+
+msgid "Former Military Service"
+msgstr "Tidigare militärtjänst"
+
+msgid "Station Headquarters"
+msgstr "Förläggningens högkvarter"
+
+msgid "Congr. Dist. of"
+msgstr "Kongressvaldistrikt"
+
+msgid "Card (A, B, or C)"
+msgstr "Kort (A, B eller C)"
+
+msgid "Serial No."
+msgstr "Serienummer"
+
+msgid "Registration No."
+msgstr "Registreringsnummer"
 
 msgid "Order No."
 msgstr "Beställningsnr."
 
+msgid "Age in yrs."
+msgstr "Ålder i år"
+
 msgid "Home Address"
 msgstr "Hemadress"
+
+msgid "Natural-born, Naturalized Citizen, Alien, Noncitizen or citizen Indian"
+msgstr ""
+"Amerikansk medborgare från födseln, naturaliserad eller utländsk medborgare, "
+"eller person ur USA:s urfolk med eller utan medborgarskap"
+
+msgid "If not a citizen, of what nation are you a citizen or subject?"
+msgstr ""
+"Om du inte är amerikansk medborgare, i vilket land är du medborgare eller "
+"undersåte?"
+
+msgid "Employer's Name & address"
+msgstr "Arbetsgivarens namn och adress"
 
 msgid "Nearest Relative"
 msgstr "Närmaste släkting"
@@ -1413,8 +5570,36 @@ msgstr "Närmaste släkting"
 msgid "Dependants & Address"
 msgstr "Anhöriga och adress"
 
+msgid ""
+"Have you a father, mother, wife, child under 12, or a sister or brother "
+"under 12, solely dependent on your support (specify which)?"
+msgstr ""
+"Är din far, mor eller hustru, något av dina barn under 12 år eller något av "
+"dina syskon under 12 år helt beroende av din försörjning? Ange vem eller "
+"vilka."
+
+msgid "What military service have you had? (Branch, Years, Nation or State)"
+msgstr ""
+"Vilken militärtjänst har du gjort? Ange försvarsgren, år och land eller "
+"delstat"
+
+msgid "Do you claim exemption from draft (specify grounds)"
+msgstr "Begär du befrielse från värnplikten? Ange skälen"
+
+msgid "Race "
+msgstr "Ras enligt formulärets indelning "
+
+msgid "Build / Weight"
+msgstr "Kroppsbyggnad/vikt"
+
 msgid "Hair Color"
 msgstr "Hårfärg"
+
+msgid "Bald"
+msgstr "Skallig"
+
+msgid "Disability"
+msgstr "Funktionsnedsättning"
 
 msgid "Place of Registration"
 msgstr "Plats för registrering"
@@ -1424,6 +5609,9 @@ msgstr "Datum för registrering"
 
 msgid "Serial Number"
 msgstr "Serienummer"
+
+msgid "Order Number"
+msgstr "Turordningsnummer"
 
 msgid "Registration Card"
 msgstr "Registreringskort"
@@ -1472,12 +5660,18 @@ msgstr ""
 "(2) Adress eller bostadsort \n"
 " Gata eller RFD-nummer, ort, län, delstat"
 
+msgid "Mailing Address"
+msgstr "Postadress"
+
 msgid ""
 " Not used on D.S.S. Form 1\n"
 " (3) Used on all other forms"
 msgstr ""
 " Används inte i D.S.S.-formulär 1 \n"
 " (3) Används i alla andra formulär"
+
+msgid "Telephone"
+msgstr "Telefon"
 
 msgid ""
 "(3) On D.S.S. Form 1\n"
@@ -1513,6 +5707,9 @@ msgstr ""
 "(6) I D.S.S.-formulär 1 \n"
 "Inte använt i andra formulär"
 
+msgid "Who will always know your address (Name & Address)"
+msgstr "Vem känner alltid till din adress? Ange namn och adress"
+
 msgid ""
 "(7 & 9) On D.S.S. Form 1\n"
 "(7) On all but D.S.S. Form 1 (Rev. 6-9-41)\n"
@@ -1542,6 +5739,9 @@ msgstr ""
 "(10) I D.S.S.-formulär 1\n"
 "(9) I D.S.S.-formulär 1 (Rev. 6-9-41)\n"
 "(8) i alla andra formulär"
+
+msgid "Place of employment or business"
+msgstr "Arbetsplats eller verksamhetsort"
 
 msgid ""
 "(11) On D.S.S. Form 1\n"
@@ -1587,6 +5787,9 @@ msgstr ""
 "Mörkt brun\n"
 "Svart"
 
+msgid "Eyes"
+msgstr "Ögon"
+
 msgid ""
 "Blue\n"
 "Gray\n"
@@ -1599,6 +5802,9 @@ msgstr ""
 "Hassel\n"
 "Brun\n"
 "Svart"
+
+msgid "Hair"
+msgstr "Hår"
 
 msgid ""
 "Blonde\n"
@@ -1618,6 +5824,9 @@ msgstr ""
 msgid "Other characteristics"
 msgstr "Andra egenskaper"
 
+msgid "Date entered"
+msgstr "Datum för inträde i tjänst"
+
 msgid "Place entered"
 msgstr "Plats angett"
 
@@ -1633,32 +5842,185 @@ msgstr "Hårfärg"
 msgid "Rank in"
 msgstr "Rang i"
 
+msgid "Branch"
+msgstr "Försvarsgren"
+
+msgid "Regiment/Unit/Ship"
+msgstr "Regemente/förband/fartyg"
+
+msgid "Service Number"
+msgstr "Militärt tjänstenummer"
+
+msgid "No. of enlistment"
+msgstr "Värvningsnummer"
+
+msgid "Date discharged"
+msgstr "Datum för avgång ur tjänst"
+
 msgid "Place discharged"
 msgstr "Plats tömd"
 
 msgid "Rank out"
 msgstr "Rangordna"
 
+msgid "Industry/Employer"
+msgstr "Näringsgren/arbetsgivare"
+
+msgid "Residents Status"
+msgstr "Bosättningsstatus"
+
+msgid "Amt"
+msgstr "Amt (län)"
+
+msgid "Town or City"
+msgstr "Tätort eller stad"
+
+msgid "Herred eller By"
+msgstr "Härad eller stad"
+
+msgid "Sogn"
+msgstr "Socken"
+
+msgid "Gade"
+msgstr "Gata"
+
+msgid "Gift"
+msgstr "Gåva"
+
+msgid "Alder"
+msgstr "Ålder"
+
+msgid "Stilling i familien"
+msgstr "Ställning i familjen"
+
+msgid "Titel, Embed, Forretning, Håndværk"
+msgstr "Titel, ämbete, näringsverksamhet eller hantverk"
+
+msgid "Stilling, embede eller erhverv"
+msgstr "Ställning, ämbete eller yrke"
+
 msgid "Where Born"
-msgstr "Var född"
+msgstr "Födelseort"
+
+msgid "Fødested"
+msgstr "Födelseort"
+
+msgid "Erhverv"
+msgstr "Yrke"
+
+msgid "Trossamfund"
+msgstr "Trossamfund"
+
+msgid "Sted"
+msgstr "Plats"
+
+msgid "Comments"
+msgstr "Kommentarer"
+
+msgid "Bemærkninger"
+msgstr "Anmärkningar"
 
 msgid "Place of Work"
 msgstr "Arbetsplats"
 
+msgid "Arbejdssted"
+msgstr "Arbetsplats"
+
+msgid "Fødselsdato"
+msgstr "Födelsedatum"
+
+msgid "Years at current residence"
+msgstr "Inflyttningsår på nuvarande bostadsort"
+
+msgid "År tilflyttet"
+msgstr "Inflyttningsår"
+
+msgid "Previous residence"
+msgstr "Tidigare bostadsort"
+
+msgid "Tilflyttet fra"
+msgstr "Inflyttad från"
+
+msgid "År gift"
+msgstr "Vigselår"
+
 msgid "Children Living"
 msgstr "Barn som lever"
+
+msgid "Levende børn"
+msgstr "Levande barn"
 
 msgid "Children Dead"
 msgstr "Barn döda"
 
+msgid "Døde børn"
+msgstr "Avlidna barn"
+
+msgid "Køn"
+msgstr "Kön"
+
+msgid "Year stayed in parish"
+msgstr "År för inflyttning i socknen"
+
+msgid "Hvilket aar taget ophold i sognet"
+msgstr "Vilket år bosatte sig personen i socknen?"
+
 msgid "Previous Residence"
 msgstr "Tidigare bostad"
+
+msgid "Sidste bopæl inden tilflytning"
+msgstr "Senaste bostadsort före inflyttningen"
+
+msgid "Bemærkning"
+msgstr "Anmärkning"
+
+msgid "Income"
+msgstr "Inkomst"
+
+msgid "Indkomst"
+msgstr "Inkomst"
+
+msgid "Assets"
+msgstr "Tillgångar"
+
+msgid "Formue"
+msgstr "Förmögenhet"
+
+msgid "State Tax"
+msgstr "Statlig skatt"
+
+msgid "Statsskat"
+msgstr "Statlig skatt"
+
+msgid "Council"
+msgstr "Kommunalskatt"
+
+msgid "Kommuneskat"
+msgstr "Kommunalskatt"
+
+msgid "Residence on 5 Nov 1924"
+msgstr "Bostadsort den 5 november 1924"
+
+msgid "Bopæl 5 nov 1924"
+msgstr "Bostadsort den 5 november 1924"
+
+msgid "Stay on 5 Nov 1929"
+msgstr "Vistelseort den 5 november 1929"
+
+msgid "Ophold 5 nov 1929"
+msgstr "Vistelseort den 5 november 1929"
 
 msgid "Date Married"
 msgstr "Datum för giftermål"
 
+msgid "Dato gift"
+msgstr "Vigseldatum"
+
 msgid "Event Place (Original)"
 msgstr "Händelseplats (Original)"
+
+msgid "Birth Year (Estimated)"
+msgstr "Födelseår (uppskattat)"
 
 msgid "Spouse's Gender"
 msgstr "Makarnas kön"
@@ -1666,29 +6028,308 @@ msgstr "Makarnas kön"
 msgid "Spouse's Age"
 msgstr "Makarnas ålder"
 
+msgid "Spouse's Birth Year (Estimated)"
+msgstr "Makens eller makans födelseår (uppskattat)"
+
+msgid "Spouse's Father's Name"
+msgstr "Namn på makens eller makans far"
+
+msgid "Spouse's Mother's Name"
+msgstr "Namn på makens eller makans mor"
+
+msgid "Record Number"
+msgstr "Postens nummer"
+
 msgid "Volume"
 msgstr "Volym"
+
+msgid "Volume Beginning Year"
+msgstr "Volymens första år"
+
+msgid "Volume Ending Year"
+msgstr "Volymens sista år"
+
+msgid "Can read and write"
+msgstr "Kan läsa och skriva"
+
+msgid "Military"
+msgstr "Militärtjänst"
+
+msgid "Taxes"
+msgstr "Skatter"
 
 msgid "Type of roof"
 msgstr "Typ av tak"
 
+msgid "Arrived since"
+msgstr "Bosatt här sedan"
+
+msgid "Registration District"
+msgstr "Registreringsdistrikt"
+
+msgid "Administrative Area"
+msgstr "Förvaltningsområde"
+
+msgid "County/Administrative Area"
+msgstr "Grevskap eller förvaltningsområde"
+
+msgid "Banns/Licence"
+msgstr "Lysning eller vigseltillstånd"
+
+msgid "Deceased"
+msgstr "Avliden"
+
+msgid "Maiden surname of woman who was married"
+msgstr "Kvinnans efternamn före giftermålet, om hon varit gift"
+
 msgid "Usual Address"
 msgstr "Vanlig adress"
+
+msgid "City or Borough"
+msgstr "Stad eller stadskommun (borough)"
+
+msgid "Parish or Township"
+msgstr "Socken eller township"
+
+msgid "NAMES of each Person who abode therein the preceding Night."
+msgstr "Namn på var och en som tillbringade föregående natt i bostaden."
+
+msgid ""
+"AGE, rounded down to the nearest five years for those aged fifteen or over."
+msgstr ""
+"Ålder, avrundad nedåt till närmaste femtal år för personer som fyllt 15."
+
+msgid "PROFESSION, TRADE, EMPLOYMENT or of INDEPENDENT MEANS."
+msgstr "Yrke, näring, sysselsättning eller försörjning med egna medel."
+
+msgid ""
+"Whether Born in same County (Y or N), Scotland (S), Ireland (I) or Foreign "
+"Parts (P)."
+msgstr ""
+"Född i samma grevskap (Y eller N), i Skottland (S), på Irland (I) eller i "
+"annat land (P)."
+
+msgid "Ecclesiastical District"
+msgstr "Kyrkligt distrikt"
+
+msgid ""
+"Name and Surname of each Person who abode in the house, on the Night of the "
+"30th March, 1851"
+msgstr ""
+"För- och efternamn på alla som tillbringade natten den 30 mars 1851 i huset"
+
+msgid "Relation to Head of Family"
+msgstr "Relation till familjeöverhuvudet"
+
+msgid "Rank, Profession or Occupation"
+msgstr "Samhällsställning, yrke eller sysselsättning"
+
+msgid "Whether Blind or Deaf and Dumb"
+msgstr "Blind eller döv utan talförmåga"
+
+msgid "City or Municipal Borough"
+msgstr "Stad eller stadskommun (municipal borough)"
+
+msgid "Municipal Ward"
+msgstr "Kommunal valkrets"
+
+msgid "Parliamentary Borough"
+msgstr "Stadsvalkrets till parlamentet"
+
+msgid "Hamlet or Tything"
+msgstr "Mindre by eller historiskt tiomannalag (tithing)"
+
+msgid "Name and Surname of each Person"
+msgstr "Varje persons för- och efternamn"
+
+msgid "Rank, Profession of Occupation"
+msgstr "Samhällsställning, yrke eller sysselsättning"
+
+msgid "Whether Blind, or Deaf-and-Dumb"
+msgstr "Blind eller döv utan talförmåga"
+
+msgid "Civil Parish or Township"
+msgstr "Borgerlig socken eller township"
 
 msgid "Village or Hamlet"
 msgstr "By eller mindre by"
 
+msgid "Local Board or Improvement Commissioners District"
+msgstr "Distrikt under en lokal förvaltningsnämnd eller förbättringskommission"
+
+msgid "NAME and Surname of each Person"
+msgstr "Varje persons för- och efternamn"
+
+msgid "RELATION to Head of Family"
+msgstr "Relation till familjeöverhuvudet"
+
+msgid "CONDITION"
+msgstr "Civilstånd"
+
+msgid "AGE of"
+msgstr "Ålder"
+
+msgid "Rank, Profession or OCCUPATION"
+msgstr "Samhällsställning, yrke eller sysselsättning"
+
+msgid ""
+"Whether\n"
+"1. Deaf-and-Dumb\n"
+"2. Blind\n"
+"3. Imbecile or Idiot\n"
+"4. Lunatic"
+msgstr ""
+"Folkräkningens kategorier:\n"
+"1. Döv utan talförmåga\n"
+"2. Blind\n"
+"3. Intellektuell funktionsnedsättning\n"
+"4. Psykisk sjukdom"
+
+msgid "Town, Village or Hamlet"
+msgstr "Stad, by eller mindre by"
+
+msgid "Urban Sanitary District"
+msgstr "Hälsovårdsdistrikt i stad"
+
+msgid "Rural Sanitary District"
+msgstr "Hälsovårdsdistrikt på landsbygden"
+
+msgid "Ecclesiastical Parish or District"
+msgstr "Kyrklig församling eller kyrkligt distrikt"
+
+msgid "CONDITION as to Marriage"
+msgstr "Civilstånd"
+
+msgid "AGE last Birthday of"
+msgstr "Ålder vid senaste födelsedagen"
+
+msgid ""
+"If\n"
+"(1) Deaf-and-Dumb\n"
+"(2) Blind\n"
+"(3) Imbecile or Idiot\n"
+"(4) Lunatic"
+msgstr ""
+"Folkräkningens kategorier:\n"
+"(1) Döv utan talförmåga\n"
+"(2) Blind\n"
+"(3) Intellektuell funktionsnedsättning\n"
+"(4) Psykisk sjukdom"
+
+msgid "Administrative County"
+msgstr "Administrativt grevskap"
+
 msgid "Civil Parish"
 msgstr "Socken"
+
+msgid "Municipal Borough"
+msgstr "Stadskommun (municipal borough)"
+
+msgid "Parliamentary Borough or Division"
+msgstr "Stadsvalkrets eller annan valkrets till parlamentet"
+
+msgid "PROFESSION or OCCUPATION"
+msgstr "Yrke eller sysselsättning"
 
 msgid "Neither"
 msgstr "Varken"
 
+msgid "Neither Employer nor Employed"
+msgstr "Varken arbetsgivare eller anställd"
+
+msgid ""
+"If\n"
+"(1) Deaf-and-Blind\n"
+"(2) Blind\n"
+"(3) Lunatic, Imbecile or Idiot"
+msgstr ""
+"Folkräkningens kategorier:\n"
+"(1) Döv och blind\n"
+"(2) Blind\n"
+"(3) Psykisk sjukdom eller intellektuell funktionsnedsättning"
+
+msgid "Ecclesiastical Parish"
+msgstr "Kyrklig församling"
+
+msgid "County Borough, Municipal Borough, or Urban District"
+msgstr ""
+"Självständig stadskommun (county borough), annan stadskommun eller "
+"stadsdistrikt"
+
+msgid "Ward of Municipal Borough or of Urban District"
+msgstr "Valkrets inom stadskommunen eller stadsdistriktet"
+
+msgid "Rural District"
+msgstr "Landsbygdsdistrikt"
+
+msgid "Town or Village or Hamlet"
+msgstr "Stad, by eller mindre by"
+
+msgid "Condition as to Marriage"
+msgstr "Civilstånd"
+
+msgid "Age last Birthday of"
+msgstr "Ålder vid senaste födelsedagen"
+
+msgid "PROFESSION OR OCCUPATION"
+msgstr "Yrke eller sysselsättning"
+
+msgid "Work Type"
+msgstr "Anställningsform"
+
+msgid "Employer, Worker or Own Account"
+msgstr "Arbetsgivare, arbetstagare eller egenföretagare"
+
+msgid "At Home"
+msgstr "I hemmet"
+
+msgid "If Working at Home"
+msgstr "Arbetar i hemmet"
+
+msgid ""
+"If\n"
+"(1) Deaf and Dumb\n"
+"(2) Blind\n"
+"(3) Lunatic\n"
+"(4) Imbecile, feeble-minded"
+msgstr ""
+"Folkräkningens kategorier:\n"
+"(1) Döv utan talförmåga\n"
+"(2) Blind\n"
+"(3) Psykisk sjukdom\n"
+"(4) Intellektuell funktionsnedsättning"
+
+msgid "Registration Sub-District"
+msgstr "Registreringsunderdistrikt"
+
+msgid "Enumeration District"
+msgstr "Folkräkningsdistrikt"
+
 msgid "Number of Rooms"
 msgstr "Antal rum"
 
+msgid "NAME AND SURNAME"
+msgstr "För- och efternamn"
+
+msgid "RELATIONSHIP to Head of Family"
+msgstr "Relation till familjeöverhuvudet"
+
+msgid "AGE (last Birthday)"
+msgstr "Ålder vid senaste födelsedagen"
+
+msgid ""
+"\"Single,\" \"Married,\" \"Widower,\" or \"Widow,\" for all persons aged 15 "
+"years and upwards."
+msgstr "”Ogift”, ”gift”, ”änkling” eller ”änka” för alla som fyllt 15 år."
+
+msgid "Completed Years the present Marriage has lasted."
+msgstr "Antal hela år som det nuvarande äktenskapet har varat."
+
 msgid "Children Total"
 msgstr "Barn totalt"
+
+msgid "Total Children Born Alive."
+msgstr "Sammanlagt antal levande födda barn."
 
 msgid "Children still Living."
 msgstr "Barn som fortfarande lever."
@@ -1696,23 +6337,245 @@ msgstr "Barn som fortfarande lever."
 msgid "Children Died"
 msgstr "Barn som avlidit"
 
+msgid "Children who have Died."
+msgstr "Antal barn som har avlidit."
+
+msgid "Industry or Service with which worker is connected."
+msgstr "Bransch eller verksamhet där personen arbetar."
+
+msgid "Whether Employer, Worker or Working on Own Account"
+msgstr "Arbetsgivare, arbetstagare eller egenföretagare"
+
 msgid "Whether Working at Home"
 msgstr "Huruvida du arbetar hemma"
+
+msgid "BIRTHPLACE of every Person."
+msgstr "Varje persons födelseort."
+
+msgid "NATIONALITY of every Person born in a Foreign Country."
+msgstr "Nationalitet för varje person som är född utomlands."
+
+msgid "INFIRMITY"
+msgstr "Funktionsnedsättning"
+
+msgid "NAME and SURNAME"
+msgstr "För- och efternamn"
+
+msgid "RELATIONSHIP to Head of Household"
+msgstr "Relation till hushållsföreståndaren"
+
+msgid "AGE years"
+msgstr "Ålder i år"
+
+msgid "Age Months"
+msgstr "Ålder i månader"
+
+msgid "AGE months"
+msgstr "Ålder i månader"
+
+msgid "SEX"
+msgstr "Kön"
+
+msgid "MARRIAGE or ORPHANHOOD"
+msgstr "Civilstånd eller förlust av föräldrar"
+
+msgid ""
+"If attending a School or any kind of Educational Institution for the purpose "
+"of receiving Instruction"
+msgstr ""
+"Går personen i skola eller får undervisning vid någon annan "
+"utbildningsanstalt?"
+
+msgid ""
+"State here the precise branch of Profession, Trade, Manufacture, Service, &c."
+msgstr ""
+"Ange närmare yrkesgren, handelsgren, tillverkningsgren eller tjänsteområde."
 
 msgid "Number of living children"
 msgstr "Antal levande barn"
 
+msgid "Total number under sixteen years of age. If none write \"None.\""
+msgstr ""
+"Sammanlagt antal barn under 16 år. Skriv ”Inga” om det inte finns några."
+
+msgid "Ages of living children"
+msgstr "De levande barnens åldrar"
+
+msgid "For each child place a X in the column corresponding to its age."
+msgstr "Sätt ett X för varje barn i den kolumn som motsvarar barnets ålder."
+
+msgid "E.D. Letter Code"
+msgstr "Folkräkningsdistriktets bokstavskod"
+
+msgid "Borough, U.D. or R.D."
+msgstr "Stadskommun, stadsdistrikt (U.D.) eller landsbygdsdistrikt (R.D.)"
+
+msgid "Registration District and Sub-district"
+msgstr "Registreringsdistrikt och underdistrikt"
+
+msgid "SURNAMES and OTHER NAMES."
+msgstr "Efternamn och övriga namn."
+
+msgid "OVSPI"
+msgstr "OVSPI"
+
+msgid "O, V, S, P or I"
+msgstr "O, V, S, P eller I"
+
+msgid "M or F"
+msgstr "M eller F"
+
+msgid "S, M, W or D."
+msgstr "S, M, W eller D."
+
+msgid "PERSONAL OCCUPATION"
+msgstr "Personens yrke"
+
+msgid "Instructions"
+msgstr "Anvisningar"
+
+msgid "See INSTRUCTIONS"
+msgstr "Se anvisningarna"
+
+msgid "Language Spoken"
+msgstr "Talat språk"
+
+msgid "LANGUAGE SPOKEN."
+msgstr "Språk som talas."
+
+msgid "GROS Data"
+msgstr "Uppgifter från det skotska registreringsverket (GROS)"
+
+msgid "Born in County"
+msgstr "Född i grevskapet"
+
+msgid "Foreigner, Born England or Ireland"
+msgstr "Utlänning eller född i England eller på Irland"
+
+msgid "Quoad Sacra Parish"
+msgstr "Församling med enbart kyrkliga uppgifter (quoad sacra)"
+
+msgid "Parliamentary Burgh"
+msgstr "Skotsk stad med representation i parlamentet"
+
+msgid "Royal Burgh"
+msgstr "Skotsk stad med kungliga privilegier"
+
+msgid "Town or Village"
+msgstr "Stad eller by"
+
+msgid "House Schedule No"
+msgstr "Husets blankettnummer"
+
 msgid "Relation to Head"
 msgstr "Släktskap till huvudperson"
+
+msgid "Blind, or Deaf and Dumb"
+msgstr "Blind eller döv utan talförmåga"
+
+msgid "No. Of Schedule"
+msgstr "Blankettens nummer"
+
+msgid "Road, Street, etc, and No. or Name of House"
+msgstr "Väg, gata osv. samt husnummer eller husets namn"
 
 msgid "House Inhabited"
 msgstr "Hus bebodda"
 
+msgid "House U or B"
+msgstr "Hus: obebott (U) eller under uppförande (B)"
+
+msgid "Rank, Profession, or Occupation"
+msgstr "Samhällsställning, yrke eller sysselsättning"
+
+msgid "Whether Blind, or Deaf and Dumb"
+msgstr "Blind eller döv utan talförmåga"
+
+msgid "No. of Children from 5 to 13 attending School"
+msgstr "Antal barn i åldern 5–13 år som går i skolan"
+
+msgid "WindowRooms"
+msgstr "Rum med fönster"
+
+msgid "No. of Rooms with one or more Windows"
+msgstr "Antal rum med ett eller flera fönster"
+
+msgid "Police Burgh"
+msgstr "Skotsk stad med egen lokal förvaltning (police burgh)"
+
+msgid "Whether 1. Deaf and Dumb, 2. Blind, 3. Imbecile or Idiot 4. Lunatic"
+msgstr ""
+"Folkräkningens kategorier: 1. döv utan talförmåga, 2. blind, 3. "
+"intellektuell funktionsnedsättning, 4. psykisk sjukdom"
+
+msgid "School Board District"
+msgstr "Skolstyrelsens distrikt"
+
+msgid "School board District"
+msgstr "Skolstyrelsens distrikt"
+
+msgid "Parliamentary Division"
+msgstr "Valkrets till parlamentet"
+
+msgid "Municipal Burgh"
+msgstr "Skotsk stadskommun (municipal burgh)"
+
+msgid "Burgh Ward"
+msgstr "Valkrets inom stadskommunen"
+
+msgid "Island"
+msgstr "Ö"
+
+msgid "Gaellic or G. & E."
+msgstr "Gaeliska eller både gaeliska och engelska (G. & E.)"
+
 msgid "Parish Ward"
 msgstr "Församlingsdistrikt"
+
+msgid "Profession or Occupation"
+msgstr "Yrke eller sysselsättning"
+
+msgid "Employer, Worker or on Own Account"
+msgstr "Arbetsgivare, arbetstagare eller egenföretagare"
+
+msgid "Working at Home"
+msgstr "Arbetar i hemmet"
+
+msgid "District Electoral Division"
+msgstr "Lokalt valdistrikt (district electoral division)"
+
+msgid "No. on Form B"
+msgstr "Nummer på blankett B"
+
+msgid "\"Read and Write\", \"Read\" or \"Cannot Read\""
+msgstr "”Kan läsa och skriva”, ”kan läsa” eller ”kan inte läsa”"
+
+msgid ""
+"\"Irish\" or \"Irish & English\", in other cases no entry should be made"
+msgstr ""
+"Ange ”iriska” eller ”iriska och engelska”. Lämna fältet tomt i övriga fall"
+
+msgid ""
+"\"Deaf and Dumb\", \"Dumb only\", \"Blind\", \"Imbecile or Idiot\", or "
+"\"Lunatic\""
+msgstr ""
+"”Döv utan talförmåga”, ”enbart utan talförmåga”, ”blind”, ”intellektuell "
+"funktionsnedsättning” eller ”psykisk sjukdom”"
+
+msgid "Poor Law Union"
+msgstr "Fattigvårdsförbund (poor law union)"
+
+msgid "Barony"
+msgstr "Baroni"
+
+msgid "Urban District"
+msgstr "Stadsdistrikt"
 
 msgid "Head of Family"
 msgstr "Familjeöverhuvud"
 
 msgid "Total Children"
 msgstr "Totalt antal barn"
+
+msgid "Children born alive to present Marriage"
+msgstr "Levande födda barn i nuvarande äktenskap"

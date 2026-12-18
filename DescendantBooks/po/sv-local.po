@@ -2,9 +2,9 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-05-03 15:05-0700\n"
-"PO-Revision-Date: 2026-05-10 14:47+0000\n"
-"Last-Translator: Pär Ekholm <github1@m.pekholm.org>\n"
+"POT-Creation-Date: 2026-06-02 12:49-0700\n"
+"PO-Revision-Date: 2026-12-03 09:51+0000\n"
+"Last-Translator: Pär Ekholm <pehlm@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/gramps-project/"
 "addons/sv/>\n"
 "Language: sv\n"
@@ -12,7 +12,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.5-dev\n"
+"X-Generator: Weblate 2026.12.1.dev0\n"
 
 #, python-format
 msgid "sp. see  %(reference)s : %(spouse)s"
@@ -81,7 +81,7 @@ msgstr "Se rapport : {report}, Generation : {generation}, Person : {person}"
 
 #, python-format
 msgid "Report appearances for %s"
-msgstr "Rapportutseende för %s"
+msgstr "Här förekommer %s i rapporten"
 
 #, python-brace-format
 msgid "Spouse of: Report: {report}, Generation: {generation}, Person: {person}"
@@ -165,13 +165,14 @@ msgid "Whether to include the index of Places at the end of the report."
 msgstr "Huruvida ta med platsindex i slutet på rapporten."
 
 msgid "Include the 'Report appearances' section with each person"
-msgstr "Ta med 'Rapportutseende'-sektionen för varje person"
+msgstr "Visa avsnittet ”Förekomster i rapporten” för varje person"
 
 msgid ""
 "The 'Report appearances' section shows other places in the report where the "
 "person is mentioned."
 msgstr ""
-"Rapportutseende-sektionen visar andra platser i rapporten där personen nämns."
+"Avsnittet ”Förekomster i rapporten” visar var personen nämns på andra "
+"ställen i rapporten."
 
 msgid "The style used for the children list."
 msgstr "Mall som används för barnlistan."

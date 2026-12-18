@@ -1,0 +1,127 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GRAMPS 3.2.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-06-02 12:49-0700\n"
+"PO-Revision-Date: 2026-12-03 09:51+0000\n"
+"Last-Translator: Vladimir Korichkov "
+"<vladimir.korichkov@users.noreply.hosted.weblate.org>\n"
+"Language-Team: Bulgarian <https://hosted.weblate.org/projects/gramps-project/"
+"addons/bg/>\n"
+"Language: bg\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2026.12.1.dev0\n"
+"X-Poedit-Language: Bulgarian\n"
+"X-Poedit-Country: BULGARIA\n"
+"X-Poedit-SourceCharset: utf-8\n"
+
+msgid "Failed writing "
+msgstr "Неуспешен запис на "
+
+msgid "Year of Birth of Center Person"
+msgstr "Година на раждане на централното лице"
+
+msgid "The year of birth of the center person. Estimate a year if unknown"
+msgstr ""
+"Годината на раждане на централното лице. Ако е неизвестна, посочете "
+"приблизителна година"
+
+msgid "Destination directory"
+msgstr "Целева папка"
+
+msgid "Path for generated files"
+msgstr "Път за създадените файлове"
+
+msgid "The destination file name for html content."
+msgstr "Името на целевия файл за HTML съдържанието."
+
+msgid "Default Age"
+msgstr "Възраст по подразбиране"
+
+msgid "Default age of parent when child is born with unknown year of birth"
+msgstr ""
+"Възраст по подразбиране на родителя при раждането на дете с неизвестна "
+"година на раждане"
+
+msgid "What to show"
+msgstr "Какво да се показва"
+
+msgid "Show GrampsID"
+msgstr "Показване на Gramps ID"
+
+msgid "Show GrampsID on top right of the box"
+msgstr "Показване на Gramps ID горе вдясно в полето"
+
+msgid "Optimize"
+msgstr "Оптимизиране"
+
+msgid "Use as little space in horizontal direction as possible"
+msgstr "Да се заема възможно най-малко място по хоризонтала"
+
+msgid "Male Box Color"
+msgstr "Цвят на полето за мъже"
+
+msgid "Box background color for male person"
+msgstr "Цвят на фона на полето за лице от мъжки пол"
+
+msgid "Female Box Color"
+msgstr "Цвят на полето за жени"
+
+msgid "Box background color for female person"
+msgstr "Цвят на фона на полето за лице от женски пол"
+
+msgid "Number of pixel per year"
+msgstr "Брой пиксели на година"
+
+msgid "How many pixel height is one year?"
+msgstr "Колко пиксела на височина е една година?"
+
+msgid "Offset X Coordinate"
+msgstr "Отместване по X"
+
+msgid "How many pixel are unused besides the most left and most right boxes?"
+msgstr "Колко пиксела остават празни отвъд най-лявото и най-дясното поле?"
+
+msgid "Offset Y Coordinate"
+msgstr "Отместване по Y"
+
+msgid "How many pixel are unused above first box?"
+msgstr "Колко пиксела остават празни над първото поле?"
+
+msgid "Width of a box in pixel"
+msgstr "Ширина на полето в пиксели"
+
+msgid "Width of the box of a person in pixel"
+msgstr "Ширина на полето за лице в пиксели"
+
+msgid "Horizontal space between boxes in pixel"
+msgstr "Хоризонтално разстояние между полетата в пиксели"
+
+msgid "Minimum horizontal space between 2 boxes in pixel"
+msgstr "Минимално хоризонтално разстояние между 2 полета в пиксели"
+
+msgid "Length of vertical part of a line in pixel"
+msgstr "Дължина на вертикалната част на линията в пиксели"
+
+msgid ""
+"Parent and child boxes are connected with lines. This is the length of the "
+"vertical part of the lines in pixel"
+msgstr ""
+"Полетата на родителите и децата са свързани с линии. Това е дължината на "
+"вертикалната част на линиите в пиксели"
+
+msgid "Number of pixel between left border and scale"
+msgstr "Брой пиксели между левия край и скалата"
+
+msgid "Timeline Pedigree Report"
+msgstr "Доклад за родословие по времева линия"
+
+msgid ""
+"Creates an HTML webpage that uses JavaScript to show a pedigree block "
+"diagram arranged vertically by birth date"
+msgstr ""
+"Създава HTML страница, която чрез JavaScript показва блокова диаграма на "
+"родословието, подредена вертикално по дата на раждане"

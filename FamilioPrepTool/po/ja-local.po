@@ -1,0 +1,129 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Gramps 3.3.1\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-14 11:54-0800\n"
+"PO-Revision-Date: 2026-11-16 21:09+0000\n"
+"Last-Translator: coolvitto <cool.vitto@users.noreply.hosted.weblate.org>\n"
+"Language-Team: Japanese <https://hosted.weblate.org/projects/gramps-project/"
+"addons/ja/>\n"
+"Language: ja\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=0;\n"
+"X-Generator: Weblate 2026.12.dev0\n"
+"X-Poedit-Language: Japanese\n"
+"X-Poedit-Country: JAPAN\n"
+"X-Poedit-SourceCharset: utf-8\n"
+
+msgid "_UID attribute"
+msgstr "UID 属性(_U)"
+
+msgid "Add _UID attribute to persons who don't have one"
+msgstr "_UID属性を持たない人物に_UID属性を追加する"
+
+msgid "Existing _UID attributes are never modified or overwritten"
+msgstr "既存の_UID属性は変更も上書きもされません"
+
+msgid "Attribute type"
+msgstr "属性の種類"
+
+msgid "Name of the attribute type to add"
+msgstr "追加する属性の種類の名前"
+
+msgid "Value template"
+msgstr "値のテンプレート"
+
+#, python-brace-format
+msgid ""
+"Supported macros: ${GUID} - a new random GUID, ${NAME} - the person's name"
+msgstr ""
+"サポートされるマクロ: ${GUID} - 新しいランダムGUID、${NAME} - 人物の名前"
+
+msgid "Marriage events"
+msgstr "結婚イベント"
+
+msgid "Add missing 'Marriage' events to families"
+msgstr "不足している「結婚」イベントを家族に追加"
+
+msgid ""
+"Gramps only writes the required MARR tags on GEDCOM export if the family has "
+"an explicit 'Marriage' event"
+msgstr ""
+"Grampsは、家族に明示的な「結婚」イベントがある場合にのみ、GEDCOMエクスポート"
+"時に必要なMARRタグを書き出します"
+
+msgid "Fallback for unknown status (Unknown)"
+msgstr "不明なステータス（不明）のフォールバック"
+
+msgid "marriage (legally married)"
+msgstr "婚姻（法的に結婚）"
+
+msgid "not married (unmarried)"
+msgstr "未婚（結婚していない）"
+
+msgid "civil (civil union)"
+msgstr "シビルユニオン（民事上の結合）"
+
+msgid "unknown (unknown)"
+msgstr "不明 (不明)"
+
+msgid ""
+"This value is written to MARR.TYPE when the family's relationship status in "
+"Gramps is 'Unknown'"
+msgstr ""
+"Grampsでの家族の関係ステータスが「不明」の場合、この値がMARR.TYPEに書き込まれ"
+"ます"
+
+msgid "Prepare for Familio export"
+msgstr "Familioエクスポートの準備"
+
+msgid "Prepare Familio export"
+msgstr "Familioエクスポートの準備"
+
+msgid "No attribute type set for _UID, skipping this step.\n"
+msgstr ""
+"_UIDに属性タイプが設定されていないため、このステップをスキップします。\n"
+
+#, python-format
+msgid "Adding attribute '%s'...\n"
+msgstr "属性を追加中 '%s'...\n"
+
+msgid "Processing people..."
+msgstr "人物の処理中..."
+
+#, python-format
+msgid ""
+"Added '%(attr_type)s' attributes: %(count)d\n"
+"\n"
+msgstr ""
+"'%(attr_type)s'属性を追加しました: %(count)d\n"
+"\n"
+
+msgid "Adding 'Marriage' events...\n"
+msgstr "'結婚'イベントを追加中...\n"
+
+msgid "Processing families..."
+msgstr "家族の処理中..."
+
+#, python-format
+msgid "Added new 'Marriage' events: %d\n"
+msgstr "新しい「結婚」イベントを追加しました: %d\n"
+
+#, python-format
+msgid ""
+"\n"
+"Done. _UID added: %(uid_count)d, marriage events added: %(marriage_count)d\n"
+msgstr ""
+"\n"
+"完了。_UID追加: %(uid_count)d、結婚イベント追加: %(marriage_count)d\n"
+
+msgid ""
+"Adds a missing _UID attribute to persons (without overwriting existing ones) "
+"and adds missing 'Marriage' events to families, so that GEDCOM export "
+"produces the tags Familio expects."
+msgstr ""
+"人物に不足している_UID属性を追加し（既存のものは上書きしません）、家族に不足"
+"している「結婚」イベントを追加します。これにより、GEDCOMエクスポートでFamilio"
+"が期待するタグが生成されます。"

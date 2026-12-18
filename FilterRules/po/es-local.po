@@ -3,8 +3,9 @@ msgstr ""
 "Project-Id-Version: GRAMPS 3.1\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-09-08 13:30-0700\n"
-"PO-Revision-Date: 2026-07-24 05:14+0000\n"
-"Last-Translator: Juan Saavedra <jcsaaver@gmail.com>\n"
+"PO-Revision-Date: 2026-12-18 12:51+0000\n"
+"Last-Translator: \"Fco. Javier F. Serrador\" "
+"<fserrador@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Spanish <https://hosted.weblate.org/projects/gramps-project/"
 "addons/es/>\n"
 "Language: es\n"
@@ -12,7 +13,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.8.dev0\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 msgid "People related to <filter>"
 msgstr "Personas relacionadas con <filtro>"
@@ -22,6 +23,9 @@ msgstr ""
 "Encuentra personas que estén relacionadas con cualquier persona que haya "
 "sido seleccionada mediante un filtro de personas"
 
+msgid "Retrieving all sub-filter matches"
+msgstr "Obteniendo todas las coincidencias de subfiltros"
+
 msgid "People separated less than <N> degrees of <person>"
 msgstr "Persona menos separada que <N> grados de <persona>"
 
@@ -30,6 +34,15 @@ msgstr "Regla de filtro que coincide relativas por grados de separación"
 
 msgid "Role:"
 msgstr "Rol:"
+
+msgid "Persons with events matching the <event filter> with role"
+msgstr "Personas con eventos coincidiendo con el <filtro de evento> con rol"
+
+msgid "People from event with role"
+msgstr "Gente de evento con rol"
+
+msgid "Matches people of event filter with role"
+msgstr "Coincide gente de filtrado de evento con rol"
 
 msgid "Source matching parameters"
 msgstr "Origen coincide con parámetros"
@@ -42,6 +55,9 @@ msgstr "Persona con múltiples registros antecesores"
 
 msgid "Matches people who have more than one set of parents"
 msgstr "Coincide gente quien tenga más de un conjunto de parientes"
+
+msgid "Parents of <filter> family match"
+msgstr "Antecesores de <filtro> familia coincidente"
 
 msgid "Match associations of <person filter>"
 msgstr "Asociaciones coincidente de <filtro de persona>"
@@ -128,6 +144,12 @@ msgstr "Familias con eventos con un rol seleccionado"
 
 msgid "The active Person"
 msgstr "La Persona activa"
+
+msgid "Parents of family filter"
+msgstr "Antecesores de filtro de familia"
+
+msgid "Matches parent of family filter"
+msgstr "Coincide pariente de filtro familiar"
 
 msgid "Matches sources with a particular value"
 msgstr "Coinciden orígenes con un valor particular"

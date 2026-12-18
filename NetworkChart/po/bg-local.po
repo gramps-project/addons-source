@@ -1,0 +1,443 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GRAMPS 3.2.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-06-02 12:49-0700\n"
+"PO-Revision-Date: 2026-12-03 09:51+0000\n"
+"Last-Translator: Vladimir Korichkov "
+"<vladimir.korichkov@users.noreply.hosted.weblate.org>\n"
+"Language-Team: Bulgarian <https://hosted.weblate.org/projects/gramps-project/"
+"addons/bg/>\n"
+"Language: bg\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2026.12.1.dev0\n"
+"X-Poedit-Language: Bulgarian\n"
+"X-Poedit-Country: BULGARIA\n"
+"X-Poedit-SourceCharset: utf-8\n"
+
+msgid "File exists. Overwrite?"
+msgstr "Файлът съществува. Да бъде ли презаписан?"
+
+msgid "created"
+msgstr "създаден"
+
+msgid "Main"
+msgstr "Основни"
+
+msgid "Orthogonal (right angles in connectors)"
+msgstr "Ортогонални (прави ъгли в съединителите)"
+
+msgid "Straight (no right angles in connectors)"
+msgstr "Прави (без прави ъгли в съединителите)"
+
+msgid "Curved (curved and straight connectors)"
+msgstr "Извити (извити и прави съединители)"
+
+msgid "Default (Orthogonal)"
+msgstr "По подразбиране (ортогонални)"
+
+msgid "Select the graph line connector format."
+msgstr "Изберете формата на съединителните линии на графа."
+
+msgid "Top to Bottom"
+msgstr "Отгоре надолу"
+
+msgid "Left to Right"
+msgstr "Отляво надясно"
+
+msgid "Bottom to Top"
+msgstr "Отдолу нагоре"
+
+msgid "Right to Left"
+msgstr "Отдясно наляво"
+
+msgid "Default (Top to Bottom)"
+msgstr "По подразбиране (отгоре надолу)"
+
+msgid "Select the graph direction."
+msgstr "Изберете посоката на графа."
+
+msgid "URL Style"
+msgstr "Стил на URL"
+
+msgid "Include URLs from database."
+msgstr "Включване на URL адреси от базата данни."
+
+msgid "Dynamic URL = Prefix + GrampID + Suffix"
+msgstr "Динамичен URL = представка + GrampID + наставка"
+
+msgid "Static URL = Prefix"
+msgstr "Статичен URL = представка"
+
+msgid "Don't include URLs"
+msgstr "Без URL адреси"
+
+msgid "Default (include)"
+msgstr "По подразбиране (включване)"
+
+msgid "Select URL style."
+msgstr "Изберете стил на URL."
+
+msgid "URL Prefix,Suffix"
+msgstr "Представка,наставка на URL"
+
+msgid ""
+"Enter the Prefix,Suffix (use comma)\n"
+"for dynamically generated URLs.\n"
+"URL = Prefix + GrampsID + Suffix."
+msgstr ""
+"Въведете представка,наставка (със запетая)\n"
+"за динамично създаваните URL адреси.\n"
+"URL = представка + GrampsID + наставка."
+
+msgid "Enter Font Name"
+msgstr "Въведете име на шрифт"
+
+msgid ""
+"Enter the primary font style for the chart.\n"
+"Must already be installed.\n"
+"White Rabbit can be obtained from\n"
+"https://www.fontsquirrel.com/fonts/white-rabbit"
+msgstr ""
+"Въведете основния шрифт на диаграмата.\n"
+"Трябва вече да е инсталиран.\n"
+"White Rabbit може да се изтегли от\n"
+"https://www.fontsquirrel.com/fonts/white-rabbit"
+
+msgid "Spacing (inch)"
+msgstr "Разстояние (инчове)"
+
+msgid ""
+"Enter the seperation distance between \"Generations\" in inches (0.1-5.0)."
+msgstr "Въведете разстоянието между „поколенията“ в инчове (0.1-5.0)."
+
+msgid "Enter Chart Title"
+msgstr "Въведете заглавие на диаграмата"
+
+msgid "Set the title of the chart."
+msgstr "Задаване на заглавието на диаграмата."
+
+msgid "Default (svg)"
+msgstr "По подразбиране (svg)"
+
+msgid ""
+"svg - Scalable Vector Graphics file.\n"
+"pdf - Adobe Portable Document Format.\n"
+msgstr ""
+"svg - файл с мащабируема векторна графика (Scalable Vector Graphics).\n"
+"pdf - Adobe Portable Document Format.\n"
+
+msgid "The destination folder for generated files."
+msgstr "Целевата папка за създадените файлове."
+
+msgid "The filename for the generated svg network chart."
+msgstr "Името на файла за създадената мрежова диаграма в svg."
+
+msgid "Different node shapes/edges for gender."
+msgstr "Различни форми/ръбове на възлите според пола."
+
+msgid "Node differences for gender."
+msgstr "Разлики във възлите според пола."
+
+msgid "Male Background"
+msgstr "Фон за мъже"
+
+msgid "RGB-color for male box background."
+msgstr "RGB цвят за фона на клетките на мъже."
+
+msgid "Male Background Alpha"
+msgstr "Алфа на фона за мъже"
+
+msgid "Alpha for Male box background (transparent=0, solid=255)."
+msgstr ""
+"Алфа (прозрачност) на фона на кутията за мъже (прозрачно=0, плътно=255)."
+
+msgid "Male Box Edge"
+msgstr "Ръб на кутията за мъже"
+
+msgid "RGB-color for Male box edge."
+msgstr "RGB цвят на ръба на кутията за мъже."
+
+msgid "Female Background"
+msgstr "Фон за жени"
+
+msgid "RGB-color for Female box background."
+msgstr "RGB цвят на фона на кутията за жени."
+
+msgid "Female Background Alpha"
+msgstr "Алфа на фона за жени"
+
+msgid "Alpha for Female box background (transparent=0, solid=255)."
+msgstr ""
+"Алфа (прозрачност) на фона на кутията за жени (прозрачно=0, плътно=255)."
+
+msgid "Female Box Edge"
+msgstr "Ръб на кутията за жени"
+
+msgid "RGB-color for Female box edge."
+msgstr "RGB цвят на ръба на кутията за жени."
+
+msgid "Other Background"
+msgstr "Фон за други"
+
+msgid "RGB-color for other box background."
+msgstr "RGB цвят на фона на кутията за други."
+
+msgid "Other Background Alpha"
+msgstr "Алфа на фона за други"
+
+msgid "Alpha for Other box background (transparent=0, solid=255)."
+msgstr ""
+"Алфа (прозрачност) на фона на кутията за други (прозрачно=0, плътно=255)."
+
+msgid "Family Connector Line"
+msgstr "Съединителна линия за семейство"
+
+msgid "RGB-color for family connector line."
+msgstr "RGB цвят на съединителната линия за семейство."
+
+msgid "Marriage Connector Line"
+msgstr "Съединителна линия за брак"
+
+msgid "RGB-color for marriage connector line."
+msgstr "RGB цвят на съединителната линия за брак."
+
+msgid "Highlight Connector Line"
+msgstr "Съединителна линия за открояване"
+
+msgid ""
+"RGB-color for the highlighted path between two individuals.  If the "
+"graph.inverts, reverse the order to change."
+msgstr ""
+"RGB цвят на открояния път между две лица.  Ако графът се обърне, сменете "
+"реда, за да промените."
+
+msgid "Trim Box Edge"
+msgstr "Ръб на изрязана кутия"
+
+msgid "RGB-color for box edge that has been trimmed."
+msgstr "RGB цвят на ръба на кутия, която е изрязана."
+
+msgid "Remove color background on all nodes."
+msgstr "Премахване на цветния фон на всички възли."
+
+msgid "Removes color background for individuals (nodes) on chart."
+msgstr "Премахва цветния фон на лицата (възлите) в диаграмата."
+
+msgid ""
+"Enter year to start\n"
+"rounding birthday\n"
+"to year only"
+msgstr ""
+"Въведете година, от която\n"
+"рожденият ден да се\n"
+"закръглява само до година"
+
+msgid ""
+"Birthdays after this year are represented by the year only.  Invalid entries "
+"will be ignored."
+msgstr ""
+"Рождените дни след тази година се показват само с годината.  Невалидните "
+"стойности ще бъдат пренебрегнати."
+
+msgid "Round birthday to year after year entered (above)."
+msgstr ""
+"Закръгляване на рождения ден до година след въведената (по-горе) година."
+
+msgid "Represent birthday by year only."
+msgstr "Показване на рождения ден само с годината."
+
+msgid ""
+"Enter year to start\n"
+"rounding marriage\n"
+"date to year only"
+msgstr ""
+"Въведете година, от която\n"
+"датата на брака да се\n"
+"закръглява само до година"
+
+msgid ""
+"Marriages after this year are represented bythe year only. Invalid entries "
+"will be ignored."
+msgstr ""
+"Браковете след тази година се показват само с годината. Невалидните "
+"стойности ще бъдат пренебрегнати."
+
+msgid "Round marriage to year after year entered (above)."
+msgstr "Закръгляване на брака до година след въведената (по-горе) година."
+
+msgid "Represent marriage by year only."
+msgstr "Показване на брака само с годината."
+
+msgid ""
+"Attempts to remove middle names.  Only works for entries with birth year in "
+"the record."
+msgstr ""
+"Опит за премахване на средните имена.  Работи само за записи с година на "
+"раждане."
+
+msgid "Remove middle names."
+msgstr "Премахване на средните имена."
+
+msgid "Allow inclusion of private records in chart."
+msgstr "Разрешаване на включването на поверителни записи в диаграмата."
+
+msgid "Trim"
+msgstr "Изрязване"
+
+msgid "Trim descendants"
+msgstr "Изрязване на потомците"
+
+msgid "All descendants (children) of selected individuals will not be shown."
+msgstr "Всички потомци (деца) на избраните лица няма да бъдат показани."
+
+msgid "Enable trimming of descendants."
+msgstr "Включване на изрязването на потомци."
+
+msgid ""
+"You must enter valid person(s) before \n"
+"enabling trimming of descendants from tree."
+msgstr ""
+"Трябва да въведете валидно лице (лица), преди \n"
+"да включите изрязването на потомци от дървото."
+
+msgid "Trim ancestors"
+msgstr "Изрязване на предците"
+
+msgid "All ancestors (parents) of selected individuals will not be shown."
+msgstr "Всички предци (родители) на избраните лица няма да бъдат показани."
+
+msgid "Enable trimming of ancestors."
+msgstr "Включване на изрязването на предци."
+
+msgid "Enable trimming of ancestors from tree."
+msgstr "Включване на изрязването на предци от дървото."
+
+msgid "Enable trim groups."
+msgstr "Включване на изрязването на групи."
+
+msgid ""
+"Remove groups less than Min Group Size.  Automatic\n"
+"for databases with more than 1500 individuals."
+msgstr ""
+"Премахване на групите, по-малки от минималния размер на група.  Автоматично\n"
+"за бази данни с повече от 1500 лица."
+
+msgid "Min Group Size"
+msgstr "Мин. размер на група"
+
+msgid ""
+"Enter the minimum size group to display.\n"
+"Value may be 2 or greater."
+msgstr ""
+"Въведете минималния размер на групите за показване.\n"
+"Стойността може да е 2 или повече."
+
+msgid ""
+"Select Start and\n"
+"End Individuals in\n"
+"displayed path(s).\n"
+"Select two"
+msgstr ""
+"Изберете начално и\n"
+"крайно лице на\n"
+"показания път (пътища).\n"
+"Изберете две"
+
+msgid ""
+"Starting and ending person for displayed path(s).\n"
+"Select two people"
+msgstr ""
+"Начално и крайно лице на показания път (пътища).\n"
+"Изберете две лица"
+
+msgid "Highlight path(s)"
+msgstr "Открояване на пътя (пътищата)"
+
+msgid "Direct"
+msgstr "Прави"
+
+msgid "Any"
+msgstr "Всякакви"
+
+msgid "Default (None)"
+msgstr "По подразбиране (без)"
+
+msgid ""
+"None - Don't highlight paths.\n"
+"Direct - Highlight direct descendant/ancestor paths.\n"
+"Any - Highlight any path(s) including direct or indirect."
+msgstr ""
+"Без - пътищата не се открояват.\n"
+"Преки - откроява преките пътища потомък/прародител.\n"
+"Всякакви - откроява всички пътища, преки или непреки."
+
+msgid "Show only path(s)"
+msgstr "Показване само на пътя (пътищата)"
+
+msgid "Default (none)"
+msgstr "По подразбиране (без)"
+
+msgid ""
+"None - Don't show paths only.\n"
+"Direct - Show only direct descendant/ancestor paths.\n"
+"Any - Show only path(s) direct or indirect."
+msgstr ""
+"Без - не се показват само пътищата.\n"
+"Преки - показват се само преките пътища потомък/прародител.\n"
+"Всякакви - показват се само пътищата, преки или непреки."
+
+msgid "Select person at center of selection radius in graph."
+msgstr "Изберете лицето в центъра на радиуса на избор в графа."
+
+msgid ""
+"Max connections\n"
+"from center"
+msgstr ""
+"Макс. връзки\n"
+"от центъра"
+
+msgid ""
+"Enter the maximum number of connections allowed from\n"
+"the center person.  Value may be 1 or greater."
+msgstr ""
+"Въведете максималния брой връзки, разрешени от\n"
+"централното лице.  Стойността може да е 1 или повече."
+
+msgid "Limit graph to max connections from center."
+msgstr "Ограничаване на графа до макс. брой връзки от центъра."
+
+msgid "Display up to max connections from central person."
+msgstr "Показване до макс. брой връзки от централното лице."
+
+msgid "Highlight central person in graph."
+msgstr "Открояване на централното лице в графа."
+
+msgid "Add yellow color background to central person."
+msgstr "Добавяне на жълт фон към централното лице."
+
+msgid "Use database handle instead of GrampID id in URLs."
+msgstr ""
+"Използване на манипулатора от базата данни вместо GrampID в URL адресите."
+
+msgid ""
+"Use database handle instead of the gramps id for URLs.\n"
+"The handle should never change whereas gramps ids can."
+msgstr ""
+"Използване на манипулатора от базата данни вместо Gramps ID в URL адресите.\n"
+"Манипулаторът никога не се променя, докато Gramps ID може да се промени."
+
+msgid "Confirm overwrite file."
+msgstr "Потвърждаване на презаписването на файл."
+
+msgid "Enable/disable confirmation of file overwrite."
+msgstr "Включване/изключване на потвърждението за презаписване на файл."
+
+msgid "Network Chart"
+msgstr "Мрежова диаграма"
+
+msgid "Generates a family network chart."
+msgstr "Създава мрежова диаграма на семейството."

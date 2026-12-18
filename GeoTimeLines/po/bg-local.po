@@ -1,0 +1,121 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GRAMPS 3.2.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-06-02 12:49-0700\n"
+"PO-Revision-Date: 2026-12-03 09:51+0000\n"
+"Last-Translator: Vladimir Korichkov "
+"<vladimir.korichkov@users.noreply.hosted.weblate.org>\n"
+"Language-Team: Bulgarian <https://hosted.weblate.org/projects/gramps-project/"
+"addons/bg/>\n"
+"Language: bg\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2026.12.1.dev0\n"
+"X-Poedit-Language: Bulgarian\n"
+"X-Poedit-Country: BULGARIA\n"
+"X-Poedit-SourceCharset: utf-8\n"
+
+msgid "TimeLines Map"
+msgstr "Карта с времеви линии"
+
+msgid "Choose View Format"
+msgstr "Избор на формат на изгледа"
+
+msgid "Almost done"
+msgstr "Почти готово"
+
+msgid "Gathering data"
+msgstr "Събиране на данни"
+
+#, python-format
+msgid "Number of Persons: %s"
+msgstr "Брой лица: %s"
+
+msgid ""
+"Stagger the map markers\n"
+"to differentiate different\n"
+"markers at the same location"
+msgstr ""
+"Разместване на маркерите на картата,\n"
+"за да се различават отделните\n"
+"маркери на едно и също място"
+
+msgid ""
+"Stagger Radius (hectometers)\n"
+"as measured along the equator\n"
+"(includes latitude distortion)"
+msgstr ""
+"Радиус на разместване (хектометри),\n"
+"измерен по екватора\n"
+"(включва изкривяването по ширина)"
+
+msgid ""
+"Display markers for unknown ancestors\n"
+"based on earliest descendant location"
+msgstr ""
+"Показване на маркери за неизвестни предци\n"
+"според най-ранното местоположение на потомък"
+
+msgid ""
+"Days to keep lines on the map after\n"
+"an event"
+msgstr ""
+"Брой дни, през които линиите остават на картата\n"
+"след събитие"
+
+msgid "Use custom map icons"
+msgstr "Използване на собствени икони за картата"
+
+msgid ""
+"If there is no birth event for a person, their age\n"
+"is assumed to be this at their first event"
+msgstr ""
+"Ако лицето няма събитие „Раждане“, възрастта му\n"
+"при първото събитие се приема за тази"
+
+msgid ""
+"If there is no death event for a person, they will\n"
+"be assumed dead at this age"
+msgstr ""
+"Ако лицето няма събитие „Смърт“, то ще се\n"
+"счита за починало на тази възраст"
+
+msgid "Number of steps"
+msgstr "Брой стъпки"
+
+msgid "Type of steps"
+msgstr "Вид на стъпките"
+
+msgid "Steps per millisecond"
+msgstr "Стъпки за милисекунда"
+
+msgid "Initial map view on Gramps startup"
+msgstr "Начален изглед на картата при стартиране на Gramps"
+
+msgid ""
+"Initial map view after startup and\n"
+"after changing the active person"
+msgstr ""
+"Начален изглед на картата след стартиране и\n"
+"след смяна на активното лице"
+
+msgid "Show map travel lines on startup"
+msgstr "Показване на линиите на пътуване при стартиране"
+
+msgid "Show time ticks on navigation bar on startup"
+msgstr "Показване на времеви деления в лентата за навигация при стартиране"
+
+msgid "TimeLines Map options"
+msgstr "Опции на картата с времеви линии"
+
+msgid ""
+"A view showing all the places visited by a person or persons on various date."
+msgstr ""
+"Изглед, който показва всички места, посетени от едно или повече лица на "
+"различни дати."
+
+msgid "TimeLines map"
+msgstr "Карта с времеви линии"

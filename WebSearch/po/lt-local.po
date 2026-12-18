@@ -2,9 +2,10 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lt\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-05-03 15:05-0700\n"
-"PO-Revision-Date: 2026-01-04 20:01+0000\n"
-"Last-Translator: openSUSE Lietuviškai <opensuse.lietuviu.kalba@gmail.com>\n"
+"POT-Creation-Date: 2026-09-08 13:31-0700\n"
+"PO-Revision-Date: 2026-12-17 11:51+0000\n"
+"Last-Translator: Tadas Masiulionis "
+"<tadasmasiulionis@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Lithuanian <https://hosted.weblate.org/projects/gramps-"
 "project/addons/lt/>\n"
 "Language: lt\n"
@@ -13,7 +14,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
 "(n%100<10 || n%100>=20) ? 1 : 2);\n"
-"X-Generator: Weblate 5.15.1\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 "Generated-By: pygettext.py 1.4\n"
 "X-Poedit-Language: Lithuanian\n"
 "X-Poedit-Country: LITHUANIA\n"
@@ -39,11 +40,32 @@ msgstr "Visa hierarchija"
 msgid "Place Type:"
 msgstr "Vietovės rūšis:"
 
+msgid "AI provider is disabled"
+msgstr "DI teikėjas išjungtas"
+
+msgid "No AI API key provided"
+msgstr "Nenurodytas DI API raktas"
+
+msgid "AI-generated historical place data is currently disabled"
+msgstr "DI kuriami istoriniai vietovių duomenys šiuo metu išjungti"
+
+msgid "AI provider is unknown. Please check your AI provider settings."
+msgstr "Nežinomas DI teikėjas. Patikrinkite DI teikėjo nustatymus."
+
 msgid "⏳ Generating historical place data, please wait..."
 msgstr "⏳ Kuriami istorinių vietų duomenys, palaukite..."
 
 msgid "Keys"
 msgstr "Raktai"
+
+msgid "Website URL"
+msgstr "Tinklapio URL"
+
+msgid "Add link to note"
+msgstr "Pridėti nuorodą į pastabą"
+
+msgid "Add link to attribute"
+msgstr "Pridėti nuorodą į požymį"
 
 msgid "Show QR-code"
 msgstr "Rodyti QR kodą"
@@ -58,10 +80,19 @@ msgid "Hide link for all items"
 msgstr "Paslėpti nuorodą visiems elementams"
 
 msgid "🔍 AI Suggestions"
-msgstr "🔍 AI pasiūlymai"
+msgstr "🔍 DI pasiūlymai"
+
+msgid "Note no longer exists"
+msgstr "Pastaba nebeegzistuoja"
+
+msgid "Note no longer exists. The extra icon is removed"
+msgstr "Pastaba nebeegzistuoja. Papildoma piktograma pašalinta"
 
 msgid "Error creating note"
 msgstr "Klaida sukuriant pastabą"
+
+msgid "Attribute has been successfully added"
+msgstr "Požymis sėkmingai pridėtas"
 
 #, python-brace-format
 msgid "Title: {title}"
@@ -94,8 +125,17 @@ msgstr "ℹ️ Ši Python biblioteka jūsų sistemoje nepasiekiama."
 msgid "Without it, QR code generation will not work."
 msgstr "Be jo QR kodo kūrimas neveiks."
 
+msgid "#### CSV File Paths"
+msgstr "#### CSV rinkmenos kelias"
+
+msgid "GitHub Issues"
+msgstr "GitHub problemos"
+
+msgid "Separate"
+msgstr "Atskirti"
+
 msgid "AI Provider"
-msgstr "AI teikėjas"
+msgstr "DI teikėjas"
 
 msgid "(Disabled)"
 msgstr "(Išjungtas)"
@@ -104,7 +144,10 @@ msgid "OpenAI"
 msgstr "OpenAI"
 
 msgid "Mistral AI"
-msgstr "Mistral AI"
+msgstr "Mistral DI"
+
+msgid "OpenAI API Key"
+msgstr "OpenAI API raktas"
 
 msgid "OpenAI Model"
 msgstr "OpenAI modelis"

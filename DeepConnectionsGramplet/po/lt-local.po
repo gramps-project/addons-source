@@ -3,8 +3,9 @@ msgstr ""
 "Project-Id-Version: lt\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-02 09:25-0800\n"
-"PO-Revision-Date: 2026-01-04 20:01+0000\n"
-"Last-Translator: openSUSE Lietuviškai <opensuse.lietuviu.kalba@gmail.com>\n"
+"PO-Revision-Date: 2026-12-17 11:51+0000\n"
+"Last-Translator: Tadas Masiulionis "
+"<tadasmasiulionis@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Lithuanian <https://hosted.weblate.org/projects/gramps-"
 "project/addons/lt/>\n"
 "Language: lt\n"
@@ -13,16 +14,95 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
 "(n%100<10 || n%100>=20) ? 1 : 2);\n"
-"X-Generator: Weblate 5.15.1\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 "Generated-By: pygettext.py 1.4\n"
 "X-Poedit-Language: Lithuanian\n"
 "X-Poedit-Country: LITHUANIA\n"
 
+msgid "Deep Connections Gramplet"
+msgstr "Giliųjų ryšių Grampletas"
+
+msgid "Gramplet showing a deep relationship between active and home people"
+msgstr ""
+"Grampletas, rodantis glaudų giminystės ryšį tarp aktyvaus ir pagrindinio "
+"asmens"
+
+msgid "Deep Connections"
+msgstr "Glaudūs ryšiai"
+
+msgid "sibling"
+msgstr "brolis arba sesuo"
+
+msgid "parent"
+msgstr "vienas iš tėvų"
+
+msgid "spouse"
+msgstr "sutuoktinis"
+
 msgid "mentioned in note"
 msgstr "paminėtas pastaboje"
+
+msgid "⏸ Pause"
+msgstr "⏸ Pristabdyti"
+
+msgid "Pause the current search"
+msgstr "Pristabdyti dabartinę paiešką"
+
+msgid "▶ Continue"
+msgstr "▶ Tęsti"
+
+msgid "Continue searching for more relations"
+msgstr "Tęsti kitų giminystės ryšių paiešką"
+
+msgid "📋 Copy"
+msgstr "📋 Kopijuoti"
+
+msgid "Copy selected people to clipboard"
+msgstr "Kopijuoti pasirinktus asmenis į iškarpinę"
+
+msgid "🗑 Clear"
+msgstr "🗑 Išvalyti"
+
+msgid "Clear all results and reset"
+msgstr "Išvalyti visus rezultatus ir atkurti pradinę būseną"
+
+msgid "Ready to search"
+msgstr "Paruošta paieškai"
+
+#, python-brace-format
+msgid ""
+"Search Depth: {depth} | People Processed: {processed} | Queue Size: "
+"{queue_size}"
+msgstr ""
+"Paieškos gylis: {depth} | Apdorota asmenų: {processed} | Eilėje: {queue_size}"
+
+msgid "Loading family links..."
+msgstr "Įkeliami giminystės ryšiai..."
+
+msgid "Error: No Home Person set"
+msgstr "Klaida: nenustatytas pagrindinis asmuo"
 
 msgid "No Active Person set."
 msgstr "Nenustatytas aktyvus asmuo."
 
+msgid "Error: No Active Person set"
+msgstr "Klaida: nenustatytas aktyvus asmuo"
+
+msgid "Initializing search..."
+msgstr "Ruošiama paieška..."
+
 msgid "Looking for relationship between\n"
 msgstr "Ieškoma ryšio tarp\n"
+
+msgid "Searching for connections..."
+msgstr "Ieškoma ryšių..."
+
+#, python-brace-format
+msgid "Error during search: {}"
+msgstr "Paieškos klaida: {}"
+
+msgid "Resuming search..."
+msgstr "Tęsiama paieška..."
+
+msgid "Search interrupted by user"
+msgstr "Paiešką nutraukė naudotojas"

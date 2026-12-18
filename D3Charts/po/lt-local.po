@@ -2,9 +2,10 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lt\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-03-13 23:29+0000\n"
-"PO-Revision-Date: 2025-09-14 11:02+0000\n"
-"Last-Translator: Tadas Masiulionis <tadzikaz@gmail.com>\n"
+"POT-Creation-Date: 2026-06-02 12:49-0700\n"
+"PO-Revision-Date: 2026-12-17 11:51+0000\n"
+"Last-Translator: Tadas Masiulionis "
+"<tadasmasiulionis@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Lithuanian <https://hosted.weblate.org/projects/gramps-"
 "project/addons/lt/>\n"
 "Language: lt\n"
@@ -13,14 +14,22 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
 "(n%100<10 || n%100>=20) ? 1 : 2);\n"
-"X-Generator: Weblate 5.14-dev\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 "Generated-By: pygettext.py 1.4\n"
 "X-Poedit-Language: Lithuanian\n"
 "X-Poedit-Country: LITHUANIA\n"
 
+#, python-brace-format
+msgid "Failure writing {target_path}: {message}"
+msgstr "Nepavyko rašant {target_path}: {message}"
+
+#, python-format
+msgid "Failed to create directory structure : %s"
+msgstr "Nepavyko sukurti katalogų struktūros: %s"
+
 #, python-format
 msgid "Failed to copy web files : %s"
-msgstr "Nepavyko nukopijuoti tinklapio rinkmenas : %s"
+msgstr "Nepavyko nukopijuoti tinklapio rinkmenas: %s"
 
 msgid "Ancestral Collapsible Tree Options"
 msgstr "Sulankstomo protėvių medžio parinktys"
@@ -30,6 +39,9 @@ msgstr "Įtraukti kartas"
 
 msgid "Male Background Color"
 msgstr "Vyriška fono spalva"
+
+msgid "RGB-color for male box background."
+msgstr "RGB spalva vyrų laukelio fonui."
 
 msgid "Female Background"
 msgstr "Moteriškas fonas"
@@ -47,7 +59,7 @@ msgid "Invalid Destination Directory"
 msgstr "Neteisingas paskirties aplankas"
 
 msgid "Default View"
-msgstr "Numatytasis vaizdas"
+msgstr "Numatytasis rodinys"
 
 msgid "Expand All"
 msgstr "Išskleisti viską"
@@ -57,6 +69,9 @@ msgstr "Išskleidžiamo fono spalva"
 
 msgid "Include records marked private"
 msgstr "Įtraukti įrašus pažymėtus asmeniniais"
+
+msgid "Whether to include private objects."
+msgstr "Įtaukti asmeninius objektus."
 
 msgid "Include Last Name Only"
 msgstr "Įtraukti tik pavardes"
@@ -85,6 +100,15 @@ msgstr "Rodyklių vaizdai mazgo pradžioje."
 msgid "Plus/Minus images at start of node."
 msgstr "Pliuso ir minuso atvaizdai mazgo pradžioje."
 
+msgid "No file extension."
+msgstr "Nėra rinkmenos plėtinio."
+
+msgid ".html"
+msgstr ".html"
+
+msgid ".htm"
+msgstr ".htm"
+
 msgid "Remove all whitespace."
 msgstr "Pašalinti visus tarpus."
 
@@ -93,6 +117,12 @@ msgstr "Pakeisti tarpus brūkšniu (-)."
 
 msgid "Replace whitespace with underscore(_)"
 msgstr "Pakeisti tarpus pabraukimu (_)"
+
+msgid "Exclude center person"
+msgstr "Neįtraukti pagrindinio asmens"
+
+msgid "Whether or not to generate links for center person."
+msgstr "Ar generuoti nuorodas į pagrindinį asmenį."
 
 msgid "Exclude Spouses"
 msgstr "Neįtraukti sutuoktinių"
@@ -126,3 +156,28 @@ msgstr "Biografijos antraštės teksto šrifto dydis taškais."
 
 msgid "Body Font size"
 msgstr "Pagrindinio teksto šrifto dydis"
+
+msgid "Ancestral Fan Chart Options"
+msgstr "Protėvių vėduoklinės diagramos parinktys"
+
+msgid "Paternal Background Color"
+msgstr "Tėvo giminės šakos fono spalva"
+
+msgid "RGB-color for paternal box background."
+msgstr "RGB spalva tėvo giminės šakos laukelio fonui."
+
+msgid "Maternal Background"
+msgstr "Motinos giminės šakos fono spalva"
+
+msgid "RGB-color for maternal box background."
+msgstr "RGB spalva motinos giminės šakos laukelio fonui."
+
+msgid "Ancestral Collapsible Tree"
+msgstr "Suskleidžiamas protėvių medis"
+
+msgid ""
+"Generates a web page with a graphical representation of ancestors (SVG) "
+"represented as a Collapsible Tree Layout from the D3.js JavaScript library."
+msgstr ""
+"Sukuria tinklalapį su grafiniu protėvių medžio atvaizdu (SVG), kuriame "
+"naudojamas suskleidžiamo medžio išdėstymas iš D3.js JavaScript bibliotekos."

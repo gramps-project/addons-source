@@ -1,0 +1,102 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GRAMPS 3.2.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-06-02 12:49-0700\n"
+"PO-Revision-Date: 2026-12-03 09:51+0000\n"
+"Last-Translator: Vladimir Korichkov "
+"<vladimir.korichkov@users.noreply.hosted.weblate.org>\n"
+"Language-Team: Bulgarian <https://hosted.weblate.org/projects/gramps-project/"
+"addons/bg/>\n"
+"Language: bg\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2026.12.1.dev0\n"
+"X-Poedit-Language: Bulgarian\n"
+"X-Poedit-Country: BULGARIA\n"
+"X-Poedit-SourceCharset: utf-8\n"
+
+msgid "Ancestry Table"
+msgstr "Таблица на прародителите"
+
+msgid "Produces a table of ancestry about a person"
+msgstr "Създава таблица на прародителите на дадено лице"
+
+#, python-format
+msgid "Person %(name)s is not in the Database"
+msgstr "Лицето %(name)s не е в базата данни"
+
+#, python-format
+msgid "Ancestry Table Report for %(name)s"
+msgstr "Таблица на прародителите на %(name)s"
+
+#, python-format
+msgid "Generation %(gen_number)d"
+msgstr "Поколение %(gen_number)d"
+
+#, python-format
+msgid "Number of Ancestors for %(name)s"
+msgstr "Брой прародители на %(name)s"
+
+msgid "Generation"
+msgstr "Поколение"
+
+msgid "To start a new page after each generation."
+msgstr "Започване на нова страница след всяко поколение."
+
+msgid "Number of ancestors per generation"
+msgstr "Брой прародители по поколения"
+
+msgid "Add a page with tne number of ancestors per generation."
+msgstr "Добавяне на страница с броя прародители по поколения."
+
+msgid "Mask the name of the calendar in the dates"
+msgstr "Скриване на името на календара в датите"
+
+msgid ""
+"By default, except for gregorian dates, Gramps shows the name of the "
+"calendar in the dates."
+msgstr ""
+"По подразбиране Gramps показва името на календара в датите, освен при "
+"грегорианските дати."
+
+msgid "The style used for the title of the report."
+msgstr "Стилът, използван за заглавието на доклада."
+
+msgid "The style used for the Sosa number of the paternal branch."
+msgstr "Стилът, използван за номера по Соса на бащиния клон."
+
+msgid "The style used for the Sosa number of the maternal branch."
+msgstr "Стилът, използван за номера по Соса на майчиния клон."
+
+msgid "The style used for the data of the males."
+msgstr "Стилът, използван за данните на мъжете."
+
+msgid "The style used for the data of the females."
+msgstr "Стилът, използван за данните на жените."
+
+msgid "The style used for the marriage."
+msgstr "Стилът, използван за брака."
+
+msgid ""
+"The style used for an empty row.\n"
+"To enlarge the height of the empty row, just increse the size of the police."
+msgstr ""
+"Стилът, използван за празен ред.\n"
+"За да увеличите височината на празния ред, увеличете размера на шрифта."
+
+msgid ""
+"The style used for the header table of the number of ancestors per "
+"generation."
+msgstr ""
+"Стилът, използван за заглавния ред на таблицата с броя прародители по "
+"поколения."
+
+msgid "The style used for the number of ancestors per generation."
+msgstr "Стилът, използван за броя прародители по поколения."
+
+msgid ""
+"The style used for the total line of the number of ancestors per generation."
+msgstr "Стилът, използван за реда с общия брой прародители по поколения."

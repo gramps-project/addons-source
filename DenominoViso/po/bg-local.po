@@ -1,0 +1,414 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GRAMPS 3.2.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-06-02 12:49-0700\n"
+"PO-Revision-Date: 2026-12-03 09:51+0000\n"
+"Last-Translator: Vladimir Korichkov "
+"<vladimir.korichkov@users.noreply.hosted.weblate.org>\n"
+"Language-Team: Bulgarian <https://hosted.weblate.org/projects/gramps-project/"
+"addons/bg/>\n"
+"Language: bg\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2026.12.1.dev0\n"
+"X-Poedit-Language: Bulgarian\n"
+"X-Poedit-Country: BULGARIA\n"
+"X-Poedit-SourceCharset: utf-8\n"
+
+msgid "No Source"
+msgstr "Няма източник"
+
+msgid "Ancestor"
+msgstr "Прародител"
+
+msgid "Descendant"
+msgstr "Потомък"
+
+msgid "Fan"
+msgstr "Ветрило"
+
+msgid "Growth Spiral"
+msgstr "Спирала на растежа"
+
+msgid "Mandelbrot Tree"
+msgstr "Дърво на Манделброт"
+
+msgid "Pythagoras Tree"
+msgstr "Питагорово дърво"
+
+msgid "right to left"
+msgstr "отдясно наляво"
+
+msgid "left to right"
+msgstr "отляво надясно"
+
+msgid "top to bottom"
+msgstr "отгоре надолу"
+
+msgid "bottom to top"
+msgstr "отдолу нагоре"
+
+msgid "role"
+msgstr "роля"
+
+msgid "description"
+msgstr "описание"
+
+msgid "witnesses"
+msgstr "свидетели"
+
+#, python-brace-format
+msgid "Failure writing {target_path}: {message}"
+msgstr "Неуспешно записване на {target_path}: {message}"
+
+msgid "No central person selected"
+msgstr "Не е избрано централно лице"
+
+msgid "Unknown time direction"
+msgstr "Неизвестна посока на времето"
+
+msgid "author"
+msgstr "автор"
+
+msgid "abbreviation"
+msgstr "съкращение"
+
+msgid "volume"
+msgstr "том"
+
+msgid "of"
+msgstr "от"
+
+msgid "the chart type runs out of bounds"
+msgstr "видът диаграма излиза извън границите"
+
+msgid "in"
+msgstr "в"
+
+msgid "DenominoViso Options"
+msgstr "Опции на DenominoViso"
+
+msgid "The destination file for the html-content."
+msgstr "Целевият файл за HTML съдържанието."
+
+msgid "Central Person"
+msgstr "Централно лице"
+
+msgid "The central person for the tree"
+msgstr "Централното лице на дървото"
+
+msgid "Title of the webpage"
+msgstr "Заглавие на уеб страницата"
+
+msgid "Any string you wish."
+msgstr "Произволен текст по ваш избор."
+
+msgid "Display mode"
+msgstr "Режим на показване"
+
+msgid "Either plot ancestor or descendants graph."
+msgstr "Дали да се изобрази графика на предците или на потомците."
+
+msgid "Display type"
+msgstr "Вид на показване"
+
+msgid "The type of graph to create."
+msgstr "Видът графика, която да се създаде."
+
+msgid "Direction of time"
+msgstr "Посока на времето"
+
+msgid "Direction in which time increases."
+msgstr "Посоката, в която времето нараства."
+
+msgid "Max chart width (%)"
+msgstr "Макс. ширина на диаграмата (%)"
+
+msgid "Width of the tree as fraction of the browser window"
+msgstr "Ширина на дървото като част от прозореца на браузъра"
+
+msgid "Max chart height (px)"
+msgstr "Макс. височина на диаграмата (px)"
+
+msgid "Height of the tree in pixels."
+msgstr "Височина на дървото в пиксели."
+
+msgid "Closing remarks"
+msgstr "Заключителни бележки"
+
+msgid ""
+"List of strings, free text added at the bottom, for example for a copyright "
+"notice."
+msgstr ""
+"Списък от низове, свободен текст, добавен най-долу, например за бележка за "
+"авторски права."
+
+msgid "Include Options"
+msgstr "Опции за включване"
+
+msgid "Include private records"
+msgstr "Включване на поверителни записи"
+
+msgid "Whether to leave out private data."
+msgstr "Дали да се пропуснат поверителните данни."
+
+msgid "Include Events"
+msgstr "Включване на събитията"
+
+msgid "Whether to include a person's events."
+msgstr "Дали да се включат събитията на лицето."
+
+msgid "Include birth children"
+msgstr "Включване на ражданията на деца"
+
+msgid "Whether to include the birth of children in the list of events."
+msgstr "Дали да се включи раждането на децата в списъка със събития."
+
+msgid "Include death relatives"
+msgstr "Включване на смъртта на роднини"
+
+msgid ""
+"Whether to include the death of relatives during the lifetime of person."
+msgstr "Дали да се включи смъртта на роднини през живота на лицето."
+
+msgid "Include witness note"
+msgstr "Включване на бележката за свидетел"
+
+msgid ""
+"Whether to include the note belonging to a witness (if the event_format "
+"contains <witnesses>)"
+msgstr ""
+"Дали да се включи бележката на свидетеля (ако event_format съдържа "
+"<witnesses>)"
+
+msgid "Whether to include a person's attributes"
+msgstr "Дали да се включат признаците на лицето"
+
+msgid "Whether to include a person's addresses."
+msgstr "Дали да се включат адресите на лицето."
+
+msgid "Include Note"
+msgstr "Включване на бележката"
+
+msgid "Whether to include a person's note."
+msgstr "Дали да се включи бележката на лицето."
+
+msgid "Include URL"
+msgstr "Включване на URL"
+
+msgid "Whether to include a person's internet address."
+msgstr "Дали да се включи интернет адресът на лицето."
+
+msgid "Include URL description"
+msgstr "Включване на описанието на URL"
+
+msgid "Whether to include the description of the first URL"
+msgstr "Дали да се включи описанието на първия URL"
+
+msgid "Include Sources"
+msgstr "Включване на източници"
+
+msgid "Whether to include a person's sources."
+msgstr "Дали да се включат източниците на лицето."
+
+msgid "Image Options"
+msgstr "Опции за изображенията"
+
+msgid "Include Photos/Images from Gallery"
+msgstr "Включване на снимки/изображения от галерията"
+
+msgid "Whether to include images"
+msgstr "Дали да се включат изображения"
+
+msgid "Copy Image"
+msgstr "Копиране на изображенията"
+
+msgid "Copy the images to a designated directory."
+msgstr "Копиране на изображенията в определена папка."
+
+msgid "Images with Attribute"
+msgstr "Изображения с признак"
+
+msgid "Determine images with which attributes to in/exclude"
+msgstr "Определяне на изображенията с кои признаци да се включат/изключат"
+
+msgid "Include Image source references"
+msgstr "Включване на препратки към източниците на изображенията"
+
+msgid "Whether to include references for images"
+msgstr "Дали да се включат препратки за изображенията"
+
+msgid "Source reference attribute"
+msgstr "Признак за препратка към източник"
+
+msgid "Image attribute that should be used as source reference"
+msgstr ""
+"Признак на изображението, който да се използва като препратка към източник"
+
+msgid "Style Options"
+msgstr "Опции за стила"
+
+msgid "Color of active person:"
+msgstr "Цвят на активното лице:"
+
+msgid "RGB-color of geometric shape of the activated person."
+msgstr "RGB цвят на геометричната фигура на активираното лице."
+
+msgid "Color of found persons:"
+msgstr "Цвят на намерените лица:"
+
+msgid "RGB-color of geometric shape of the persons found."
+msgstr "RGB цвят на геометричната фигура на намерените лица."
+
+msgid "Color of male persons:"
+msgstr "Цвят на мъжете:"
+
+msgid "RGB-color of geometric shape of the male persons."
+msgstr "RGB цвят на геометричната фигура на мъжете."
+
+msgid "Colour of female persons:"
+msgstr "Цвят на жените:"
+
+msgid "RGB-color of geometric shape of the female persons."
+msgstr "RGB цвят на геометричната фигура на жените."
+
+msgid "Width of rectangle (hrd):"
+msgstr "Ширина на правоъгълника (hrd):"
+
+msgid ""
+"The width of a person rectangle of the regular chart type expressed as "
+"fraction of the horizontal rectangle distance."
+msgstr ""
+"Ширината на правоъгълника на лицето при обикновения вид диаграма, изразена "
+"като част от хоризонталното разстояние между правоъгълниците (hrd)."
+
+msgid "Height of rectangle (hrd):"
+msgstr "Височина на правоъгълника (hrd):"
+
+msgid ""
+"The height of a person rectangle of the regular chart type expressed as "
+"fraction of the horizontal rectangle distance."
+msgstr ""
+"Височината на правоъгълника на лицето при обикновения вид диаграма, изразена "
+"като част от хоризонталното разстояние между правоъгълниците (hrd)."
+
+msgid "Vertical distance of rectangles (hrd):"
+msgstr "Вертикално разстояние между правоъгълниците (hrd):"
+
+msgid ""
+"The vertical distance of person rectangles of the regular chart type "
+"expressed as fraction of the horizontal rectangle distance."
+msgstr ""
+"Вертикалното разстояние между правоъгълниците на лицата при обикновения вид "
+"диаграма, изразено като част от хоризонталното разстояние между "
+"правоъгълниците (hrd)."
+
+msgid "Extra style settings:"
+msgstr "Допълнителни настройки на стила:"
+
+msgid "Whatever css style settings are needed."
+msgstr "Всякакви необходими CSS настройки на стила."
+
+msgid "Mouse event handler"
+msgstr "Обработка на събития от мишката"
+
+msgid "Mouse handler used to interact with visitor of webpage."
+msgstr ""
+"Обработка на мишката, чрез която посетителят на уеб страницата взаимодейства "
+"с нея."
+
+msgid "Birth relationship linestyle"
+msgstr "Стил на линията за кръвна връзка"
+
+msgid ""
+"List of lists where each sublist is a list with information about the dash "
+"pattern of lines connecting children to parents."
+msgstr ""
+"Списък от списъци, в който всеки подсписък съдържа данни за шаблона на "
+"прекъсване на линиите, свързващи децата с родителите."
+
+msgid "Source confidence color"
+msgstr "Цвят според достоверността на източника"
+
+msgid ""
+"List of lists where each sublist is a list with information on the color to "
+"use for a certain confidence level."
+msgstr ""
+"Списък от списъци, в който всеки подсписък съдържа данни за цвета, използван "
+"за дадено ниво на достоверност."
+
+msgid "Event format"
+msgstr "Формат на събитията"
+
+msgid "at"
+msgstr "в"
+
+msgid ""
+"List os strings with placeholders for events. Known placeholders: <type>, "
+"<role>, <date>, <place>, <description>, <witnesses>, <source> and any "
+"<attribute-value>."
+msgstr ""
+"Списък от низове със заместители за събития. Познати заместители: <type>, "
+"<role>, <date>, <place>, <description>, <witnesses>, <source> и всеки "
+"<attribute-value>."
+
+msgid "Source format"
+msgstr "Формат на източниците"
+
+msgid ""
+"List of strings with placeholders for sources. Known placeholders: <title>, "
+"<volume>, <author>, <publication_info> and <abbreviation>."
+msgstr ""
+"Списък от низове със заместители за източници. Познати заместители: <title>, "
+"<volume>, <author>, <publication_info> и <abbreviation>."
+
+msgid "restricted to:"
+msgstr "ограничено до:"
+
+msgid "to directory:"
+msgstr "в папка:"
+
+msgid "Save images in ..."
+msgstr "Запазване на изображенията в …"
+
+msgid "should be"
+msgstr "трябва да бъде"
+
+msgid "Included"
+msgstr "Включени"
+
+msgid "Excluded"
+msgstr "Изключени"
+
+msgid "Name HTML-wrapper file"
+msgstr "Име на обвиващия HTML файл"
+
+msgid "Save HTML-wrapper file as ..."
+msgstr "Запазване на обвиващия HTML файл като …"
+
+msgid "Give a filename ..."
+msgstr "Въведете име на файл …"
+
+msgid "Relation type"
+msgstr "Вид връзка"
+
+msgid "Use dashed linestyle"
+msgstr "Използване на пунктирана линия"
+
+msgid "Dash length"
+msgstr "Дължина на чертичката"
+
+msgid "Inter-dash length"
+msgstr "Разстояние между чертичките"
+
+msgid ""
+"Generates a web (HTML) page with a graphical representation of ancestors/"
+"descendants (SVG) where details about individuals become visible upon mouse-"
+"events."
+msgstr ""
+"Създава уеб (HTML) страница с графично представяне на предците/потомците "
+"(SVG), в която подробностите за отделните лица се показват при действия с "
+"мишката."

@@ -2,9 +2,10 @@ msgid ""
 msgstr ""
 "Project-Id-Version: GRAMPS 3.2.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-06-24 01:13-0700\n"
-"PO-Revision-Date: 2026-03-14 05:09+0000\n"
-"Last-Translator: Iskren Petkov <auto-weblate@quietlyemailme.us>\n"
+"POT-Creation-Date: 2026-09-08 13:31-0700\n"
+"PO-Revision-Date: 2026-12-03 09:51+0000\n"
+"Last-Translator: Vladimir Korichkov "
+"<vladimir.korichkov@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Bulgarian <https://hosted.weblate.org/projects/gramps-project/"
 "addons/bg/>\n"
 "Language: bg\n"
@@ -12,10 +13,171 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.17-dev\n"
+"X-Generator: Weblate 2026.12.1.dev0\n"
 "X-Poedit-Language: Bulgarian\n"
 "X-Poedit-Country: BULGARIA\n"
 "X-Poedit-SourceCharset: utf-8\n"
 
+msgid "Audit Given and Patronymic Names"
+msgstr "Проверка на собствените и бащините имена"
+
+msgid ""
+"Tools to rename given name, audit and infer patronymic (East Slavic) names."
+msgstr ""
+"Инструменти за преименуване на собствени имена, проверка и извеждане на "
+"бащини имена (източнославянски)."
+
+msgid "Patronymic Suggestion"
+msgstr "Предложение за бащино име"
+
+msgid "Suggests (East Slavic) patronymic names in real-time as you navigate."
+msgstr ""
+"Предлага (източнославянски) бащини имена в реално време, докато се "
+"придвижвате."
+
+msgid "Use"
+msgstr "Използване"
+
+#, python-brace-format
+msgid ""
+"Missing Patronymic Detected.\n"
+"Suggested: {0}\n"
+"Based on father: {1}"
+msgstr ""
+"Открито е липсващо бащино име.\n"
+"Предложение: {0}\n"
+"Въз основа на бащата: {1}"
+
+msgid "Navigate to an individual to check patronymic status."
+msgstr "Отидете на лице, за да проверите бащиното му име."
+
+msgid "No active person selected."
+msgstr "Не е избрано активно лице."
+
+msgid ""
+"Patronymic inference can't be inferred for non-binary or unknown genders."
+msgstr ""
+"Бащиното име не може да бъде изведено при небинарен или неизвестен пол."
+
+msgid "Individual already has a recorded patronymic."
+msgstr "Лицето вече има записано бащино име."
+
+msgid "No attached father found in database family records."
+msgstr "В семейните записи в базата данни не е намерен свързан баща."
+
+msgid "Father lacks a recorded first name."
+msgstr "Бащата няма записано собствено име."
+
+msgid "Could not generate valid morphology patterns."
+msgstr "Не можаха да се създадат валидни морфологични шаблони."
+
+msgid "Patronymic applied successfully!"
+msgstr "Бащиното име е приложено успешно!"
+
+msgid "Apply Suggestion"
+msgstr "Прилагане на предложението"
+
+msgid "Infer East Slavic Patronymics"
+msgstr "Извеждане на източнославянски бащини имена"
+
+msgid "Rename Given Names"
+msgstr "Преименуване на собствени имена"
+
+msgid "Audit Patronymics"
+msgstr "Проверка на бащините имена"
+
+msgid "Auditing Settings"
+msgstr "Настройки на проверката"
+
+msgid "All Records"
+msgstr "Всички записи"
+
+msgid "Males Only"
+msgstr "Само мъже"
+
+msgid "Females Only"
+msgstr "Само жени"
+
+msgid "Configure Rules..."
+msgstr "Настройване на правилата…"
+
+msgid "Match Pre-Revolutionary Orthography"
+msgstr "Съпоставяне с дореволюционния правопис"
+
+msgid "Audit Database"
+msgstr "Проверка на базата данни"
+
+msgid "Select All Safe Corrections"
+msgstr "Избиране на всички безопасни поправки"
+
+msgid "Apply Selected Corrections"
+msgstr "Прилагане на избраните поправки"
+
+msgid "Configure Rules"
+msgstr "Настройване на правилата"
+
+msgid "Individual"
+msgstr "Лице"
+
+msgid "Current"
+msgstr "Текущо"
+
+msgid "Correction"
+msgstr "Поправка"
+
+msgid "Conf"
+msgstr "Сигурн."
+
+msgid "Ref Year"
+msgstr "Отпр. година"
+
+msgid "Explanation"
+msgstr "Обяснение"
+
+msgid "Audit Complete!"
+msgstr "Проверката завърши!"
+
+msgid "No Results"
+msgstr "Няма резултати"
+
+msgid "No issues found."
+msgstr "Не са открити проблеми."
+
+msgid "Search and Replace Options"
+msgstr "Опции за търсене и замяна"
+
+msgid "Source Name:"
+msgstr "Изходно име:"
+
+msgid "e.g. Иоанн"
+msgstr "напр. Иоанн"
+
+msgid "Target Name:"
+msgstr "Целево име:"
+
+msgid "e.g. Иван"
+msgstr "напр. Иван"
+
+msgid "Match Mode:"
+msgstr "Режим на съвпадение:"
+
+msgid "Exact Match"
+msgstr "Точно съвпадение"
+
+msgid "Substring"
+msgstr "Подниз"
+
+msgid "Regular Expression"
+msgstr "Регулярен израз"
+
+msgid "Scan for Names"
+msgstr "Търсене на имена"
+
+msgid "Preserve original name as alternative"
+msgstr "Запазване на първоначалното име като алтернативно"
+
 msgid "Select All"
 msgstr "Избор на всичко"
+
+msgid "Proposed"
+msgstr "Предложено"

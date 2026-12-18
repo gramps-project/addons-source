@@ -1,0 +1,367 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GRAMPS 3.2.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-09-08 13:30-0700\n"
+"PO-Revision-Date: 2026-12-03 09:51+0000\n"
+"Last-Translator: Vladimir Korichkov "
+"<vladimir.korichkov@users.noreply.hosted.weblate.org>\n"
+"Language-Team: Bulgarian <https://hosted.weblate.org/projects/gramps-project/"
+"addons/bg/>\n"
+"Language: bg\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2026.12.1.dev0\n"
+"X-Poedit-Language: Bulgarian\n"
+"X-Poedit-Country: BULGARIA\n"
+"X-Poedit-SourceCharset: utf-8\n"
+
+msgid "Descendants Lines"
+msgstr "Линии на потомците"
+
+msgid "Produces descendants lines of a person"
+msgstr "Създава линии на потомците на дадено лице"
+
+msgid "Using SVG type for supplemental document is not supported!"
+msgstr "Използването на SVG за допълнителен документ не се поддържа!"
+
+msgid "Output format"
+msgstr "Изходящ формат"
+
+msgid "PNG format"
+msgstr "Формат PNG"
+
+msgid "SVG format"
+msgstr "Формат SVG"
+
+msgid "PDF format"
+msgstr "Формат PDF"
+
+msgid "PS format"
+msgstr "Формат PS"
+
+msgid "The output format to be used"
+msgstr "Изходящият формат, който да се използва"
+
+msgid "The destination file for the content."
+msgstr "Целевият файл за съдържанието."
+
+msgid "The number of generations to include in the chart. (0 for unlimited)"
+msgstr ""
+"Броят поколения, които да се включат в диаграмата (0 за неограничен брой)"
+
+msgid "Use d'Aboville descendant numbering system"
+msgstr "Номериране на потомците по системата на д'Абовил"
+
+msgid "Prepend name with d'Aboville descendant number in the chart."
+msgstr "Добавяне на номера на потомъка по д'Абовил пред името в диаграмата."
+
+msgid "Include an image"
+msgstr "Включване на изображение"
+
+msgid "Whether to include an image if one is available."
+msgstr "Дали да се включи изображение, ако има такова."
+
+msgid "Max Image height"
+msgstr "Максимална височина на изображението"
+
+msgid "Maximum image height in pixels, 0=don't scale for height."
+msgstr ""
+"Максимална височина на изображението в пиксели, 0 = без мащабиране по "
+"височина."
+
+msgid "Max Image width"
+msgstr "Максимална ширина на изображението"
+
+msgid "Maximum image width in pixels, 0=don't scale for width."
+msgstr ""
+"Максимална ширина на изображението в пиксели, 0 = без мащабиране по ширина."
+
+msgid "Image Location"
+msgstr "Разположение на изображението"
+
+msgid "Above text"
+msgstr "Над текста"
+
+msgid "Left of text"
+msgstr "Вляво от текста"
+
+msgid "Position of image relative to text"
+msgstr "Положение на изображението спрямо текста"
+
+msgid "Colour Name by Gender"
+msgstr "Оцветяване на името според пола"
+
+msgid "Color the name to indicate a person's gender in the chart."
+msgstr "Оцветяване на името в диаграмата според пола на лицето."
+
+msgid "Use alternate events, if Primary event is not found"
+msgstr "Използване на заместващи събития, ако основното събитие не е намерено"
+
+msgid ""
+"For Birth (baptism, christen)\n"
+"   Marriage (marr_lic, engagement)\n"
+"   Divorce (annulment, div_filing),\n"
+"   Death (burial, cremation, probate)."
+msgstr ""
+"За раждане (кръщене, кръщение)\n"
+"   брак (разрешение за брак, годеж)\n"
+"   развод (анулиране, молба за развод),\n"
+"   смърт (погребение, кремация, утвърждаване на завещание)."
+
+msgid "Sort Events by Date"
+msgstr "Сортиране на събитията по дата"
+
+msgid "Sort events by date (else use the order of the 'Display Format' above)."
+msgstr ""
+"Сортиране на събитията по дата (иначе се използва редът от „Формат на "
+"показване“ по-горе)."
+
+msgid "Text style"
+msgstr "Стил на текста"
+
+msgid "Center-aligned text"
+msgstr "Центриран текст"
+
+msgid "Left-aligned text"
+msgstr "Текст, подравнен вляво"
+
+msgid "Alignment of the text in the block for each person on the chart"
+msgstr "Подравняване на текста в блока на всяко лице в диаграмата"
+
+msgid "Max Note Length"
+msgstr "Максимална дължина на бележката"
+
+msgid ""
+"Maximum length of an event's note field in a text block, '$e(n)'\n"
+" 0=no limit "
+msgstr ""
+"Максимална дължина на полето за бележка на събитие в текстов блок, '$e(n)'\n"
+" 0 = без ограничение "
+
+msgid "Font Name"
+msgstr "Име на шрифта"
+
+msgid ""
+"Name of the Font to use. On Windows enter the file name of the .ttf at /"
+"Windows/Fonts"
+msgstr ""
+"Име на шрифта, който да се използва. В Windows въведете името на .ttf файла "
+"от /Windows/Fonts"
+
+msgid "Font base size"
+msgstr "Основен размер на шрифта"
+
+msgid "Box around Person's block"
+msgstr "Рамка около блока на лицето"
+
+msgid "Draw a thin black box around each person' text block."
+msgstr "Изчертаване на тънка черна рамка около текстовия блок на всяко лице."
+
+msgid "All Person's blocks have the same height"
+msgstr "Всички блокове на лицата са с еднаква височина"
+
+msgid ""
+"All the blocks of all the person have the same height, which is the height "
+"of the highest block."
+msgstr ""
+"Всички блокове на всички лица са с еднаква височина, равна на височината на "
+"най-високия блок."
+
+msgid "All Person's blocks have the same width"
+msgstr "Всички блокове на лицата са с еднаква ширина"
+
+msgid ""
+"All the blocks of all the person have the same width, which is the width of "
+"the widthest block."
+msgstr ""
+"Всички блокове на всички лица са с еднаква ширина, равна на ширината на най-"
+"широкия блок."
+
+msgid "Colour blocks by Generation"
+msgstr "Оцветяване на блоковете по поколения"
+
+msgid "Colour the background of text blocks by generation."
+msgstr "Оцветяване на фона на текстовите блокове според поколението."
+
+msgid "Descend block colour intensity"
+msgstr "Наситеност на цвета на блока на потомъка"
+
+msgid ""
+"Intensity of backgound colour in Descendant's Block, 0=faint, 255=intense "
+"colour"
+msgstr ""
+"Наситеност на цвета на фона в блока на потомъка, 0 = блед, 255 = наситен цвят"
+
+msgid "Spouse block colour intensity"
+msgstr "Наситеност на цвета на блока на съпруга/та"
+
+msgid ""
+"Intensity of backgound colour in Spouse's Block, 0=faint 255=intense colour"
+msgstr ""
+"Наситеност на цвета на фона в блока на съпруга/та, 0 = блед, 255 = наситен "
+"цвят"
+
+msgid "Display Formats"
+msgstr "Формати на показване"
+
+msgid "Name Display Format"
+msgstr "Формат на показване на името"
+
+msgid ""
+"f=first & middle names, l=surname, n=nickname,\n"
+"c=commonly used given name, t=title, s=suffix, g=family nick name\n"
+"See Wiki Manual > Reports > part 2"
+msgstr ""
+"f=собствено и второ име, l=фамилия, n=прякор,\n"
+"c=обичайно използвано собствено име, t=титла, s=наставка, g=семеен прякор\n"
+"Вижте Уики ръководството > Доклади > част 2"
+
+msgid ""
+"[event, list]$e(formating)\n"
+"See Wiki Manual > Reports > part 2\n"
+"formating: dates=d(ymdMo) places=D(elcuspnoitxy) notes=n abbreviated_type=t"
+msgstr ""
+"[събитие, списък]$e(форматиране)\n"
+"Вижте Уики ръководството > Доклади > част 2\n"
+"форматиране: дати=d(ymdMo) места=D(elcuspnoitxy) бележки=n съкратен_тип=t"
+
+msgid "Replace"
+msgstr "Замяна"
+
+msgid ""
+"i.e.\n"
+"United States of America/USA"
+msgstr ""
+"напр.\n"
+"Съединени американски щати/САЩ"
+
+msgid "Spouse and Family"
+msgstr "Съпруг/а и семейство"
+
+msgid "Vertical edge descendant to spouse-bar"
+msgstr "Вертикална линия от потомъка до линията на съпрузите"
+
+msgid "The length of the vertical edge from descendant to spouse-bar."
+msgstr "Дължината на вертикалната линия от потомъка до линията на съпрузите."
+
+msgid "Vertical edge spouse-bar to spouse"
+msgstr "Вертикална линия от линията на съпрузите до съпруга/та"
+
+msgid "The length of the vertical edge from spouse-bar to spouse."
+msgstr "Дължината на вертикалната линия от линията на съпрузите до съпруга/та."
+
+msgid "Vertical space spouse-bar to other spouse"
+msgstr "Вертикално разстояние от линията на съпрузите до друг съпруг/а"
+
+msgid ""
+"The space to add between one spouse-bar and another spouse in case of "
+"multiple families with the same descendant."
+msgstr ""
+"Разстоянието между една линия на съпрузите и друг съпруг/а, когато един и "
+"същ потомък има няколко семейства."
+
+msgid "Horizontal space descendant to spouse"
+msgstr "Хоризонтално разстояние от потомъка до съпруга/та"
+
+msgid "The space to add between the descendant and the spouse."
+msgstr "Разстоянието между потомъка и съпруга/та."
+
+msgid "Horizonal space family to family"
+msgstr "Хоризонтално разстояние между семействата"
+
+msgid ""
+"The space to add between the more extern descendant (or spouse) of a family "
+"and the more extern descendant (or spouse) of the next family."
+msgstr ""
+"Разстоянието между най-крайния потомък (или съпруг/а) на едно семейство и "
+"най-крайния потомък (или съпруг/а) на следващото семейство."
+
+msgid "Horizontal distance spouse to family edge"
+msgstr "Хоризонтално разстояние от съпруга/та до линията на семейството"
+
+msgid ""
+"If this value is 0, the children bar is centered under the spouse. The "
+"bigger the value, more the center is moved to the left towards the "
+"descendant."
+msgstr ""
+"Ако стойността е 0, линията на децата е центрирана под съпруга/та. Колкото "
+"по-голяма е стойността, толкова повече центърът се измества наляво към "
+"потомъка."
+
+msgid "The number of ??? pad"
+msgstr "Стойност ??? на отстъпа"
+
+msgid "Vertical edge spouse-bar to child-bar"
+msgstr "Вертикална линия от линията на съпрузите до линията на децата"
+
+msgid "The length of the vertical edge from spouse-bar to child-bar."
+msgstr ""
+"Дължината на вертикалната линия от линията на съпрузите до линията на децата."
+
+msgid "Children distance"
+msgstr "Разстояние между децата"
+
+msgid "The horizontal distance between two children of the same family."
+msgstr "Хоризонталното разстояние между две деца от едно и също семейство."
+
+msgid "Vertical edge child to child-bar"
+msgstr "Вертикална линия от детето до линията на децата"
+
+msgid "The length of the vertical edge from child to child-bar."
+msgstr "Дължината на вертикалната линия от детето до линията на децата."
+
+msgid "The number of ??? min width"
+msgstr "Стойност ??? на минималната ширина"
+
+msgid "Space around text"
+msgstr "Разстояние около текста"
+
+msgid "The space to add around the text block of a person."
+msgstr "Разстоянието около текстовия блок на лицето."
+
+msgid "Space between lines of text"
+msgstr "Разстояние между редовете на текста"
+
+msgid "The space to add between a line and the next in a person text block."
+msgstr "Разстоянието между един ред и следващия в текстовия блок на лицето."
+
+msgid "Header and Footer"
+msgstr "Горен и долен колонтитул"
+
+msgid "The text that will be written in the header of the document"
+msgstr "Текстът, който ще бъде изписан в горния колонтитул на документа"
+
+msgid "The text that will be written in the footer of the document"
+msgstr "Текстът, който ще бъде изписан в долния колонтитул на документа"
+
+msgid "Title and footer coefficient"
+msgstr "Коефициент за заглавието и долния колонтитул"
+
+msgid ""
+"A number that multiply the base size of the text in the title and in the "
+"footer"
+msgstr ""
+"Число, по което се умножава основният размер на текста в заглавието и в "
+"долния колонтитул"
+
+msgid "Protect People, Images or Events that are marked Private"
+msgstr "Защита на хора, изображения или събития, отбелязани като поверителни"
+
+msgid "The Privacy setting of only these types of Gramps objects are checked"
+msgstr ""
+"Проверява се настройката за поверителност само на тези видове обекти на "
+"Gramps"
+
+msgid "Privacy text"
+msgstr "Текст за поверителност"
+
+msgid "Text to display in block, when a Person is marked private"
+msgstr ""
+"Текст, който да се показва в блока, когато лицето е отбелязано като "
+"поверително"
+
+msgid "The default style."
+msgstr "Стилът по подразбиране."

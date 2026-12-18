@@ -2,9 +2,10 @@ msgid ""
 msgstr ""
 "Project-Id-Version: GRAMPS 3.2.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-02-16 15:10-0800\n"
-"PO-Revision-Date: 2026-03-14 05:09+0000\n"
-"Last-Translator: Iskren Petkov <auto-weblate@quietlyemailme.us>\n"
+"POT-Creation-Date: 2026-06-02 12:49-0700\n"
+"PO-Revision-Date: 2026-12-03 09:51+0000\n"
+"Last-Translator: Vladimir Korichkov "
+"<vladimir.korichkov@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Bulgarian <https://hosted.weblate.org/projects/gramps-project/"
 "addons/bg/>\n"
 "Language: bg\n"
@@ -12,10 +13,345 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.17-dev\n"
+"X-Generator: Weblate 2026.12.1.dev0\n"
 "X-Poedit-Language: Bulgarian\n"
 "X-Poedit-Country: BULGARIA\n"
 "X-Poedit-SourceCharset: utf-8\n"
 
+msgid "Place Cleanup"
+msgstr "Почистване на места"
+
+msgid ""
+"Place Cleanup Gramplet assists in merging places, as well as completing "
+"places from the GeoNames web database"
+msgstr ""
+"Грамплетът „Почистване на места“ помага при сливането на места, както и при "
+"попълването на места от уеб базата данни GeoNames"
+
+msgid ""
+"No\n"
+"Matches"
+msgstr ""
+"Няма\n"
+"съвпадения"
+
+msgid "Find"
+msgstr "Търсене"
+
+#, python-format
+msgid ""
+"%s\n"
+"Local\n"
+"Matches"
+msgstr ""
+"%s\n"
+"местни\n"
+"съвпадения"
+
+msgid "Find GeoNames"
+msgstr "Търсене в GeoNames"
+
+msgid "Need to set GeoNames ID"
+msgstr "Трябва да зададете ID за GeoNames"
+
+msgid "Use the Help button for more information"
+msgstr "Използвайте бутона „Помощ“ за повече информация"
+
+msgid ""
+"Try changing the Title, or use the \"Edit\" button to finish this level of "
+"the place manually."
+msgstr ""
+"Опитайте да промените заглавието или използвайте бутона \"Редактиране\", за "
+"да завършите ръчно това ниво на мястото."
+
+#, python-format
+msgid ""
+"%s\n"
+"GeoNames\n"
+"Matches"
+msgstr ""
+"%s\n"
+"съвпадения\n"
+"в GeoNames"
+
+#, python-format
+msgid "%s matches were found"
+msgstr "Открити съвпадения: %s"
+
+msgid ""
+"Only 10 matches are shown.\n"
+"To see additional results, press the search button again.\n"
+"Or try changing the Title with more detail, such as a country."
+msgstr ""
+"Показват се само 10 съвпадения.\n"
+"За да видите още резултати, натиснете отново бутона за търсене.\n"
+"Или опитайте да допълните заглавието с повече подробности, например страна."
+
+msgid "Problem getting data from web"
+msgstr "Проблем при получаването на данни от интернет"
+
+msgid "Web request Timeout, you can try again..."
+msgstr "Времето за уеб заявката изтече, можете да опитате отново…"
+
+msgid "Problem getting data from GeoNames"
+msgstr "Проблем при получаването на данни от GeoNames"
+
+msgid ""
+"One of the places you are merging encloses the other!\n"
+"Please choose another place."
+msgstr ""
+"Едно от местата, които сливате, обхваща другото!\n"
+"Изберете друго място."
+
+msgid ""
+"The place you chose is enclosed in the place you are workin on!\n"
+"Please cancel and choose another place."
+msgstr ""
+"Мястото, което избрахте, е обхванато от мястото, върху което работите!\n"
+"Откажете и изберете друго място."
+
+msgid "GeoNames web site"
+msgstr "Уебсайт на GeoNames"
+
+msgid "GeoNames author"
+msgstr "Автор на GeoNames"
+
+msgid "GeoNames was founded by Marc Wick. You can reach him at "
+msgstr "GeoNames е създаден от Marc Wick. Можете да се свържете с него на "
+
+msgid ""
+"GeoNames is a project of Unxos GmbH, Weingartenstrasse 8, 8708 Männedorf, "
+"Switzerland.\n"
+"This work is licensed under a "
+msgstr ""
+"GeoNames е проект на Unxos GmbH, Weingartenstrasse 8, 8708 Männedorf, "
+"Швейцария.\n"
+"Това произведение е лицензирано под "
+
+msgid "Creative Commons Attribution 3.0 License"
+msgstr "лиценза Creative Commons Признание 3.0"
+
+#, python-format
+msgid "Add Souce/Repo/Note (%s)"
+msgstr "Добавяне на източник/хранилище/бележка (%s)"
+
+msgid "This Place is not used!"
+msgstr "Това място не се използва!"
+
+msgid ""
+"You should delete it, or, if it contains useful notes or other data, use the "
+"Find to merge it into a valid place."
+msgstr ""
+"Трябва да го изтриете или, ако съдържа полезни бележки или други данни, да "
+"използвате търсенето, за да го слеете с валидно място."
+
+msgid "City, County, State, Country"
+msgstr "Населено място, окръг, област, страна"
+
 msgid "Primary Name"
 msgstr "Главно име"
+
+msgid "The current Primary name."
+msgstr "Текущото основно име."
+
+msgid "The postal code for the place, if any."
+msgstr "Пощенският код на мястото, ако има такъв."
+
+msgid "What type of place this is. Eg 'Country', 'City', ... ."
+msgstr "Какъв е видът на това място. Напр. „Страна“, „Град“, … ."
+
+msgid "Check this box if you want to keep the original Postal code."
+msgstr ""
+"Отметнете това поле, ако искате да запазите първоначалния пощенски код."
+
+msgid "Check this box if you want to keep the original Place Type."
+msgstr ""
+"Отметнете това поле, ако искате да запазите първоначалния вид на мястото."
+
+msgid "Orig"
+msgstr "Ориг."
+
+msgid "Check this box if you want to keep the original Latitude and Longitude."
+msgstr ""
+"Отметнете това поле, ако искате да запазите първоначалните географска ширина "
+"и дължина."
+
+msgid "The Gramps ID.."
+msgstr "Gramps ID.."
+
+msgid "Check this box if you want to keep the original Gramps ID."
+msgstr "Отметнете това поле, ако искате да запазите първоначалния Gramps ID."
+
+msgid ""
+"Alterative Names\n"
+"Select one or more rows and press 'Keep' button to toggle the 'include into "
+"place' status ."
+msgstr ""
+"Заместващи имена\n"
+"Изберете един или повече реда и натиснете бутона „Запазване“, за да "
+"превключите състоянието „включване в мястото“."
+
+msgid "Inc"
+msgstr "Вкл."
+
+msgid "Lang"
+msgstr "Език"
+
+msgid ""
+"Select one or more rows and use this button to keep the alternative names."
+msgstr ""
+"Изберете един или повече реда и използвайте този бутон, за да запазите "
+"заместващите имена."
+
+msgid "Select one row and use this button to make the row the primary name."
+msgstr ""
+"Изберете един ред и използвайте този бутон, за да направите реда основно име."
+
+msgid "Discard"
+msgstr "Отхвърляне"
+
+msgid ""
+"Select one or more rows and use this button to discard the alternative names."
+msgstr ""
+"Изберете един или повече реда и използвайте този бутон, за да отхвърлите "
+"заместващите имена."
+
+msgid "Cancel the operation, no changes are made to your Place."
+msgstr "Отказ от операцията, в мястото не се правят промени."
+
+msgid "Store the values in your Place."
+msgstr "Записване на стойностите в мястото."
+
+msgid "Keep Web Links"
+msgstr "Запазване на уеб връзките"
+
+msgid "Puts web links (typically wikipedia) into your place."
+msgstr "Добавя уеб връзки (обикновено към Уикипедия) към мястото."
+
+msgid "Add citation and source to Place"
+msgstr "Добавяне на цитат и източник към мястото"
+
+msgid "This Adds a Citation to your place, citing GeoNames."
+msgstr "Добавя цитат към мястото, който цитира GeoNames."
+
+msgid "GeoNames User ID"
+msgstr "Потребителски ID в GeoNames"
+
+msgid "Enter you Geonames user ID here."
+msgstr "Въведете тук своя потребителски ID в GeoNames."
+
+msgid "Alternative Names Languages to keep"
+msgstr "Езици на заместващите имена за запазване"
+
+msgid ""
+"Enter the two or three letter codes for the languages you wish to keep, "
+"seperated by spaces.\n"
+"For example \"en fr ru\".\n"
+"These languages will initially be checked off on the Names result display.\n"
+"If you often see an un-checked name in a specific language you want, add the "
+"language code here."
+msgstr ""
+"Въведете дву- или трибуквените кодове на езиците, които искате да запазите, "
+"разделени с интервали.\n"
+"Например \"en fr ru\".\n"
+"Тези езици ще бъдат предварително отметнати в резултатите за имената.\n"
+"Ако често виждате неотметнато име на език, който искате, добавете кода на "
+"езика тук."
+
+msgid "Currently Enclosed Places"
+msgstr "Текущо обхванати места"
+
+msgid ""
+"When cleaning a place that is already enclosed, this affects what is done.\n"
+"If '<b>Keep current Enclosure</b>' is selected, no changes to the enclosing "
+"place is made.\n"
+"If '<b>Replace with GeoNames Enclosure</b>' is selected, the enclosed place "
+"is changed to the next level GeoNames place.  This may result in some unused "
+"places remaining in your database."
+msgstr ""
+"Това определя какво се прави, когато се почиства място, което вече е "
+"обхванато от друго.\n"
+"Ако е избрано „<b>Запазване на текущото обхващащо място</b>“, обхващащото "
+"място не се променя.\n"
+"Ако е избрано „<b>Замяна с обхващащото място от GeoNames</b>“, обхващащото "
+"място се заменя с мястото от следващото ниво в GeoNames.  Това може да "
+"остави някои неизползвани места в базата данни."
+
+msgid "Keep current Enclosure"
+msgstr "Запазване на текущото обхващащо място"
+
+msgid "Replace with GeoNames Enclosure"
+msgstr "Замяна с обхващащото място от GeoNames"
+
+msgid ""
+"Current Place title.\n"
+"You can edit this to help find other places, particularly to reduce the "
+"number of results."
+msgstr ""
+"Текущо заглавие на мястото.\n"
+"Можете да го редактирате, за да откриете други места и най-вече за да "
+"намалите броя на резултатите."
+
+msgid "Search your local places and GeoNames for a match."
+msgstr "Търсене на съвпадение сред местните места и в GeoNames."
+
+msgid ""
+"Continue to merge (for local places), or to complete a place (for GeoNames)."
+msgstr ""
+"Продължаване към сливане (за местни места) или към попълване на място (за "
+"GeoNames)."
+
+msgid ""
+"Split up Title, Edit manually, and enclose with next level of hierarchy.  "
+"For use when the initial component of the Title is too detailed to be found "
+"in the gazetteer."
+msgstr ""
+"Разделяне на заглавието, ръчно редактиране и обхващане с мястото от "
+"следващото ниво на йерархията.  Използва се, когато началната част на "
+"заглавието е твърде подробна, за да бъде открита в географския справочник."
+
+msgid "Next Place"
+msgstr "Следващо място"
+
+msgid "Find an incomplete place."
+msgstr "Намиране на непопълнено място."
+
+msgid "Set preferences"
+msgstr "Задаване на предпочитания"
+
+msgid "Select one of these places to continue the cleanup process."
+msgstr "Изберете едно от тези места, за да продължите почистването."
+
+msgid "Search result places"
+msgstr "Места от резултата от търсенето"
+
+msgid ""
+"Checking the 'Populated' checkbox causes the GeoNames search to include "
+"'Populted places', places where people live and work."
+msgstr ""
+"Отметката „Населени“ включва в търсенето в GeoNames населените места – "
+"места, където хората живеят и работят."
+
+msgid "Populated"
+msgstr "Населени"
+
+msgid ""
+"Checking the 'Admin' checkbox cause the GeoNames search to include "
+"adminstrative subdivisions in the search (countries, states, counties etc.)."
+msgstr ""
+"Отметката „Админ.“ включва в търсенето в GeoNames административните деления "
+"(страни, области, окръзи и т.н.)."
+
+msgid ""
+"Checking the 'Spot' checkbox cause the GeoNames search to include a wide "
+"variety of other places in the search (churches, burial grounds, buildings "
+"etc.)."
+msgstr ""
+"Отметката „Обекти“ включва в търсенето в GeoNames голямо разнообразие от "
+"други места (църкви, гробища, сгради и т.н.)."
+
+msgid "Admin"
+msgstr "Админ."
+
+msgid "Spot"
+msgstr "Обекти"

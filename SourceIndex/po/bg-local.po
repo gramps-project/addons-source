@@ -1,0 +1,420 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GRAMPS 3.2.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-09-08 13:31-0700\n"
+"PO-Revision-Date: 2026-12-03 09:51+0000\n"
+"Last-Translator: Vladimir Korichkov "
+"<vladimir.korichkov@users.noreply.hosted.weblate.org>\n"
+"Language-Team: Bulgarian <https://hosted.weblate.org/projects/gramps-project/"
+"addons/bg/>\n"
+"Language: bg\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2026.12.1.dev0\n"
+"X-Poedit-Language: Bulgarian\n"
+"X-Poedit-Country: BULGARIA\n"
+"X-Poedit-SourceCharset: utf-8\n"
+
+msgid "Sources Index"
+msgstr "Индекс на източниците"
+
+msgid "*** Error: Must install either ElementTree or lxml."
+msgstr "*** Грешка: трябва да инсталирате ElementTree или lxml."
+
+msgid "must install either ElementTree or lxml"
+msgstr "трябва да инсталирате ElementTree или lxml"
+
+msgid "index"
+msgstr "индекс"
+
+msgid "_File"
+msgstr "_Файл"
+
+msgid "Import CSV"
+msgstr "Внасяне от CSV"
+
+msgid "Display all"
+msgstr "Показване на всички"
+
+msgid "Display only births"
+msgstr "Показване само на ражданията"
+
+msgid "Births/Baptisms"
+msgstr "Раждания/кръщения"
+
+msgid "Display only marriages"
+msgstr "Показване само на бракове"
+
+msgid "Marriages/Families"
+msgstr "Бракове/семейства"
+
+msgid "Display only deaths"
+msgstr "Показване само на смъртни случаи"
+
+msgid "Deaths/Burials"
+msgstr "Смърт/погребения"
+
+msgid "Display only censuses"
+msgstr "Показване само на преброявания"
+
+msgid "Censuses"
+msgstr "Преброявания"
+
+msgid "About this utility."
+msgstr "За тази помощна програма."
+
+msgid "About dialog"
+msgstr "Прозорец „Относно“"
+
+msgid "New birth or baptism"
+msgstr "Ново раждане или кръщене"
+
+msgid "add birth act"
+msgstr "добавяне на акт за раждане"
+
+msgid "New marriage"
+msgstr "Нов брак"
+
+msgid "add marriage act"
+msgstr "добавяне на акт за брак"
+
+msgid "New death or burial"
+msgstr "Нова смърт или погребение"
+
+msgid "add death act"
+msgstr "добавяне на акт за смърт"
+
+msgid "New census"
+msgstr "Ново преброяване"
+
+msgid "add census"
+msgstr "добавяне на преброяване"
+
+msgid "Select a birth source"
+msgstr "Изберете източник за раждане"
+
+msgid "birth"
+msgstr "раждане"
+
+msgid "Select a marriage source"
+msgstr "Изберете източник за брак"
+
+msgid "Select a death source"
+msgstr "Изберете източник за смърт"
+
+msgid "Select a census source"
+msgstr "Изберете източник за преброяване"
+
+msgid "census"
+msgstr "преброяване"
+
+msgid "Select a repository storing a source"
+msgstr "Изберете хранилище, в което се съхранява източникът"
+
+msgid "repositories"
+msgstr "хранилища"
+
+msgid "Selected view"
+msgstr "Избран изглед"
+
+msgid ""
+"Records transcriptions ... births/deaths/marriages/censuses with common "
+"fields: id, repository, person name, birth date and place, parents."
+msgstr ""
+"Преписи на записи… раждания/смъртни случаи/бракове/преброявания с общи "
+"полета: ID, хранилище, име на лицето, дата и място на раждане, родители."
+
+msgid "witness"
+msgstr "свидетел"
+
+msgid "<b>Witness</b>"
+msgstr "<b>Свидетел</b>"
+
+msgid "Names:"
+msgstr "Имена:"
+
+msgid "First names:"
+msgstr "Собствени имена:"
+
+msgid "Age:"
+msgstr "Възраст:"
+
+msgid "Origin:"
+msgstr "Произход:"
+
+msgid "Occupation:"
+msgstr "Професия:"
+
+msgid "Live:"
+msgstr "Живее в:"
+
+msgid "Info:"
+msgstr "Информация:"
+
+msgid "Birth act:"
+msgstr "Акт за раждане:"
+
+msgid "Reference:"
+msgstr "Препратка:"
+
+msgid ""
+"Volume\n"
+"    Page:"
+msgstr ""
+"Том\n"
+"    Страница:"
+
+msgid "The source title"
+msgstr "Заглавие на източника"
+
+msgid "The volume or page of this source"
+msgstr "Томът или страницата на този източник"
+
+msgid "select the gender/sex"
+msgstr "изберете пола"
+
+msgid "The names of the main person written into the source"
+msgstr "Имената на основното лице, както са записани в източника"
+
+msgid "The first names of the main person written into the source"
+msgstr "Собствените имена на основното лице, както са записани в източника"
+
+msgid "Other:"
+msgstr "Друго:"
+
+msgid "Repository title"
+msgstr "Заглавие на хранилището"
+
+msgid "<b>Image</b>"
+msgstr "<b>Изображение</b>"
+
+msgid "<b><i>Repository</i></b>"
+msgstr "<b><i>Хранилище</i></b>"
+
+msgid ""
+"Spouse\n"
+"names:"
+msgstr ""
+"Имена на\n"
+"съпруга/та:"
+
+msgid ""
+"Marriage\n"
+"date:"
+msgstr ""
+"Дата на\n"
+"брака:"
+
+msgid ""
+"Death\n"
+"date:"
+msgstr ""
+"Дата на\n"
+"смъртта:"
+
+msgid ""
+"<b>Witness\n"
+"Godfather\n"
+"Godmother:</b>"
+msgstr ""
+"<b>Свидетел\n"
+"Кръстник\n"
+"Кръстница:</b>"
+
+msgid "Call number:"
+msgstr "Номер на повикване:"
+
+msgid "The call number into the repository"
+msgstr "Номерът на повикване в хранилището"
+
+msgid "<b><i>Data person</i></b>"
+msgstr "<b><i>Данни за лицето</i></b>"
+
+msgid "<b><i>Data margin</i></b>"
+msgstr "<b><i>Бележки в полето</i></b>"
+
+msgid "<b><i>Data father</i></b>"
+msgstr "<b><i>Данни за бащата</i></b>"
+
+msgid "<b><i>Data mother</i></b>"
+msgstr "<b><i>Данни за майката</i></b>"
+
+msgid ""
+"witness1, name, given, age, occupation;\n"
+"witness2, name, given, age, occupation;\n"
+"godfather, name, given, age, occupation;\n"
+"etc ..."
+msgstr ""
+"свидетел1, фамилия, собствено име, възраст, професия;\n"
+"свидетел2, фамилия, собствено име, възраст, професия;\n"
+"кръстник, фамилия, собствено име, възраст, професия;\n"
+"и т.н. …"
+
+msgid ""
+"Marriage\n"
+"place:"
+msgstr ""
+"Място на\n"
+"брака:"
+
+msgid ""
+"Death\n"
+"place:"
+msgstr ""
+"Място на\n"
+"смъртта:"
+
+msgid ""
+"Birth\n"
+"place:"
+msgstr ""
+"Място на\n"
+"раждане:"
+
+msgid "Origine:"
+msgstr "Произход:"
+
+msgid "<b><i>Citation</i></b>"
+msgstr "<b><i>Цитат</i></b>"
+
+msgid "<b><i>Source</i></b>"
+msgstr "<b><i>Източник</i></b>"
+
+msgid "Death act:"
+msgstr "Акт за смърт:"
+
+msgid "Volume:"
+msgstr "Том:"
+
+msgid "<b>Death act</b>"
+msgstr "<b>Акт за смърт</b>"
+
+msgid "First name:"
+msgstr "Собствено име:"
+
+msgid "<b>Repository</b>"
+msgstr "<b>Хранилище</b>"
+
+msgid "<b>Data person</b>"
+msgstr "<b>Данни за лицето</b>"
+
+msgid "<b>Witness:</b>"
+msgstr "<b>Свидетел:</b>"
+
+msgid "Birth date:"
+msgstr "Дата на раждане:"
+
+msgid "Birth place:"
+msgstr "Място на раждане:"
+
+msgid "Note:"
+msgstr "Бележка:"
+
+msgid "Spouse name:"
+msgstr "Име на съпруга/та:"
+
+msgid "Marriage date:"
+msgstr "Дата на брака:"
+
+msgid "Marriage place:"
+msgstr "Място на брака:"
+
+msgid "<b>Data mother</b>"
+msgstr "<b>Данни за майката</b>"
+
+msgid "<b>Data father</b>"
+msgstr "<b>Данни за бащата</b>"
+
+msgid "<b>Spouse</b> "
+msgstr "<b>Съпруг/а</b> "
+
+msgid "alive"
+msgstr "жив"
+
+msgid ""
+"witness1, name, given, age, occupation; witness2, name, given, age, "
+"occupation, etc ..."
+msgstr ""
+"свидетел1, фамилия, собствено име, възраст, професия; свидетел2, фамилия, "
+"собствено име, възраст, професия и т.н. …"
+
+msgid "<b>Census</b>"
+msgstr "<b>Преброяване</b>"
+
+msgid "Death date:"
+msgstr "Дата на смъртта:"
+
+msgid "Death place:"
+msgstr "Място на смъртта:"
+
+msgid "Family status:"
+msgstr "Семейно положение:"
+
+msgid "order, person, surname, given, age, status, occupation, etc ..."
+msgstr ""
+"пореден номер, лице, фамилия, собствено име, възраст, положение, професия и "
+"т.н. …"
+
+msgid "Marriage act:"
+msgstr "Акт за брак:"
+
+msgid "m. date:"
+msgstr "дата на брака:"
+
+msgid "m. place:"
+msgstr "място на брака:"
+
+msgid "d.contract:"
+msgstr "дата на договора:"
+
+msgid "dates banns:"
+msgstr "дати на огласяване:"
+
+msgid "p.contract:"
+msgstr "място на договора:"
+
+msgid "places banns:"
+msgstr "места на огласяване:"
+
+msgid "<b>Data union</b>"
+msgstr "<b>Данни за съюза</b>"
+
+msgid "<b>Marriage act</b>"
+msgstr "<b>Акт за брак</b>"
+
+msgid ""
+"<b>Data father\n"
+"spouse1</b>"
+msgstr ""
+"<b>Данни за бащата\n"
+"на съпруг 1</b>"
+
+msgid ""
+"<b>Data mother\n"
+"spouse1</b>"
+msgstr ""
+"<b>Данни за майката\n"
+"на съпруг 1</b>"
+
+msgid ""
+"<b>Data mother\n"
+"spouse2</b>"
+msgstr ""
+"<b>Данни за майката\n"
+"на съпруг 2</b>"
+
+msgid ""
+"<b>Data father\n"
+"spouse2</b>"
+msgstr ""
+"<b>Данни за бащата\n"
+"на съпруг 2</b>"
+
+msgid "<b>Data spouse1</b>"
+msgstr "<b>Данни за съпруг 1</b>"
+
+msgid "<b>Data spouse2</b>"
+msgstr "<b>Данни за съпруг 2</b>"

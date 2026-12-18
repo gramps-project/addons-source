@@ -3,8 +3,9 @@ msgstr ""
 "Project-Id-Version: lt\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-09-08 13:30-0700\n"
-"PO-Revision-Date: 2026-01-04 20:01+0000\n"
-"Last-Translator: openSUSE Lietuviškai <opensuse.lietuviu.kalba@gmail.com>\n"
+"PO-Revision-Date: 2026-12-17 11:51+0000\n"
+"Last-Translator: Tadas Masiulionis "
+"<tadasmasiulionis@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Lithuanian <https://hosted.weblate.org/projects/gramps-"
 "project/addons/lt/>\n"
 "Language: lt\n"
@@ -13,7 +14,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
 "(n%100<10 || n%100>=20) ? 1 : 2);\n"
-"X-Generator: Weblate 5.15.1\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 "Generated-By: pygettext.py 1.4\n"
 "X-Poedit-Language: Lithuanian\n"
 "X-Poedit-Country: LITHUANIA\n"
@@ -34,10 +35,10 @@ msgid "Image for people with unknown gender."
 msgstr "Atvaizdas asmenims su nežinoma lytimi."
 
 msgid "Image for males."
-msgstr "Atvaizdas vyrams"
+msgstr "Vyrų atvaizdas."
 
 msgid "Image for females"
-msgstr "Atvaizdas moterims"
+msgstr "Moterų atvaizdas"
 
 msgid "Select filter to restrict people"
 msgstr "Pasirinkite filtrą asmenų apribojimui"
@@ -53,6 +54,12 @@ msgstr "Personažo kūrimas"
 
 msgid "Remove avatar images..."
 msgstr "Pašalinti personažo atvaizdus..."
+
+msgid "INFO"
+msgstr "INFO"
+
+msgid "No media was removed."
+msgstr "Nė viena nuotrauka nebuvo pašalinta."
 
 #, python-brace-format
 msgid "{} media references were removed from {} persons."
@@ -71,7 +78,7 @@ msgstr "Pridėti personažo atvaizdus..."
 
 #, python-brace-format
 msgid "{} avatar images were sucessfully added."
-msgstr "{} personažo atvaizdai buvo sėkmingai pridėti."
+msgstr "{} personažo atvaizdai sėkmingai pridėti."
 
 msgid "There was no avatar image to add. "
 msgstr "Pridėjimui nėra jokio personažo atvaizdo. "

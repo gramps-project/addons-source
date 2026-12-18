@@ -1,0 +1,127 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-14 11:54-0800\n"
+"PO-Revision-Date: 2026-12-03 09:51+0000\n"
+"Last-Translator: Pär Ekholm <pehlm@users.noreply.hosted.weblate.org>\n"
+"Language-Team: Swedish <https://hosted.weblate.org/projects/gramps-project/"
+"addons/sv/>\n"
+"Language: sv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2026.12.1.dev0\n"
+
+msgid "_UID attribute"
+msgstr "Attributet _UID"
+
+msgid "Add _UID attribute to persons who don't have one"
+msgstr "Lägg till attributet _UID för personer som saknar det"
+
+msgid "Existing _UID attributes are never modified or overwritten"
+msgstr "Befintliga _UID-attribut ändras aldrig och skrivs inte över"
+
+msgid "Attribute type"
+msgstr "Attributtyp"
+
+msgid "Name of the attribute type to add"
+msgstr "Namn på den attributtyp som ska läggas till"
+
+msgid "Value template"
+msgstr "Mall för värdet"
+
+#, python-brace-format
+msgid ""
+"Supported macros: ${GUID} - a new random GUID, ${NAME} - the person's name"
+msgstr ""
+"Tillgängliga makron: ${GUID} för ett nytt slumpmässigt GUID och ${NAME} för "
+"personens namn"
+
+msgid "Marriage events"
+msgstr "Vigselhändelser"
+
+msgid "Add missing 'Marriage' events to families"
+msgstr "Lägg till vigselhändelser för familjer som saknar dem"
+
+msgid ""
+"Gramps only writes the required MARR tags on GEDCOM export if the family has "
+"an explicit 'Marriage' event"
+msgstr ""
+"Gramps skriver de nödvändiga MARR-taggarna vid GEDCOM-export bara om en "
+"vigselhändelse har registrerats för familjen"
+
+msgid "Fallback for unknown status (Unknown)"
+msgstr "Reservvärde vid okänd relationsstatus"
+
+msgid "marriage (legally married)"
+msgstr "marriage (gifta)"
+
+msgid "not married (unmarried)"
+msgstr "not married (ogifta)"
+
+msgid "civil (civil union)"
+msgstr "civil (registrerat partnerskap)"
+
+msgid "unknown (unknown)"
+msgstr "unknown (okänt)"
+
+msgid ""
+"This value is written to MARR.TYPE when the family's relationship status in "
+"Gramps is 'Unknown'"
+msgstr ""
+"Det här värdet skrivs till MARR.TYPE när familjens relationsstatus i Gramps "
+"är ”Okänd”"
+
+msgid "Prepare for Familio export"
+msgstr "Förbered export till Familio"
+
+msgid "Prepare Familio export"
+msgstr "Förbered export till Familio"
+
+msgid "No attribute type set for _UID, skipping this step.\n"
+msgstr "Ingen attributtyp har angetts för _UID. Hoppar över det här steget.\n"
+
+#, python-format
+msgid "Adding attribute '%s'...\n"
+msgstr "Lägger till attributet ”%s” …\n"
+
+msgid "Processing people..."
+msgstr "Bearbetar personer …"
+
+#, python-format
+msgid ""
+"Added '%(attr_type)s' attributes: %(count)d\n"
+"\n"
+msgstr ""
+"Tillagda attribut av typen ”%(attr_type)s”: %(count)d\n"
+"\n"
+
+msgid "Adding 'Marriage' events...\n"
+msgstr "Lägger till vigselhändelser …\n"
+
+msgid "Processing families..."
+msgstr "Bearbetar familjer …"
+
+#, python-format
+msgid "Added new 'Marriage' events: %d\n"
+msgstr "Tillagda vigselhändelser: %d\n"
+
+#, python-format
+msgid ""
+"\n"
+"Done. _UID added: %(uid_count)d, marriage events added: %(marriage_count)d\n"
+msgstr ""
+"\n"
+"Klart. Tillagda _UID-attribut: %(uid_count)d. Tillagda vigselhändelser: "
+"%(marriage_count)d\n"
+
+msgid ""
+"Adds a missing _UID attribute to persons (without overwriting existing ones) "
+"and adds missing 'Marriage' events to families, so that GEDCOM export "
+"produces the tags Familio expects."
+msgstr ""
+"Lägger till attributet _UID för personer som saknar det och vigselhändelser "
+"för familjer som saknar sådana. Befintliga attribut bevaras. GEDCOM-exporten "
+"får då de taggar som Familio förväntar sig."

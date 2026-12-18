@@ -2,9 +2,10 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lt\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-02-16 15:10-0800\n"
-"PO-Revision-Date: 2025-09-14 11:02+0000\n"
-"Last-Translator: Tadas Masiulionis <tadzikaz@gmail.com>\n"
+"POT-Creation-Date: 2026-06-02 12:49-0700\n"
+"PO-Revision-Date: 2026-12-17 11:51+0000\n"
+"Last-Translator: Tadas Masiulionis "
+"<tadasmasiulionis@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Lithuanian <https://hosted.weblate.org/projects/gramps-"
 "project/addons/lt/>\n"
 "Language: lt\n"
@@ -13,16 +14,33 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
 "(n%100<10 || n%100>=20) ? 1 : 2);\n"
-"X-Generator: Weblate 5.14-dev\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 "Generated-By: pygettext.py 1.4\n"
 "X-Poedit-Language: Lithuanian\n"
 "X-Poedit-Country: LITHUANIA\n"
 
+msgid "Failed writing "
+msgstr "Nepavyko įrašyti "
+
+msgid "Year of Birth of Center Person"
+msgstr "Pagrindinio asmens gimimo metai"
+
+msgid "The year of birth of the center person. Estimate a year if unknown"
+msgstr ""
+"Pagrindinio asmens gimimo metai. Jei jie nežinomi, nurodykite apytikslius "
+"metus"
+
 msgid "Destination directory"
 msgstr "Paskirtasis aplankas"
 
+msgid "Path for generated files"
+msgstr "Kuriamų rinkmenų kelias"
+
 msgid "Default Age"
 msgstr "Numatytasis amžius"
+
+msgid "Default age of parent when child is born with unknown year of birth"
+msgstr "Numatytasis tėvų amžius vaiko gimimo metu, kai gimimo metai nežinomi"
 
 msgid "What to show"
 msgstr "Ką rodyti"
@@ -30,5 +48,53 @@ msgstr "Ką rodyti"
 msgid "Show GrampsID"
 msgstr "Rodyti GrampsID"
 
+msgid "Show GrampsID on top right of the box"
+msgstr "Rodyti GrampsID laukelio viršutiniame dešiniajame kampe"
+
 msgid "Optimize"
 msgstr "Optimizuoti"
+
+msgid "Use as little space in horizontal direction as possible"
+msgstr "Užimti kuo mažiau vietos horizontalia kryptimi"
+
+msgid "Male Box Color"
+msgstr "Vyrų laukelio spalva"
+
+msgid "Box background color for male person"
+msgstr "Vyrų laukelio fono spalva"
+
+msgid "Female Box Color"
+msgstr "Šeimos laukelio spalva"
+
+msgid "Box background color for female person"
+msgstr "Moterų asmenų laukelio fono spalva"
+
+msgid "Number of pixel per year"
+msgstr "Taškų skaičius vieniems metams"
+
+msgid "How many pixel height is one year?"
+msgstr "Kiek taškų sudaro vienų metų aukštis?"
+
+msgid "Offset X Coordinate"
+msgstr "X koordinatės poslinkis"
+
+msgid "Offset Y Coordinate"
+msgstr "Y koordinatės poslinkis"
+
+msgid "How many pixel are unused above first box?"
+msgstr "Kiek pikselių lieka nepanaudota virš pirmojo laukelio?"
+
+msgid "Width of a box in pixel"
+msgstr "Laukelio plotis taškais"
+
+msgid "Width of the box of a person in pixel"
+msgstr "Asmens laukelio plotis taškais"
+
+msgid "Horizontal space between boxes in pixel"
+msgstr "Horizontalus atstumas tarp laukelių taškais"
+
+msgid "Length of vertical part of a line in pixel"
+msgstr "Vertikalios linijos dalies ilgis taškais"
+
+msgid "Timeline Pedigree Report"
+msgstr "Chronologinė protėvių ataskaita"

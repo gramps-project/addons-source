@@ -2,9 +2,10 @@ msgid ""
 msgstr ""
 "Project-Id-Version: GRAMPS 3.1\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-02-06 08:58-0800\n"
-"PO-Revision-Date: 2026-05-04 21:37+0000\n"
-"Last-Translator: Francisco Serrador <fserrador@gmail.com>\n"
+"POT-Creation-Date: 2026-06-02 12:49-0700\n"
+"PO-Revision-Date: 2026-12-18 12:51+0000\n"
+"Last-Translator: \"Fco. Javier F. Serrador\" "
+"<fserrador@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Spanish <https://hosted.weblate.org/projects/gramps-project/"
 "addons/es/>\n"
 "Language: es\n"
@@ -12,7 +13,35 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.17.1\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
+
+msgid "This Day in Family History"
+msgstr "Tal día como hoy en la historia familiar"
+
+msgid ""
+"A configurable program that shows you the connected events from your family "
+"tree that match today's day and month."
+msgstr ""
+"Un programa configurable que te muestra los eventos conectados desde su "
+"árbol genealógico que coinciden con el día y el mes de hoy."
+
+msgid "Database is not open, can't check history right now."
+msgstr ""
+"La base de datos no está abierta; no puede consultar el historial en este "
+"momento."
+
+#, python-format
+msgid "On %(date)s in family history ...\n"
+msgstr "El %(date)s en la historia familiar…\n"
+
+msgid "... nothing happened!  Check again tomorrow!"
+msgstr "... no pasó nada! ¡Revisa de nuevo mañana!"
+
+msgid "Report only living tree members"
+msgstr "Parte sólo miembros vivos de los árboles"
+
+msgid "Show these events"
+msgstr "Muestra estos eventos"
 
 msgid "Sort by "
 msgstr "Ordenar por "
@@ -82,7 +111,7 @@ msgstr "localización desconocida"
 
 #, python-format
 msgid "%(male_name)s was adopted in %(year)s at %(place)s."
-msgstr "%(male_name)s fue adoptado por %(male_name)s en %(year)s."
+msgstr "%(male_name)s fue adoptado en %(year)s en %(place)s."
 
 #, python-format
 msgid "%(female_name)s was adopted in %(year)s at %(place)s."

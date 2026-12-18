@@ -1,0 +1,323 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GRAMPS 3.2.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-06-02 12:49-0700\n"
+"PO-Revision-Date: 2026-12-03 09:51+0000\n"
+"Last-Translator: Vladimir Korichkov "
+"<vladimir.korichkov@users.noreply.hosted.weblate.org>\n"
+"Language-Team: Bulgarian <https://hosted.weblate.org/projects/gramps-project/"
+"addons/bg/>\n"
+"Language: bg\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2026.12.1.dev0\n"
+"X-Poedit-Language: Bulgarian\n"
+"X-Poedit-Country: BULGARIA\n"
+"X-Poedit-SourceCharset: utf-8\n"
+
+msgid "Edit Image Exif Metadata"
+msgstr "Редактиране на Exif метаданните на изображение"
+
+msgid "Gramplet to view, edit, and save image Exif metadata"
+msgstr ""
+"Грамплет за преглед, редактиране и запазване на Exif метаданните на "
+"изображения"
+
+msgid "Edit Exif Metadata"
+msgstr "Редактиране на Exif метаданни"
+
+msgid "<-- Image Types -->"
+msgstr "<-- Типове изображения -->"
+
+msgid ""
+"Warning:  Changing this entry will update the Media object title field in "
+"Gramps not Exiv2 metadata."
+msgstr ""
+"Предупреждение:  промяната на това поле ще обнови заглавието на медийния "
+"обект в Gramps, а не метаданните на Exiv2."
+
+msgid "Provide a short description for this image."
+msgstr "Въведете кратко описание на това изображение."
+
+msgid ""
+"Enter the Artist/ Author of this image.  The person's name or the company "
+"who is responsible for the creation of this image."
+msgstr ""
+"Въведете автора на това изображение.  Името на лицето или фирмата, отговорни "
+"за създаването на изображението."
+
+msgid "Enter the copyright information for this image. \n"
+msgstr "Въведете информацията за авторските права на това изображение. \n"
+
+msgid ""
+"The original date/ time when the image was first created/ taken as in a "
+"photograph.\n"
+"Example: 1830-01-1 09:30:59"
+msgstr ""
+"Първоначалните дата и час, когато изображението е създадено или заснето, "
+"например при снимка.\n"
+"Пример: 1830-01-1 09:30:59"
+
+msgid ""
+"This is the date/ time that the image was last changed/ modified.\n"
+"Example: 2011-05-24 14:30:00"
+msgstr ""
+"Това са датата и часът на последната промяна на изображението.\n"
+"Пример: 2011-05-24 14:30:00"
+
+msgid ""
+"Enter the Latitude GPS coordinates for this image,\n"
+"Example: -43.722965, -43:43:22, 38° 38′ 03″ N"
+msgstr ""
+"Въведете GPS координатите за географската ширина на това изображение,\n"
+"Пример: -43.722965, -43:43:22, 38° 38′ 03″ N"
+
+msgid ""
+"Enter the Longitude GPS coordinates for this image,\n"
+"Example: -10.396378, -10:23:46, 105° 6′ 6″ W"
+msgstr ""
+"Въведете GPS координатите за географската дължина на това изображение,\n"
+"Пример: -10.396378, -10:23:46, 105° 6′ 6″ W"
+
+msgid ""
+"This is the measurement of Above or Below Sea Level.  It is measured in "
+"meters.  Example: 200.558, -200.558"
+msgstr ""
+"Това е надморската височина (над или под морското равнище).  Измерва се в "
+"метри.  Пример: 200.558, -200.558"
+
+msgid ""
+"Displays the Gramps Wiki Help page for 'Edit Image Exif Metadata' in your "
+"web browser."
+msgstr ""
+"Показва помощната страница в уикито на Gramps за „Редактиране на Exif "
+"метаданните на изображение“ в уеб браузъра."
+
+msgid ""
+"This will open up a new window to allow you to edit/ modify this image's "
+"Exif metadata.\n"
+"  It will also allow you to be able to Save the modified metadata."
+msgstr ""
+"Ще се отвори нов прозорец, в който можете да редактирате Exif метаданните на "
+"това изображение.\n"
+"  В него ще можете и да запазите променените метаданни."
+
+msgid "Will produce a Popup window showing a Thumbnail Viewing Area"
+msgstr "Ще покаже изскачащ прозорец с област за преглед на миниатюра"
+
+msgid ""
+"Select from a drop- down box the image file type that you would like to "
+"convert your non- Exiv2 compatible media object to."
+msgstr ""
+"Изберете от падащия списък типа на файла, в който искате да преобразувате "
+"медийния обект, несъвместим с Exiv2."
+
+msgid ""
+"If your image is not of an image type that can have Exif metadata read/ "
+"written to/from, convert it to a type that can?"
+msgstr ""
+"Ако типът на изображението не позволява четене и запис на Exif метаданни, да "
+"се преобразува ли в тип, който позволява?"
+
+msgid ""
+"WARNING:  This will completely erase all Exif metadata from this image!  Are "
+"you sure that you want to do this?"
+msgstr ""
+"ПРЕДУПРЕЖДЕНИЕ:  това ще изтрие напълно всички Exif метаданни от това "
+"изображение!  Сигурни ли сте, че искате да го направите?"
+
+msgid "Clear GPS"
+msgstr "Изчистване на GPS"
+
+msgid "Thumbnail"
+msgstr "Миниатюра"
+
+msgid "Copy"
+msgstr "Копиране"
+
+msgid "Select an image to begin..."
+msgstr "Изберете изображение, за да започнете…"
+
+msgid ""
+"Image is NOT readable,\n"
+"Please choose a different image..."
+msgstr ""
+"Изображението НЕ може да се прочете,\n"
+"Изберете друго изображение…"
+
+msgid "Please convert this image to an Exiv2- compatible image type..."
+msgstr "Преобразувайте това изображение в тип, съвместим с Exiv2…"
+
+#, python-brace-format
+msgid "Image Size : {width} x {height} pixels"
+msgstr "Размер на изображението: {width} x {height} пиксела"
+
+msgid ""
+"Image is NOT writable,\n"
+"You will NOT be able to save Exif metadata...."
+msgstr ""
+"Изображението НЕ може да се записва,\n"
+"Няма да можете да запазите Exif метаданните…"
+
+msgid "Click Close to close this Thumbnail View Area."
+msgstr ""
+"Щракнете върху „Затваряне“, за да затворите областта за преглед на "
+"миниатюрата."
+
+msgid "Thumbnail View Area"
+msgstr "Област за преглед на миниатюрата"
+
+msgid ""
+"WARNING: You are about to convert this image into a .jpeg image.  Are you "
+"sure that you want to do this?"
+msgstr ""
+"ПРЕДУПРЕЖДЕНИЕ: на път сте да преобразувате това изображение в .jpeg.  "
+"Сигурни ли сте, че искате да го направите?"
+
+msgid "Convert and Delete"
+msgstr "Преобразуване и изтриване"
+
+msgid ""
+"Your image has been converted and the original file has been deleted, and "
+"the full path has been updated!"
+msgstr ""
+"Изображението е преобразувано, оригиналният файл е изтрит, а пълният път е "
+"обновен!"
+
+msgid ""
+"There has been an error, Please check your source and destination file "
+"paths..."
+msgstr "Възникна грешка. Проверете пътищата на изходния и целевия файл…"
+
+msgid ""
+"There was an error in deleting the original file.  You will need to delete "
+"it yourself!"
+msgstr ""
+"Възникна грешка при изтриването на оригиналния файл.  Ще трябва да го "
+"изтриете сами!"
+
+msgid "There was an error in converting your image file."
+msgstr "Възникна грешка при преобразуването на файла с изображението."
+
+msgid "Media Path Update"
+msgstr "Обновяване на пътя на медията"
+
+msgid "There has been an error in updating the image file's path!"
+msgstr "Възникна грешка при обновяването на пътя на файла с изображението!"
+
+msgid ""
+"Click the close button when you are finished modifying this image's Exif "
+"metadata."
+msgstr ""
+"Щракнете върху бутона за затваряне, когато приключите с промяната на Exif "
+"метаданните на това изображение."
+
+msgid "Saves a copy of the data fields into the image's Exif metadata."
+msgstr "Запазва копие на полетата с данни в Exif метаданните на изображението."
+
+msgid "Re -display the data fields that were cleared from the Edit Area."
+msgstr ""
+"Повторно показване на полетата с данни, изчистени от областта за редактиране."
+
+msgid "This button will clear all of the data fields shown here."
+msgstr "Този бутон изчиства всички показани тук полета с данни."
+
+msgid "This button will clear all of the GPS fields shown here."
+msgstr "Този бутон изчиства всички показани тук GPS полета."
+
+msgid ""
+"Closes this popup Edit window.\n"
+"WARNING: This action will NOT Save any changes/ modification made to this "
+"image's Exif metadata."
+msgstr ""
+"Затваря този изскачащ прозорец за редактиране.\n"
+"ПРЕДУПРЕЖДЕНИЕ: това действие НЯМА да запази промените в Exif метаданните на "
+"това изображение."
+
+msgid "Media Object Title"
+msgstr "Заглавие на медийния обект"
+
+msgid "media Title: "
+msgstr "Заглавие на медията: "
+
+msgid "General Data"
+msgstr "Общи данни"
+
+msgid "Description: "
+msgstr "Описание: "
+
+msgid "Artist: "
+msgstr "Автор: "
+
+msgid "Copyright: "
+msgstr "Авторски права: "
+
+msgid "Date/ Time"
+msgstr "Дата/час"
+
+msgid "Original: "
+msgstr "Създадено: "
+
+msgid "Modified: "
+msgstr "Променено: "
+
+msgid "Latitude/ Longitude/ Altitude GPS coordinates"
+msgstr "GPS координати: географска ширина, дължина и надморска височина"
+
+msgid "Latitude :"
+msgstr "Географска ширина:"
+
+msgid "Longitude :"
+msgstr "Географска дължина:"
+
+msgid "Altitude :"
+msgstr "Надморска височина:"
+
+msgid "Bad Date/Time"
+msgstr "Невалидни дата/час"
+
+msgid "Invalid latitude (syntax: 18°9′48.21″S, -18.2412 or -18:9:48.21)"
+msgstr ""
+"Невалидна географска ширина (синтаксис: 18°9′48.21″S, -18.2412 или "
+"-18:9:48.21)"
+
+msgid "Invalid longitude (syntax: 18°9′48.21″E, -18.2412 or -18:9:48.21)"
+msgstr ""
+"Невалидна географска дължина (синтаксис: 18°9′48.21″E, -18.2412 или "
+"-18:9:48.21)"
+
+msgid ""
+"WARNING!  You are about to completely delete the Exif metadata from this "
+"image."
+msgstr ""
+"ПРЕДУПРЕЖДЕНИЕ!  На път сте да изтриете напълно Exif метаданните от това "
+"изображение."
+
+msgid "Delete?"
+msgstr "Изтриване?"
+
+msgid ""
+"WARNING!  You are about to completely delete the GPS metadata from this "
+"image."
+msgstr ""
+"ПРЕДУПРЕЖДЕНИЕ!  На път сте да изтриете напълно GPS метаданните от това "
+"изображение."
+
+msgid "Media Title Update"
+msgstr "Обновяване на заглавието на медията"
+
+msgid "Media Object Date Created"
+msgstr "Дата на създаване на медийния обект"
+
+msgid "Saving Exif metadata to this image..."
+msgstr "Запазване на Exif метаданните в това изображение…"
+
+msgid "All Exif metadata has been deleted from this image..."
+msgstr "Всички Exif метаданни са изтрити от това изображение…"
+
+msgid "There was an error in stripping the Exif metadata from this image..."
+msgstr ""
+"Възникна грешка при премахването на Exif метаданните от това изображение…"

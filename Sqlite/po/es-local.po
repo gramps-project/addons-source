@@ -2,9 +2,10 @@ msgid ""
 msgstr ""
 "Project-Id-Version: GRAMPS 3.1\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-02-16 15:10-0800\n"
-"PO-Revision-Date: 2026-05-04 21:37+0000\n"
-"Last-Translator: Francisco Serrador <fserrador@gmail.com>\n"
+"POT-Creation-Date: 2026-09-08 13:31-0700\n"
+"PO-Revision-Date: 2026-12-18 12:51+0000\n"
+"Last-Translator: \"Fco. Javier F. Serrador\" "
+"<fserrador@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Spanish <https://hosted.weblate.org/projects/gramps-project/"
 "addons/es/>\n"
 "Language: es\n"
@@ -12,7 +13,25 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.17.1\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
+
+msgid "January 1"
+msgstr "1 de enero"
+
+msgid "March 1"
+msgstr "1 de marzo"
+
+msgid "March 25"
+msgstr "25 de marzo"
+
+msgid "September 1"
+msgstr "1 de septiembre"
+
+msgid "Flowed"
+msgstr "Fluido"
+
+msgid "Preformatted"
+msgstr "Pre‐formateado"
 
 #, python-format
 msgid "Export Complete: %d second"
@@ -22,6 +41,9 @@ msgstr[1] "Exportación completa: %d segundos"
 
 msgid "SQLite Import"
 msgstr "Importar SQLite"
+
+msgid "SQLite is a common local database format"
+msgstr "SQLite es un formato común de base de datos local"
 
 msgid "SQLite Export"
 msgstr "Exportar SQLite"

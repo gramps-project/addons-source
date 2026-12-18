@@ -2,9 +2,10 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lt\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-02-17 15:05+0000\n"
-"PO-Revision-Date: 2025-08-27 08:02+0000\n"
-"Last-Translator: Tadas Masiulionis <tadzikaz@gmail.com>\n"
+"POT-Creation-Date: 2026-06-02 12:49-0700\n"
+"PO-Revision-Date: 2026-12-17 11:51+0000\n"
+"Last-Translator: Tadas Masiulionis "
+"<tadasmasiulionis@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Lithuanian <https://hosted.weblate.org/projects/gramps-"
 "project/addons/lt/>\n"
 "Language: lt\n"
@@ -13,7 +14,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
 "(n%100<10 || n%100>=20) ? 1 : 2);\n"
-"X-Generator: Weblate 5.13\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 "Generated-By: pygettext.py 1.4\n"
 "X-Poedit-Language: Lithuanian\n"
 "X-Poedit-Country: LITHUANIA\n"
@@ -58,6 +59,39 @@ msgstr ""
 " darbui su pasirinktu genealoginiu medžiu.\n"
 "\n"
 
+msgid "Create and load an empty new tree to import a backup (or"
+msgstr ""
+"Sukurkite ir atverkite naują tuščią giminės medį, į kurį galėsite įkelti "
+"atsarginę kopiją (arba"
+
+msgid ""
+" GEDCOM file) from another genealogical tool.\n"
+"\n"
+msgstr ""
+" GEDCOM rinkmeną) iš kitos genealoginės programos.\n"
+"\n"
+
+msgid ""
+"Use the \"Configure\" in the \"View\" menu to change the Gramplet options."
+msgstr ""
+"Norėdami pakeisti Gramplet parinktis, pasirinkite „Rodinys“ meniu komandą "
+"„Nustatyti“."
+
+msgid "Search Quota "
+msgstr "Paieškų skaičiaus apribojimas "
+
+msgid "Depth per loop"
+msgstr "Gylis per ciklą"
+
+msgid "Pause search expansion"
+msgstr "Pristabdyti paieškos plėtimą"
+
+msgid "Completed Person"
+msgstr "Apdorotas asmuo"
+
+msgid " Completed offspring Families"
+msgstr " Apdorotos palikuonių šeimos"
+
 msgid "Ignore Person or Family"
 msgstr "Nepaisyti asmens ar šeimos"
 
@@ -71,8 +105,32 @@ msgstr ""
 msgid "Birth event missing."
 msgstr "Trūksta gimimo įvykio."
 
+msgid "Add via the Events tab of the Edit Person dialog."
+msgstr "Pridėti per asmens taisymo lango skirtuką Įvykiai."
+
 msgid "relationship type unknown"
 msgstr "ryšio rūšis nežinoma"
+
+msgid "Add via the Events tab of the Edit Family dialog."
+msgstr "Pridėti per šeimos taisymo lango skirtuką Įvykiai."
+
+msgid "591 family not complete"
+msgstr "591 neapdorota šeima"
+
+msgid "place unknown for the Event"
+msgstr "Įvykio vieta nežinoma"
+
+msgid "A partner relationship exists but the spouse is missing"
+msgstr "Nurodytas partnerystės ryšys, tačiau sutuoktinis neįvestas"
+
+msgid "Add missing partner using the Edit Family dialog."
+msgstr "Pridėkite trūkstamą partnerį naudojant šeimos taisymo langą."
+
+msgid "Father missing from the parent family"
+msgstr "Tėvas nenurodytas tėvų šeimoje"
+
+msgid "Mother missing from the parent family"
+msgstr "Motina nenurodyta tėvų šeimoje"
 
 msgid "Parent family is unknown."
 msgstr "Tėvų šeima nežinoma."

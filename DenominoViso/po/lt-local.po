@@ -2,9 +2,10 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lt\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-03-13 23:06+0000\n"
-"PO-Revision-Date: 2025-09-14 11:02+0000\n"
-"Last-Translator: Tadas Masiulionis <tadzikaz@gmail.com>\n"
+"POT-Creation-Date: 2026-06-02 12:49-0700\n"
+"PO-Revision-Date: 2026-12-17 11:51+0000\n"
+"Last-Translator: Tadas Masiulionis "
+"<tadasmasiulionis@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Lithuanian <https://hosted.weblate.org/projects/gramps-"
 "project/addons/lt/>\n"
 "Language: lt\n"
@@ -13,13 +14,25 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
 "(n%100<10 || n%100>=20) ? 1 : 2);\n"
-"X-Generator: Weblate 5.14-dev\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 "Generated-By: pygettext.py 1.4\n"
 "X-Poedit-Language: Lithuanian\n"
 "X-Poedit-Country: LITHUANIA\n"
 
 msgid "No Source"
 msgstr "Nėra šaltinio"
+
+msgid "onclick"
+msgstr "spustelėjus"
+
+msgid "onmouseover"
+msgstr "užvedus pelės žymeklį"
+
+msgid "Ancestor"
+msgstr "Protėvis (-ė)"
+
+msgid "Descendant"
+msgstr "Palikuonis (-ė)"
 
 msgid "Fan"
 msgstr "Vėduoklė"
@@ -33,17 +46,39 @@ msgstr "Mandelbroto medis"
 msgid "Pythagoras Tree"
 msgstr "Pitagoro medis"
 
+msgid "right to left"
+msgstr "Iš dešinės į kairę"
+
+msgid "left to right"
+msgstr "iš kairės į dešinę"
+
+msgid "top to bottom"
+msgstr "iš viršaus į apačią"
+
+msgid "bottom to top"
+msgstr "iš apačios į viršų"
+
+msgid "role"
+msgstr "vaidmuo"
+
 msgid "description"
 msgstr "aprašas"
 
 msgid "witnesses"
 msgstr "liudininkai"
 
+#, python-brace-format
+msgid "Failure writing {target_path}: {message}"
+msgstr "Nepavyko rašant {target_path}: {message}"
+
 msgid "author"
 msgstr "autorius"
 
 msgid "abbreviation"
 msgstr "santrumpa"
+
+msgid "of"
+msgstr "iš"
 
 msgid "Search"
 msgstr "Paieška"

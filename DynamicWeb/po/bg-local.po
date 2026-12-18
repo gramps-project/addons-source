@@ -1,0 +1,733 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GRAMPS 3.2.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-06-02 12:49-0700\n"
+"PO-Revision-Date: 2026-12-03 09:51+0000\n"
+"Last-Translator: Vladimir Korichkov "
+"<vladimir.korichkov@users.noreply.hosted.weblate.org>\n"
+"Language-Team: Bulgarian <https://hosted.weblate.org/projects/gramps-project/"
+"addons/bg/>\n"
+"Language: bg\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2026.12.1.dev0\n"
+"X-Poedit-Language: Bulgarian\n"
+"X-Poedit-Country: BULGARIA\n"
+"X-Poedit-SourceCharset: utf-8\n"
+
+msgid "Dynamic Web Report"
+msgstr "Динамичен уеб доклад"
+
+msgid "Produces dynamic web pages for the database"
+msgstr "Създава динамични уеб страници за базата данни"
+
+msgid "SVG graphical tree"
+msgstr "Графично SVG дърво"
+
+msgid "Indexes pages"
+msgstr "Индексни страници"
+
+#, python-format
+msgid "Custom page %(index)i"
+msgstr "Потребителска страница %(index)i"
+
+msgid "Ascending tree"
+msgstr "Възходящо дърво"
+
+msgid "Descending tree"
+msgstr "Низходящо дърво"
+
+msgid "Descending tree with spouses"
+msgstr "Низходящо дърво със съпрузите"
+
+msgid "Ascending and descending tree"
+msgstr "Възходящо и низходящо дърво"
+
+msgid "Ascending and descending tree with spouses"
+msgstr "Възходящо и низходящо дърво със съпрузите"
+
+msgid "Size proportional to number of ancestors"
+msgstr "Размер, пропорционален на броя на предците"
+
+msgid "Homogeneous parents distribution"
+msgstr "Равномерно разпределение на родителите"
+
+msgid "Age based gradient"
+msgstr "Преливане според възрастта"
+
+msgid "Gradient"
+msgstr "Преливане"
+
+#, python-format
+msgid "Could not create the directory: %(path)s"
+msgstr "Папката не може да бъде създадена: %(path)s"
+
+msgid "Dynamic Web Site Report"
+msgstr "Доклад за динамичен уеб сайт"
+
+msgid "Exporting family tree data ..."
+msgstr "Изнасяне на данните от родословното дърво…"
+
+#, python-format
+msgid "Impossible to convert \"%(path)s\" to a relative path."
+msgstr "„%(path)s“ не може да се преобразува в относителен път."
+
+msgid ""
+"The pages configuration is not valid: several pages have the same content"
+msgstr ""
+"Настройката на страниците е невалидна: няколко страници имат едно и също "
+"съдържание"
+
+msgid "DynWeb|Home"
+msgstr "Начало"
+
+msgid "Tree"
+msgstr "Дърво"
+
+msgid "Search results"
+msgstr "Резултати от търсенето"
+
+msgid "Indexes"
+msgstr "Индекси"
+
+msgid "(filtered from _MAX_ total entries)"
+msgstr "(филтрирани от общо _MAX_ записа)"
+
+#, python-format
+msgid "(m. %s)"
+msgstr "(брак %s)"
+
+msgid "(sort by name)"
+msgstr "(сортиране по име)"
+
+msgid "(sort by quantity)"
+msgstr "(сортиране по брой)"
+
+msgid ": activate to sort column ascending"
+msgstr ": активирайте за възходящо сортиране на колоната"
+
+msgid ": activate to sort column descending"
+msgstr ": активирайте за низходящо сортиране на колоната"
+
+msgid ""
+"<p>This page provides the SVG raw code.<br>Copy the contents into a text "
+"editor and save as an SVG file.<br>Make sure that the text editor encoding "
+"is UTF-8.</p>"
+msgstr ""
+"<p>Тази страница съдържа изходния SVG код.<br>Копирайте съдържанието в "
+"текстов редактор и го запазете като SVG файл.<br>Уверете се, че кодировката "
+"на текстовия редактор е UTF-8.</p>"
+
+msgid "Alternate Name"
+msgstr "Заместващо име"
+
+msgid "Click on the map to show it full-screen"
+msgstr "Щракнете върху картата, за да я покажете на цял екран"
+
+msgid "Configure"
+msgstr "Настройване"
+
+msgid "Examples"
+msgstr "Примери"
+
+msgid "Families Index"
+msgstr "Индекс на семействата"
+
+msgid "Family Nick Name"
+msgstr "Семеен прякор"
+
+msgid "File ready"
+msgstr "Файлът е готов"
+
+msgid "Include dates columns on the index pages"
+msgstr "Включване на колони с дати в индексните страници"
+
+msgid "Include a column for media path on the index pages"
+msgstr "Включване на колона с пътя до медията в индексните страници"
+
+msgid "Include a map in the individuals and family pages"
+msgstr "Включване на карта в страниците на лицата и семействата"
+
+msgid "Include half and/ or step-siblings on the individual pages"
+msgstr ""
+"Включване на полубратя и полусестри и/или доведени братя и сестри в "
+"страниците на лицата"
+
+msgid "Include references in indexes"
+msgstr "Включване на препратките в индексите"
+
+msgid "Insert sources author in the sources title"
+msgstr "Добавяне на автора на източника в заглавието на източника"
+
+msgid "Maximize"
+msgstr "Максимизиране"
+
+msgid "Media Index"
+msgstr "Индекс на медията"
+
+msgid "Media Type"
+msgstr "Вид медия"
+
+msgid "No data available in table"
+msgstr "Няма данни в таблицата"
+
+msgid "No matching records found"
+msgstr "Не са намерени съвпадащи записи"
+
+msgid "No matching surname."
+msgstr "Няма съвпадаща фамилия."
+
+msgid "Other participants"
+msgstr "Други участници"
+
+msgid "Person page"
+msgstr "Страница на лицето"
+
+msgid "Person to search for"
+msgstr "Лице за търсене"
+
+msgid "Persons Index"
+msgstr "Индекс на лицата"
+
+msgid "Persons"
+msgstr "Лица"
+
+msgid "Places Index"
+msgstr "Индекс на местата"
+
+msgid "Preparing file ..."
+msgstr "Подготвяне на файла…"
+
+msgid "Relationship to Father"
+msgstr "Връзка с бащата"
+
+msgid "Relationship to Mother"
+msgstr "Връзка с майката"
+
+msgid "Repositories Index"
+msgstr "Индекс на хранилищата"
+
+msgid "Restore"
+msgstr "Възстановяване"
+
+msgid "Restore default settings"
+msgstr "Възстановяване на настройките по подразбиране"
+
+msgid "Show last modification time"
+msgstr "Показване на времето на последната промяна"
+
+msgid "SVG tree children distribution"
+msgstr "Разпределение на децата в SVG дървото"
+
+msgid "SVG tree configuration"
+msgstr "Настройки на SVG дървото"
+
+msgid "SVG tree graph shape"
+msgstr "Форма на графиката на SVG дървото"
+
+msgid "SVG tree graph type"
+msgstr "Вид на графиката на SVG дървото"
+
+msgid "SVG tree parents distribution"
+msgstr "Разпределение на родителите в SVG дървото"
+
+msgid "Save tree as file"
+msgstr "Запазване на дървото като файл"
+
+msgid "Search:"
+msgstr "Търсене:"
+
+msgid "Select the background color scheme"
+msgstr "Изберете цветовата схема на фона"
+
+msgid "Select the children distribution (fan charts only)"
+msgstr "Изберете разпределението на децата (само за ветрилни диаграми)"
+
+msgid "Select the number of ascending generations"
+msgstr "Изберете броя на възходящите поколения"
+
+msgid "Select the number of descending generations"
+msgstr "Изберете броя на низходящите поколения"
+
+msgid "Select the parents distribution (fan charts only)"
+msgstr "Изберете разпределението на родителите (само за ветрилни диаграми)"
+
+msgid "Select the shape of graph"
+msgstr "Изберете формата на графиката"
+
+msgid "Select the type of graph"
+msgstr "Изберете вида на графиката"
+
+msgid "Several matches.<br>Precise your search or choose in the lists below."
+msgstr ""
+"Няколко съвпадения.<br>Уточнете търсенето си или изберете от списъците по-"
+"долу."
+
+msgid "Show _MENU_ entries"
+msgstr "Показване на _MENU_ записа"
+
+msgid "Show duplicates"
+msgstr "Показване на повторенията"
+
+msgid "Showing 0 to 0 of 0 entries"
+msgstr "Показани са от 0 до 0 от общо 0 записа"
+
+msgid "Showing _START_ to _END_ of _TOTAL_ entries"
+msgstr "Показани са от _START_ до _END_ от общо _TOTAL_ записа"
+
+msgid "Sort by:"
+msgstr "Сортиране по:"
+
+msgid "Sources Index"
+msgstr "Индекс на източниците"
+
+msgid "Suppress Gramps ID"
+msgstr "Скриване на Gramps ID"
+
+msgid "Surnames Index"
+msgstr "Индекс на фамилиите"
+
+msgid "Use tabbed panels instead of sections"
+msgstr "Използване на панели с раздели вместо секции"
+
+msgid "Use the search box above in order to find a person."
+msgstr "Използвайте полето за търсене по-горе, за да намерите лице."
+
+msgid "Use a table format for the surnames index"
+msgstr "Табличен формат за индекса на фамилиите"
+
+msgid "Use a table format for the persons index"
+msgstr "Табличен формат за индекса на лицата"
+
+msgid "Use a table format for the families index"
+msgstr "Табличен формат за индекса на семействата"
+
+msgid "Use a table format for the sources index"
+msgstr "Табличен формат за индекса на източниците"
+
+msgid "Use a table format for the places index"
+msgstr "Табличен формат за индекса на местата"
+
+msgid "Used for family"
+msgstr "Използва се за семейство"
+
+msgid "Used for media"
+msgstr "Използва се за медия"
+
+msgid "Used for person"
+msgstr "Използва се за лице"
+
+msgid "Used for place"
+msgstr "Използва се за място"
+
+msgid "Used for source"
+msgstr "Използва се за източник"
+
+msgid "Web Link"
+msgstr "Уеб връзка"
+
+msgid ""
+"Whether to use a special color for the persons that appear several times in "
+"the SVG tree"
+msgstr ""
+"Дали да се използва специален цвят за лицата, които се срещат няколко пъти в "
+"SVG дървото"
+
+msgid "Without name"
+msgstr "Без име"
+
+msgid "Without surname"
+msgstr "Без фамилия"
+
+msgid "Without title"
+msgstr "Без заглавие"
+
+msgid "Zoom in"
+msgstr "Увеличаване на мащаба"
+
+msgid "Zoom out"
+msgstr "Намаляване на мащаба"
+
+msgid "all"
+msgstr "всички"
+
+#, python-format
+msgid "Copying error: %(error)s"
+msgstr "Грешка при копиране: %(error)s"
+
+#, python-format
+msgid "Impossible to copy \"%(src)s\" to \"%(dst)s\""
+msgstr "„%(src)s“ не може да се копира в „%(dst)s“"
+
+#, python-format
+msgid "Unable to copy web site template files from \"%(path)s\""
+msgstr "Файловете на шаблона за уеб сайт не могат да се копират от „%(path)s“"
+
+#, python-format
+msgid "Keeping \"%(dst)s\" (newer than \"%(src)s\")"
+msgstr "Запазва се „%(dst)s“ (по-нов от „%(src)s“)"
+
+#, python-format
+msgid "Copying \"%(src)s\" to \"%(dst)s\""
+msgstr "Копиране на „%(src)s“ в „%(dst)s“"
+
+#, python-format
+msgid "Unable to overwrite archive file \"%(path)s\""
+msgstr "Архивният файл „%(path)s“ не може да бъде презаписан"
+
+#, python-format
+msgid "Unable to add file \"%(file)s\" to archive \"%(archive)s\""
+msgstr "Файлът „%(file)s“ не може да бъде добавен към архива „%(archive)s“"
+
+#, python-format
+msgid "DynamicWebReport ignoring link type '%(class)s'"
+msgstr "DynamicWebReport пропуска вида връзка '%(class)s'"
+
+#, python-format
+msgid "Family of %(father)s"
+msgstr "Семейство на %(father)s"
+
+#, python-format
+msgid "Family of %(mother)s"
+msgstr "Семейство на %(mother)s"
+
+msgid ""
+"In this note, the following special words are processed:\n"
+"__SEARCH_FORM__ is replaced by a search form.\n"
+"__NB_INDIVIDUALS__ is replaced by the number of persons.\n"
+"__NB_FAMILIES__ is replaced by the number of families.\n"
+"__NB_MEDIA__ is replaced by the number of media.\n"
+"__NB_SOURCES__ is replaced by the number of sources.\n"
+"__NB_REPOSITORIES__ is replaced by the number of repositories.\n"
+"__NB_PLACES__ is replaced by the number of places.\n"
+"__MEDIA_<gid>__ is replaced by the media with Gramps ID <gid>.\n"
+"__THUMB_<gid>__ is replaced by the thumbnail of the media with Gramps ID "
+"<gid>.\n"
+"__EXPORT_DATE__ is replaced by the current date.\n"
+"__GRAMPS_VERSION__ is replaced by the Gramps version.\n"
+"__GRAMPS_HOMEPAGE__ is replaced by the Gramps homepage link.\n"
+"URL starting with \"relative://relative.<link>\" are replaced by the "
+"relative URL \"<link>\".\n"
+msgstr ""
+"В тази бележка се обработват следните специални думи:\n"
+"__SEARCH_FORM__ се заменя с форма за търсене.\n"
+"__NB_INDIVIDUALS__ се заменя с броя на лицата.\n"
+"__NB_FAMILIES__ се заменя с броя на семействата.\n"
+"__NB_MEDIA__ се заменя с броя на медийните обекти.\n"
+"__NB_SOURCES__ се заменя с броя на източниците.\n"
+"__NB_REPOSITORIES__ се заменя с броя на хранилищата.\n"
+"__NB_PLACES__ се заменя с броя на местата.\n"
+"__MEDIA_<gid>__ се заменя с медийния обект с Gramps ID <gid>.\n"
+"__THUMB_<gid>__ се заменя с миниатюрата на медийния обект с Gramps ID "
+"<gid>.\n"
+"__EXPORT_DATE__ се заменя с текущата дата.\n"
+"__GRAMPS_VERSION__ се заменя с версията на Gramps.\n"
+"__GRAMPS_HOMEPAGE__ се заменя с връзка към началната страница на Gramps.\n"
+"URL адресите, започващи с „relative://relative.<link>“, се заменят с "
+"относителния URL адрес „<link>“.\n"
+
+msgid "Store web pages in archive"
+msgstr "Запазване на уеб страниците в архив"
+
+msgid ""
+"Whether to create an archive file (in ZIP or TGZ format) containing the web "
+"site"
+msgstr ""
+"Дали да се създаде архивен файл (във формат ZIP или TGZ), съдържащ уеб сайта"
+
+msgid "Archive file"
+msgstr "Архивен файл"
+
+msgid "The archive file name (with \".zip\" or \".tgz\" extension)"
+msgstr "Името на архивния файл (с разширение \".zip\" или \".tgz\")"
+
+msgid "Web site title"
+msgstr "Заглавие на уеб сайта"
+
+msgid "The title of the web site"
+msgstr "Заглавието на уеб сайта"
+
+msgid "Select filter to restrict people that appear on web site"
+msgstr "Изберете филтър, който да ограничи хората, показвани в уеб сайта"
+
+msgid "Name format (short)"
+msgstr "Формат на името (кратък)"
+
+msgid "Select the format to display a shorter version of the names"
+msgstr "Изберете формата за показване на по-кратък вариант на имената"
+
+msgid "Web site template"
+msgstr "Шаблон на уеб сайта"
+
+msgid "Select the template of the web site"
+msgstr "Изберете шаблона на уеб сайта"
+
+msgid "Include records marked private"
+msgstr "Включване на поверителните записи"
+
+msgid "Whether to include private objects"
+msgstr "Дали да се включат поверителните обекти"
+
+msgid "Include Last Name Only"
+msgstr "Включване само на фамилията"
+
+msgid "Include Full Name Only"
+msgstr "Включване само на пълното име"
+
+msgid ""
+"This allows you to restrict information on people who have not been dead for "
+"very long"
+msgstr ""
+"Това ви позволява да ограничите информацията за хора, починали неотдавна"
+
+msgid "Export notes"
+msgstr "Изнасяне на бележките"
+
+msgid "Whether to export notes in the web pages"
+msgstr "Дали да се изнесат бележките в уеб страниците"
+
+msgid "Export sources"
+msgstr "Изнасяне на източниците"
+
+msgid "Whether to export sources and citations in the web pages"
+msgstr "Дали да се изнесат източниците и цитатите в уеб страниците"
+
+msgid "Export addresses"
+msgstr "Изнасяне на адресите"
+
+msgid "Whether to export addresses in the web pages"
+msgstr "Дали да се изнесат адресите в уеб страниците"
+
+msgid "Whether or not to include the Repository Pages."
+msgstr "Дали да се включат страниците на хранилищата."
+
+msgid "Include images and media"
+msgstr "Включване на изображения и медия"
+
+msgid "Whether to include images and media in the web pages"
+msgstr "Дали да се включат изображения и медия в уеб страниците"
+
+msgid "Copy, rename files with an internal Gramps identifier"
+msgstr ""
+"Копиране с преименуване на файловете по вътрешния идентификатор на Gramps"
+
+msgid "Copy, keep file names unchanged"
+msgstr "Копиране без промяна на имената на файловете"
+
+msgid "Do not copy, reference existing files"
+msgstr "Без копиране, препратки към съществуващите файлове"
+
+msgid "Images and media"
+msgstr "Изображения и медия"
+
+msgid "Whether to make a copy of the media"
+msgstr "Дали да се направи копие на медията"
+
+msgid "Print the notes type"
+msgstr "Отпечатване на вида на бележките"
+
+msgid "Whether to print the notes type in the notes text"
+msgstr "Дали да се отпечатва видът на бележката в текста ѝ"
+
+msgid "Print place pages"
+msgstr "Отпечатване на страниците на местата"
+
+msgid "Whether to show pages for the places"
+msgstr "Дали да се показват страници за местата"
+
+msgid "Choose your choice of map service for creating the Place Map Pages"
+msgstr ""
+"Изберете услуга за карти, с която да се създадат страниците с карти на "
+"местата"
+
+msgid "Google map API key"
+msgstr "API ключ за Google Maps"
+
+msgid "The API key used for the Google map"
+msgstr "API ключът, използван за Google Maps"
+
+msgid "Whether or not to include family pages"
+msgstr "Дали да се включат страниците на семействата"
+
+msgid ""
+"Whether to include half and/ or step-siblings with the parents and siblings"
+msgstr ""
+"Дали да се включат полубратя и полусестри и/или доведени братя и сестри "
+"заедно с родителите и братята и сестрите"
+
+msgid "Enable page configuration"
+msgstr "Разрешаване на настройката на страниците"
+
+msgid "Whether to enable page configuration"
+msgstr "Дали да се разреши настройката на страниците"
+
+msgid "Whether to use tabbed panels for the different sections of the pages."
+msgstr ""
+"Дали да се използват панели с раздели за отделните секции на страниците."
+
+msgid "Whether to show the last modification time in the pages footer"
+msgstr ""
+"Дали да се показва времето на последната промяна в долния колонтитул на "
+"страниците"
+
+msgid "Whether to insert sources author in the sources title"
+msgstr "Дали да се добавя авторът на източника в заглавието на източника"
+
+msgid "Whether to hide the Gramps ID"
+msgstr "Дали да се скрие Gramps ID"
+
+msgid "List"
+msgstr "Списък"
+
+msgid "Table"
+msgstr "Таблица"
+
+msgid "Default format for the surnames index"
+msgstr "Формат по подразбиране за индекса на фамилиите"
+
+msgid "The default format for the surnames index"
+msgstr "Форматът по подразбиране за индекса на фамилиите"
+
+msgid "Default format for the persons index"
+msgstr "Формат по подразбиране за индекса на лицата"
+
+msgid "The default format for the persons index"
+msgstr "Форматът по подразбиране за индекса на лицата"
+
+msgid "Default format for the families index"
+msgstr "Формат по подразбиране за индекса на семействата"
+
+msgid "The default format for the families index"
+msgstr "Форматът по подразбиране за индекса на семействата"
+
+msgid "Default format for the sources index"
+msgstr "Формат по подразбиране за индекса на източниците"
+
+msgid "The default format for the sources index"
+msgstr "Форматът по подразбиране за индекса на източниците"
+
+msgid "Default format for the places index"
+msgstr "Формат по подразбиране за индекса на местата"
+
+msgid "The default format for the places index"
+msgstr "Форматът по подразбиране за индекса на местата"
+
+msgid ""
+"Whether to include dates columns (birth, death, marriage) on the index pages"
+msgstr ""
+"Дали да се включат колони с дати (раждане, смърт, брак) в индексните страници"
+
+msgid "Generate a families index page"
+msgstr "Създаване на индексна страница на семействата"
+
+msgid "Whether to generate an index page for families"
+msgstr "Дали да се създаде индексна страница за семействата"
+
+msgid "Whether to include a column showing the media path"
+msgstr "Дали да се включи колона с пътя до медията"
+
+msgid ""
+"Whether to include the references to the items in the index pages. For "
+"example, in the media index page, the names of the individuals, families, "
+"places, sources that reference the media."
+msgstr ""
+"Дали да се включат препратките към обектите в индексните страници. Например "
+"в индексната страница на медията — имената на лицата, семействата, местата и "
+"източниците, които се позовават на медийния обект."
+
+msgid "Default number of entries in the indexes"
+msgstr "Брой записи в индексите по подразбиране"
+
+msgid "The default number of entries shown in one index page"
+msgstr "Броят записи по подразбиране, показвани на една индексна страница"
+
+msgid "Maximum number of generations"
+msgstr "Максимален брой поколения"
+
+msgid ""
+"The maximum number of generations to include in the ancestor and descendant "
+"trees and graphs"
+msgstr ""
+"Максималният брой поколения, които да се включат в дърветата и графиките на "
+"предците и потомците"
+
+msgid "Choose the default SVG tree graph type"
+msgstr "Изберете вида на графиката на SVG дървото по подразбиране"
+
+msgid "Choose the default SVG tree graph shape"
+msgstr "Изберете формата на графиката на SVG дървото по подразбиране"
+
+msgid "Choose the default SVG tree parents distribution (for fan charts only)"
+msgstr ""
+"Изберете разпределението на родителите в SVG дървото по подразбиране (само "
+"за ветрилни диаграми)"
+
+msgid "Choose the default SVG tree children distribution (for fan charts only)"
+msgstr ""
+"Изберете разпределението на децата в SVG дървото по подразбиране (само за "
+"ветрилни диаграми)"
+
+msgid ""
+"Choose the background color scheme for the persons in the SVG tree graph"
+msgstr "Изберете цветовата схема на фона за лицата в графиката на SVG дървото"
+
+msgid "Theme"
+msgstr "Тема"
+
+msgid "Pages"
+msgstr "Страници"
+
+msgid "A note to be used as the page header"
+msgstr "Бележка, която да се използва като горен колонтитул на страницата"
+
+msgid "HTML user brand name / icon"
+msgstr "HTML име / икона на марката на потребителя"
+
+msgid "A note to be used as the brand name or image in the menu"
+msgstr ""
+"Бележка, която да се използва като име или изображение на марката в менюто"
+
+msgid "Custom pages"
+msgstr "Потребителски страници"
+
+#, python-format
+msgid "Title for the custom page %(index)i"
+msgstr "Заглавие на потребителската страница %(index)i"
+
+#, python-format
+msgid "Name for the custom page %(index)i"
+msgstr "Име на потребителската страница %(index)i"
+
+#, python-format
+msgid "Note for custom page %(index)i"
+msgstr "Бележка за потребителската страница %(index)i"
+
+msgid "A note to be used for the custom page content.\n"
+msgstr ""
+"Бележка, която да се използва за съдържанието на потребителската страница.\n"
+
+#, python-format
+msgid "Menu for the custom page %(index)i"
+msgstr "Меню за потребителската страница %(index)i"
+
+msgid "Whether to print a menu for the custom page"
+msgstr "Дали да се показва меню за потребителската страница"
+
+msgid "Pages selection"
+msgstr "Избор на страници"
+
+msgid "Number of pages"
+msgstr "Брой страници"
+
+msgid "Number pages in the web site menu."
+msgstr "Брой страници в менюто на уебсайта."
+
+#, python-format
+msgid "Contents of page %(index)i"
+msgstr "Съдържание на страница %(index)i"
+
+msgid "Contents of the page"
+msgstr "Съдържание на страницата"

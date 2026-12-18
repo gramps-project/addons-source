@@ -2,9 +2,10 @@ msgid ""
 msgstr ""
 "Project-Id-Version: GRAMPS 3.1\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-06-02 12:49-0700\n"
-"PO-Revision-Date: 2026-06-27 05:51+0000\n"
-"Last-Translator: Libre <6n0n1m0s@proton.me>\n"
+"POT-Creation-Date: 2026-09-08 13:30-0700\n"
+"PO-Revision-Date: 2026-12-18 12:51+0000\n"
+"Last-Translator: \"Fco. Javier F. Serrador\" "
+"<fserrador@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Spanish <https://hosted.weblate.org/projects/gramps-project/"
 "addons/es/>\n"
 "Language: es\n"
@@ -12,13 +13,13 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.7.dev0\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 msgid "Graph View"
 msgstr "Vista Gráfica"
 
 msgid "Show IDs"
-msgstr "Mostrar ID"
+msgstr "Mostrar los ID"
 
 msgid "Show avatars"
 msgstr "Mostrar avatares"
@@ -282,7 +283,7 @@ msgid "Add new family"
 msgstr "Añade familia nueva"
 
 msgid "Add parents"
-msgstr "Añade parentescos"
+msgstr "Agregar parentescos"
 
 msgid "Set as home person"
 msgstr "Establece como persona inicial"
@@ -313,32 +314,32 @@ msgstr "Acerca de Vista Gráfica"
 
 #, python-format
 msgid "Adding Tags to person (%s)"
-msgstr "Añadir Etiquetas a persona (%s)"
+msgstr "Agregar Etiquetas a persona (%s)"
 
 #, python-format
 msgid "Adding Tags to family (%s)"
-msgstr "Añadir Etiquetas a familia (%s)"
+msgstr "Agregar Etiquetas a familia (%s)"
 
 #, python-format
 msgid "Deleting the person [%s] will remove it from the database."
-msgstr "Eliminar la persona [%s] la retirará desde la base de datos."
+msgstr "Borra la persona [%s] la retirará desde la base de datos."
 
 #, python-format
 msgid "Delete family [%s]?"
-msgstr "¿Eliminar familia [%s]?"
+msgstr "¿Borrar familia [%s]?"
 
 msgid "Deleting the family will remove it from the database."
-msgstr "Eliminar la familia la quitará de la base de datos."
+msgstr "Borra la familia la quitará de la base de datos."
 
 #, python-format
 msgid "Delete Family [%s]"
-msgstr "Eliminar Familia [%s]"
+msgstr "Borrar Familia [%s]"
 
 msgid "Dynamic and interactive graph of relations"
 msgstr "Gráfico de relaciones dinámico e interactivo"
 
 msgid "Dark (default)"
-msgstr "Oscuro (predeterminado)"
+msgstr "Oscuro (predet.)"
 
 msgid "Light"
 msgstr "Claro"
@@ -348,6 +349,15 @@ msgstr "Dibujos animados"
 
 msgid "Modern"
 msgstr "Moderno"
+
+msgid "Generic (dark)"
+msgstr "Genérico (oscuro)"
+
+msgid "Generic (gray)"
+msgstr "Genérico (gris)"
+
+msgid "Generic (light)"
+msgstr "Genérico (claro)"
 
 msgid "Persons from current graph"
 msgstr "Las personas desde la gráfica actual"

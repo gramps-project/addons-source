@@ -3,7 +3,7 @@ msgstr ""
 "Project-Id-Version: Gramps 5.2.0 – mediamerge\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-02 09:25-0800\n"
-"PO-Revision-Date: 2026-10-29 15:51+0000\n"
+"PO-Revision-Date: 2026-12-11 12:51+0000\n"
 "Last-Translator: Avi Markovitz <avma@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Hebrew <https://hosted.weblate.org/projects/gramps-project/"
 "addons/he/>\n"
@@ -13,7 +13,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=4; plural=(n == 1) ? 0 : ((n == 2) ? 1 : ((n > 10 && "
 "n % 10 == 0) ? 2 : 3));\n"
-"X-Generator: Weblate 2026.11.dev0\n"
+"X-Generator: Weblate 2026.12.2.dev0\n"
 
 msgid "Deep Connections Gramplet"
 msgstr "גרמפלט חיבורים עמוקים"
@@ -26,6 +26,12 @@ msgstr "חיבורים עמוקים"
 
 msgid "sibling"
 msgstr "אחאי"
+
+msgid "parent"
+msgstr "הורה"
+
+msgid "spouse"
+msgstr "זוגאי"
 
 msgid "mentioned in note"
 msgstr "אזכור בהערה"
@@ -67,6 +73,9 @@ msgid ""
 "{queue_size}"
 msgstr ""
 "עומק חיפוש: {depth} | אנשים שעובדו: {processed} | גודל תור: {queue_size}"
+
+msgid "Loading family links..."
+msgstr "מתבצעת טעינת קישורי משפחה..."
 
 #, python-format
 msgid ""

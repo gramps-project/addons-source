@@ -2,9 +2,10 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lt\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-02-06 08:56-0800\n"
-"PO-Revision-Date: 2025-10-31 18:03+0000\n"
-"Last-Translator: Tadas Masiulionis <tadzikaz@gmail.com>\n"
+"POT-Creation-Date: 2026-06-02 12:49-0700\n"
+"PO-Revision-Date: 2026-12-17 11:51+0000\n"
+"Last-Translator: Tadas Masiulionis "
+"<tadasmasiulionis@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Lithuanian <https://hosted.weblate.org/projects/gramps-"
 "project/addons/lt/>\n"
 "Language: lt\n"
@@ -13,13 +14,55 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
 "(n%100<10 || n%100>=20) ? 1 : 2);\n"
-"X-Generator: Weblate 5.14.1-dev\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 "Generated-By: pygettext.py 1.4\n"
 "X-Poedit-Language: Lithuanian\n"
 "X-Poedit-Country: LITHUANIA\n"
 
+msgid "AncestorFill"
+msgstr "Protėvių užpildymas"
+
+msgid "Report on the filling of the tree"
+msgstr "Giminės medžio užpildymo ataskaita"
+
+#, python-format
+msgid "AncestorFill for %s"
+msgstr "Protėvių medžio užpildymas: %s"
+
 msgid "Generation "
 msgstr "Karta "
+
+msgid "Number of Ancestors found "
+msgstr "Rastų protėvių skaičius "
+
+msgid "Percent of Ancestors found "
+msgstr "Rastų protėvių procentinė dalis "
+
+msgid "Number of unique Ancestors found "
+msgstr "Rastų unikalių protėvių skaičius "
+
+msgid "Number of theoretical Ancestors "
+msgstr "Teorinių protėvių skaičius "
+
+msgid "Pedigree Collapse "
+msgstr "Diagramos sutraukimas "
+
+msgid "Total Number of Ancestors found "
+msgstr "Bendras rastų protėvių skaičius "
+
+msgid "Total Number of unique Ancestors found "
+msgstr "Bendras rastų unikalių protėvių skaičius "
+
+msgid ""
+"\n"
+"\n"
+"Note: This report only counts ancestors with a parent-child relationship of "
+"birth."
+msgstr ""
+"\n"
+"\n"
+"Pastaba: į šią ataskaitą įtraukiami tik tie protėviai, su kuriais sieja "
+"biologinio tėvystės ar motinystės ryšys."
 
 msgid "Filled digit"
 msgstr "Užpildytas skaitmuo"

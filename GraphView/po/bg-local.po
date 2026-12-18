@@ -1,0 +1,372 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GRAMPS 3.2.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-09-08 13:30-0700\n"
+"PO-Revision-Date: 2026-12-03 09:51+0000\n"
+"Last-Translator: Vladimir Korichkov "
+"<vladimir.korichkov@users.noreply.hosted.weblate.org>\n"
+"Language-Team: Bulgarian <https://hosted.weblate.org/projects/gramps-project/"
+"addons/bg/>\n"
+"Language: bg\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2026.12.1.dev0\n"
+"X-Poedit-Language: Bulgarian\n"
+"X-Poedit-Country: BULGARIA\n"
+"X-Poedit-SourceCharset: utf-8\n"
+
+msgid "Graph View"
+msgstr "Графичен изглед"
+
+msgid "Show IDs"
+msgstr "Показване на ID"
+
+msgid "Show avatars"
+msgstr "Показване на аватари"
+
+msgid "Highlight the home person"
+msgstr "Открояване на лицето по подразбиране"
+
+msgid "Show full dates"
+msgstr "Показване на пълните дати"
+
+msgid "Show places"
+msgstr "Показване на местата"
+
+msgid "Vertical: Top to Bottom"
+msgstr "Вертикално: отгоре надолу"
+
+msgid "Vertical: Bottom to Top"
+msgstr "Вертикално: отдолу нагоре"
+
+msgid "Horizontal: Left to Right"
+msgstr "Хоризонтално: отляво надясно"
+
+msgid "Horizontal: Right to Left"
+msgstr "Хоризонтално: отдясно наляво"
+
+msgid "Time Direction"
+msgstr "Посока на времето"
+
+msgid "Limit number of people displayed (use 0 for unlimited)"
+msgstr "Ограничение на броя показвани лица (0 за неограничен)"
+
+msgid "Person theme"
+msgstr "Тема на лицата"
+
+msgid "Path color to home person"
+msgstr "Цвят на пътя до лицето по подразбиране"
+
+msgid "Font:"
+msgstr "Шрифт:"
+
+msgid "Avatars style"
+msgstr "Стил на аватарите"
+
+msgid "PNG files"
+msgstr "PNG файлове"
+
+msgid "Male avatar:"
+msgstr "Мъжки аватар:"
+
+msgid "Choose male avatar"
+msgstr "Избор на мъжки аватар"
+
+msgid "Female avatar:"
+msgstr "Женски аватар:"
+
+msgid "Choose female avatar"
+msgstr "Избор на женски аватар"
+
+msgid "Unknown avatar:"
+msgstr "Аватар за неизвестен пол:"
+
+msgid "Choose Unknown avatar"
+msgstr "Избор на аватар за неизвестен пол"
+
+msgid "Other avatar:"
+msgstr "Аватар за друг пол:"
+
+msgid "Choose Other avatar"
+msgstr "Избор на аватар за друг пол"
+
+msgid "Active person border size"
+msgstr "Дебелина на рамката на активното лице"
+
+msgid "Person border size"
+msgstr "Дебелина на рамката на лицата"
+
+msgid "Themes"
+msgstr "Теми"
+
+msgid "Show animation"
+msgstr "Показване на анимация"
+
+msgid "Animation speed (1..5 and 5 is the slower)"
+msgstr "Скорост на анимацията (1..5, като 5 е най-бавната)"
+
+msgid "Animation count (0..8 use 0 to turn off)"
+msgstr "Брой повторения на анимацията (0..8, 0 я изключва)"
+
+msgid "Animation"
+msgstr "Анимация"
+
+msgid "Search in all database"
+msgstr "Търсене в цялата база данни"
+
+msgid "Also apply search by all database."
+msgstr "Търсенето да обхваща и цялата база данни."
+
+msgid "Show person images"
+msgstr "Показване на изображенията на лицата"
+
+msgid "Show persons thumbnails in search result list."
+msgstr "Показване на миниатюри на лицата в списъка с резултати от търсенето."
+
+msgid "Show bookmarked first"
+msgstr "Първо лицата с отметки"
+
+msgid "Show bookmarked persons first in search result list."
+msgstr ""
+"Показване първо на лицата с отметки в списъка с резултати от търсенето."
+
+msgid "Select a dot file name"
+msgstr "Избор на име за файл във формат dot"
+
+msgid "Zoom in"
+msgstr "Увеличаване на мащаба"
+
+msgid "Zoom out"
+msgstr "Намаляване на мащаба"
+
+msgid "Zoom to original"
+msgstr "Оригинален мащаб"
+
+msgid "Zoom to best fit"
+msgstr "Мащаб по размера на прозореца"
+
+msgid "Go to active person"
+msgstr "Отиване до активното лице"
+
+msgid "Go to bookmark"
+msgstr "Отиване до отметка"
+
+msgid "Center view on selected bookmark"
+msgstr "Центриране на изгледа върху избраната отметка"
+
+msgid "Bookmarks for current graph"
+msgstr "Отметки за текущия граф"
+
+msgid "Other Bookmarks"
+msgstr "Други отметки"
+
+msgid "Vertical spacing between generations"
+msgstr "Вертикално разстояние между поколенията"
+
+msgid "Horizontal spacing between generations"
+msgstr "Хоризонтално разстояние между поколенията"
+
+msgid "Spacings"
+msgstr "Разстояния"
+
+msgid "All connected"
+msgstr "Всички свързани"
+
+msgid ""
+"Show all connected persons limited by generation restrictions.\n"
+"Works slow, so don't set large generation values."
+msgstr ""
+"Показване на всички свързани лица в рамките на ограничението за поколения.\n"
+"Работи бавно, затова не задавайте голям брой поколения."
+
+msgid "Add active person"
+msgstr "Добавяне на активното лице"
+
+msgid "Call the bookmark editor"
+msgstr "Отваряне на редактора на отметки"
+
+msgid ""
+"You don't have any bookmarks yet...\n"
+"Try to add some frequently used persons to speedup navigation."
+msgstr ""
+"Все още нямате отметки…\n"
+"Добавете някои често използвани лица, за да ускорите придвижването."
+
+msgid "No bookmarks for this graph..."
+msgstr "Няма отметки за този граф…"
+
+msgid "No other bookmarks..."
+msgstr "Няма други отметки…"
+
+#, python-format
+msgid "found: %s"
+msgstr "намерени: %s"
+
+#, python-format
+msgid ""
+"Add active person to bookmarks\n"
+"%s"
+msgstr ""
+"Добавяне на активното лице към отметките\n"
+"%s"
+
+#, python-format
+msgid ""
+"Person <b><i>%s</i></b> is not in the current view.\n"
+"Do you want to set it active and rebuild view?"
+msgstr ""
+"Лицето <b><i>%s</i></b> не е в текущия изглед.\n"
+"Искате ли да го направите активно и да изградите изгледа наново?"
+
+msgid "Change active person?"
+msgstr "Смяна на активното лице?"
+
+#, python-brace-format
+msgid ""
+"This graph would contain at least {people_count} people, which exceeds the "
+"limit of {people_limit} people. For performance reasons, at least "
+"{people_missing} people won't be shown. You can change this limit in the "
+"view configuration."
+msgstr ""
+"Този граф би съдържал поне {people_count} лица, което надвишава "
+"ограничението от {people_limit} лица. С оглед на бързодействието поне "
+"{people_missing} лица няма да бъдат показани. Можете да промените "
+"ограничението в настройките на изгледа."
+
+msgid "Incomplete graph"
+msgstr "Непълен граф"
+
+msgid "Image on right side"
+msgstr "Изображение отдясно"
+
+msgid "Image on left side"
+msgstr "Изображение отляво"
+
+msgid "<b>Tags:</b>"
+msgstr "<b>Етикети:</b>"
+
+msgid "Lines type"
+msgstr "Вид на линиите"
+
+msgid "Direct"
+msgstr "Прави"
+
+msgid "Curves"
+msgstr "Криви"
+
+msgid "Ortho"
+msgstr "Ортогонални"
+
+msgid "Copy"
+msgstr "Копиране"
+
+msgid "No Events for this person"
+msgstr "Няма събития за това лице"
+
+msgid "Select tags for person"
+msgstr "Избор на етикети за лицето"
+
+msgid "Add new family"
+msgstr "Добавяне на ново семейство"
+
+msgid "Add parents"
+msgstr "Добавяне на родители"
+
+msgid "Set as home person"
+msgstr "Задаване като лице по подразбиране"
+
+msgid "Show path to home person"
+msgstr "Показване на пътя до лицето по подразбиране"
+
+msgid "Remove from bookmarks"
+msgstr "Премахване от отметките"
+
+msgid "Add to bookmarks"
+msgstr "Добавяне към отметките"
+
+msgid "No Events for this family"
+msgstr "Няма събития за това семейство"
+
+msgid "Select tags for family"
+msgstr "Избор на етикети за семейството"
+
+msgid "Add father"
+msgstr "Добавяне на баща"
+
+msgid "Add mother"
+msgstr "Добавяне на майка"
+
+msgid "About Graph View"
+msgstr "Относно графичния изглед"
+
+#, python-format
+msgid "Adding Tags to person (%s)"
+msgstr "Добавяне на етикети към лицето (%s)"
+
+#, python-format
+msgid "Adding Tags to family (%s)"
+msgstr "Добавяне на етикети към семейството (%s)"
+
+#, python-format
+msgid "Deleting the person [%s] will remove it from the database."
+msgstr "Изтриването на лицето [%s] ще го премахне от базата данни."
+
+#, python-format
+msgid "Delete family [%s]?"
+msgstr "Изтриване на семейството [%s]?"
+
+msgid "Deleting the family will remove it from the database."
+msgstr "Изтриването на семейството ще го премахне от базата данни."
+
+#, python-format
+msgid "Delete Family [%s]"
+msgstr "Изтриване на семейството [%s]"
+
+msgid "Dynamic and interactive graph of relations"
+msgstr "Динамичен и интерактивен граф на връзките"
+
+msgid "Dark (default)"
+msgstr "Тъмни (по подразбиране)"
+
+msgid "Light"
+msgstr "Светли"
+
+msgid "Cartoon"
+msgstr "Анимационни"
+
+msgid "Modern"
+msgstr "Модерни"
+
+msgid "Generic (dark)"
+msgstr "Общи (тъмни)"
+
+msgid "Generic (gray)"
+msgstr "Общи (сиви)"
+
+msgid "Generic (light)"
+msgstr "Общи (светли)"
+
+msgid "Persons from current graph"
+msgstr "Лица от текущия граф"
+
+msgid "Other persons from database"
+msgstr "Други лица от базата данни"
+
+msgid "No persons found..."
+msgstr "Не са намерени лица…"
+
+msgid ""
+"Search people in the current visible graph and database.\n"
+"Use <Ctrl+F> to make search entry active."
+msgstr ""
+"Търсене на хора в текущия видим граф и в базата данни.\n"
+"Натиснете <Ctrl+F>, за да активирате полето за търсене."
+
+msgid "Search..."
+msgstr "Търсене…"
+
+msgid "Partners"
+msgstr "Партньори"

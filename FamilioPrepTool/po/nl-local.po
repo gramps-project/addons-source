@@ -1,0 +1,128 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: MediaMerge 5.x\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-14 11:54-0800\n"
+"PO-Revision-Date: 2026-11-16 02:21+0000\n"
+"Last-Translator: Stephan Paternotte <stephan-"
+"p@users.noreply.hosted.weblate.org>\n"
+"Language-Team: Dutch <https://hosted.weblate.org/projects/gramps-project/"
+"addons/nl/>\n"
+"Language: nl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2026.12.dev0\n"
+
+msgid "_UID attribute"
+msgstr "_UID-attribuut"
+
+msgid "Add _UID attribute to persons who don't have one"
+msgstr "Voeg het _UID-attribuut toe aan personen die er geen hebben"
+
+msgid "Existing _UID attributes are never modified or overwritten"
+msgstr "Bestaande _UID-attributen worden nooit gewijzigd of overschreven"
+
+msgid "Attribute type"
+msgstr "Type attribuut"
+
+msgid "Name of the attribute type to add"
+msgstr "Naam van het toe te voegen attribuuttype"
+
+msgid "Value template"
+msgstr "Waarde-sjabloon"
+
+#, python-brace-format
+msgid ""
+"Supported macros: ${GUID} - a new random GUID, ${NAME} - the person's name"
+msgstr ""
+"Ondersteunde macros: ${GUID} - een nieuwe willekeurige GUID, ${NAME} - de "
+"naam van de persoon"
+
+msgid "Marriage events"
+msgstr "Huwelijksgebeurtenissen"
+
+msgid "Add missing 'Marriage' events to families"
+msgstr "Ontbrekende 'Huwelijk'-gebeurtenissen aan gezinnen toevoegen"
+
+msgid ""
+"Gramps only writes the required MARR tags on GEDCOM export if the family has "
+"an explicit 'Marriage' event"
+msgstr ""
+"Gramps schrijft de vereiste MARR-labels alleen bij een GEDCOM-export als het "
+"gezin een expliciete 'Huwelijk'-gebeurtenis heeft"
+
+msgid "Fallback for unknown status (Unknown)"
+msgstr "Terugval voor onbekende status (Onbekend)"
+
+msgid "marriage (legally married)"
+msgstr "huwelijk (wettelijk getrouwd)"
+
+msgid "not married (unmarried)"
+msgstr "niet getrouwd (ongehuwd)"
+
+msgid "civil (civil union)"
+msgstr "burgerlijk (burgerlijk verbonden)"
+
+msgid "unknown (unknown)"
+msgstr "onbekend (onbekend)"
+
+msgid ""
+"This value is written to MARR.TYPE when the family's relationship status in "
+"Gramps is 'Unknown'"
+msgstr ""
+"Deze waarde wordt naar MARR.TYPE geschreven wanneer de relatiestatus van het "
+"gezin in Gramps 'Onbekend' is"
+
+msgid "Prepare for Familio export"
+msgstr "Familio-export voorbereiden"
+
+msgid "Prepare Familio export"
+msgstr "Familio-export voorbereiden"
+
+msgid "No attribute type set for _UID, skipping this step.\n"
+msgstr "Geen attribuuttype ingesteld voor _UID, deze stap overslaan.\n"
+
+#, python-format
+msgid "Adding attribute '%s'...\n"
+msgstr "Kenmerk '%s' toevoegen…\n"
+
+msgid "Processing people..."
+msgstr "Personen verwerken…"
+
+#, python-format
+msgid ""
+"Added '%(attr_type)s' attributes: %(count)d\n"
+"\n"
+msgstr ""
+"Kenmerken '%(attr_type)s' toegevoegd: %(count)d\n"
+"\n"
+
+msgid "Adding 'Marriage' events...\n"
+msgstr "'Huwelijk'-gebeurtenissen toevoegen…\n"
+
+msgid "Processing families..."
+msgstr "Gezinnen verwerken…"
+
+#, python-format
+msgid "Added new 'Marriage' events: %d\n"
+msgstr "Nieuwe 'Huwelijk'-gebeurtenissen toegevoegd: %d\n"
+
+#, python-format
+msgid ""
+"\n"
+"Done. _UID added: %(uid_count)d, marriage events added: %(marriage_count)d\n"
+msgstr ""
+"\n"
+"Klaar. _UID toegevoegd: %(uid_count)d, huwelijksgebeurtenissen toegevoegd: "
+"%(marriage_count)d\n"
+
+msgid ""
+"Adds a missing _UID attribute to persons (without overwriting existing ones) "
+"and adds missing 'Marriage' events to families, so that GEDCOM export "
+"produces the tags Familio expects."
+msgstr ""
+"Voegt een ontbrekend _UID-attribuut toe aan personen (zonder bestaande te "
+"overschrijven) en voegt ontbrekende 'Huwelijks'-gebeurtenissen toe aan "
+"gezinnen, waarmee de GEDCOM-export de labels produceert die Familio verwacht."

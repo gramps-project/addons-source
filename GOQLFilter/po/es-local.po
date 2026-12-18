@@ -1,0 +1,249 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GRAMPS 3.1\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-08-04 08:52-0700\n"
+"PO-Revision-Date: 2026-12-18 12:51+0000\n"
+"Last-Translator: \"Fco. Javier F. Serrador\" "
+"<fserrador@users.noreply.hosted.weblate.org>\n"
+"Language-Team: Spanish <https://hosted.weblate.org/projects/gramps-project/"
+"addons/es/>\n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
+
+msgid "GOQL expression"
+msgstr "Expresión de GOQL"
+
+msgid ""
+"Matches objects for which the given gramps-object-query-language where-"
+"expression evaluates to true"
+msgstr ""
+"Coincide con los objetos para los que la expresión where del lenguaje de "
+"consulta de objetos Gramps dada se evalúa como verdadera"
+
+msgid "People matching the <GOQL expression>"
+msgstr "Personas que coinciden con la <expresión GOQL>"
+
+msgid "Families matching the <GOQL expression>"
+msgstr "Familias coincidiendo con la <expresión GOQL>"
+
+msgid "Events matching the <GOQL expression>"
+msgstr "Eventos que coinciden con la expresión <GOQL>"
+
+msgid "Places matching the <GOQL expression>"
+msgstr "Lugares que coinciden con la expresión <GOQL>"
+
+msgid "Repositories matching the <GOQL expression>"
+msgstr "Repositorios concediendo la <expresión GOQL>"
+
+msgid "Sources matching the <GOQL expression>"
+msgstr "Fuentes que coinciden con la <expresión GOQL>"
+
+msgid "Citations matching the <GOQL expression>"
+msgstr "Citas que coinciden con la <expresión GOQL>"
+
+msgid "Media matching the <GOQL expression>"
+msgstr "Medios que coinciden con la <expresión GOQL>"
+
+msgid "Notes matching the <GOQL expression>"
+msgstr "Notas que coinciden con la <expresión GOQL>"
+
+msgid "Person GOQL Filter"
+msgstr "Filtro de Persona GOQL"
+
+msgid "Gramplet providing a gramps-object-query-language person filter"
+msgstr ""
+"Gramplet proporciona un filtro de personas para el lenguaje de consulta de "
+"objetos Gramps"
+
+msgid "GOQL Filter"
+msgstr "Filtro GOQL"
+
+msgid "Family GOQL Filter"
+msgstr "Filtro Familia GOQL"
+
+msgid "Gramplet providing a gramps-object-query-language family filter"
+msgstr ""
+"Gramplet proporciona un filtro de familia de lenguajes de consulta de "
+"objetos Gramps"
+
+msgid "Event GOQL Filter"
+msgstr "Filtro GOQL de eventos"
+
+msgid "Gramplet providing a gramps-object-query-language event filter"
+msgstr ""
+"Gramplet proporciona un filtro de eventos para el lenguaje de consulta de "
+"objetos Gramps"
+
+msgid "Place GOQL Filter"
+msgstr "Filtro de Sitio GOQL"
+
+msgid "Gramplet providing a gramps-object-query-language place filter"
+msgstr ""
+"Gramplet proporciona un filtro de lugar para el lenguaje de consulta de "
+"objetos Gramps"
+
+msgid "Repository GOQL Filter"
+msgstr "Filtro Repositorio GOQL"
+
+msgid "Gramplet providing a gramps-object-query-language repository filter"
+msgstr ""
+"Gramplet proporciona un filtro de repositorio para el lenguaje de consulta "
+"de objetos Gramps"
+
+msgid "Source GOQL Filter"
+msgstr "Filtro Origen GOQL"
+
+msgid "Gramplet providing a gramps-object-query-language source filter"
+msgstr ""
+"Gramplet proporciona un filtro de origen para el lenguaje de consulta de "
+"objetos Gramps"
+
+msgid "Citation GOQL Filter"
+msgstr "Filtro Citación GOQL"
+
+msgid "Gramplet providing a gramps-object-query-language citation filter"
+msgstr ""
+"Gramplet proporciona un filtro de citas para el lenguaje de consulta de "
+"objetos Gramps"
+
+msgid "Media GOQL Filter"
+msgstr "Filtro GOQL de medios"
+
+msgid "Gramplet providing a gramps-object-query-language media filter"
+msgstr ""
+"Gramplet proporciona un filtro de medios para el lenguaje de consulta de "
+"objetos Gramps"
+
+msgid "Note GOQL Filter"
+msgstr "Filtro Nota GOQL"
+
+msgid "Gramplet providing a gramps-object-query-language note filter"
+msgstr ""
+"Gramplet proporciona un filtro de notas para el lenguaje de consulta de "
+"objetos Gramps"
+
+msgid "A gramps-object-query-language where-expression, e.g.\n"
+msgstr ""
+"Una expresión where del lenguaje de consulta de objetos Gramps, por "
+"ejemplo.\n"
+
+msgid "Enter inserts a newline; Ctrl+Enter runs Find.\n"
+msgstr ""
+"La tecla Intro inserta un salto de línea; Ctrl+Entrar ejecuta la función "
+"Buscar.\n"
+
+msgid "Up/Down at the first/last line recalls previous expressions.\n"
+msgstr ""
+"Arriba/Abajo en la primera/última línea recupera expresiones anteriores.\n"
+
+msgid "Tab always completes -- it never inserts a tab character."
+msgstr ""
+"La tecla Tab siempre se completa; nunca inserta un carácter de tabulación."
+
+#, python-format
+msgid "%s filter"
+msgstr "Filtro %s"
+
+msgid "This resets the filter parameters to empty state."
+msgstr "Esto restablece los parámetros del filtro a un estado vacío."
+
+msgid "This opens a dialog to save the current expression as a named filter."
+msgstr ""
+"Esto abre un cuadro de diálogo para guardar la expresión actual como un "
+"filtro con nombre."
+
+msgid "Open this gramplet's help page in a browser."
+msgstr "Abra la página de ayuda de este programa en un explorador."
+
+msgid "SQL"
+msgstr "SQL"
+
+msgid "Python evaluation"
+msgstr "Evaluación de Python"
+
+#, python-format
+msgid "Error applying filter: %s"
+msgstr "Error al aplicar el filtro: %s"
+
+#, python-format
+msgid "Showing %(shown)d of %(total)d (%(method)s)"
+msgstr "Mostrando %(shown)d de %(total)d (%(method)s)"
+
+#, python-format
+msgid "Error resetting filter: %s"
+msgstr "Error al restablecer el filtro: %s"
+
+msgid "Enter an expression first"
+msgstr "Introduzca primero una expresión"
+
+#, python-brace-format
+msgid "Created by the GOQL Filter gramplet on {today}"
+msgstr "Creado por el gramplet de filtro GOQL el {today}"
+
+msgid ""
+"Matches people for which the given gramps-object-query-language where-"
+"expression evaluates to true"
+msgstr ""
+"Busca personas para las que la expresión where del lenguaje de consulta de "
+"objetos Gramps dada se evalúe como verdadera"
+
+msgid ""
+"Matches families for which the given gramps-object-query-language where-"
+"expression evaluates to true"
+msgstr ""
+"Coincide con las familias para las que la expresión where del lenguaje de "
+"consulta de objetos Gramps dada se evalúa como verdadera"
+
+msgid ""
+"Matches events for which the given gramps-object-query-language where-"
+"expression evaluates to true"
+msgstr ""
+"Coincide con los eventos para los que la expresión where del lenguaje de "
+"consulta de objetos Gramps dada se evalúa como verdadera"
+
+msgid ""
+"Matches places for which the given gramps-object-query-language where-"
+"expression evaluates to true"
+msgstr ""
+"Coincide con los lugares para los que la expresión where del lenguaje de "
+"consulta de objetos Gramps dada se evalúa como verdadera"
+
+msgid ""
+"Matches repositories for which the given gramps-object-query-language where-"
+"expression evaluates to true"
+msgstr ""
+"Coincide con los repositorios para los que where-expression del gramps-"
+"object-query-language dada se evalúa como verdadera"
+
+msgid ""
+"Matches sources for which the given gramps-object-query-language where-"
+"expression evaluates to true"
+msgstr ""
+"Coincide con las fuentes para las que la expresión where del lenguaje de "
+"consulta de objetos Gramps dada se evalúa como verdadera"
+
+msgid ""
+"Matches citations for which the given gramps-object-query-language where-"
+"expression evaluates to true"
+msgstr ""
+"Coincide con las citas para las cuales la where-expression del gramps-object-"
+"query-language dada se evalúa como verdadera"
+
+msgid ""
+"Matches media for which the given gramps-object-query-language where-"
+"expression evaluates to true"
+msgstr ""
+"Coincide con los medios para los que la expresión where del lenguaje de "
+"consulta de objetos Gramps dada se evalúa como verdadera"
+
+msgid ""
+"Matches notes for which the given gramps-object-query-language where-"
+"expression evaluates to true"
+msgstr ""
+"Coincide con las notas para las que la expresión where del lenguaje de "
+"consulta de objetos Gramps dada se evalúa como verdadera"

@@ -3,8 +3,8 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-09-08 13:31-0700\n"
-"PO-Revision-Date: 2026-09-30 15:23+0000\n"
-"Last-Translator: Pär Ekholm <github1@m.pekholm.org>\n"
+"PO-Revision-Date: 2026-12-03 09:51+0000\n"
+"Last-Translator: Pär Ekholm <pehlm@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/gramps-project/"
 "addons/sv/>\n"
 "Language: sv\n"
@@ -12,10 +12,166 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.10.dev0\n"
+"X-Generator: Weblate 2026.12.1.dev0\n"
+
+msgid "Audit Given and Patronymic Names"
+msgstr "Granska förnamn och patronymikon"
+
+msgid ""
+"Tools to rename given name, audit and infer patronymic (East Slavic) names."
+msgstr ""
+"Verktyg för att ändra förnamn samt granska och härleda östslaviska "
+"patronymikon."
+
+msgid "Patronymic Suggestion"
+msgstr "Förslag till patronymikon"
+
+msgid "Suggests (East Slavic) patronymic names in real-time as you navigate."
+msgstr "Föreslår östslaviska patronymikon medan du bläddrar bland personerna."
+
+msgid "Use"
+msgstr "Använd"
+
+#, python-brace-format
+msgid ""
+"Missing Patronymic Detected.\n"
+"Suggested: {0}\n"
+"Based on father: {1}"
+msgstr ""
+"Patronymikon saknas.\n"
+"Förslag: {0}\n"
+"Baserat på faderns namn: {1}"
+
+msgid "Navigate to an individual to check patronymic status."
+msgstr "Välj en person för att kontrollera personens patronymikon."
+
+msgid "No active person selected."
+msgstr "Ingen person är aktiv."
+
+msgid ""
+"Patronymic inference can't be inferred for non-binary or unknown genders."
+msgstr ""
+"Patronymikon kan inte härledas för personer med ickebinärt eller okänt kön."
 
 msgid "Individual already has a recorded patronymic."
 msgstr "Individen har redan ett registrerat fadersnamn."
 
+msgid "No attached father found in database family records."
+msgstr "Ingen far har kopplats till personen i databasens familjeposter."
+
+msgid "Father lacks a recorded first name."
+msgstr "Fadern saknar registrerat förnamn."
+
+msgid "Could not generate valid morphology patterns."
+msgstr "Det gick inte att skapa giltiga böjningsmönster."
+
+msgid "Patronymic applied successfully!"
+msgstr "Patronymikon har lagts till."
+
+msgid "Apply Suggestion"
+msgstr "Använd förslaget"
+
+msgid "Infer East Slavic Patronymics"
+msgstr "Härled östslaviska patronymikon"
+
+msgid "Rename Given Names"
+msgstr "Ändra förnamn"
+
+msgid "Audit Patronymics"
+msgstr "Granska patronymikon"
+
+msgid "Auditing Settings"
+msgstr "Inställningar för granskning"
+
+msgid "All Records"
+msgstr "Alla poster"
+
+msgid "Males Only"
+msgstr "Endast män"
+
+msgid "Females Only"
+msgstr "Endast kvinnor"
+
+msgid "Configure Rules..."
+msgstr "Anpassa regler …"
+
+msgid "Match Pre-Revolutionary Orthography"
+msgstr "Matcha även stavning från tiden före revolutionen"
+
+msgid "Audit Database"
+msgstr "Granska databasen"
+
+msgid "Select All Safe Corrections"
+msgstr "Markera alla säkra rättningar"
+
+msgid "Apply Selected Corrections"
+msgstr "Tillämpa markerade rättningar"
+
+msgid "Configure Rules"
+msgstr "Anpassa regler"
+
+msgid "Individual"
+msgstr "Person"
+
+msgid "Current"
+msgstr "Nuvarande"
+
+msgid "Correction"
+msgstr "Rättning"
+
+msgid "Conf"
+msgstr "Tillförlitlighet"
+
+msgid "Ref Year"
+msgstr "Referensår"
+
+msgid "Explanation"
+msgstr "Förklaring"
+
+msgid "Audit Complete!"
+msgstr "Granskningen är klar!"
+
+msgid "No Results"
+msgstr "Inga träffar"
+
+msgid "No issues found."
+msgstr "Inga problem hittades."
+
+msgid "Search and Replace Options"
+msgstr "Alternativ för sök och ersätt"
+
+msgid "Source Name:"
+msgstr "Ursprungligt namn:"
+
+msgid "e.g. Иоанн"
+msgstr "t.ex. Иоанн"
+
+msgid "Target Name:"
+msgstr "Nytt namn:"
+
+msgid "e.g. Иван"
+msgstr "t.ex. Иван"
+
+msgid "Match Mode:"
+msgstr "Matchning:"
+
+msgid "Exact Match"
+msgstr "Exakt matchning"
+
+msgid "Substring"
+msgstr "Delsträng"
+
+msgid "Regular Expression"
+msgstr "Reguljärt uttryck"
+
+msgid "Scan for Names"
+msgstr "Sök efter namn"
+
+msgid "Preserve original name as alternative"
+msgstr "Behåll det ursprungliga namnet som alternativt namn"
+
 msgid "Select All"
 msgstr "Välj allt"
+
+msgid "Proposed"
+msgstr "Förslag"

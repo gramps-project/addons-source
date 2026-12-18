@@ -1,0 +1,129 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GRAMPS 3.1\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-14 11:54-0800\n"
+"PO-Revision-Date: 2026-12-18 12:51+0000\n"
+"Last-Translator: \"Fco. Javier F. Serrador\" "
+"<fserrador@users.noreply.hosted.weblate.org>\n"
+"Language-Team: Spanish <https://hosted.weblate.org/projects/gramps-project/"
+"addons/es/>\n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
+
+msgid "_UID attribute"
+msgstr "Atributo _UID"
+
+msgid "Add _UID attribute to persons who don't have one"
+msgstr "Agregar atributo _UID a personas quienes no tengan uno"
+
+msgid "Existing _UID attributes are never modified or overwritten"
+msgstr "Atributos _UID existentes nunca son modificados o sobrescritos"
+
+msgid "Attribute type"
+msgstr "Tipo atributivo"
+
+msgid "Name of the attribute type to add"
+msgstr "Nombre de tipo atributivo a agregar"
+
+msgid "Value template"
+msgstr "Plantilla de valor"
+
+#, python-brace-format
+msgid ""
+"Supported macros: ${GUID} - a new random GUID, ${NAME} - the person's name"
+msgstr ""
+"Macros admitidas: ${GUID} - un GUID aleatorio nuevo, ${NAME} - el nombre de "
+"la persona"
+
+msgid "Marriage events"
+msgstr "Eventos matrimonio"
+
+msgid "Add missing 'Marriage' events to families"
+msgstr "Agregue eventos de 'Matrimonio' ausentes a familias"
+
+msgid ""
+"Gramps only writes the required MARR tags on GEDCOM export if the family has "
+"an explicit 'Marriage' event"
+msgstr ""
+"Gramps solo escribe las etiquetas MATR requeridas en exportación GEDCOM si "
+"la familia tiene un evento 'Matrimonio' explícito"
+
+msgid "Fallback for unknown status (Unknown)"
+msgstr "Alternativa para estado desconocido (Desconocido)"
+
+msgid "marriage (legally married)"
+msgstr "matrimonio (casados legalmente)"
+
+msgid "not married (unmarried)"
+msgstr "no casado (soltero)"
+
+msgid "civil (civil union)"
+msgstr "civil (unión civil)"
+
+msgid "unknown (unknown)"
+msgstr "desconocido (desconocido)"
+
+msgid ""
+"This value is written to MARR.TYPE when the family's relationship status in "
+"Gramps is 'Unknown'"
+msgstr ""
+"Este valor se escribe en MARR.TYPE cuando el estado de parentesco de la "
+"familia en Gramps es 'Desconocido'"
+
+msgid "Prepare for Familio export"
+msgstr "Preparar exportación de Famililo"
+
+msgid "Prepare Familio export"
+msgstr "Preparar exportación de Familio"
+
+msgid "No attribute type set for _UID, skipping this step.\n"
+msgstr ""
+"No se ha establecido ningún tipo de atributo para _UID, se omite este paso.\n"
+
+#, python-format
+msgid "Adding attribute '%s'...\n"
+msgstr "Agregando atributo '%s'…\n"
+
+msgid "Processing people..."
+msgstr "Procesando gente…"
+
+#, python-format
+msgid ""
+"Added '%(attr_type)s' attributes: %(count)d\n"
+"\n"
+msgstr ""
+"Se agregaron atributos '%(attr_type)s': %(count)d\n"
+"\n"
+
+msgid "Adding 'Marriage' events...\n"
+msgstr "Agregando eventos 'Matrimonio'…\n"
+
+msgid "Processing families..."
+msgstr "Procesando familias…"
+
+#, python-format
+msgid "Added new 'Marriage' events: %d\n"
+msgstr "Agregados eventos 'Matrimonio' nuevos: %d\n"
+
+#, python-format
+msgid ""
+"\n"
+"Done. _UID added: %(uid_count)d, marriage events added: %(marriage_count)d\n"
+msgstr ""
+"\n"
+"Hecho. _UID agregado: %(uid_count)d, eventos de matrimonio agregados: "
+"%(marriage_count)d\n"
+
+msgid ""
+"Adds a missing _UID attribute to persons (without overwriting existing ones) "
+"and adds missing 'Marriage' events to families, so that GEDCOM export "
+"produces the tags Familio expects."
+msgstr ""
+"Agrega un atributo _UID ausente a las personas (sin sobrescribir los "
+"existentes) y agrega eventos de 'Matrimonio' ausentes a las familias, de "
+"modo que la exportación GEDCOM produzca las etiquetas que Familio espera."

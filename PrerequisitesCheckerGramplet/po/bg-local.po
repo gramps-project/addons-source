@@ -1,0 +1,432 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GRAMPS 3.2.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-08-01 09:23-0700\n"
+"PO-Revision-Date: 2026-12-03 09:51+0000\n"
+"Last-Translator: Vladimir Korichkov "
+"<vladimir.korichkov@users.noreply.hosted.weblate.org>\n"
+"Language-Team: Bulgarian <https://hosted.weblate.org/projects/gramps-project/"
+"addons/bg/>\n"
+"Language: bg\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2026.12.1.dev0\n"
+"X-Poedit-Language: Bulgarian\n"
+"X-Poedit-Country: BULGARIA\n"
+"X-Poedit-SourceCharset: utf-8\n"
+
+msgid "Prerequisites Checker"
+msgstr "Проверка на предпоставките"
+
+msgid "Prerequisites Checker Gramplet"
+msgstr "Грамплет за проверка на предпоставките"
+
+msgid ""
+"Diagnostic Gramplet to help evaluate if <a href=\"https://gramps-project.org/"
+"\">Gramps</a> has all <a href=\"https://github.com/gramps-project/gramps/"
+"blob/master/README.md\">prerequisites</a> installed.\n"
+msgstr ""
+"Диагностичен грамплет, който помага да се прецени дали <a href=\"https://"
+"gramps-project.org/\">Gramps</a> има инсталирани всички <a href=\"https://"
+"github.com/gramps-project/gramps/blob/master/README.md\">необходими "
+"компоненти</a>.\n"
+
+msgid ""
+"Diagnostic Gramplet to help evaluate if Gramps has all prerequisites "
+"installed."
+msgstr ""
+"Диагностичен грамплет, който помага да се прецени дали Gramps има "
+"инсталирани всички необходими компоненти."
+
+msgid ""
+"\n"
+"<u><b>REQUIRED</b></u>\n"
+msgstr ""
+"\n"
+"<u><b>ЗАДЪЛЖИТЕЛНИ</b></u>\n"
+
+msgid ""
+"<i>Installations of the following packages are <b>ABSOLUTELY REQUIRED</b>\n"
+" (Requires the minimum version or greater.)</i>:\n"
+msgstr ""
+"<i>Инсталирането на следните пакети е <b>АБСОЛЮТНО ЗАДЪЛЖИТЕЛНО</b>\n"
+" (изисква се минималната или по-нова версия.)</i>:\n"
+
+msgid ""
+"\n"
+"<u><b>RECOMMENDED</b></u>\n"
+msgstr ""
+"\n"
+"<u><b>ПРЕПОРЪЧИТЕЛНИ</b></u>\n"
+
+msgid ""
+"<i>Installations of the following packages are <b>STRONGLY RECOMMENDED</b> "
+"as necessary for Geography and Charts</i>:\n"
+msgstr ""
+"<i>Инсталирането на следните пакети е <b>СИЛНО ПРЕПОРЪЧИТЕЛНО</b>, тъй като "
+"са нужни за географията и диаграмите</i>:\n"
+
+msgid ""
+"\n"
+"<u><b>Optional</b></u>\n"
+msgstr ""
+"\n"
+"<u><b>Незадължителни</b></u>\n"
+
+msgid "<i>Installations of the following packages are <b>optional</b></i>:\n"
+msgstr "<i>Инсталирането на следните пакети е <b>по избор</b></i>:\n"
+
+msgid "Gtkspell enables spell checking in the notes.\n"
+msgstr "Gtkspell осигурява проверка на правописа в бележките.\n"
+
+msgid ""
+"Python Image Library (PIL) is needed for cropping images and LaTeX output."
+msgstr ""
+"Python Image Library (PIL) е нужна за изрязване на изображения и за изход в "
+"LaTeX."
+
+msgid ""
+"\n"
+"<u><b>Development & Translation Requirements</b></u>\n"
+msgstr ""
+"\n"
+"<u><b>Изисквания за разработка и превод</b></u>\n"
+
+msgid ""
+"<i>Installations of the following packages are <b>RECOMMENDED</b> if you "
+"intend to translate or do any development (addons etc.)</i>:\n"
+msgstr ""
+"<i>Инсталирането на следните пакети е <b>ПРЕПОРЪЧИТЕЛНО</b>, ако смятате да "
+"превеждате или да разработвате (добавки и др.)</i>:\n"
+
+msgid ""
+"\n"
+"<u><b>Optional packages required by Third-party Addons</b></u>\n"
+msgstr ""
+"\n"
+"<u><b>Незадължителни пакети, нужни на добавки от трети страни</b></u>\n"
+
+msgid ""
+"<i>Prerequistes required for the following <a href=\"https://gramps-"
+"project.org/wiki/index.php?title=Third-party_Addons\">Third-party Addons</a> "
+"to work</i>:\n"
+msgstr ""
+"<i>Предпоставки, нужни за работата на следните <a href=\"https://gramps-"
+"project.org/wiki/index.php?title=Third-party_Addons\">добавки от трети "
+"страни</a></i>:\n"
+
+msgid ""
+"\n"
+"<u><b>Diagnostic checks</b></u>\n"
+msgstr ""
+"\n"
+"<u><b>Диагностични проверки</b></u>\n"
+
+msgid "Check for potential issues.\n"
+msgstr "Проверка за възможни проблеми.\n"
+
+msgid ""
+"\n"
+"Environment settings:\n"
+msgstr ""
+"\n"
+"Настройки на средата:\n"
+
+msgid ""
+"\n"
+"\n"
+"<u><b>Locales available:</b></u>\n"
+msgstr ""
+"\n"
+"\n"
+"<u><b>Налични локали:</b></u>\n"
+
+msgid ""
+"\n"
+"<u><b>Back Up Your Genealogy Files.</b></u>\n"
+msgstr ""
+"\n"
+"<u><b>Правете резервни копия на родословните си файлове.</b></u>\n"
+
+msgid ""
+"If you have a reason to be checking Prerequisites, it is the right time to "
+"back up your genealogy files, and then test your backups!\n"
+"\n"
+msgstr ""
+"Ако имате причина да проверявате предпоставките, сега е подходящият момент "
+"да направите резервно копие на родословните си файлове и след това да "
+"проверите резервните копия!\n"
+"\n"
+
+msgid ""
+"<i><a href=\"https://gramps-project.org/wiki/index.php?"
+"title=How_to_make_a_backup\">Backup to Gramps XML</a> You will find \"Make "
+"Backup...\" in the Family Tree menu of recent Gramps versions, otherwise use "
+"\"Export...\" in the same menu but uncheck privacy options in the Exporter "
+"Assistant in order to export all data.</i>\n"
+"\n"
+msgstr ""
+"<i><a href=\"https://gramps-project.org/wiki/index.php?"
+"title=How_to_make_a_backup\">Резервно копие в Gramps XML</a> В по-новите "
+"версии на Gramps ще намерите „Създаване на резервно копие…“ в менюто "
+"„Родословно дърво“; иначе използвайте „Изнасяне…“ в същото меню, но "
+"изключете опциите за поверителност в помощника за изнасяне, за да изнесете "
+"всички данни.</i>\n"
+"\n"
+
+msgid ""
+" • Backups can be made at any time and, at a minimum, on the first day of "
+"every month. But preferrably more often.\n"
+msgstr ""
+" • Резервни копия могат да се правят по всяко време и най-малко на първия "
+"ден от всеки месец. Но за предпочитане по-често.\n"
+
+msgid ""
+" • It is strongly recommended to backup each of your Family Trees before any "
+"upgrade.\n"
+msgstr ""
+" • Силно се препоръчва да направите резервно копие на всяко родословно дърво "
+"преди всяко обновяване.\n"
+
+msgid ""
+" • Test your backups by creating a new Family Tree and then importing the "
+"backup."
+msgstr ""
+" • Проверете резервните си копия, като създадете ново родословно дърво и "
+"внесете в него резервното копие."
+
+msgid ", is the most current version.\n"
+msgstr ", е най-новата версия.\n"
+
+#, python-format
+msgid ""
+"You have Gramps %s. Please make a backup and then upgrade.\n"
+"%s"
+msgstr ""
+"Имате Gramps %s. Направете резервно копие и след това обновете.\n"
+"%s"
+
+#, python-format
+msgid ""
+"You have Gramps %s installed; an unreleased development version. Thank you "
+"for contributing and testing; please report any issues. Backups are your "
+"friend.\n"
+msgstr ""
+"Имате инсталиран Gramps %s – неиздадена версия за разработка. Благодарим ви, "
+"че допринасяте и тествате; моля, съобщавайте за всякакви проблеми. "
+"Резервните копия са ваш приятел.\n"
+
+#, python-format
+msgid "You have Gramps %s. Congratulations, you have the current version.\n"
+msgstr "Имате Gramps %s. Поздравления, имате най-новата версия.\n"
+
+msgid " (Requires version "
+msgstr " (Изисква се версия "
+
+msgid " or greater installed.)\n"
+msgstr " или по-нова.)\n"
+
+msgid " (Passed: version "
+msgstr " (Успешно: версия "
+
+msgid "unknown version"
+msgstr "неизвестна версия"
+
+msgid "DISPLAY not set"
+msgstr "DISPLAY не е зададена"
+
+msgid " or greater.)\n"
+msgstr " или по-нова.)\n"
+
+msgid " (Requires "
+msgstr " (Изисква се "
+
+msgid " • Berkeley Database library (bsddb3: "
+msgstr " • Библиотека за база данни Berkeley (bsddb3: "
+
+msgid ""
+")\n"
+"\tRequires  BerkeleyDB or Python-bsddb3 Python adapter and the Berkeley "
+"database"
+msgstr ""
+")\n"
+"\tИзисква BerkeleyDB или адаптера Python-bsddb3 за Python и базата данни "
+"Berkeley"
+
+msgid " • SQLite Database library (sqlite3: "
+msgstr " • Библиотека за база данни SQLite (sqlite3: "
+
+msgid " • xdg-utils (Manual check see instructions link)"
+msgstr " • xdg-utils (ръчна проверка – вижте връзката с инструкции)"
+
+msgid " • librsvg2 (Manual check see instructions link)"
+msgstr " • librsvg2 (ръчна проверка – вижте връзката с инструкции)"
+
+msgid ""
+" • language-pack-gnome-xx (Manual check see instructions link) for your "
+"Language <show locale here TBD>"
+msgstr ""
+" • language-pack-gnome-xx (ръчна проверка – вижте връзката с инструкции) за "
+"вашия език <тук ще се покаже локалът>"
+
+msgid " or greater installed.)"
+msgstr " или по-нова.)"
+
+msgid " or greater)"
+msgstr " или по-нова)"
+
+msgid "Graphviz not in system PATH"
+msgstr "Graphviz не е в системния PATH"
+
+msgid "Ghostscript not in system PATH"
+msgstr "Ghostscript не е в системния PATH"
+
+msgid " (Passed: version 0.5.x is installed.)"
+msgstr " (Успешно: инсталирана е версия 0.5.x.)"
+
+msgid " (Requires version 0.5.x)"
+msgstr " (Изисква се версия 0.5.x)"
+
+msgid " • python-fontconfig not found, (Requires version 0.5.x)"
+msgstr " • python-fontconfig не е намерен (изисква се версия 0.5.x)"
+
+msgid " • python-fontconfig installed, version unavailable"
+msgstr " • python-fontconfig е инсталиран, версията не е достъпна"
+
+msgid " or greater installed.) (enchant module: "
+msgstr " или по-нова.) (модул enchant: "
+
+#, python-format
+msgid ""
+" • rcs %s TBD (Passed: version %s or greater installed. If not on Microsoft "
+"Windows)"
+msgstr ""
+" • rcs %s TBD (Успешно: инсталирана е версия %s или по-нова. Ако не е под "
+"Microsoft Windows)"
+
+#, python-format
+msgid ""
+" • rcs %s TBD (Requires version %s or greater installed. If not on Microsoft "
+"Windows)"
+msgstr ""
+" • rcs %s TBD (Изисква се версия %s или по-нова. Ако не е под Microsoft "
+"Windows)"
+
+msgid "exiv2 executable not installed, can't retrieve libexiv2 version."
+msgstr ""
+"Изпълнимият файл exiv2 не е инсталиран, версията на libexiv2 не може да бъде "
+"получена."
+
+#, python-format
+msgid "GExiv2 : %s (Exiv2 library : %s)"
+msgstr "GExiv2 : %s (библиотека Exiv2 : %s)"
+
+msgid "found another font"
+msgstr "намерен е друг шрифт"
+
+msgid ""
+"For addon Networkchart, font <a href=\"https://www.fontsquirrel.com/fonts/"
+"white-rabbit\">White Rabbit</a> provides an extremely readable result.\n"
+msgstr ""
+"За добавката Networkchart шрифтът <a href=\"https://www.fontsquirrel.com/"
+"fonts/white-rabbit\">White Rabbit</a> дава изключително четлив резултат.\n"
+
+msgid "not installed"
+msgstr "не е инсталиран"
+
+msgid "     and one of either: (pydotplus: "
+msgstr "     и едно от двете: (pydotplus: "
+
+msgid ") or (pygraphviz: "
+msgstr ") или (pygraphviz: "
+
+msgid "Installed(MS-Windows)"
+msgstr "Инсталиран (MS-Windows)"
+
+msgid "Installed(Linux/Mac)"
+msgstr "Инсталиран (Linux/Mac)"
+
+msgid "not installed "
+msgstr "не е инсталиран "
+
+msgid "not found."
+msgstr "не е намерен."
+
+msgid "Standard. Passed: program installed - 32bit on 64bit Win OS."
+msgstr ""
+"Стандартно. Успешно: програмата е инсталирана – 32-битова на 64-битова ОС "
+"Windows."
+
+msgid ") (Requires the gramps addon listed under 'Plugin lib')"
+msgstr ") (Изисква добавката на Gramps, посочена в „Plugin lib“)"
+
+msgid "DBF installed"
+msgstr "DBF е инсталиран"
+
+msgid ".)(Requires version "
+msgstr ".)(Изисква се версия "
+
+msgid " installed.)(Passed: version "
+msgstr " е инсталирана.)(Успешно: версия "
+
+#, python-format
+msgid "(OpenCV facedetection: %s)"
+msgstr "(Разпознаване на лица с OpenCV: %s)"
+
+msgid " (lxml: not found. Requires version "
+msgstr " (lxml: не е намерен. Изисква се версия "
+
+msgid " • Requires: MongoDB TBD / pymongo TBD"
+msgstr " • Изисква: MongoDB TBD / pymongo TBD"
+
+#, python-format
+msgid " • Operating System: %s"
+msgstr " • Операционна система: %s"
+
+msgid ""
+"<u><b><a href=\"https://gramps-project.org/wiki/index.php?"
+"title=Gramps_5.0_Wiki_Manual_-"
+"_Command_Line#LANG.2C_LANGUAGE.2C_LC_MESSAGE.2C_LC_TIME\">Locale Settings:</"
+"a></b></u>\n"
+msgstr ""
+"<u><b><a href=\"https://gramps-project.org/wiki/index.php?"
+"title=Gramps_5.0_Wiki_Manual_-"
+"_Command_Line#LANG.2C_LANGUAGE.2C_LC_MESSAGE.2C_LC_TIME\">Настройки на "
+"локала:</a></b></u>\n"
+
+msgid "not set"
+msgstr "не е зададено"
+
+msgid "not tested"
+msgstr "не е проверено"
+
+msgid ""
+"\n"
+"Installed Locales\\Translations (If only English is listed please re-install "
+"Gramps again and make sure to select all the Translations and Dictionaries)\n"
+"\n"
+msgstr ""
+"\n"
+"Инсталирани локали\\преводи (ако е посочен само английски, инсталирайте "
+"Gramps отново и изберете всички преводи и речници)\n"
+"\n"
+
+msgid ""
+"\n"
+"Gramps Environment variables:\n"
+msgstr ""
+"\n"
+"Променливи на средата на Gramps:\n"
+
+msgid "found"
+msgstr "намерен"
+
+msgid ""
+"Sphinx is a tool that builds the Gramps development documentation and man "
+"pages\n"
+msgstr ""
+"Sphinx е инструмент, който изгражда документацията за разработчици и man "
+"страниците на Gramps\n"

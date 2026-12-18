@@ -3,8 +3,9 @@ msgstr ""
 "Project-Id-Version: GRAMPS 3.1\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-09-24 10:11-0700\n"
-"PO-Revision-Date: 2026-07-24 05:14+0000\n"
-"Last-Translator: Juan Saavedra <jcsaaver@gmail.com>\n"
+"PO-Revision-Date: 2026-12-18 12:51+0000\n"
+"Last-Translator: \"Fco. Javier F. Serrador\" "
+"<fserrador@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Spanish <https://hosted.weblate.org/projects/gramps-project/"
 "addons/es/>\n"
 "Language: es\n"
@@ -12,7 +13,63 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.8.dev0\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
+
+msgid "Context"
+msgstr "Contexto"
+
+msgid ""
+"A chart placing a person in the context of their immediate family: the "
+"couple in the centre, each partner's parents above them, their children "
+"below, and each partner's siblings in a column to their own side, eldest at "
+"the top. Click any box to re-centre the chart on that person; the name in "
+"bold marks the way back to the home person."
+msgstr ""
+"Un diagrama que sitúa a una persona en el contexto de su familia inmediata: "
+"la pareja en el centro, los padres de cada miembro encima, sus hijos debajo "
+"y los hermanos de cada miembro en una columna a su lado, con el mayor "
+"arriba. Haga clic en cualquier casilla para centrar el diagrama en esa "
+"persona; el nombre en negrita indica el camino de regreso a la persona de "
+"origen."
+
+msgid "Show the previous family"
+msgstr "Muestra la familia previa"
+
+msgid "Show the next family"
+msgstr "Muestra la familia siguiente"
+
+msgid "No person is active."
+msgstr "Ninguna persona está activa."
+
+#, python-format
+msgid "Family %(current)d of %(total)d"
+msgstr "Familia %(current)d de %(total)d"
+
+#, python-format
+msgid "family %d lies toward the home person"
+msgstr "la familia %d miente hacia la persona que está en casa"
+
+msgid "<b>Bold</b> marks the way to the home person"
+msgstr ""
+"En <b>negrita</b> se indica el camino hacia la persona que está en casa"
 
 msgid "Show siblings"
 msgstr "Mostrar hermanos"
+
+msgid "About Context View"
+msgstr "Acerca de Vista Contenido"
+
+msgid "Show tag colour"
+msgstr "Muestra color de etiqueta"
+
+msgid "Details in each box"
+msgstr "Detalles en cada casilla"
+
+msgid "Name only"
+msgstr "Solo nombre"
+
+msgid "Name and dates"
+msgstr "Nombre y fechas"
+
+msgid "Name, dates and places"
+msgstr "Nombre, fechas y lugares"

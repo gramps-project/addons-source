@@ -1,0 +1,101 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GRAMPS 3.2.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-06-02 12:49-0700\n"
+"PO-Revision-Date: 2026-12-03 09:51+0000\n"
+"Last-Translator: Vladimir Korichkov "
+"<vladimir.korichkov@users.noreply.hosted.weblate.org>\n"
+"Language-Team: Bulgarian <https://hosted.weblate.org/projects/gramps-project/"
+"addons/bg/>\n"
+"Language: bg\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2026.12.1.dev0\n"
+"X-Poedit-Language: Bulgarian\n"
+"X-Poedit-Country: BULGARIA\n"
+"X-Poedit-SourceCharset: utf-8\n"
+
+msgid "Sources and Citations Report"
+msgstr "Доклад за източници и цитати"
+
+msgid "Provides a source and Citations Report with notes"
+msgstr "Създава доклад за източници и цитати с бележки"
+
+#, python-format
+msgid "Key: %s"
+msgstr "Ключ: %s"
+
+msgid "Citations:"
+msgstr "Цитати:"
+
+#, python-format
+msgid "   Type: %s"
+msgstr "   Вид: %s"
+
+#, python-format
+msgid "   N-ID: %s"
+msgstr "   ID на бележка: %s"
+
+msgid "   Spouses: "
+msgstr "   Съпрузи: "
+
+#, python-format
+msgid "and %s "
+msgstr "и %s "
+
+msgid "Title of the Report"
+msgstr "Заглавие на доклада"
+
+msgid "Title string for the report."
+msgstr "Текст на заглавието на доклада."
+
+msgid "Subtitle of the Report"
+msgstr "Подзаглавие на доклада"
+
+msgid "Subtitle string for the report."
+msgstr "Текст на подзаглавието на доклада."
+
+msgid "researcher name"
+msgstr "име на изследователя"
+
+msgid "Select sources using a filter"
+msgstr "Избор на източници чрез филтър"
+
+msgid "Show persons"
+msgstr "Показване на лицата"
+
+msgid "Whether to show events and persons mentioned in the note"
+msgstr "Дали да се показват събитията и лицата, споменати в бележката"
+
+msgid "The style used for the title of the report."
+msgstr "Стилът, използван за заглавието на доклада."
+
+msgid "The style used for the subtitle of the report."
+msgstr "Стилът, използван за подзаглавието на доклада."
+
+msgid "The style used for the footer of the report."
+msgstr "Стилът, използван за долния колонтитул на доклада."
+
+msgid "The style used for source title."
+msgstr "Стилът, използван за заглавието на източника."
+
+msgid "The style used for source subtitle."
+msgstr "Стилът, използван за подзаглавието на източника."
+
+msgid "The style used for Source details."
+msgstr "Стилът, използван за подробностите за източника."
+
+msgid "The style used for citation title."
+msgstr "Стилът, използван за заглавието на цитата."
+
+msgid "The style used for a column title."
+msgstr "Стилът, използван за заглавие на колона."
+
+msgid "The style used for each section."
+msgstr "Стилът, използван за всеки раздел."
+
+msgid "The style used for event and person details."
+msgstr "Стилът, използван за подробностите за събитията и лицата."

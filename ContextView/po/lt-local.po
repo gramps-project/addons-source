@@ -3,8 +3,9 @@ msgstr ""
 "Project-Id-Version: lt\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-09-24 10:11-0700\n"
-"PO-Revision-Date: 2026-01-04 20:01+0000\n"
-"Last-Translator: openSUSE Lietuviškai <opensuse.lietuviu.kalba@gmail.com>\n"
+"PO-Revision-Date: 2026-12-17 11:51+0000\n"
+"Last-Translator: Tadas Masiulionis "
+"<tadasmasiulionis@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Lithuanian <https://hosted.weblate.org/projects/gramps-"
 "project/addons/lt/>\n"
 "Language: lt\n"
@@ -13,10 +14,43 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
 "(n%100<10 || n%100>=20) ? 1 : 2);\n"
-"X-Generator: Weblate 5.15.1\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 "Generated-By: pygettext.py 1.4\n"
 "X-Poedit-Language: Lithuanian\n"
 "X-Poedit-Country: LITHUANIA\n"
 
+msgid "Context"
+msgstr "Kontekstas"
+
+msgid "Show the previous family"
+msgstr "Rodyti ankstesnę šeimą"
+
+msgid "Show the next family"
+msgstr "Rodyti sekančią šeimą"
+
+msgid "No person is active."
+msgstr "Nėra aktyvaus asmens."
+
+msgid "<b>Bold</b> marks the way to the home person"
+msgstr "<b>Paryškinimas</b> žymi kelią iki pagrindinio asmens"
+
 msgid "Show siblings"
 msgstr "Rodyti brolius ir seseris"
+
+msgid "About Context View"
+msgstr "Apie konteksto rodinį"
+
+msgid "Show tag colour"
+msgstr "Rodyti gairių spalvą"
+
+msgid "Details in each box"
+msgstr "Informacija kiekviename laukelyje"
+
+msgid "Name only"
+msgstr "Tik vardas"
+
+msgid "Name and dates"
+msgstr "Vardas ir datos"
+
+msgid "Name, dates and places"
+msgstr "Vardas, datos ir vietos"

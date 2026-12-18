@@ -2,9 +2,10 @@ msgid ""
 msgstr ""
 "Project-Id-Version: GRAMPS 3.2.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-02-16 15:10-0800\n"
-"PO-Revision-Date: 2026-03-14 05:09+0000\n"
-"Last-Translator: Iskren Petkov <auto-weblate@quietlyemailme.us>\n"
+"POT-Creation-Date: 2026-06-02 12:49-0700\n"
+"PO-Revision-Date: 2026-12-03 09:51+0000\n"
+"Last-Translator: Vladimir Korichkov "
+"<vladimir.korichkov@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Bulgarian <https://hosted.weblate.org/projects/gramps-project/"
 "addons/bg/>\n"
 "Language: bg\n"
@@ -12,16 +13,52 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.17-dev\n"
+"X-Generator: Weblate 2026.12.1.dev0\n"
 "X-Poedit-Language: Bulgarian\n"
 "X-Poedit-Country: BULGARIA\n"
 "X-Poedit-SourceCharset: utf-8\n"
 
 msgid "Select filter to restrict people"
-msgstr "Създаване на филтър за ограничаване на хората"
+msgstr "Изберете филтър за ограничаване на хората"
+
+msgid "Source type"
+msgstr "Вид източник"
+
+msgid "New source"
+msgstr "Нов източник"
+
+msgid "Existing source"
+msgstr "Съществуващ източник"
+
+msgid "Select the type of source to attach"
+msgstr "Изберете вида на източника за прикачване"
+
+msgid "New Source Title"
+msgstr "Заглавие на новия източник"
+
+msgid "Text of source to attach"
+msgstr "Текст на източника за прикачване"
+
+msgid "Existing Source ID"
+msgstr "ID на съществуващия източник"
+
+msgid "ID of source to attach"
+msgstr "ID на източника за прикачване"
 
 msgid "Attach Source"
-msgstr "Прикачи източник"
+msgstr "Прикачване на източник"
 
 msgid "Processing...\n"
-msgstr "Тече обработка...\n"
+msgstr "Обработване…\n"
+
+msgid "Attaching sources...\n"
+msgstr "Прикачване на източници…\n"
+
+msgid "Attaching sources..."
+msgstr "Прикачване на източници…"
+
+msgid "Done!\n"
+msgstr "Готово!\n"
+
+msgid "Attaches a shared source to multiple objects."
+msgstr "Прикачва общ източник към множество обекти."
