@@ -31,8 +31,8 @@ plugin = register(
         "Generates documents as Typst source (.typ), with images in a folder "
         "next to it. Compile them with Typst to get a PDF."
     ),
-    version="1.0.0",
-    gramps_target_version="6.0",
+    version = '1.0.1',
+    gramps_target_version="6.1",
     status=UNSTABLE,
     fname="TypstDoc.py",
     optionclass=None,
@@ -51,8 +51,8 @@ plugin = register(
     id="typstpdfdoc",
     name=_("PDF document (Typst)"),
     description=_("Generates documents in PDF format (.pdf), typeset by Typst."),
-    version="1.0.0",
-    gramps_target_version="6.0",
+    version = '1.0.1',
+    gramps_target_version="6.1",
     status=UNSTABLE,
     fname="TypstDoc.py",
     optionclass=None,
