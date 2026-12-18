@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: GRAMPS 3.2.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-14 11:59-0800\n"
+"POT-Creation-Date: 2026-12-18 12:10-0800\n"
 "PO-Revision-Date: 2026-12-03 09:51+0000\n"
 "Last-Translator: Vladimir Korichkov "
 "<vladimir.korichkov@users.noreply.hosted.weblate.org>\n"
@@ -653,12 +653,12 @@ msgstr ""
 " 👣 Следващи стъпки:\n"
 " Добавете семейство и лице в него:\n"
 "  • Семейство може да се добави от менюто „Добавяне“\n"
-"  • Лице може да се добави с бутона „+“ (плюс) в панелите на съпрузите („"
-"Баща/партньор1“ или „Майка/партньор2“) или в раздела „Деца“.\n"
+"  • Лице може да се добави с бутона „+“ (плюс) в панелите на съпрузите "
+"(„Баща/партньор1“ или „Майка/партньор2“) или в раздела „Деца“.\n"
 "\n"
 "Или внесете хора от външен файл:\n"
-"  • Дървото може да се попълни от външен файл чрез „Внасяне…“ в менюто „"
-"Родословни дървета“."
+"  • Дървото може да се попълни от външен файл чрез „Внасяне…“ в менюто "
+"„Родословни дървета“."
 
 #: Betawhatsnext/Betawhatsnext.py:254
 msgid ""
@@ -742,8 +742,8 @@ msgstr "Родителското семейство е неизвестно."
 msgid ""
 "\"Add New/Existing Parents\" from the Edit menu of the Relationships view."
 msgstr ""
-"„Добавяне на нови/съществуващи родители“ от менюто „Редактиране“ в изгледа „"
-"Роднински връзки“."
+"„Добавяне на нови/съществуващи родители“ от менюто „Редактиране“ в изгледа "
+"„Роднински връзки“."
 
 #: BiographyQuickview/BiographyQuickview.gpr.py:10
 msgid "Biography"
@@ -910,8 +910,8 @@ msgstr "Премахване на добавените преди това съ�
 msgid ""
 "Remove calculated events, notes, and source; occurs immediately on Execute"
 msgstr ""
-"Премахва изчислените събития, бележки и източник; изпълнява се веднага при „"
-"Изпълнение“"
+"Премахва изчислените събития, бележки и източник; изпълнява се веднага при "
+"„Изпълнение“"
 
 #: CalculateEstimatedDates/CalculateEstimatedDates.py:108
 msgid "Do not add birth events"
@@ -1312,6 +1312,106 @@ msgstr "Промяна на заглавията на местата"
 #: CheckPlaceTitles/checkplacetitles.py:224
 msgid "Place titles"
 msgstr "Заглавия на местата"
+
+#: CircleTreeView/CircleTreeView.gpr.py:30
+#, fuzzy
+#| msgid "Family Tree file"
+msgid "Circle Tree View"
+msgstr "Файл с родословно дърво"
+
+#: CircleTreeView/CircleTreeView.gpr.py:33
+msgid ""
+"Descendant tree with circular nodes, spouse infinity mark, auto generation "
+"depth (max 6), SVG/PNG export"
+msgstr ""
+
+#: CircleTreeView/circletreeview.py:780 CircleTreeView/circletreeview.py:1161
+msgid "Circle Tree"
+msgstr ""
+
+#: CircleTreeView/circletreeview.py:821 PDFForms/generatepdfform.py:200
+msgid "Generations:"
+msgstr "Поколения:"
+
+#: CircleTreeView/circletreeview.py:824
+msgid "Auto (<=6)"
+msgstr ""
+
+#: CircleTreeView/circletreeview.py:830
+msgid "Unlimited"
+msgstr ""
+
+#: CircleTreeView/circletreeview.py:839
+#, fuzzy
+#| msgid "Export notes"
+msgid "Export PNG"
+msgstr "Изнасяне на бележките"
+
+#: CircleTreeView/circletreeview.py:842
+#, fuzzy
+#| msgid "Export View as SVG"
+msgid "Export SVG"
+msgstr "Изнасяне на изгледа като SVG"
+
+#: CircleTreeView/circletreeview.py:848
+#: LifeLineChartView/_dummy_translation_string_po.py:45
+#: LifeLineChartView/_dummy_translation_string_po.py:65
+msgid "Center"
+msgstr "Център"
+
+#: CircleTreeView/circletreeview.py:849
+msgid "Move the chart back to the middle"
+msgstr ""
+
+#: CircleTreeView/circletreeview.py:869
+#, fuzzy
+#| msgid "MongoDB Database"
+msgid "No database"
+msgstr "База данни MongoDB"
+
+#: CircleTreeView/circletreeview.py:886
+#, fuzzy
+#| msgid "Select tags for person"
+msgid "Select a person"
+msgstr "Избор на етикети за лицето"
+
+#: CircleTreeView/circletreeview.py:899 DynamicWeb/dynamicweb.py:3167
+msgid "all"
+msgstr "всички"
+
+#: CircleTreeView/circletreeview.py:912
+#, python-format
+msgid "People: %(s)d / %(t)d · gen: %(g)s · %(w)d×%(h)d"
+msgstr ""
+
+#: CircleTreeView/circletreeview.py:1047
+#, fuzzy, python-format
+#| msgid "Export notes"
+msgid "Export %s"
+msgstr "Изнасяне на бележките"
+
+#: CircleTreeView/circletreeview.py:1071
+#: GedcomExtensions/GedcomExtensions.py:261
+msgid "Export failed"
+msgstr "Неуспешно изнасяне"
+
+#: CircleTreeView/circletreeview.py:1145
+#, fuzzy
+#| msgid "Show death label"
+msgid "Show dates in labels"
+msgstr "Показване на надпис за смърт"
+
+#: CircleTreeView/circletreeview.py:1151
+#, fuzzy
+#| msgid "Patronymic names:"
+msgid "Strip patronymics in labels"
+msgstr "Бащини имена:"
+
+#: CircleTreeView/circletreeview.py:1157
+#, fuzzy
+#| msgid "Show places"
+msgid "Show spouses"
+msgstr "Показване на местата"
 
 #: CiteEnhanced/citeenhanced.gpr.py:33
 msgid "Enhanced"
@@ -2159,7 +2259,6 @@ msgid "Abandon"
 msgstr "Отказ"
 
 #: DataEntryGramplet/DataEntryGramplet.py:97
-#: GWizardFileMerge/gwizardmergedialog.py:537
 msgid "New person"
 msgstr "Ново лице"
 
@@ -4769,10 +4868,6 @@ msgstr "Увеличаване на мащаба"
 msgid "Zoom out"
 msgstr "Намаляване на мащаба"
 
-#: DynamicWeb/dynamicweb.py:3167
-msgid "all"
-msgstr "всички"
-
 #: DynamicWeb/dynamicweb.py:3580
 #, python-format
 msgid "Copying error: %(error)s"
@@ -4851,8 +4946,8 @@ msgstr ""
 "__NB_REPOSITORIES__ се заменя с броя на хранилищата.\n"
 "__NB_PLACES__ се заменя с броя на местата.\n"
 "__MEDIA_<gid>__ се заменя с медийния обект с Gramps ID <gid>.\n"
-"__THUMB_<gid>__ се заменя с миниатюрата на медийния обект с Gramps ID <gid>"
-".\n"
+"__THUMB_<gid>__ се заменя с миниатюрата на медийния обект с Gramps ID "
+"<gid>.\n"
 "__EXPORT_DATE__ се заменя с текущата дата.\n"
 "__GRAMPS_VERSION__ се заменя с версията на Gramps.\n"
 "__GRAMPS_HOMEPAGE__ се заменя с връзка към началната страница на Gramps.\n"
@@ -5560,14 +5655,14 @@ msgstr "Невалидни дата/час"
 #: EditExifMetadata/editexifmetadata.py:1126
 msgid "Invalid latitude (syntax: 18°9′48.21″S, -18.2412 or -18:9:48.21)"
 msgstr ""
-"Невалидна географска ширина (синтаксис: 18°9′48.21″S, -18.2412 или -"
-"18:9:48.21)"
+"Невалидна географска ширина (синтаксис: 18°9′48.21″S, -18.2412 или "
+"-18:9:48.21)"
 
 #: EditExifMetadata/editexifmetadata.py:1131
 msgid "Invalid longitude (syntax: 18°9′48.21″E, -18.2412 or -18:9:48.21)"
 msgstr ""
-"Невалидна географска дължина (синтаксис: 18°9′48.21″E, -18.2412 или -"
-"18:9:48.21)"
+"Невалидна географска дължина (синтаксис: 18°9′48.21″E, -18.2412 или "
+"-18:9:48.21)"
 
 #: EditExifMetadata/editexifmetadata.py:1140
 msgid ""
@@ -5670,8 +5765,8 @@ msgid ""
 "<Filter>."
 msgstr ""
 "Съвпада с хората, достижими от <лице> (рекурсивно обхождане на всички "
-"родители и деца в свързаните семейства), като се спира при лицата от <филтър>"
-"."
+"родители и деца в свързаните семейства), като се спира при лицата от "
+"<филтър>."
 
 #: ExcludeSubtreeFilter/excludesubtree.py:121
 #: FilterRules/isrelatedwithfiltermatch.py:80
@@ -5726,7 +5821,8 @@ msgstr "Включване на потомците на централното �
 msgid ""
 "Whether to display the children and full descending lines of the center "
 "person"
-msgstr "Дали да се показват децата и всички низходящи линии на централното лице"
+msgstr ""
+"Дали да се показват децата и всички низходящи линии на централното лице"
 
 #: ExpandedAncestorTree/ExpandedAncestorTree.py:1190
 msgid "Include siblings of ancestors"
@@ -6068,8 +6164,8 @@ msgid ""
 "Done. _UID added: %(uid_count)d, marriage events added: %(marriage_count)d\n"
 msgstr ""
 "\n"
-"Готово. Добавени _UID: %(uid_count)d, добавени събития „Брак“: %"
-"(marriage_count)d\n"
+"Готово. Добавени _UID: %(uid_count)d, добавени събития „Брак“: "
+"%(marriage_count)d\n"
 
 #: FamilyRelationshipTool/FamilyRelationshipTool.gpr.py:25
 #: FamilyRelationshipTool/FamilyRelationshipTool.py:88
@@ -6707,7 +6803,8 @@ msgstr "Хора, свързани с <филтър>"
 #: FilterRules/isrelatedwithfiltermatch.gpr.py:29
 #: FilterRules/isrelatedwithfiltermatch.py:68
 msgid "Matches people who are related to anybody matched by a person filter"
-msgstr "Съвпада с хората, които са роднини на някого, съвпадащ с филтър за лица"
+msgstr ""
+"Съвпада с хората, които са роднини на някого, съвпадащ с филтър за лица"
 
 #: FilterRules/matcheventfilterrole.gpr.py:7
 msgid "People from event with role"
@@ -12195,7 +12292,8 @@ msgstr "Бушели праскови през 1879"
 
 #: Form/form_us.xml.h:591
 msgid "Total value of Orchard Products Sold or Consumed in 1879"
-msgstr "Обща стойност на овощните продукти, продадени или консумирани през 1879"
+msgstr ""
+"Обща стойност на овощните продукти, продадени или консумирани през 1879"
 
 #: Form/form_us.xml.h:592
 msgid "Acres Nurseries"
@@ -12621,7 +12719,8 @@ msgstr "Има работа?"
 
 #: Form/form_us.xml.h:860
 msgid "housework (H), school (S), unable to work (U) or other (Ot)"
-msgstr "домакинска работа (H), училище (S), неработоспособен (U) или друго (Ot)"
+msgstr ""
+"домакинска работа (H), училище (S), неработоспособен (U) или друго (Ot)"
 
 #: Form/form_us.xml.h:861
 msgid "# hours worked during week March 24-30, 1940"
@@ -15359,8 +15458,8 @@ msgstr "Раса/цвят на кожата"
 msgid ""
 "STOP! If you want this record to be attached to the Parents move to Father."
 msgstr ""
-"СТОП! Ако искате този запис да бъде свързан с родителите, преминете към „Баща"
-"“."
+"СТОП! Ако искате този запис да бъде свързан с родителите, преминете към "
+"„Баща“."
 
 #: Form/form_us.xml.h:2381
 msgid "Mother (Maiden Name)"
@@ -16187,368 +16286,6 @@ msgstr ""
 "Намира обектите, за които зададеният израз where на езика за заявки към "
 "обекти на Gramps (GOQL) е истина"
 
-#: GWizardFileMerge/GWizardFileMerge.gpr.py:19
-msgid "GWizard File Merge"
-msgstr "Сливане на файлове с GWizard"
-
-#: GWizardFileMerge/GWizardFileMerge.gpr.py:21
-msgid ""
-"Family Tree Processing Tool to compare another genealogy file (GEDCOM, "
-"Gramps XML, ...) side-by-side with the open Family Tree and merge selected "
-"differences person by person."
-msgstr ""
-"Инструмент за обработка на родословно дърво, който сравнява друг "
-"генеалогичен файл (GEDCOM, Gramps XML, …) редом с отвореното родословно "
-"дърво и слива избраните разлики лице по лице."
-
-#: GWizardFileMerge/gwizard.py:120
-msgid "Configure Connection"
-msgstr "Настройване на връзката"
-
-#: GWizardFileMerge/gwizard.py:121
-msgid "Load Data"
-msgstr "Зареждане на данните"
-
-#: GWizardFileMerge/gwizard.py:122
-msgid "Find Matching Persons"
-msgstr "Търсене на съвпадащи лица"
-
-#: GWizardFileMerge/gwizard.py:123
-msgid "Compare Differences"
-msgstr "Сравняване на разликите"
-
-#: GWizardFileMerge/gwizard.py:124
-msgid "Apply Changes"
-msgstr "Прилагане на промените"
-
-#: GWizardFileMerge/gwizard.py:137
-msgid "Configure file path or authenticate with online service."
-msgstr "Задайте пътя до файла или се удостоверете пред онлайн услугата."
-
-#: GWizardFileMerge/gwizard.py:138
-msgid "Load/parse the external genealogy data into memory."
-msgstr "Зареждане и разчитане на външните генеалогични данни в паметта."
-
-#: GWizardFileMerge/gwizard.py:139
-msgid "Search for potential matches in your database."
-msgstr "Търсене на възможни съвпадения във вашата база данни."
-
-#: GWizardFileMerge/gwizard.py:140
-msgid "Compare fields side-by-side between the source and target."
-msgstr "Сравняване на полетата редом между източника и целта."
-
-#: GWizardFileMerge/gwizard.py:141
-msgid "Merge selected changes or add new records to the database."
-msgstr ""
-"Сливане на избраните промени или добавяне на нови записи в базата данни."
-
-#: GWizardFileMerge/gwizardcompare.py:167
-#: GWizardFileMerge/gwizardcompare.py:187
-msgid "GWizard Compare"
-msgstr "Сравнение с GWizard"
-
-#: GWizardFileMerge/gwizardcompare.py:173
-msgid "No source database available for comparison"
-msgstr "Няма изходна база данни за сравнение"
-
-#: GWizardFileMerge/gwizardcompare.py:208
-#: GWizardFileMerge/gwizardmergedialog.py:586
-msgid "Incoming GEDCOM"
-msgstr "Входящ GEDCOM"
-
-#: GWizardFileMerge/gwizardcompare.py:213
-#: GWizardFileMerge/gwizardmergedialog.py:593
-#, python-format
-msgid "Incoming GEDCOM: %s"
-msgstr "Входящ GEDCOM: %s"
-
-#: GWizardFileMerge/gwizardcompare.py:215
-#: GWizardFileMerge/gwizardmergedialog.py:597
-#, python-format
-msgid "Current Family Tree: %s"
-msgstr "Текущо родословно дърво: %s"
-
-#: GWizardFileMerge/gwizardcompare.py:426
-msgid "Populate Failed"
-msgstr "Неуспешно попълване"
-
-#: GWizardFileMerge/gwizardcompare.py:876
-msgid "Merge..."
-msgstr "Сливане…"
-
-#: GWizardFileMerge/gwizardcompare.py:878
-msgid "Open the field-by-field merge dialog for the selected pair"
-msgstr "Отваряне на прозореца за сливане поле по поле за избраната двойка"
-
-#: GWizardFileMerge/gwizardcompare.py:883
-#: GWizardFileMerge/gwizardcompare.py:1224
-msgid "Add as New..."
-msgstr "Добавяне като ново…"
-
-#: GWizardFileMerge/gwizardcompare.py:885
-#: GWizardFileMerge/gwizardcompare.py:1226
-msgid "Add the selected incoming person as a new person"
-msgstr "Добавяне на избраното входящо лице като ново лице"
-
-#: GWizardFileMerge/gwizardcompare.py:926
-msgid "Record"
-msgstr "Запис"
-
-#: GWizardFileMerge/gwizardcompare.py:932
-msgid "Born"
-msgstr "Роден/а"
-
-#: GWizardFileMerge/gwizardcompare.py:933
-msgid "Died"
-msgstr "Починал/а"
-
-#: GWizardFileMerge/gwizardcompare.py:975
-#: GWizardFileMerge/gwizardmergedialog.py:740
-msgid "Individual Details"
-msgstr "Лични данни"
-
-#: GWizardFileMerge/gwizardcompare.py:976
-#: GWizardFileMerge/gwizardmergedialog.py:813
-msgid "Family Relations"
-msgstr "Семейни връзки"
-
-#: GWizardFileMerge/gwizardcompare.py:978
-#: GWizardFileMerge/gwizardmergedialog.py:859
-msgid "Events & Other Records"
-msgstr "Събития и други записи"
-
-#: GWizardFileMerge/gwizardcompare.py:1216
-msgid "Not a Match"
-msgstr "Не съвпада"
-
-#: GWizardFileMerge/gwizardcompare.py:1219
-msgid ""
-"These are different people: unpair them so the incoming person can be added "
-"as new"
-msgstr ""
-"Това са различни хора: разделете двойката, за да може входящото лице да бъде "
-"добавено като ново"
-
-#: GWizardFileMerge/gwizardcompare.py:1232
-#, python-format
-msgid "Differences: %d of %d"
-msgstr "Разлики: %d от %d"
-
-#: GWizardFileMerge/gwizardcompare.py:1484
-msgid "(none)"
-msgstr "(няма)"
-
-#: GWizardFileMerge/gwizardcompare.py:1648
-#, python-format
-msgid "Gender: %s"
-msgstr "Пол: %s"
-
-#: GWizardFileMerge/gwizardcompare.py:1650
-#, python-format
-msgid "ID: %s"
-msgstr "ID: %s"
-
-#: GWizardFileMerge/gwizardcompare.py:1677
-#, python-format
-msgid "FamilySearch: %s"
-msgstr "FamilySearch: %s"
-
-#: GWizardFileMerge/gwizardcompare.py:1751
-#: GWizardFileMerge/gwizardcompare.py:1768
-#: GWizardFileMerge/gwizardmergedialog.py:451 HistContext/HistContext.py:407
-#, fuzzy, python-format
-#| msgid "Added %d events."
-msgid "%s: %s"
-msgstr "Добавени %d събития."
-
-#: GWizardFileMerge/gwizardcompare.py:2008
-msgid "Add as New failed"
-msgstr "Неуспешно добавяне като ново"
-
-#: GWizardFileMerge/gwizardgedcom.py:351
-#: GWizardFileMerge/gwizardmergedialog.py:745
-msgid "Given Name"
-msgstr "Собствено име"
-
-#: GWizardFileMerge/gwizardgedcom.py:377
-#: GWizardFileMerge/gwizardmergedialog.py:761
-msgid "Surname Prefix"
-msgstr "Представка на фамилията"
-
-#: GWizardFileMerge/gwizardgedcom.py:1068
-msgid "GWizard Data Merge"
-msgstr "Сливане на данни с GWizard"
-
-#: GWizardFileMerge/gwizardlauncher.py:113
-msgid "Genealogy files"
-msgstr "Генеалогични файлове"
-
-#: GWizardFileMerge/gwizardlauncher.py:129
-msgid "Select File to Compare"
-msgstr "Избор на файл за сравнение"
-
-#: GWizardFileMerge/gwizardlauncher.py:158
-msgid "The selected file is missing."
-msgstr "Избраният файл липсва."
-
-#: GWizardFileMerge/gwizardlauncher.py:161
-msgid "Could not read the selected file."
-msgstr "Избраният файл не може да бъде прочетен."
-
-#: GWizardFileMerge/gwizardlauncher.py:201
-msgid "Loading Data Merge"
-msgstr "Зареждане на сливането на данни"
-
-#: GWizardFileMerge/gwizardlauncher.py:202
-#: GWizardFileMerge/gwizardlauncher.py:206
-msgid "Reading the selected file..."
-msgstr "Четене на избрания файл…"
-
-#: GWizardFileMerge/gwizardlauncher.py:214
-msgid "Load Failed"
-msgstr "Неуспешно зареждане"
-
-#: GWizardFileMerge/gwizardlauncher.py:216
-msgid "Building the comparison window..."
-msgstr "Изграждане на прозореца за сравнение…"
-
-#: GWizardFileMerge/gwizardmergedialog.py:256
-msgid "Untitled source"
-msgstr "Източник без заглавие"
-
-#: GWizardFileMerge/gwizardmergedialog.py:265
-#, python-format
-msgid "page %s"
-msgstr "страница %s"
-
-#: GWizardFileMerge/gwizardmergedialog.py:287
-#, python-format
-msgid "via %s"
-msgstr "чрез %s"
-
-#: GWizardFileMerge/gwizardmergedialog.py:315
-#: GWizardFileMerge/gwizardmergedialog.py:327
-#: LifeLineChartView/_dummy_translation_string_po.py:98
-msgid "none"
-msgstr "няма"
-
-#: GWizardFileMerge/gwizardmergedialog.py:327
-#, python-format
-msgid "Sources: %s"
-msgstr "Източници: %s"
-
-#: GWizardFileMerge/gwizardmergedialog.py:377
-msgid "GWizard Merge"
-msgstr "Сливане с GWizard"
-
-#: GWizardFileMerge/gwizardmergedialog.py:385
-msgid "No source database available for merge"
-msgstr "Няма изходна база данни за сливане"
-
-#: GWizardFileMerge/gwizardmergedialog.py:394
-#, python-format
-msgid "Source person no longer exists: %s"
-msgstr "Изходното лице вече не съществува: %s"
-
-#: GWizardFileMerge/gwizardmergedialog.py:400
-#, python-format
-msgid "Target person no longer exists: %s"
-msgstr "Целевото лице вече не съществува: %s"
-
-#: GWizardFileMerge/gwizardmergedialog.py:531
-msgid "→"
-msgstr ""
-
-#: GWizardFileMerge/gwizardmergedialog.py:599
-msgid "Current Family Tree"
-msgstr "Текущо родословно дърво"
-
-#: GWizardFileMerge/gwizardmergedialog.py:767
-msgid "Name Sources"
-msgstr "Източници на името"
-
-#: GWizardFileMerge/gwizardmergedialog.py:807
-msgid "Person Sources"
-msgstr "Източници на лицето"
-
-#: GWizardFileMerge/gwizardmergedialog.py:1093
-msgid "=>"
-msgstr ""
-
-#: GWizardFileMerge/gwizardmergedialog.py:1094
-#, python-format
-msgid "Move %s to current family tree"
-msgstr "Преместване на %s в текущото родословно дърво"
-
-#: GWizardFileMerge/gwizardmergedialog.py:1102
-msgid "✓"
-msgstr ""
-
-#: GWizardFileMerge/gwizardmergedialog.py:1286
-#, python-format
-msgid "%d Citations"
-msgstr "Цитати: %d"
-
-#: GWizardFileMerge/gwizardmergedialog.py:1288
-#, python-format
-msgid "%d Sources"
-msgstr "Източници: %d"
-
-#: GWizardFileMerge/gwizardmergedialog.py:1290
-#, python-format
-msgid "%d Notes"
-msgstr "Бележки: %d"
-
-#: GWizardFileMerge/gwizardmergedialog.py:1292
-#, python-format
-msgid "%d Media Records"
-msgstr "Медийни записи: %d"
-
-#: GWizardFileMerge/gwizardmergedialog.py:1294
-#, python-format
-msgid "%d Repositories"
-msgstr "Хранилища: %d"
-
-#: GWizardFileMerge/gwizardmergedialog.py:1297
-#, python-format
-msgid ""
-"The data being merged contains references to external objects that do not "
-"exist in your family tree:\n"
-"\n"
-"%s\n"
-"\n"
-"To prevent broken links, these missing references must be imported along "
-"with your selected details. Do you confirm importing these missing "
-"references?"
-msgstr ""
-"Сливаните данни съдържат препратки към външни обекти, които не съществуват "
-"във вашето родословно дърво:\n"
-"\n"
-"%s\n"
-"\n"
-"За да се избегнат прекъснати връзки, тези липсващи препратки трябва да бъдат "
-"внесени заедно с избраните от вас данни. Потвърждавате ли внасянето на "
-"липсващите препратки?"
-
-#: GWizardFileMerge/gwizardmergedialog.py:1310
-#, python-format
-msgid ""
-"%d source already in your family tree will be reused (matched by title, "
-"author and publication info)."
-msgid_plural ""
-"%d sources already in your family tree will be reused (matched by title, "
-"author and publication info)."
-msgstr[0] ""
-"%d източник, който вече е във вашето родословно дърво, ще бъде използван "
-"повторно (съпоставен по заглавие, автор и данни за публикацията)."
-msgstr[1] ""
-"%d източника, които вече са във вашето родословно дърво, ще бъдат използвани "
-"повторно (съпоставени по заглавие, автор и данни за публикацията)."
-
-#: GWizardFileMerge/gwizardmergedialog.py:1324
-msgid "Confirm Importing Missing References"
-msgstr "Потвърждаване на внасянето на липсващите препратки"
-
 #: GedcomExtensions/GedcomExtensions.gpr.py:32
 msgid "Export GEDCOM Extensions (GED2)"
 msgstr "Изнасяне с разширения на GEDCOM (GED2)"
@@ -16594,10 +16331,6 @@ msgstr "Пренебрегване на бащиното име"
 #: GedcomExtensions/GedcomExtensions.py:208
 msgid "Type of surname:"
 msgstr "Вид на фамилията:"
-
-#: GedcomExtensions/GedcomExtensions.py:261
-msgid "Export failed"
-msgstr "Неуспешно изнасяне"
 
 #: GenealogyTree/gt_ancestor.py:170 GenealogyTree/gt_descendant.py:187
 #: GenealogyTree/gt_grandparent.py:231 GenealogyTree/gt_sandclock.py:269
@@ -16667,8 +16400,8 @@ msgid ""
 "off the rendered page."
 msgstr ""
 "Използване на шаблона 'database pole reduced' на genealogytree, който побира "
-"повече поколения на страница. Полезно за големи дървета тип „пясъчен часовник"
-"“, които иначе излизат извън страницата."
+"повече поколения на страница. Полезно за големи дървета тип „пясъчен "
+"часовник“, които иначе излизат извън страницата."
 
 #: GenealogyTree/treeplugins.gpr.py:31
 msgid "Ancestor tree using LaTeX genealogytree"
@@ -17122,7 +16855,8 @@ msgstr ""
 
 #: GrampsChat/GrampsChat.gpr.py:5
 msgid "AI Chatbot Gramplet (requires connecting to an LLM service)"
-msgstr "Грамплет с чатбот с изкуствен интелект (изисква връзка с услуга за LLM)"
+msgstr ""
+"Грамплет с чатбот с изкуствен интелект (изисква връзка с услуга за LLM)"
 
 #: GrampsWebApiDb/grampswebapidb.gpr.py:24
 msgid "GrampsWebApiDb"
@@ -17558,8 +17292,8 @@ msgid ""
 "This server runs Gramps Web API %(found)s, but synchronization needs "
 "%(needed)s or newer. Please update the server."
 msgstr ""
-"Този сървър работи с Gramps Web API %(found)s, но синхронизацията изисква %"
-"(needed)s или по-нова версия. Обновете сървъра."
+"Този сървър работи с Gramps Web API %(found)s, но синхронизацията изисква "
+"%(needed)s или по-нова версия. Обновете сървъра."
 
 #: GrampsWebSync/presentation.py:239
 #, python-format
@@ -17759,7 +17493,8 @@ msgstr[1] "Прехвърляне и на %(total)s медийни файла (%
 msgid "%s media file is missing on both sides and cannot be transferred."
 msgid_plural ""
 "%s media files are missing on both sides and cannot be transferred."
-msgstr[0] "%s медиен файл липсва и от двете страни и не може да бъде прехвърлен."
+msgstr[0] ""
+"%s медиен файл липсва и от двете страни и не може да бъде прехвърлен."
 msgstr[1] ""
 "%s медийни файла липсват и от двете страни и не могат да бъдат прехвърлени."
 
@@ -18010,8 +17745,8 @@ msgid ""
 "the Table tab's contents."
 msgstr ""
 "Създава прост табличен доклад — ID, име, пол, година на раждане — за всяко "
-"лице. След изпълнението използвайте „Данни > Запазване като CSV“ или „"
-"Копиране в буфера“, за да изнесете съдържанието на раздела „Таблица“."
+"лице. След изпълнението използвайте „Данни > Запазване като CSV“ или "
+"„Копиране в буфера“, за да изнесете съдържанието на раздела „Таблица“."
 
 #: GrampyScript/script_descriptions.py:99
 msgid "Active Person Summary"
@@ -18034,8 +17769,9 @@ msgid ""
 "List just the people currently selected (highlighted) in the People view. "
 "Select some rows in the People view before running this script."
 msgstr ""
-"Изброява само лицата, които в момента са избрани (маркирани) в изгледа „Хора"
-"“. Преди да изпълните този скрипт, изберете няколко реда в изгледа „Хора“."
+"Изброява само лицата, които в момента са избрани (маркирани) в изгледа "
+"„Хора“. Преди да изпълните този скрипт, изберете няколко реда в изгледа "
+"„Хора“."
 
 #: GrampyScript/script_descriptions.py:114
 msgid "Find People Missing A Birth Date"
@@ -18280,7 +18016,8 @@ msgstr "Първо лицата с отметки"
 
 #: GraphView/graphview.py:959
 msgid "Show bookmarked persons first in search result list."
-msgstr "Показване първо на лицата с отметки в списъка с резултати от търсенето."
+msgstr ""
+"Показване първо на лицата с отметки в списъка с резултати от търсенето."
 
 #: GraphView/graphview.py:992
 msgid "Select a dot file name"
@@ -18820,6 +18557,12 @@ msgstr "Невалидна дата "
 #: HistContext/HistContext.py:359
 msgid " in line: "
 msgstr " на ред: "
+
+#: HistContext/HistContext.py:407
+#, fuzzy, python-format
+#| msgid "Added %d events."
+msgid "%s: %s"
+msgstr "Добавени %d събития."
 
 #: HistContext/HistContext.py:445
 msgid ""
@@ -19433,7 +19176,8 @@ msgstr "Относителна дебелина на линията"
 msgid ""
 "The line thickness of an individual is given relatively to the horizontal "
 "step size."
-msgstr "Дебелината на линията на лицето се задава спрямо хоризонталната стъпка."
+msgstr ""
+"Дебелината на линията на лицето се задава спрямо хоризонталната стъпка."
 
 #: LifeLineChartView/_dummy_translation_string_po.py:23
 msgid "Horizontal step size"
@@ -19529,11 +19273,6 @@ msgstr "Подравняване на надписа за раждане"
 #: LifeLineChartView/_dummy_translation_string_po.py:43
 msgid "Text alignment of the birth label."
 msgstr "Подравняване на текста на надписа за раждане."
-
-#: LifeLineChartView/_dummy_translation_string_po.py:45
-#: LifeLineChartView/_dummy_translation_string_po.py:65
-msgid "Center"
-msgstr "Център"
 
 #: LifeLineChartView/_dummy_translation_string_po.py:48
 msgid "Show death label"
@@ -19712,6 +19451,10 @@ msgstr "Дебелина на линиите"
 #: LifeLineChartView/_dummy_translation_string_po.py:97
 msgid "The line width can be configured."
 msgstr "Дебелината на линиите може да се настройва."
+
+#: LifeLineChartView/_dummy_translation_string_po.py:98
+msgid "none"
+msgstr "няма"
 
 #: LifeLineChartView/_dummy_translation_string_po.py:99
 msgid "Show pedigree collapse"
@@ -20035,8 +19778,8 @@ msgid ""
 "You have to select a custom note or uncheck the option 'include custom note' "
 "to generate this report."
 msgstr ""
-"Трябва да изберете бележка по избор или да махнете отметката от опцията „"
-"Включване на бележка по избор“, за да създадете този доклад."
+"Трябва да изберете бележка по избор или да махнете отметката от опцията "
+"„Включване на бележка по избор“, за да създадете този доклад."
 
 #: MediaReport/media_report.py:125
 msgid "This report only supports PDF as output file format."
@@ -20106,7 +19849,8 @@ msgstr "Височина на медията"
 #: MediaReport/media_report.py:458
 #, no-python-format
 msgid "Maximum media height in % of available page height."
-msgstr "Максимална височина на медията в % от наличната височина на страницата."
+msgstr ""
+"Максимална височина на медията в % от наличната височина на страницата."
 
 #: MediaVerify/MediaVerify.gpr.py:31
 msgid "Media Verify"
@@ -20306,7 +20050,8 @@ msgstr "Не е избрано активно лице."
 #: NameSuite/name_processor/views/gramplet.py:50
 msgid ""
 "Patronymic inference can't be inferred for non-binary or unknown genders."
-msgstr "Бащиното име не може да бъде изведено при небинарен или неизвестен пол."
+msgstr ""
+"Бащиното име не може да бъде изведено при небинарен или неизвестен пол."
 
 #: NameSuite/name_processor/views/gramplet.py:53
 msgid "Individual already has a recorded patronymic."
@@ -21278,10 +21023,6 @@ msgstr ""
 "(Редовете засягат само раздели с много редове, като например списъците на "
 "домакинствата при преброяване.)"
 
-#: PDFForms/generatepdfform.py:200
-msgid "Generations:"
-msgstr "Поколения:"
-
 #: PDFForms/generatepdfform.py:213
 msgid "Includes subject plus up to 5 ancestor generations (2–32 people)."
 msgstr "Включва основното лице и до 5 поколения предци (2–32 души)."
@@ -21873,7 +21614,8 @@ msgstr "Какъв е видът на това място. Напр. „Стра
 
 #: PlaceCleanup/placecleanup.glade:133
 msgid "Check this box if you want to keep the original Postal code."
-msgstr "Отметнете това поле, ако искате да запазите първоначалния пощенски код."
+msgstr ""
+"Отметнете това поле, ако искате да запазите първоначалния пощенски код."
 
 #: PlaceCleanup/placecleanup.glade:148
 msgid "Check this box if you want to keep the original Place Type."
@@ -22416,7 +22158,8 @@ msgstr "Начало на заглавието [, Населено място] [
 
 #: PlaceCompletion/PlaceCompletion.py:1156
 msgid "TitleStart [, City] [, County] [, State] [, Country]"
-msgstr "Начало на заглавието [, Населено място] [, Окръг] [, Област] [, Страна]"
+msgstr ""
+"Начало на заглавието [, Населено място] [, Окръг] [, Област] [, Страна]"
 
 #: PlaceCompletion/PlaceCompletion.py:1158
 msgid "TitleStart [, City] [, Zip] [, County] [, State] [, Country]"
@@ -22952,8 +22695,8 @@ msgid ""
 "psycopg3 version %(installed)s is too old. Version %(required)s or newer is "
 "required."
 msgstr ""
-"Версия %(installed)s на psycopg3 е твърде стара. Необходима е версия %"
-"(required)s или по-нова."
+"Версия %(installed)s на psycopg3 е твърде стара. Необходима е версия "
+"%(required)s или по-нова."
 
 #: PostgreSQLEnhanced/postgresqlenhanced.py:212
 msgid "Database Backend"
@@ -23186,12 +22929,12 @@ msgid ""
 "Assistant in order to export all data.</i>\n"
 "\n"
 msgstr ""
-"<i><a href=\"https://gramps-project.org/wiki/"
-"index.php?title=How_to_make_a_backup\">Резервно копие в Gramps XML</a> В по-"
-"новите версии на Gramps ще намерите „Създаване на резервно копие…“ в менюто „"
-"Родословно дърво“; иначе използвайте „Изнасяне…“ в същото меню, но изключете "
-"опциите за поверителност в помощника за изнасяне, за да изнесете всички "
-"данни.</i>\n"
+"<i><a href=\"https://gramps-project.org/wiki/index.php?"
+"title=How_to_make_a_backup\">Резервно копие в Gramps XML</a> В по-новите "
+"версии на Gramps ще намерите „Създаване на резервно копие…“ в менюто "
+"„Родословно дърво“; иначе използвайте „Изнасяне…“ в същото меню, но "
+"изключете опциите за поверителност в помощника за изнасяне, за да изнесете "
+"всички данни.</i>\n"
 "\n"
 
 #: PrerequisitesCheckerGramplet/PrerequisitesCheckerGramplet.py:336
@@ -23513,8 +23256,8 @@ msgid ""
 "_Command_Line#LANG.2C_LANGUAGE.2C_LC_MESSAGE.2C_LC_TIME\">Locale Settings:</"
 "a></b></u>\n"
 msgstr ""
-"<u><b><a href=\"https://gramps-project.org/wiki/"
-"index.php?title=Gramps_5.0_Wiki_Manual_-"
+"<u><b><a href=\"https://gramps-project.org/wiki/index.php?"
+"title=Gramps_5.0_Wiki_Manual_-"
 "_Command_Line#LANG.2C_LANGUAGE.2C_LC_MESSAGE.2C_LC_TIME\">Настройки на "
 "локала:</a></b></u>\n"
 
@@ -23650,8 +23393,8 @@ msgid ""
 "You have %(filter)d filtered people, %(count)d people shown on the tree and "
 "%(total)d people in your database."
 msgstr ""
-"Имате %(filter)d филтрирани лица, %(count)d лица, показани в дървото, и %"
-"(total)d лица в базата данни."
+"Имате %(filter)d филтрирани лица, %(count)d лица, показани в дървото, и "
+"%(total)d лица в базата данни."
 
 #: QuiltView/QuiltView.py:662
 msgid "Loading individuals"
@@ -24152,8 +23895,8 @@ msgid ""
 msgstr ""
 "Тази добавка кара Gramps да се стартира отново в същия изглед и на същия "
 "обект, при които е бил затворен.  Тя не добавя нови менюта или грамплети, но "
-"позволява последните шест посетени обекта да бъдат намерени чрез менюто „"
-"Отиване до“."
+"позволява последните шест посетени обекта да бъдат намерени чрез менюто "
+"„Отиване до“."
 
 #: S3MediaUploader/S3MediaUploader.gpr.py:28
 msgid "S3 Media Uploader"
@@ -25265,8 +25008,8 @@ msgid ""
 "%s is marked private. To generate their story, check \"Include data marked "
 "private\"."
 msgstr ""
-"%s е отбелязан/а като поверителен/а. За да създадете историята, отметнете „"
-"Включване на поверителни данни“."
+"%s е отбелязан/а като поверителен/а. За да създадете историята, отметнете "
+"„Включване на поверителни данни“."
 
 #: StoryExport/storyexport_builder.py:446
 #, python-format
@@ -25796,8 +25539,8 @@ msgid ""
 "See: https://gramps-project.org/wiki/index.php/"
 "Addon:TMGimporter#Before_Import_From_TMG_Backup_file"
 msgstr ""
-"Това резервно копие е създадено с по-стара версия на TMG (PjcVersion %(ver)"
-"s, съответстваща на TMG 9.01 или по-стара).\n"
+"Това резервно копие е създадено с по-стара версия на TMG (PjcVersion "
+"%(ver)s, съответстваща на TMG 9.01 или по-стара).\n"
 "\n"
 "Обновете проекта си на TMG до версия 9.05, създайте ново резервно копие и "
 "опитайте внасянето отново.\n"
@@ -26286,7 +26029,8 @@ msgstr "%(male_name)s получава брачно свидетелство п�
 #: ThisDayInFamilyHistory/ThisDayInFamilyHistory.py:659
 #, python-format
 msgid "%(female_name)s obtained a marriage license in %(year)s at %(place)s."
-msgstr "%(female_name)s получава брачно свидетелство през %(year)s в %(place)s."
+msgstr ""
+"%(female_name)s получава брачно свидетелство през %(year)s в %(place)s."
 
 #: ThisDayInFamilyHistory/ThisDayInFamilyHistory.py:663
 #, python-format
@@ -26871,6 +26615,36 @@ msgstr ""
 "Той обаче няма да бъде премахнат от записите в базата данни, които го "
 "използват.\n"
 "Ако искате да го промените в тези записи, използвайте „Преименуване“."
+
+#: TypstDoc/TypstDoc.gpr.py:29
+#, fuzzy
+#| msgid "Export sources"
+msgid "Typst source"
+msgstr "Изнасяне на източниците"
+
+#: TypstDoc/TypstDoc.gpr.py:31
+msgid ""
+"Generates documents as Typst source (.typ), with images in a folder next to "
+"it. Compile them with Typst to get a PDF."
+msgstr ""
+
+#: TypstDoc/TypstDoc.gpr.py:52
+msgid "PDF document (Typst)"
+msgstr ""
+
+#: TypstDoc/TypstDoc.gpr.py:53
+msgid "Generates documents in PDF format (.pdf), typeset by Typst."
+msgstr ""
+
+#: TypstDoc/TypstDoc.py:848 TypstDoc/TypstDoc.py:860
+msgid "Could not compile the Typst document"
+msgstr ""
+
+#: TypstDoc/TypstDoc.py:849
+#, fuzzy
+#| msgid "The place was not found."
+msgid "The typst program was not found."
+msgstr "Мястото не е открито."
 
 #: UAWebConnectPack/UAWebPack.gpr.py:11
 msgid "UA Web Connect Pack"
@@ -28146,6 +27920,264 @@ msgstr ""
 "Опитайте да отворите\n"
 " „%s“\n"
 " в предпочитания от вас уеб браузър…"
+
+#~ msgid "GWizard File Merge"
+#~ msgstr "Сливане на файлове с GWizard"
+
+#~ msgid ""
+#~ "Family Tree Processing Tool to compare another genealogy file (GEDCOM, "
+#~ "Gramps XML, ...) side-by-side with the open Family Tree and merge "
+#~ "selected differences person by person."
+#~ msgstr ""
+#~ "Инструмент за обработка на родословно дърво, който сравнява друг "
+#~ "генеалогичен файл (GEDCOM, Gramps XML, …) редом с отвореното родословно "
+#~ "дърво и слива избраните разлики лице по лице."
+
+#~ msgid "Configure Connection"
+#~ msgstr "Настройване на връзката"
+
+#~ msgid "Load Data"
+#~ msgstr "Зареждане на данните"
+
+#~ msgid "Find Matching Persons"
+#~ msgstr "Търсене на съвпадащи лица"
+
+#~ msgid "Compare Differences"
+#~ msgstr "Сравняване на разликите"
+
+#~ msgid "Apply Changes"
+#~ msgstr "Прилагане на промените"
+
+#~ msgid "Configure file path or authenticate with online service."
+#~ msgstr "Задайте пътя до файла или се удостоверете пред онлайн услугата."
+
+#~ msgid "Load/parse the external genealogy data into memory."
+#~ msgstr "Зареждане и разчитане на външните генеалогични данни в паметта."
+
+#~ msgid "Search for potential matches in your database."
+#~ msgstr "Търсене на възможни съвпадения във вашата база данни."
+
+#~ msgid "Compare fields side-by-side between the source and target."
+#~ msgstr "Сравняване на полетата редом между източника и целта."
+
+#~ msgid "Merge selected changes or add new records to the database."
+#~ msgstr ""
+#~ "Сливане на избраните промени или добавяне на нови записи в базата данни."
+
+#~ msgid "GWizard Compare"
+#~ msgstr "Сравнение с GWizard"
+
+#~ msgid "No source database available for comparison"
+#~ msgstr "Няма изходна база данни за сравнение"
+
+#~ msgid "Incoming GEDCOM"
+#~ msgstr "Входящ GEDCOM"
+
+#, python-format
+#~ msgid "Incoming GEDCOM: %s"
+#~ msgstr "Входящ GEDCOM: %s"
+
+#, python-format
+#~ msgid "Current Family Tree: %s"
+#~ msgstr "Текущо родословно дърво: %s"
+
+#~ msgid "Populate Failed"
+#~ msgstr "Неуспешно попълване"
+
+#~ msgid "Merge..."
+#~ msgstr "Сливане…"
+
+#~ msgid "Open the field-by-field merge dialog for the selected pair"
+#~ msgstr "Отваряне на прозореца за сливане поле по поле за избраната двойка"
+
+#~ msgid "Add as New..."
+#~ msgstr "Добавяне като ново…"
+
+#~ msgid "Add the selected incoming person as a new person"
+#~ msgstr "Добавяне на избраното входящо лице като ново лице"
+
+#~ msgid "Record"
+#~ msgstr "Запис"
+
+#~ msgid "Born"
+#~ msgstr "Роден/а"
+
+#~ msgid "Died"
+#~ msgstr "Починал/а"
+
+#~ msgid "Individual Details"
+#~ msgstr "Лични данни"
+
+#~ msgid "Family Relations"
+#~ msgstr "Семейни връзки"
+
+#~ msgid "Events & Other Records"
+#~ msgstr "Събития и други записи"
+
+#~ msgid "Not a Match"
+#~ msgstr "Не съвпада"
+
+#~ msgid ""
+#~ "These are different people: unpair them so the incoming person can be "
+#~ "added as new"
+#~ msgstr ""
+#~ "Това са различни хора: разделете двойката, за да може входящото лице да "
+#~ "бъде добавено като ново"
+
+#, python-format
+#~ msgid "Differences: %d of %d"
+#~ msgstr "Разлики: %d от %d"
+
+#~ msgid "(none)"
+#~ msgstr "(няма)"
+
+#, python-format
+#~ msgid "Gender: %s"
+#~ msgstr "Пол: %s"
+
+#, python-format
+#~ msgid "ID: %s"
+#~ msgstr "ID: %s"
+
+#, python-format
+#~ msgid "FamilySearch: %s"
+#~ msgstr "FamilySearch: %s"
+
+#~ msgid "Add as New failed"
+#~ msgstr "Неуспешно добавяне като ново"
+
+#~ msgid "Given Name"
+#~ msgstr "Собствено име"
+
+#~ msgid "Surname Prefix"
+#~ msgstr "Представка на фамилията"
+
+#~ msgid "GWizard Data Merge"
+#~ msgstr "Сливане на данни с GWizard"
+
+#~ msgid "Genealogy files"
+#~ msgstr "Генеалогични файлове"
+
+#~ msgid "Select File to Compare"
+#~ msgstr "Избор на файл за сравнение"
+
+#~ msgid "The selected file is missing."
+#~ msgstr "Избраният файл липсва."
+
+#~ msgid "Could not read the selected file."
+#~ msgstr "Избраният файл не може да бъде прочетен."
+
+#~ msgid "Loading Data Merge"
+#~ msgstr "Зареждане на сливането на данни"
+
+#~ msgid "Reading the selected file..."
+#~ msgstr "Четене на избрания файл…"
+
+#~ msgid "Load Failed"
+#~ msgstr "Неуспешно зареждане"
+
+#~ msgid "Building the comparison window..."
+#~ msgstr "Изграждане на прозореца за сравнение…"
+
+#~ msgid "Untitled source"
+#~ msgstr "Източник без заглавие"
+
+#, python-format
+#~ msgid "page %s"
+#~ msgstr "страница %s"
+
+#, python-format
+#~ msgid "via %s"
+#~ msgstr "чрез %s"
+
+#, python-format
+#~ msgid "Sources: %s"
+#~ msgstr "Източници: %s"
+
+#~ msgid "GWizard Merge"
+#~ msgstr "Сливане с GWizard"
+
+#~ msgid "No source database available for merge"
+#~ msgstr "Няма изходна база данни за сливане"
+
+#, python-format
+#~ msgid "Source person no longer exists: %s"
+#~ msgstr "Изходното лице вече не съществува: %s"
+
+#, python-format
+#~ msgid "Target person no longer exists: %s"
+#~ msgstr "Целевото лице вече не съществува: %s"
+
+#~ msgid "Current Family Tree"
+#~ msgstr "Текущо родословно дърво"
+
+#~ msgid "Name Sources"
+#~ msgstr "Източници на името"
+
+#~ msgid "Person Sources"
+#~ msgstr "Източници на лицето"
+
+#, python-format
+#~ msgid "Move %s to current family tree"
+#~ msgstr "Преместване на %s в текущото родословно дърво"
+
+#, python-format
+#~ msgid "%d Citations"
+#~ msgstr "Цитати: %d"
+
+#, python-format
+#~ msgid "%d Sources"
+#~ msgstr "Източници: %d"
+
+#, python-format
+#~ msgid "%d Notes"
+#~ msgstr "Бележки: %d"
+
+#, python-format
+#~ msgid "%d Media Records"
+#~ msgstr "Медийни записи: %d"
+
+#, python-format
+#~ msgid "%d Repositories"
+#~ msgstr "Хранилища: %d"
+
+#, python-format
+#~ msgid ""
+#~ "The data being merged contains references to external objects that do not "
+#~ "exist in your family tree:\n"
+#~ "\n"
+#~ "%s\n"
+#~ "\n"
+#~ "To prevent broken links, these missing references must be imported along "
+#~ "with your selected details. Do you confirm importing these missing "
+#~ "references?"
+#~ msgstr ""
+#~ "Сливаните данни съдържат препратки към външни обекти, които не "
+#~ "съществуват във вашето родословно дърво:\n"
+#~ "\n"
+#~ "%s\n"
+#~ "\n"
+#~ "За да се избегнат прекъснати връзки, тези липсващи препратки трябва да "
+#~ "бъдат внесени заедно с избраните от вас данни. Потвърждавате ли внасянето "
+#~ "на липсващите препратки?"
+
+#, python-format
+#~ msgid ""
+#~ "%d source already in your family tree will be reused (matched by title, "
+#~ "author and publication info)."
+#~ msgid_plural ""
+#~ "%d sources already in your family tree will be reused (matched by title, "
+#~ "author and publication info)."
+#~ msgstr[0] ""
+#~ "%d източник, който вече е във вашето родословно дърво, ще бъде използван "
+#~ "повторно (съпоставен по заглавие, автор и данни за публикацията)."
+#~ msgstr[1] ""
+#~ "%d източника, които вече са във вашето родословно дърво, ще бъдат "
+#~ "използвани повторно (съпоставени по заглавие, автор и данни за "
+#~ "публикацията)."
+
+#~ msgid "Confirm Importing Missing References"
+#~ msgstr "Потвърждаване на внасянето на липсващите препратки"
 
 #~ msgid "Of"
 #~ msgstr "На"

@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: GRAMPS 3.1.3\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-14 11:59-0800\n"
+"POT-Creation-Date: 2026-12-18 12:10-0800\n"
 "PO-Revision-Date: 2026-11-30 10:08+0000\n"
 "Last-Translator: Milan <milan@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Slovak <https://hosted.weblate.org/projects/gramps-project/"
@@ -1307,6 +1307,106 @@ msgstr "Upraviť názvy miest"
 msgid "Place titles"
 msgstr "Názvy miest"
 
+#: CircleTreeView/CircleTreeView.gpr.py:30
+#, fuzzy
+#| msgid "Family Tree file"
+msgid "Circle Tree View"
+msgstr "Súbor rodostromu"
+
+#: CircleTreeView/CircleTreeView.gpr.py:33
+msgid ""
+"Descendant tree with circular nodes, spouse infinity mark, auto generation "
+"depth (max 6), SVG/PNG export"
+msgstr ""
+
+#: CircleTreeView/circletreeview.py:780 CircleTreeView/circletreeview.py:1161
+msgid "Circle Tree"
+msgstr ""
+
+#: CircleTreeView/circletreeview.py:821 PDFForms/generatepdfform.py:200
+msgid "Generations:"
+msgstr "Generácie:"
+
+#: CircleTreeView/circletreeview.py:824
+msgid "Auto (<=6)"
+msgstr ""
+
+#: CircleTreeView/circletreeview.py:830
+msgid "Unlimited"
+msgstr ""
+
+#: CircleTreeView/circletreeview.py:839
+#, fuzzy
+#| msgid "Export"
+msgid "Export PNG"
+msgstr "Exportovať"
+
+#: CircleTreeView/circletreeview.py:842
+#, fuzzy
+#| msgid "Export"
+msgid "Export SVG"
+msgstr "Exportovať"
+
+#: CircleTreeView/circletreeview.py:848
+#: LifeLineChartView/_dummy_translation_string_po.py:45
+#: LifeLineChartView/_dummy_translation_string_po.py:65
+msgid "Center"
+msgstr "Na stred"
+
+#: CircleTreeView/circletreeview.py:849
+msgid "Move the chart back to the middle"
+msgstr ""
+
+#: CircleTreeView/circletreeview.py:869
+#, fuzzy
+#| msgid "MongoDB Database"
+msgid "No database"
+msgstr "Databáza MongoDB"
+
+#: CircleTreeView/circletreeview.py:886
+#, fuzzy
+#| msgid "Select tags for person"
+msgid "Select a person"
+msgstr "Vyberte štítky pre osobu"
+
+#: CircleTreeView/circletreeview.py:899 DynamicWeb/dynamicweb.py:3167
+msgid "all"
+msgstr "všetko"
+
+#: CircleTreeView/circletreeview.py:912
+#, python-format
+msgid "People: %(s)d / %(t)d · gen: %(g)s · %(w)d×%(h)d"
+msgstr ""
+
+#: CircleTreeView/circletreeview.py:1047
+#, fuzzy, python-format
+#| msgid "Export"
+msgid "Export %s"
+msgstr "Exportovať"
+
+#: CircleTreeView/circletreeview.py:1071
+#: GedcomExtensions/GedcomExtensions.py:261
+msgid "Export failed"
+msgstr "Export neúspešný"
+
+#: CircleTreeView/circletreeview.py:1145
+#, fuzzy
+#| msgid "Show death label"
+msgid "Show dates in labels"
+msgstr "Zobraziť štítok úmrtia"
+
+#: CircleTreeView/circletreeview.py:1151
+#, fuzzy
+#| msgid "Patronymic names:"
+msgid "Strip patronymics in labels"
+msgstr "Patronymické mená:"
+
+#: CircleTreeView/circletreeview.py:1157
+#, fuzzy
+#| msgid "Show places"
+msgid "Show spouses"
+msgstr "Zobraziť miesta"
+
 #: CiteEnhanced/citeenhanced.gpr.py:33
 msgid "Enhanced"
 msgstr "Rozšírený"
@@ -2148,7 +2248,6 @@ msgid "Abandon"
 msgstr "Opustiť"
 
 #: DataEntryGramplet/DataEntryGramplet.py:97
-#: GWizardFileMerge/gwizardmergedialog.py:537
 msgid "New person"
 msgstr "Nová osoba"
 
@@ -4738,10 +4837,6 @@ msgstr "Priblížiť"
 msgid "Zoom out"
 msgstr "Oddialiť"
 
-#: DynamicWeb/dynamicweb.py:3167
-msgid "all"
-msgstr "všetko"
-
 #: DynamicWeb/dynamicweb.py:3580
 #, python-format
 msgid "Copying error: %(error)s"
@@ -6011,8 +6106,8 @@ msgid ""
 "Done. _UID added: %(uid_count)d, marriage events added: %(marriage_count)d\n"
 msgstr ""
 "\n"
-"Hotovo. Pridané _UID: %(uid_count)d, pridané udalosti manželstva: %"
-"(marriage_count)d\n"
+"Hotovo. Pridané _UID: %(uid_count)d, pridané udalosti manželstva: "
+"%(marriage_count)d\n"
 
 #: FamilyRelationshipTool/FamilyRelationshipTool.gpr.py:25
 #: FamilyRelationshipTool/FamilyRelationshipTool.py:88
@@ -16120,369 +16215,6 @@ msgstr ""
 "Zodpovedá objektom, pre ktoré sa daný výraz WHERE v Gramps Object Query "
 "Language vyhodnotí ako pravdivý"
 
-#: GWizardFileMerge/GWizardFileMerge.gpr.py:19
-msgid "GWizard File Merge"
-msgstr "GWizard Zlúčenie súborov"
-
-#: GWizardFileMerge/GWizardFileMerge.gpr.py:21
-msgid ""
-"Family Tree Processing Tool to compare another genealogy file (GEDCOM, "
-"Gramps XML, ...) side-by-side with the open Family Tree and merge selected "
-"differences person by person."
-msgstr ""
-"Nástroj na spracovanie rodostromu, ktorý umožňuje porovnať iný genealogický "
-"súbor (GEDCOM, Gramps XML, ...) vedľa otvoreného rodostromu a zlúčiť vybrané "
-"rozdiely po jednotlivých osobách."
-
-#: GWizardFileMerge/gwizard.py:120
-msgid "Configure Connection"
-msgstr "Konfigurácia pripojenia"
-
-#: GWizardFileMerge/gwizard.py:121
-msgid "Load Data"
-msgstr "Načítanie údajov"
-
-#: GWizardFileMerge/gwizard.py:122
-msgid "Find Matching Persons"
-msgstr "Vyhľadanie zodpovedajúcich osôb"
-
-#: GWizardFileMerge/gwizard.py:123
-msgid "Compare Differences"
-msgstr "Porovnanie rozdielov"
-
-#: GWizardFileMerge/gwizard.py:124
-msgid "Apply Changes"
-msgstr "Aplikovanie zmien"
-
-#: GWizardFileMerge/gwizard.py:137
-msgid "Configure file path or authenticate with online service."
-msgstr "Konfigurujte cestu k súboru alebo sa autentifikujte u online služby."
-
-#: GWizardFileMerge/gwizard.py:138
-msgid "Load/parse the external genealogy data into memory."
-msgstr "Načítajte/spracujte externé genealogické údaje do pamäte."
-
-#: GWizardFileMerge/gwizard.py:139
-msgid "Search for potential matches in your database."
-msgstr "Hľadajte potenciálne zhody vo svojej databáze."
-
-#: GWizardFileMerge/gwizard.py:140
-msgid "Compare fields side-by-side between the source and target."
-msgstr "Porovnajte vedľa seba polia medzi zdrojom a cieľom."
-
-#: GWizardFileMerge/gwizard.py:141
-msgid "Merge selected changes or add new records to the database."
-msgstr "Zlúčte vybrané zmeny alebo pridajte nové záznamy do databázy."
-
-#: GWizardFileMerge/gwizardcompare.py:167
-#: GWizardFileMerge/gwizardcompare.py:187
-msgid "GWizard Compare"
-msgstr "Porovnanie GWizard"
-
-#: GWizardFileMerge/gwizardcompare.py:173
-msgid "No source database available for comparison"
-msgstr "Na porovnanie nie je k dispozícii zdrojová databáza"
-
-#: GWizardFileMerge/gwizardcompare.py:208
-#: GWizardFileMerge/gwizardmergedialog.py:586
-msgid "Incoming GEDCOM"
-msgstr "Vstupný GEDCOM"
-
-#: GWizardFileMerge/gwizardcompare.py:213
-#: GWizardFileMerge/gwizardmergedialog.py:593
-#, python-format
-msgid "Incoming GEDCOM: %s"
-msgstr "Vstupný GEDCOM: %s"
-
-#: GWizardFileMerge/gwizardcompare.py:215
-#: GWizardFileMerge/gwizardmergedialog.py:597
-#, python-format
-msgid "Current Family Tree: %s"
-msgstr "Aktuálny rodostrom: %s"
-
-#: GWizardFileMerge/gwizardcompare.py:426
-msgid "Populate Failed"
-msgstr "Naplnenie zlyhalo"
-
-#: GWizardFileMerge/gwizardcompare.py:876
-msgid "Merge..."
-msgstr "Zlúčiť..."
-
-#: GWizardFileMerge/gwizardcompare.py:878
-msgid "Open the field-by-field merge dialog for the selected pair"
-msgstr "Otvorí dialóg zlúčenia po jednotlivých poliach pre vybranú dvojicu"
-
-#: GWizardFileMerge/gwizardcompare.py:883
-#: GWizardFileMerge/gwizardcompare.py:1224
-msgid "Add as New..."
-msgstr "Pridať ako novú..."
-
-#: GWizardFileMerge/gwizardcompare.py:885
-#: GWizardFileMerge/gwizardcompare.py:1226
-msgid "Add the selected incoming person as a new person"
-msgstr "Pridá vybranú vstupnú osobu ako novú osobu"
-
-#: GWizardFileMerge/gwizardcompare.py:926
-msgid "Record"
-msgstr "Záznam"
-
-#: GWizardFileMerge/gwizardcompare.py:932
-msgid "Born"
-msgstr "Narodenie"
-
-#: GWizardFileMerge/gwizardcompare.py:933
-msgid "Died"
-msgstr "Úmrtie"
-
-#: GWizardFileMerge/gwizardcompare.py:975
-#: GWizardFileMerge/gwizardmergedialog.py:740
-msgid "Individual Details"
-msgstr "Podrobnosti o osobe"
-
-#: GWizardFileMerge/gwizardcompare.py:976
-#: GWizardFileMerge/gwizardmergedialog.py:813
-msgid "Family Relations"
-msgstr "Rodinné vzťahy"
-
-#: GWizardFileMerge/gwizardcompare.py:978
-#: GWizardFileMerge/gwizardmergedialog.py:859
-msgid "Events & Other Records"
-msgstr "Udalosti a iné záznamy"
-
-#: GWizardFileMerge/gwizardcompare.py:1216
-msgid "Not a Match"
-msgstr "Nie je zhoda"
-
-#: GWizardFileMerge/gwizardcompare.py:1219
-msgid ""
-"These are different people: unpair them so the incoming person can be added "
-"as new"
-msgstr ""
-"Ide o rôznych ľudí: zrušte ich spárovanie, aby bolo možné vstupnú osobu "
-"pridať ako novú"
-
-#: GWizardFileMerge/gwizardcompare.py:1232
-#, python-format
-msgid "Differences: %d of %d"
-msgstr "Rozdiely: %d z %d"
-
-#: GWizardFileMerge/gwizardcompare.py:1484
-msgid "(none)"
-msgstr "(žiadne)"
-
-#: GWizardFileMerge/gwizardcompare.py:1648
-#, python-format
-msgid "Gender: %s"
-msgstr "Pohlavie: %s"
-
-#: GWizardFileMerge/gwizardcompare.py:1650
-#, python-format
-msgid "ID: %s"
-msgstr "ID: %s"
-
-#: GWizardFileMerge/gwizardcompare.py:1677
-#, python-format
-msgid "FamilySearch: %s"
-msgstr "FamilySearch: %s"
-
-#: GWizardFileMerge/gwizardcompare.py:1751
-#: GWizardFileMerge/gwizardcompare.py:1768
-#: GWizardFileMerge/gwizardmergedialog.py:451 HistContext/HistContext.py:407
-#, python-format
-msgid "%s: %s"
-msgstr "%s: %s"
-
-#: GWizardFileMerge/gwizardcompare.py:2008
-msgid "Add as New failed"
-msgstr "Pridanie ako novej osoby zlyhalo"
-
-#: GWizardFileMerge/gwizardgedcom.py:351
-#: GWizardFileMerge/gwizardmergedialog.py:745
-msgid "Given Name"
-msgstr "Dané (krstné) meno"
-
-#: GWizardFileMerge/gwizardgedcom.py:377
-#: GWizardFileMerge/gwizardmergedialog.py:761
-msgid "Surname Prefix"
-msgstr "Predpona priezviska"
-
-#: GWizardFileMerge/gwizardgedcom.py:1068
-msgid "GWizard Data Merge"
-msgstr "Zlúčenie údajov GWizard"
-
-#: GWizardFileMerge/gwizardlauncher.py:113
-msgid "Genealogy files"
-msgstr "Genealogické súbory"
-
-#: GWizardFileMerge/gwizardlauncher.py:129
-msgid "Select File to Compare"
-msgstr "Vyberte súbor na porovnanie"
-
-#: GWizardFileMerge/gwizardlauncher.py:158
-msgid "The selected file is missing."
-msgstr "Vybraný súbor chýba."
-
-#: GWizardFileMerge/gwizardlauncher.py:161
-msgid "Could not read the selected file."
-msgstr "Vybraný súbor se nepodarilo prečítať."
-
-#: GWizardFileMerge/gwizardlauncher.py:201
-msgid "Loading Data Merge"
-msgstr "Načítavanie zlúčenia údajov"
-
-#: GWizardFileMerge/gwizardlauncher.py:202
-#: GWizardFileMerge/gwizardlauncher.py:206
-msgid "Reading the selected file..."
-msgstr "Čítanie vybraného súboru..."
-
-#: GWizardFileMerge/gwizardlauncher.py:214
-msgid "Load Failed"
-msgstr "Načítanie zlyhalo"
-
-#: GWizardFileMerge/gwizardlauncher.py:216
-msgid "Building the comparison window..."
-msgstr "Vytváranie okna porovnania..."
-
-#: GWizardFileMerge/gwizardmergedialog.py:256
-msgid "Untitled source"
-msgstr "Zdroj bez názvu"
-
-#: GWizardFileMerge/gwizardmergedialog.py:265
-#, python-format
-msgid "page %s"
-msgstr "strana %s"
-
-#: GWizardFileMerge/gwizardmergedialog.py:287
-#, python-format
-msgid "via %s"
-msgstr "cez %s"
-
-#: GWizardFileMerge/gwizardmergedialog.py:315
-#: GWizardFileMerge/gwizardmergedialog.py:327
-#: LifeLineChartView/_dummy_translation_string_po.py:98
-msgid "none"
-msgstr "žiadne"
-
-#: GWizardFileMerge/gwizardmergedialog.py:327
-#, python-format
-msgid "Sources: %s"
-msgstr "Zdroje: %s"
-
-#: GWizardFileMerge/gwizardmergedialog.py:377
-msgid "GWizard Merge"
-msgstr "Zlúčenie GWizard"
-
-#: GWizardFileMerge/gwizardmergedialog.py:385
-msgid "No source database available for merge"
-msgstr "Na zlúčenie nie je k dispozícii zdrojová databáza"
-
-#: GWizardFileMerge/gwizardmergedialog.py:394
-#, python-format
-msgid "Source person no longer exists: %s"
-msgstr "Zdrojová osoba už neexistuje: %s"
-
-#: GWizardFileMerge/gwizardmergedialog.py:400
-#, python-format
-msgid "Target person no longer exists: %s"
-msgstr "Cieľová osoba už neexistuje: %s"
-
-#: GWizardFileMerge/gwizardmergedialog.py:531
-msgid "→"
-msgstr "→"
-
-#: GWizardFileMerge/gwizardmergedialog.py:599
-msgid "Current Family Tree"
-msgstr "Aktuálny rodostrom"
-
-#: GWizardFileMerge/gwizardmergedialog.py:767
-msgid "Name Sources"
-msgstr "Zdroje mena"
-
-#: GWizardFileMerge/gwizardmergedialog.py:807
-msgid "Person Sources"
-msgstr "Zdroje osoby"
-
-#: GWizardFileMerge/gwizardmergedialog.py:1093
-msgid "=>"
-msgstr "=>"
-
-#: GWizardFileMerge/gwizardmergedialog.py:1094
-#, python-format
-msgid "Move %s to current family tree"
-msgstr "Presunúť %s do aktuálneho rodostromu"
-
-#: GWizardFileMerge/gwizardmergedialog.py:1102
-msgid "✓"
-msgstr "✓"
-
-#: GWizardFileMerge/gwizardmergedialog.py:1286
-#, python-format
-msgid "%d Citations"
-msgstr "Počet citácií: %d"
-
-#: GWizardFileMerge/gwizardmergedialog.py:1288
-#, python-format
-msgid "%d Sources"
-msgstr "Počet zdrojov: %d"
-
-#: GWizardFileMerge/gwizardmergedialog.py:1290
-#, python-format
-msgid "%d Notes"
-msgstr "Počet poznámok: %d"
-
-#: GWizardFileMerge/gwizardmergedialog.py:1292
-#, python-format
-msgid "%d Media Records"
-msgstr "Počet mediálnych záznamov: %d"
-
-#: GWizardFileMerge/gwizardmergedialog.py:1294
-#, python-format
-msgid "%d Repositories"
-msgstr "Počet repozitárov: %d"
-
-#: GWizardFileMerge/gwizardmergedialog.py:1297
-#, python-format
-msgid ""
-"The data being merged contains references to external objects that do not "
-"exist in your family tree:\n"
-"\n"
-"%s\n"
-"\n"
-"To prevent broken links, these missing references must be imported along "
-"with your selected details. Do you confirm importing these missing "
-"references?"
-msgstr ""
-"Údaje, ktoré sa zlučujú, obsahujú odkazy na externé objekty, ktoré vo vašom "
-"rodostrome neexistujú:\n"
-"\n"
-"%s\n"
-"\n"
-"Aby sa predišlo nefunkčným odkazom, tieto chýbajúce odkazy musia byť "
-"importované spolu s vybranými detailami. Potvrdzujete import týchto "
-"chýbajúcich odkazov?"
-
-#: GWizardFileMerge/gwizardmergedialog.py:1310
-#, python-format
-msgid ""
-"%d source already in your family tree will be reused (matched by title, "
-"author and publication info)."
-msgid_plural ""
-"%d sources already in your family tree will be reused (matched by title, "
-"author and publication info)."
-msgstr[0] ""
-"%d zdroj, ktorý je už vo vašom rodostromel, bude znovu použitý (zhoda podľa "
-"názvu, autora a publikačných informácií)."
-msgstr[1] ""
-"%d zdroje, ktoré sú už vo vašom rodostrome, budú znovu použité (zhoda podľa "
-"názvu, autora a publikačných informácií)."
-msgstr[2] ""
-"%d zdrojov, ktoré sú už vo vašom rodostrome, bude znovu použitých (zhoda "
-"podľa názvu, autora a publikačných informácií)."
-
-#: GWizardFileMerge/gwizardmergedialog.py:1324
-msgid "Confirm Importing Missing References"
-msgstr "Potvrdenie importovania chýbajúcich odkazov"
-
 #: GedcomExtensions/GedcomExtensions.gpr.py:32
 msgid "Export GEDCOM Extensions (GED2)"
 msgstr "Export rozšíření GEDCOM (GED2)"
@@ -16528,10 +16260,6 @@ msgstr "Ignorovať patronymické meno"
 #: GedcomExtensions/GedcomExtensions.py:208
 msgid "Type of surname:"
 msgstr "Typ priezviska:"
-
-#: GedcomExtensions/GedcomExtensions.py:261
-msgid "Export failed"
-msgstr "Export neúspešný"
 
 #: GenealogyTree/gt_ancestor.py:170 GenealogyTree/gt_descendant.py:187
 #: GenealogyTree/gt_grandparent.py:231 GenealogyTree/gt_sandclock.py:269
@@ -18776,6 +18504,11 @@ msgstr "Neplatný dátum "
 msgid " in line: "
 msgstr " v riadku: "
 
+#: HistContext/HistContext.py:407
+#, python-format
+msgid "%s: %s"
+msgstr "%s: %s"
+
 #: HistContext/HistContext.py:445
 msgid ""
 ": line does not contain four or five sections separated by semicolons in : \""
@@ -19488,11 +19221,6 @@ msgstr "Kotva značky narodenia"
 msgid "Text alignment of the birth label."
 msgstr "Zarovnanie textu štítku narodenia."
 
-#: LifeLineChartView/_dummy_translation_string_po.py:45
-#: LifeLineChartView/_dummy_translation_string_po.py:65
-msgid "Center"
-msgstr "Na stred"
-
 #: LifeLineChartView/_dummy_translation_string_po.py:48
 msgid "Show death label"
 msgstr "Zobraziť štítok úmrtia"
@@ -19666,6 +19394,10 @@ msgstr "Odstupňovanie čiar"
 #: LifeLineChartView/_dummy_translation_string_po.py:97
 msgid "The line width can be configured."
 msgstr "Šírku čiar je možné konfigurovať."
+
+#: LifeLineChartView/_dummy_translation_string_po.py:98
+msgid "none"
+msgstr "žiadne"
 
 #: LifeLineChartView/_dummy_translation_string_po.py:99
 msgid "Show pedigree collapse"
@@ -21224,10 +20956,6 @@ msgid "(Rows only affect multi-row sections such as census household lists.)"
 msgstr ""
 "(Riadky ovplyvňujú iba viacriadkové sekcie, napríklad zoznamy domácností v "
 "sčítaní ľudu.)"
-
-#: PDFForms/generatepdfform.py:200
-msgid "Generations:"
-msgstr "Generácie:"
 
 #: PDFForms/generatepdfform.py:213
 msgid "Includes subject plus up to 5 ancestor generations (2–32 people)."
@@ -23452,8 +23180,8 @@ msgid ""
 "_Command_Line#LANG.2C_LANGUAGE.2C_LC_MESSAGE.2C_LC_TIME\">Locale Settings:</"
 "a></b></u>\n"
 msgstr ""
-"<u><b><a href=\"https://gramps-project.org/wiki/"
-"index.php?title=Gramps_5.0_Wiki_Manual_-"
+"<u><b><a href=\"https://gramps-project.org/wiki/index.php?"
+"title=Gramps_5.0_Wiki_Manual_-"
 "_Command_Line#LANG.2C_LANGUAGE.2C_LC_MESSAGE.2C_LC_TIME\">Nastavenia "
 "lokalizácie:</a></b></u>\n"
 
@@ -26849,6 +26577,36 @@ msgstr ""
 "Neodstráni ho však z odkazovaných položiek v databáze.\n"
 "Ak ho chcete zmeniť v odkazovaných položkách, použite funkciu 'Premenovať'."
 
+#: TypstDoc/TypstDoc.gpr.py:29
+#, fuzzy
+#| msgid "Export sources"
+msgid "Typst source"
+msgstr "Exportovať zdroje"
+
+#: TypstDoc/TypstDoc.gpr.py:31
+msgid ""
+"Generates documents as Typst source (.typ), with images in a folder next to "
+"it. Compile them with Typst to get a PDF."
+msgstr ""
+
+#: TypstDoc/TypstDoc.gpr.py:52
+msgid "PDF document (Typst)"
+msgstr ""
+
+#: TypstDoc/TypstDoc.gpr.py:53
+msgid "Generates documents in PDF format (.pdf), typeset by Typst."
+msgstr ""
+
+#: TypstDoc/TypstDoc.py:848 TypstDoc/TypstDoc.py:860
+msgid "Could not compile the Typst document"
+msgstr ""
+
+#: TypstDoc/TypstDoc.py:849
+#, fuzzy
+#| msgid "The place was not found."
+msgid "The typst program was not found."
+msgstr "Miesto nebolo nájdené."
+
 #: UAWebConnectPack/UAWebPack.gpr.py:11
 msgid "UA Web Connect Pack"
 msgstr "UA Web Connect Pack"
@@ -28128,6 +27886,275 @@ msgstr ""
 " \"%s\" \n"
 " do svojho preferovaného webového prehliadača ..."
 
+#~ msgid "GWizard File Merge"
+#~ msgstr "GWizard Zlúčenie súborov"
+
+#~ msgid ""
+#~ "Family Tree Processing Tool to compare another genealogy file (GEDCOM, "
+#~ "Gramps XML, ...) side-by-side with the open Family Tree and merge "
+#~ "selected differences person by person."
+#~ msgstr ""
+#~ "Nástroj na spracovanie rodostromu, ktorý umožňuje porovnať iný "
+#~ "genealogický súbor (GEDCOM, Gramps XML, ...) vedľa otvoreného rodostromu "
+#~ "a zlúčiť vybrané rozdiely po jednotlivých osobách."
+
+#~ msgid "Configure Connection"
+#~ msgstr "Konfigurácia pripojenia"
+
+#~ msgid "Load Data"
+#~ msgstr "Načítanie údajov"
+
+#~ msgid "Find Matching Persons"
+#~ msgstr "Vyhľadanie zodpovedajúcich osôb"
+
+#~ msgid "Compare Differences"
+#~ msgstr "Porovnanie rozdielov"
+
+#~ msgid "Apply Changes"
+#~ msgstr "Aplikovanie zmien"
+
+#~ msgid "Configure file path or authenticate with online service."
+#~ msgstr ""
+#~ "Konfigurujte cestu k súboru alebo sa autentifikujte u online služby."
+
+#~ msgid "Load/parse the external genealogy data into memory."
+#~ msgstr "Načítajte/spracujte externé genealogické údaje do pamäte."
+
+#~ msgid "Search for potential matches in your database."
+#~ msgstr "Hľadajte potenciálne zhody vo svojej databáze."
+
+#~ msgid "Compare fields side-by-side between the source and target."
+#~ msgstr "Porovnajte vedľa seba polia medzi zdrojom a cieľom."
+
+#~ msgid "Merge selected changes or add new records to the database."
+#~ msgstr "Zlúčte vybrané zmeny alebo pridajte nové záznamy do databázy."
+
+#~ msgid "GWizard Compare"
+#~ msgstr "Porovnanie GWizard"
+
+#~ msgid "No source database available for comparison"
+#~ msgstr "Na porovnanie nie je k dispozícii zdrojová databáza"
+
+#~ msgid "Incoming GEDCOM"
+#~ msgstr "Vstupný GEDCOM"
+
+#, python-format
+#~ msgid "Incoming GEDCOM: %s"
+#~ msgstr "Vstupný GEDCOM: %s"
+
+#, python-format
+#~ msgid "Current Family Tree: %s"
+#~ msgstr "Aktuálny rodostrom: %s"
+
+#~ msgid "Populate Failed"
+#~ msgstr "Naplnenie zlyhalo"
+
+#~ msgid "Merge..."
+#~ msgstr "Zlúčiť..."
+
+#~ msgid "Open the field-by-field merge dialog for the selected pair"
+#~ msgstr "Otvorí dialóg zlúčenia po jednotlivých poliach pre vybranú dvojicu"
+
+#~ msgid "Add as New..."
+#~ msgstr "Pridať ako novú..."
+
+#~ msgid "Add the selected incoming person as a new person"
+#~ msgstr "Pridá vybranú vstupnú osobu ako novú osobu"
+
+#~ msgid "Record"
+#~ msgstr "Záznam"
+
+#~ msgid "Born"
+#~ msgstr "Narodenie"
+
+#~ msgid "Died"
+#~ msgstr "Úmrtie"
+
+#~ msgid "Individual Details"
+#~ msgstr "Podrobnosti o osobe"
+
+#~ msgid "Family Relations"
+#~ msgstr "Rodinné vzťahy"
+
+#~ msgid "Events & Other Records"
+#~ msgstr "Udalosti a iné záznamy"
+
+#~ msgid "Not a Match"
+#~ msgstr "Nie je zhoda"
+
+#~ msgid ""
+#~ "These are different people: unpair them so the incoming person can be "
+#~ "added as new"
+#~ msgstr ""
+#~ "Ide o rôznych ľudí: zrušte ich spárovanie, aby bolo možné vstupnú osobu "
+#~ "pridať ako novú"
+
+#, python-format
+#~ msgid "Differences: %d of %d"
+#~ msgstr "Rozdiely: %d z %d"
+
+#~ msgid "(none)"
+#~ msgstr "(žiadne)"
+
+#, python-format
+#~ msgid "Gender: %s"
+#~ msgstr "Pohlavie: %s"
+
+#, python-format
+#~ msgid "ID: %s"
+#~ msgstr "ID: %s"
+
+#, python-format
+#~ msgid "FamilySearch: %s"
+#~ msgstr "FamilySearch: %s"
+
+#~ msgid "Add as New failed"
+#~ msgstr "Pridanie ako novej osoby zlyhalo"
+
+#~ msgid "Given Name"
+#~ msgstr "Dané (krstné) meno"
+
+#~ msgid "Surname Prefix"
+#~ msgstr "Predpona priezviska"
+
+#~ msgid "GWizard Data Merge"
+#~ msgstr "Zlúčenie údajov GWizard"
+
+#~ msgid "Genealogy files"
+#~ msgstr "Genealogické súbory"
+
+#~ msgid "Select File to Compare"
+#~ msgstr "Vyberte súbor na porovnanie"
+
+#~ msgid "The selected file is missing."
+#~ msgstr "Vybraný súbor chýba."
+
+#~ msgid "Could not read the selected file."
+#~ msgstr "Vybraný súbor se nepodarilo prečítať."
+
+#~ msgid "Loading Data Merge"
+#~ msgstr "Načítavanie zlúčenia údajov"
+
+#~ msgid "Reading the selected file..."
+#~ msgstr "Čítanie vybraného súboru..."
+
+#~ msgid "Load Failed"
+#~ msgstr "Načítanie zlyhalo"
+
+#~ msgid "Building the comparison window..."
+#~ msgstr "Vytváranie okna porovnania..."
+
+#~ msgid "Untitled source"
+#~ msgstr "Zdroj bez názvu"
+
+#, python-format
+#~ msgid "page %s"
+#~ msgstr "strana %s"
+
+#, python-format
+#~ msgid "via %s"
+#~ msgstr "cez %s"
+
+#, python-format
+#~ msgid "Sources: %s"
+#~ msgstr "Zdroje: %s"
+
+#~ msgid "GWizard Merge"
+#~ msgstr "Zlúčenie GWizard"
+
+#~ msgid "No source database available for merge"
+#~ msgstr "Na zlúčenie nie je k dispozícii zdrojová databáza"
+
+#, python-format
+#~ msgid "Source person no longer exists: %s"
+#~ msgstr "Zdrojová osoba už neexistuje: %s"
+
+#, python-format
+#~ msgid "Target person no longer exists: %s"
+#~ msgstr "Cieľová osoba už neexistuje: %s"
+
+#~ msgid "→"
+#~ msgstr "→"
+
+#~ msgid "Current Family Tree"
+#~ msgstr "Aktuálny rodostrom"
+
+#~ msgid "Name Sources"
+#~ msgstr "Zdroje mena"
+
+#~ msgid "Person Sources"
+#~ msgstr "Zdroje osoby"
+
+#~ msgid "=>"
+#~ msgstr "=>"
+
+#, python-format
+#~ msgid "Move %s to current family tree"
+#~ msgstr "Presunúť %s do aktuálneho rodostromu"
+
+#~ msgid "✓"
+#~ msgstr "✓"
+
+#, python-format
+#~ msgid "%d Citations"
+#~ msgstr "Počet citácií: %d"
+
+#, python-format
+#~ msgid "%d Sources"
+#~ msgstr "Počet zdrojov: %d"
+
+#, python-format
+#~ msgid "%d Notes"
+#~ msgstr "Počet poznámok: %d"
+
+#, python-format
+#~ msgid "%d Media Records"
+#~ msgstr "Počet mediálnych záznamov: %d"
+
+#, python-format
+#~ msgid "%d Repositories"
+#~ msgstr "Počet repozitárov: %d"
+
+#, python-format
+#~ msgid ""
+#~ "The data being merged contains references to external objects that do not "
+#~ "exist in your family tree:\n"
+#~ "\n"
+#~ "%s\n"
+#~ "\n"
+#~ "To prevent broken links, these missing references must be imported along "
+#~ "with your selected details. Do you confirm importing these missing "
+#~ "references?"
+#~ msgstr ""
+#~ "Údaje, ktoré sa zlučujú, obsahujú odkazy na externé objekty, ktoré vo "
+#~ "vašom rodostrome neexistujú:\n"
+#~ "\n"
+#~ "%s\n"
+#~ "\n"
+#~ "Aby sa predišlo nefunkčným odkazom, tieto chýbajúce odkazy musia byť "
+#~ "importované spolu s vybranými detailami. Potvrdzujete import týchto "
+#~ "chýbajúcich odkazov?"
+
+#, python-format
+#~ msgid ""
+#~ "%d source already in your family tree will be reused (matched by title, "
+#~ "author and publication info)."
+#~ msgid_plural ""
+#~ "%d sources already in your family tree will be reused (matched by title, "
+#~ "author and publication info)."
+#~ msgstr[0] ""
+#~ "%d zdroj, ktorý je už vo vašom rodostromel, bude znovu použitý (zhoda "
+#~ "podľa názvu, autora a publikačných informácií)."
+#~ msgstr[1] ""
+#~ "%d zdroje, ktoré sú už vo vašom rodostrome, budú znovu použité (zhoda "
+#~ "podľa názvu, autora a publikačných informácií)."
+#~ msgstr[2] ""
+#~ "%d zdrojov, ktoré sú už vo vašom rodostrome, bude znovu použitých (zhoda "
+#~ "podľa názvu, autora a publikačných informácií)."
+
+#~ msgid "Confirm Importing Missing References"
+#~ msgstr "Potvrdenie importovania chýbajúcich odkazov"
+
 #~ msgid "Note on Family"
 #~ msgstr "Poznámka k rodine"
 
@@ -28301,9 +28328,6 @@ msgstr ""
 
 #~ msgid "Different"
 #~ msgstr "Rozdielne"
-
-#~ msgid "Export"
-#~ msgstr "Exportovať"
 
 #~ msgid "No file parsed..."
 #~ msgstr "Nebol analyzovaný žiadny súbor..."
