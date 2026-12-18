@@ -22,7 +22,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-14 11:59-0800\n"
+"POT-Creation-Date: 2026-12-18 12:10-0800\n"
 "PO-Revision-Date: 2026-12-03 09:51+0000\n"
 "Last-Translator: Pär Ekholm <pehlm@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/gramps-project/"
@@ -1313,6 +1313,106 @@ msgstr "Ändra platstitlar"
 msgid "Place titles"
 msgstr "Platstitlar"
 
+#: CircleTreeView/CircleTreeView.gpr.py:30
+#, fuzzy
+#| msgid "Family Tree file"
+msgid "Circle Tree View"
+msgstr "Familjeträdsfil"
+
+#: CircleTreeView/CircleTreeView.gpr.py:33
+msgid ""
+"Descendant tree with circular nodes, spouse infinity mark, auto generation "
+"depth (max 6), SVG/PNG export"
+msgstr ""
+
+#: CircleTreeView/circletreeview.py:780 CircleTreeView/circletreeview.py:1161
+msgid "Circle Tree"
+msgstr ""
+
+#: CircleTreeView/circletreeview.py:821 PDFForms/generatepdfform.py:200
+msgid "Generations:"
+msgstr "Generationer:"
+
+#: CircleTreeView/circletreeview.py:824
+msgid "Auto (<=6)"
+msgstr ""
+
+#: CircleTreeView/circletreeview.py:830
+msgid "Unlimited"
+msgstr ""
+
+#: CircleTreeView/circletreeview.py:839
+#, fuzzy
+#| msgid "Export"
+msgid "Export PNG"
+msgstr "Exportera"
+
+#: CircleTreeView/circletreeview.py:842
+#, fuzzy
+#| msgid "Export"
+msgid "Export SVG"
+msgstr "Exportera"
+
+#: CircleTreeView/circletreeview.py:848
+#: LifeLineChartView/_dummy_translation_string_po.py:45
+#: LifeLineChartView/_dummy_translation_string_po.py:65
+msgid "Center"
+msgstr "Centrera"
+
+#: CircleTreeView/circletreeview.py:849
+msgid "Move the chart back to the middle"
+msgstr ""
+
+#: CircleTreeView/circletreeview.py:869
+#, fuzzy
+#| msgid "MongoDB Database"
+msgid "No database"
+msgstr "MongoDB-databas"
+
+#: CircleTreeView/circletreeview.py:886
+#, fuzzy
+#| msgid "Select tags for person"
+msgid "Select a person"
+msgstr "Välj taggar för personen"
+
+#: CircleTreeView/circletreeview.py:899 DynamicWeb/dynamicweb.py:3167
+msgid "all"
+msgstr "alla"
+
+#: CircleTreeView/circletreeview.py:912
+#, python-format
+msgid "People: %(s)d / %(t)d · gen: %(g)s · %(w)d×%(h)d"
+msgstr ""
+
+#: CircleTreeView/circletreeview.py:1047
+#, fuzzy, python-format
+#| msgid "Export"
+msgid "Export %s"
+msgstr "Exportera"
+
+#: CircleTreeView/circletreeview.py:1071
+#: GedcomExtensions/GedcomExtensions.py:261
+msgid "Export failed"
+msgstr "Exportering misslyckades"
+
+#: CircleTreeView/circletreeview.py:1145
+#, fuzzy
+#| msgid "Show death label"
+msgid "Show dates in labels"
+msgstr "Visa dödstextfält"
+
+#: CircleTreeView/circletreeview.py:1151
+#, fuzzy
+#| msgid "Patronymic names:"
+msgid "Strip patronymics in labels"
+msgstr "Patronymiska namn:"
+
+#: CircleTreeView/circletreeview.py:1157
+#, fuzzy
+#| msgid "Show places"
+msgid "Show spouses"
+msgstr "Visa platser"
+
 #: CiteEnhanced/citeenhanced.gpr.py:33
 msgid "Enhanced"
 msgstr "Förbättrad"
@@ -2154,7 +2254,6 @@ msgid "Abandon"
 msgstr "Överge"
 
 #: DataEntryGramplet/DataEntryGramplet.py:97
-#: GWizardFileMerge/gwizardmergedialog.py:537
 msgid "New person"
 msgstr "Ny person"
 
@@ -4739,10 +4838,6 @@ msgstr "Zooma in"
 msgid "Zoom out"
 msgstr "Zooma ut"
 
-#: DynamicWeb/dynamicweb.py:3167
-msgid "all"
-msgstr "alla"
-
 #: DynamicWeb/dynamicweb.py:3580
 #, python-format
 msgid "Copying error: %(error)s"
@@ -6016,8 +6111,8 @@ msgid ""
 "Done. _UID added: %(uid_count)d, marriage events added: %(marriage_count)d\n"
 msgstr ""
 "\n"
-"Klart. Tillagda _UID-attribut: %(uid_count)d. Tillagda vigselhändelser: %"
-"(marriage_count)d\n"
+"Klart. Tillagda _UID-attribut: %(uid_count)d. Tillagda vigselhändelser: "
+"%(marriage_count)d\n"
 
 #: FamilyRelationshipTool/FamilyRelationshipTool.gpr.py:25
 #: FamilyRelationshipTool/FamilyRelationshipTool.py:88
@@ -11156,20 +11251,20 @@ msgstr "Utländska medborgare"
 #: Form/form_us.xml.h:161
 msgid "Slaves and colored persons deaf/dumb under 14"
 msgstr ""
-"Döva utan talförmåga bland förslavade personer och personer klassade som ”"
-"färgade”, under 14 år"
+"Döva utan talförmåga bland förslavade personer och personer klassade som "
+"”färgade”, under 14 år"
 
 #: Form/form_us.xml.h:162
 msgid "Slaves and colored persons deaf/dumb 14-24"
 msgstr ""
-"Döva utan talförmåga bland förslavade personer och personer klassade som ”"
-"färgade”, 14–24 år"
+"Döva utan talförmåga bland förslavade personer och personer klassade som "
+"”färgade”, 14–24 år"
 
 #: Form/form_us.xml.h:163
 msgid "Slaves and colored persons deaf/dumb 25 and over"
 msgstr ""
-"Döva utan talförmåga bland förslavade personer och personer klassade som ”"
-"färgade”, 25 år och äldre"
+"Döva utan talförmåga bland förslavade personer och personer klassade som "
+"”färgade”, 25 år och äldre"
 
 #: Form/form_us.xml.h:164
 msgid "Slaves and colored persons blind"
@@ -16183,365 +16278,6 @@ msgstr ""
 "Matchar objekt för vilka det givna gramps-object-query-language where-"
 "expression utvärderas till sant"
 
-#: GWizardFileMerge/GWizardFileMerge.gpr.py:19
-msgid "GWizard File Merge"
-msgstr "GWizard-filsammanslagning"
-
-#: GWizardFileMerge/GWizardFileMerge.gpr.py:21
-msgid ""
-"Family Tree Processing Tool to compare another genealogy file (GEDCOM, "
-"Gramps XML, ...) side-by-side with the open Family Tree and merge selected "
-"differences person by person."
-msgstr ""
-"Verktyg för släktträdsbearbetning som gör det möjligt att jämföra en annan "
-"släktforskningsfil (GEDCOM, Gramps XML, ...) sida vid sida med det öppna "
-"släktträdet, samt att slå samman valda skillnader person för person."
-
-#: GWizardFileMerge/gwizard.py:120
-msgid "Configure Connection"
-msgstr "Konfigurera anslutning"
-
-#: GWizardFileMerge/gwizard.py:121
-msgid "Load Data"
-msgstr "Läs in data"
-
-#: GWizardFileMerge/gwizard.py:122
-msgid "Find Matching Persons"
-msgstr "Hitta matchande personer"
-
-#: GWizardFileMerge/gwizard.py:123
-msgid "Compare Differences"
-msgstr "Jämför skillnader"
-
-#: GWizardFileMerge/gwizard.py:124
-msgid "Apply Changes"
-msgstr "Tillämpa ändringar"
-
-#: GWizardFileMerge/gwizard.py:137
-msgid "Configure file path or authenticate with online service."
-msgstr "Konfigurera filsökväg eller autentisera mot en onlinetjänst."
-
-#: GWizardFileMerge/gwizard.py:138
-msgid "Load/parse the external genealogy data into memory."
-msgstr "Läs in/tolka den externa släktforskningsdatan till minnet."
-
-#: GWizardFileMerge/gwizard.py:139
-msgid "Search for potential matches in your database."
-msgstr "Sök efter potentiella matchningar i din databas."
-
-#: GWizardFileMerge/gwizard.py:140
-msgid "Compare fields side-by-side between the source and target."
-msgstr "Jämför fält sida vid sida mellan källan och målet."
-
-#: GWizardFileMerge/gwizard.py:141
-msgid "Merge selected changes or add new records to the database."
-msgstr "Slå samman valda ändringar eller lägg till nya poster i databasen."
-
-#: GWizardFileMerge/gwizardcompare.py:167
-#: GWizardFileMerge/gwizardcompare.py:187
-msgid "GWizard Compare"
-msgstr "GWizard-jämförelse"
-
-#: GWizardFileMerge/gwizardcompare.py:173
-msgid "No source database available for comparison"
-msgstr "Ingen källdatabas tillgänglig för jämförelse"
-
-#: GWizardFileMerge/gwizardcompare.py:208
-#: GWizardFileMerge/gwizardmergedialog.py:586
-msgid "Incoming GEDCOM"
-msgstr "Inkommande GEDCOM"
-
-#: GWizardFileMerge/gwizardcompare.py:213
-#: GWizardFileMerge/gwizardmergedialog.py:593
-#, python-format
-msgid "Incoming GEDCOM: %s"
-msgstr "Inkommande GEDCOM: %s"
-
-#: GWizardFileMerge/gwizardcompare.py:215
-#: GWizardFileMerge/gwizardmergedialog.py:597
-#, python-format
-msgid "Current Family Tree: %s"
-msgstr "Aktuellt släktträd: %s"
-
-#: GWizardFileMerge/gwizardcompare.py:426
-msgid "Populate Failed"
-msgstr "Det gick inte att fylla i jämförelsen"
-
-#: GWizardFileMerge/gwizardcompare.py:876
-msgid "Merge..."
-msgstr "Slå samman …"
-
-#: GWizardFileMerge/gwizardcompare.py:878
-msgid "Open the field-by-field merge dialog for the selected pair"
-msgstr "Öppna dialogrutan för att slå samman det valda paret fält för fält"
-
-#: GWizardFileMerge/gwizardcompare.py:883
-#: GWizardFileMerge/gwizardcompare.py:1224
-msgid "Add as New..."
-msgstr "Lägg till som ny …"
-
-#: GWizardFileMerge/gwizardcompare.py:885
-#: GWizardFileMerge/gwizardcompare.py:1226
-msgid "Add the selected incoming person as a new person"
-msgstr "Lägg till den valda personen från filen som en ny person"
-
-#: GWizardFileMerge/gwizardcompare.py:926
-msgid "Record"
-msgstr "Post"
-
-#: GWizardFileMerge/gwizardcompare.py:932
-msgid "Born"
-msgstr "Född"
-
-#: GWizardFileMerge/gwizardcompare.py:933
-msgid "Died"
-msgstr "Död"
-
-#: GWizardFileMerge/gwizardcompare.py:975
-#: GWizardFileMerge/gwizardmergedialog.py:740
-msgid "Individual Details"
-msgstr "Personuppgifter"
-
-#: GWizardFileMerge/gwizardcompare.py:976
-#: GWizardFileMerge/gwizardmergedialog.py:813
-msgid "Family Relations"
-msgstr "Familjerelationer"
-
-#: GWizardFileMerge/gwizardcompare.py:978
-#: GWizardFileMerge/gwizardmergedialog.py:859
-msgid "Events & Other Records"
-msgstr "Händelser och andra poster"
-
-#: GWizardFileMerge/gwizardcompare.py:1216
-msgid "Not a Match"
-msgstr "Olika personer"
-
-#: GWizardFileMerge/gwizardcompare.py:1219
-msgid ""
-"These are different people: unpair them so the incoming person can be added "
-"as new"
-msgstr ""
-"Ta bort kopplingen mellan de här två personerna så att personen från filen "
-"kan läggas till som ny"
-
-#: GWizardFileMerge/gwizardcompare.py:1232
-#, python-format
-msgid "Differences: %d of %d"
-msgstr "Skillnader: %d av %d"
-
-#: GWizardFileMerge/gwizardcompare.py:1484
-msgid "(none)"
-msgstr "(ingen)"
-
-#: GWizardFileMerge/gwizardcompare.py:1648
-#, python-format
-msgid "Gender: %s"
-msgstr "Kön: %s"
-
-#: GWizardFileMerge/gwizardcompare.py:1650
-#, python-format
-msgid "ID: %s"
-msgstr "ID: %s"
-
-#: GWizardFileMerge/gwizardcompare.py:1677
-#, python-format
-msgid "FamilySearch: %s"
-msgstr "FamilySearch: %s"
-
-#: GWizardFileMerge/gwizardcompare.py:1751
-#: GWizardFileMerge/gwizardcompare.py:1768
-#: GWizardFileMerge/gwizardmergedialog.py:451 HistContext/HistContext.py:407
-#, python-format
-msgid "%s: %s"
-msgstr "%s: %s"
-
-#: GWizardFileMerge/gwizardcompare.py:2008
-msgid "Add as New failed"
-msgstr "Det gick inte att lägga till personen som ny"
-
-#: GWizardFileMerge/gwizardgedcom.py:351
-#: GWizardFileMerge/gwizardmergedialog.py:745
-msgid "Given Name"
-msgstr "Förnamn"
-
-#: GWizardFileMerge/gwizardgedcom.py:377
-#: GWizardFileMerge/gwizardmergedialog.py:761
-msgid "Surname Prefix"
-msgstr "Efternamnsprefix"
-
-#: GWizardFileMerge/gwizardgedcom.py:1068
-msgid "GWizard Data Merge"
-msgstr "Slå samman uppgifter med GWizard"
-
-#: GWizardFileMerge/gwizardlauncher.py:113
-msgid "Genealogy files"
-msgstr "Släktforskningsfiler"
-
-#: GWizardFileMerge/gwizardlauncher.py:129
-msgid "Select File to Compare"
-msgstr "Välj fil att jämföra"
-
-#: GWizardFileMerge/gwizardlauncher.py:158
-msgid "The selected file is missing."
-msgstr "Den valda filen saknas."
-
-#: GWizardFileMerge/gwizardlauncher.py:161
-msgid "Could not read the selected file."
-msgstr "Det gick inte att läsa den valda filen."
-
-#: GWizardFileMerge/gwizardlauncher.py:201
-msgid "Loading Data Merge"
-msgstr "Läser in verktyget för sammanslagning"
-
-#: GWizardFileMerge/gwizardlauncher.py:202
-#: GWizardFileMerge/gwizardlauncher.py:206
-msgid "Reading the selected file..."
-msgstr "Läser den valda filen …"
-
-#: GWizardFileMerge/gwizardlauncher.py:214
-msgid "Load Failed"
-msgstr "Inläsningen misslyckades"
-
-#: GWizardFileMerge/gwizardlauncher.py:216
-msgid "Building the comparison window..."
-msgstr "Öppnar jämförelsefönstret …"
-
-#: GWizardFileMerge/gwizardmergedialog.py:256
-msgid "Untitled source"
-msgstr "Källa utan titel"
-
-#: GWizardFileMerge/gwizardmergedialog.py:265
-#, python-format
-msgid "page %s"
-msgstr "sida %s"
-
-#: GWizardFileMerge/gwizardmergedialog.py:287
-#, python-format
-msgid "via %s"
-msgstr "via %s"
-
-#: GWizardFileMerge/gwizardmergedialog.py:315
-#: GWizardFileMerge/gwizardmergedialog.py:327
-#: LifeLineChartView/_dummy_translation_string_po.py:98
-msgid "none"
-msgstr "ingen"
-
-#: GWizardFileMerge/gwizardmergedialog.py:327
-#, python-format
-msgid "Sources: %s"
-msgstr "Källor: %s"
-
-#: GWizardFileMerge/gwizardmergedialog.py:377
-msgid "GWizard Merge"
-msgstr "Sammanslagning med GWizard"
-
-#: GWizardFileMerge/gwizardmergedialog.py:385
-msgid "No source database available for merge"
-msgstr "Det finns ingen källdatabas att slå samman uppgifter från"
-
-#: GWizardFileMerge/gwizardmergedialog.py:394
-#, python-format
-msgid "Source person no longer exists: %s"
-msgstr "Personen finns inte längre i källdatabasen: %s"
-
-#: GWizardFileMerge/gwizardmergedialog.py:400
-#, python-format
-msgid "Target person no longer exists: %s"
-msgstr "Personen finns inte längre i måldatabasen: %s"
-
-#: GWizardFileMerge/gwizardmergedialog.py:531
-msgid "→"
-msgstr "→"
-
-#: GWizardFileMerge/gwizardmergedialog.py:599
-msgid "Current Family Tree"
-msgstr "Aktuellt släktträd"
-
-#: GWizardFileMerge/gwizardmergedialog.py:767
-msgid "Name Sources"
-msgstr "Källor för namnet"
-
-#: GWizardFileMerge/gwizardmergedialog.py:807
-msgid "Person Sources"
-msgstr "Källor för personen"
-
-#: GWizardFileMerge/gwizardmergedialog.py:1093
-msgid "=>"
-msgstr "=>"
-
-#: GWizardFileMerge/gwizardmergedialog.py:1094
-#, python-format
-msgid "Move %s to current family tree"
-msgstr "Flytta %s till det aktuella släktträdet"
-
-#: GWizardFileMerge/gwizardmergedialog.py:1102
-msgid "✓"
-msgstr "✓"
-
-#: GWizardFileMerge/gwizardmergedialog.py:1286
-#, python-format
-msgid "%d Citations"
-msgstr "Antal citeringar: %d"
-
-#: GWizardFileMerge/gwizardmergedialog.py:1288
-#, python-format
-msgid "%d Sources"
-msgstr "Antal källor: %d"
-
-#: GWizardFileMerge/gwizardmergedialog.py:1290
-#, python-format
-msgid "%d Notes"
-msgstr "Antal notiser: %d"
-
-#: GWizardFileMerge/gwizardmergedialog.py:1292
-#, python-format
-msgid "%d Media Records"
-msgstr "Antal medieposter: %d"
-
-#: GWizardFileMerge/gwizardmergedialog.py:1294
-#, python-format
-msgid "%d Repositories"
-msgstr "Antal arkivplatser: %d"
-
-#: GWizardFileMerge/gwizardmergedialog.py:1297
-#, python-format
-msgid ""
-"The data being merged contains references to external objects that do not "
-"exist in your family tree:\n"
-"\n"
-"%s\n"
-"\n"
-"To prevent broken links, these missing references must be imported along "
-"with your selected details. Do you confirm importing these missing "
-"references?"
-msgstr ""
-"Uppgifterna som slås samman hänvisar till följande objekt som saknas i ditt "
-"släktträd:\n"
-"\n"
-"%s\n"
-"\n"
-"För att länkarna ska fungera måste även dessa objekt importeras. Vill du "
-"importera dem tillsammans med de valda uppgifterna?"
-
-#: GWizardFileMerge/gwizardmergedialog.py:1310
-#, python-format
-msgid ""
-"%d source already in your family tree will be reused (matched by title, "
-"author and publication info)."
-msgid_plural ""
-"%d sources already in your family tree will be reused (matched by title, "
-"author and publication info)."
-msgstr[0] ""
-"%d befintlig källa i släktträdet återanvänds. Titel, författare och "
-"utgivningsuppgifter stämmer överens."
-msgstr[1] ""
-"%d befintliga källor i släktträdet återanvänds. Titel, författare och "
-"utgivningsuppgifter stämmer överens."
-
-#: GWizardFileMerge/gwizardmergedialog.py:1324
-msgid "Confirm Importing Missing References"
-msgstr "Bekräfta import av objekt som saknas"
-
 #: GedcomExtensions/GedcomExtensions.gpr.py:32
 msgid "Export GEDCOM Extensions (GED2)"
 msgstr "Exportera GEDCOM-tillägg (GED2)"
@@ -16587,10 +16323,6 @@ msgstr "Ignorera patronymikon"
 #: GedcomExtensions/GedcomExtensions.py:208
 msgid "Type of surname:"
 msgstr "Typ av efternamn:"
-
-#: GedcomExtensions/GedcomExtensions.py:261
-msgid "Export failed"
-msgstr "Exportering misslyckades"
 
 #: GenealogyTree/gt_ancestor.py:170 GenealogyTree/gt_descendant.py:187
 #: GenealogyTree/gt_grandparent.py:231 GenealogyTree/gt_sandclock.py:269
@@ -18818,6 +18550,11 @@ msgstr "Ogiltigt datum "
 msgid " in line: "
 msgstr " i kö: "
 
+#: HistContext/HistContext.py:407
+#, python-format
+msgid "%s: %s"
+msgstr "%s: %s"
+
 #: HistContext/HistContext.py:445
 msgid ""
 ": line does not contain four or five sections separated by semicolons in : \""
@@ -19530,11 +19267,6 @@ msgstr "Födelsetextfältsankare"
 msgid "Text alignment of the birth label."
 msgstr "Textanpassning för födelsetextfältet."
 
-#: LifeLineChartView/_dummy_translation_string_po.py:45
-#: LifeLineChartView/_dummy_translation_string_po.py:65
-msgid "Center"
-msgstr "Centrera"
-
 #: LifeLineChartView/_dummy_translation_string_po.py:48
 msgid "Show death label"
 msgstr "Visa dödstextfält"
@@ -19708,6 +19440,10 @@ msgstr "Linjebredd"
 #: LifeLineChartView/_dummy_translation_string_po.py:97
 msgid "The line width can be configured."
 msgstr "Bredden på linjen kan konfigureras."
+
+#: LifeLineChartView/_dummy_translation_string_po.py:98
+msgid "none"
+msgstr "ingen"
 
 #: LifeLineChartView/_dummy_translation_string_po.py:99
 msgid "Show pedigree collapse"
@@ -21265,10 +21001,6 @@ msgid "(Rows only affect multi-row sections such as census household lists.)"
 msgstr ""
 "(Antalet rader påverkar bara avsnitt med flera rader, till exempel "
 "hushållslistor vid folkräkningar.)"
-
-#: PDFForms/generatepdfform.py:200
-msgid "Generations:"
-msgstr "Generationer:"
 
 #: PDFForms/generatepdfform.py:213
 msgid "Includes subject plus up to 5 ancestor generations (2–32 people)."
@@ -26831,6 +26563,36 @@ msgstr ""
 "Den tas dock inte bort från de refererade objekten i databasen.\n"
 "Om du vill ändra den i refererade objekt använder du \"Byt namn\"."
 
+#: TypstDoc/TypstDoc.gpr.py:29
+#, fuzzy
+#| msgid "Export sources"
+msgid "Typst source"
+msgstr "Exportera källor"
+
+#: TypstDoc/TypstDoc.gpr.py:31
+msgid ""
+"Generates documents as Typst source (.typ), with images in a folder next to "
+"it. Compile them with Typst to get a PDF."
+msgstr ""
+
+#: TypstDoc/TypstDoc.gpr.py:52
+msgid "PDF document (Typst)"
+msgstr ""
+
+#: TypstDoc/TypstDoc.gpr.py:53
+msgid "Generates documents in PDF format (.pdf), typeset by Typst."
+msgstr ""
+
+#: TypstDoc/TypstDoc.py:848 TypstDoc/TypstDoc.py:860
+msgid "Could not compile the Typst document"
+msgstr ""
+
+#: TypstDoc/TypstDoc.py:849
+#, fuzzy
+#| msgid "The place was not found."
+msgid "The typst program was not found."
+msgstr "Platsen hittades inte."
+
 #: UAWebConnectPack/UAWebPack.gpr.py:11
 msgid "UA Web Connect Pack"
 msgstr "UA Web Connect Pack"
@@ -27367,7 +27129,8 @@ msgstr "- **Egen sökväg:** `{dir|%s}` – för en egen attribute_mapping.json"
 
 #: WebSearch/info_panel.py:221
 msgid "  💡 *Tip: click any path above to open it in your file manager.*"
-msgstr "  💡 *Tips: Klicka på en sökväg ovan för att öppna den i filhanteraren.*"
+msgstr ""
+"  💡 *Tips: Klicka på en sökväg ovan för att öppna den i filhanteraren.*"
 
 #: WebSearch/info_panel.py:224
 msgid "📖 View detailed usage in: "
@@ -28096,6 +27859,270 @@ msgstr ""
 "”%s”\n"
 "i din förvalda webbläsare …"
 
+#~ msgid "GWizard File Merge"
+#~ msgstr "GWizard-filsammanslagning"
+
+#~ msgid ""
+#~ "Family Tree Processing Tool to compare another genealogy file (GEDCOM, "
+#~ "Gramps XML, ...) side-by-side with the open Family Tree and merge "
+#~ "selected differences person by person."
+#~ msgstr ""
+#~ "Verktyg för släktträdsbearbetning som gör det möjligt att jämföra en "
+#~ "annan släktforskningsfil (GEDCOM, Gramps XML, ...) sida vid sida med det "
+#~ "öppna släktträdet, samt att slå samman valda skillnader person för person."
+
+#~ msgid "Configure Connection"
+#~ msgstr "Konfigurera anslutning"
+
+#~ msgid "Load Data"
+#~ msgstr "Läs in data"
+
+#~ msgid "Find Matching Persons"
+#~ msgstr "Hitta matchande personer"
+
+#~ msgid "Compare Differences"
+#~ msgstr "Jämför skillnader"
+
+#~ msgid "Apply Changes"
+#~ msgstr "Tillämpa ändringar"
+
+#~ msgid "Configure file path or authenticate with online service."
+#~ msgstr "Konfigurera filsökväg eller autentisera mot en onlinetjänst."
+
+#~ msgid "Load/parse the external genealogy data into memory."
+#~ msgstr "Läs in/tolka den externa släktforskningsdatan till minnet."
+
+#~ msgid "Search for potential matches in your database."
+#~ msgstr "Sök efter potentiella matchningar i din databas."
+
+#~ msgid "Compare fields side-by-side between the source and target."
+#~ msgstr "Jämför fält sida vid sida mellan källan och målet."
+
+#~ msgid "Merge selected changes or add new records to the database."
+#~ msgstr "Slå samman valda ändringar eller lägg till nya poster i databasen."
+
+#~ msgid "GWizard Compare"
+#~ msgstr "GWizard-jämförelse"
+
+#~ msgid "No source database available for comparison"
+#~ msgstr "Ingen källdatabas tillgänglig för jämförelse"
+
+#~ msgid "Incoming GEDCOM"
+#~ msgstr "Inkommande GEDCOM"
+
+#, python-format
+#~ msgid "Incoming GEDCOM: %s"
+#~ msgstr "Inkommande GEDCOM: %s"
+
+#, python-format
+#~ msgid "Current Family Tree: %s"
+#~ msgstr "Aktuellt släktträd: %s"
+
+#~ msgid "Populate Failed"
+#~ msgstr "Det gick inte att fylla i jämförelsen"
+
+#~ msgid "Merge..."
+#~ msgstr "Slå samman …"
+
+#~ msgid "Open the field-by-field merge dialog for the selected pair"
+#~ msgstr "Öppna dialogrutan för att slå samman det valda paret fält för fält"
+
+#~ msgid "Add as New..."
+#~ msgstr "Lägg till som ny …"
+
+#~ msgid "Add the selected incoming person as a new person"
+#~ msgstr "Lägg till den valda personen från filen som en ny person"
+
+#~ msgid "Record"
+#~ msgstr "Post"
+
+#~ msgid "Born"
+#~ msgstr "Född"
+
+#~ msgid "Died"
+#~ msgstr "Död"
+
+#~ msgid "Individual Details"
+#~ msgstr "Personuppgifter"
+
+#~ msgid "Family Relations"
+#~ msgstr "Familjerelationer"
+
+#~ msgid "Events & Other Records"
+#~ msgstr "Händelser och andra poster"
+
+#~ msgid "Not a Match"
+#~ msgstr "Olika personer"
+
+#~ msgid ""
+#~ "These are different people: unpair them so the incoming person can be "
+#~ "added as new"
+#~ msgstr ""
+#~ "Ta bort kopplingen mellan de här två personerna så att personen från "
+#~ "filen kan läggas till som ny"
+
+#, python-format
+#~ msgid "Differences: %d of %d"
+#~ msgstr "Skillnader: %d av %d"
+
+#~ msgid "(none)"
+#~ msgstr "(ingen)"
+
+#, python-format
+#~ msgid "Gender: %s"
+#~ msgstr "Kön: %s"
+
+#, python-format
+#~ msgid "ID: %s"
+#~ msgstr "ID: %s"
+
+#, python-format
+#~ msgid "FamilySearch: %s"
+#~ msgstr "FamilySearch: %s"
+
+#~ msgid "Add as New failed"
+#~ msgstr "Det gick inte att lägga till personen som ny"
+
+#~ msgid "Given Name"
+#~ msgstr "Förnamn"
+
+#~ msgid "Surname Prefix"
+#~ msgstr "Efternamnsprefix"
+
+#~ msgid "GWizard Data Merge"
+#~ msgstr "Slå samman uppgifter med GWizard"
+
+#~ msgid "Genealogy files"
+#~ msgstr "Släktforskningsfiler"
+
+#~ msgid "Select File to Compare"
+#~ msgstr "Välj fil att jämföra"
+
+#~ msgid "The selected file is missing."
+#~ msgstr "Den valda filen saknas."
+
+#~ msgid "Could not read the selected file."
+#~ msgstr "Det gick inte att läsa den valda filen."
+
+#~ msgid "Loading Data Merge"
+#~ msgstr "Läser in verktyget för sammanslagning"
+
+#~ msgid "Reading the selected file..."
+#~ msgstr "Läser den valda filen …"
+
+#~ msgid "Load Failed"
+#~ msgstr "Inläsningen misslyckades"
+
+#~ msgid "Building the comparison window..."
+#~ msgstr "Öppnar jämförelsefönstret …"
+
+#~ msgid "Untitled source"
+#~ msgstr "Källa utan titel"
+
+#, python-format
+#~ msgid "page %s"
+#~ msgstr "sida %s"
+
+#, python-format
+#~ msgid "via %s"
+#~ msgstr "via %s"
+
+#, python-format
+#~ msgid "Sources: %s"
+#~ msgstr "Källor: %s"
+
+#~ msgid "GWizard Merge"
+#~ msgstr "Sammanslagning med GWizard"
+
+#~ msgid "No source database available for merge"
+#~ msgstr "Det finns ingen källdatabas att slå samman uppgifter från"
+
+#, python-format
+#~ msgid "Source person no longer exists: %s"
+#~ msgstr "Personen finns inte längre i källdatabasen: %s"
+
+#, python-format
+#~ msgid "Target person no longer exists: %s"
+#~ msgstr "Personen finns inte längre i måldatabasen: %s"
+
+#~ msgid "→"
+#~ msgstr "→"
+
+#~ msgid "Current Family Tree"
+#~ msgstr "Aktuellt släktträd"
+
+#~ msgid "Name Sources"
+#~ msgstr "Källor för namnet"
+
+#~ msgid "Person Sources"
+#~ msgstr "Källor för personen"
+
+#~ msgid "=>"
+#~ msgstr "=>"
+
+#, python-format
+#~ msgid "Move %s to current family tree"
+#~ msgstr "Flytta %s till det aktuella släktträdet"
+
+#~ msgid "✓"
+#~ msgstr "✓"
+
+#, python-format
+#~ msgid "%d Citations"
+#~ msgstr "Antal citeringar: %d"
+
+#, python-format
+#~ msgid "%d Sources"
+#~ msgstr "Antal källor: %d"
+
+#, python-format
+#~ msgid "%d Notes"
+#~ msgstr "Antal notiser: %d"
+
+#, python-format
+#~ msgid "%d Media Records"
+#~ msgstr "Antal medieposter: %d"
+
+#, python-format
+#~ msgid "%d Repositories"
+#~ msgstr "Antal arkivplatser: %d"
+
+#, python-format
+#~ msgid ""
+#~ "The data being merged contains references to external objects that do not "
+#~ "exist in your family tree:\n"
+#~ "\n"
+#~ "%s\n"
+#~ "\n"
+#~ "To prevent broken links, these missing references must be imported along "
+#~ "with your selected details. Do you confirm importing these missing "
+#~ "references?"
+#~ msgstr ""
+#~ "Uppgifterna som slås samman hänvisar till följande objekt som saknas i "
+#~ "ditt släktträd:\n"
+#~ "\n"
+#~ "%s\n"
+#~ "\n"
+#~ "För att länkarna ska fungera måste även dessa objekt importeras. Vill du "
+#~ "importera dem tillsammans med de valda uppgifterna?"
+
+#, python-format
+#~ msgid ""
+#~ "%d source already in your family tree will be reused (matched by title, "
+#~ "author and publication info)."
+#~ msgid_plural ""
+#~ "%d sources already in your family tree will be reused (matched by title, "
+#~ "author and publication info)."
+#~ msgstr[0] ""
+#~ "%d befintlig källa i släktträdet återanvänds. Titel, författare och "
+#~ "utgivningsuppgifter stämmer överens."
+#~ msgstr[1] ""
+#~ "%d befintliga källor i släktträdet återanvänds. Titel, författare och "
+#~ "utgivningsuppgifter stämmer överens."
+
+#~ msgid "Confirm Importing Missing References"
+#~ msgstr "Bekräfta import av objekt som saknas"
+
 #~ msgid "Note on Family"
 #~ msgstr "Anteckning för familj"
 
@@ -28262,9 +28289,6 @@ msgstr ""
 
 #~ msgid "Different"
 #~ msgstr "Annan"
-
-#~ msgid "Export"
-#~ msgstr "Exportera"
 
 #~ msgid "No file parsed..."
 #~ msgstr "Ingen fil tolkades..."

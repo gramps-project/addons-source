@@ -69,7 +69,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: gramps 3\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-14 11:59-0800\n"
+"POT-Creation-Date: 2026-12-18 12:10-0800\n"
 "PO-Revision-Date: 2026-12-14 22:05+0000\n"
 "Last-Translator: Medardo-pesgat <medardo-"
 "pesgat@users.noreply.hosted.weblate.org>\n"
@@ -1375,6 +1375,106 @@ msgstr "Modifica i titoli dei luoghi"
 msgid "Place titles"
 msgstr "Titoli dei luoghi"
 
+#: CircleTreeView/CircleTreeView.gpr.py:30
+#, fuzzy
+#| msgid "Family Tree file"
+msgid "Circle Tree View"
+msgstr "File dell'albero genealogico"
+
+#: CircleTreeView/CircleTreeView.gpr.py:33
+msgid ""
+"Descendant tree with circular nodes, spouse infinity mark, auto generation "
+"depth (max 6), SVG/PNG export"
+msgstr ""
+
+#: CircleTreeView/circletreeview.py:780 CircleTreeView/circletreeview.py:1161
+msgid "Circle Tree"
+msgstr ""
+
+#: CircleTreeView/circletreeview.py:821 PDFForms/generatepdfform.py:200
+msgid "Generations:"
+msgstr "Generazioni:"
+
+#: CircleTreeView/circletreeview.py:824
+msgid "Auto (<=6)"
+msgstr ""
+
+#: CircleTreeView/circletreeview.py:830
+msgid "Unlimited"
+msgstr ""
+
+#: CircleTreeView/circletreeview.py:839
+#, fuzzy
+#| msgid "Export notes"
+msgid "Export PNG"
+msgstr "Esporta note"
+
+#: CircleTreeView/circletreeview.py:842
+#, fuzzy
+#| msgid "Export View as SVG"
+msgid "Export SVG"
+msgstr "Esporta vista come SVG"
+
+#: CircleTreeView/circletreeview.py:848
+#: LifeLineChartView/_dummy_translation_string_po.py:45
+#: LifeLineChartView/_dummy_translation_string_po.py:65
+msgid "Center"
+msgstr "Centro"
+
+#: CircleTreeView/circletreeview.py:849
+msgid "Move the chart back to the middle"
+msgstr ""
+
+#: CircleTreeView/circletreeview.py:869
+#, fuzzy
+#| msgid "MongoDB Database"
+msgid "No database"
+msgstr "Database MongoDB"
+
+#: CircleTreeView/circletreeview.py:886
+#, fuzzy
+#| msgid "Select tags for person"
+msgid "Select a person"
+msgstr "Seleziona etichette per persona"
+
+#: CircleTreeView/circletreeview.py:899 DynamicWeb/dynamicweb.py:3167
+msgid "all"
+msgstr "tutto"
+
+#: CircleTreeView/circletreeview.py:912
+#, python-format
+msgid "People: %(s)d / %(t)d · gen: %(g)s · %(w)d×%(h)d"
+msgstr ""
+
+#: CircleTreeView/circletreeview.py:1047
+#, fuzzy, python-format
+#| msgid "Export notes"
+msgid "Export %s"
+msgstr "Esporta note"
+
+#: CircleTreeView/circletreeview.py:1071
+#: GedcomExtensions/GedcomExtensions.py:261
+msgid "Export failed"
+msgstr "Esportazione non riuscita"
+
+#: CircleTreeView/circletreeview.py:1145
+#, fuzzy
+#| msgid "Show death label"
+msgid "Show dates in labels"
+msgstr "Mostra l'etichetta di decesso"
+
+#: CircleTreeView/circletreeview.py:1151
+#, fuzzy
+#| msgid "Patronymic names:"
+msgid "Strip patronymics in labels"
+msgstr "Patronimici:"
+
+#: CircleTreeView/circletreeview.py:1157
+#, fuzzy
+#| msgid "Show places"
+msgid "Show spouses"
+msgstr "Mostra i luoghi"
+
 #: CiteEnhanced/citeenhanced.gpr.py:33
 msgid "Enhanced"
 msgstr "Migliorato"
@@ -2232,7 +2332,6 @@ msgid "Abandon"
 msgstr "Abbandona"
 
 #: DataEntryGramplet/DataEntryGramplet.py:97
-#: GWizardFileMerge/gwizardmergedialog.py:537
 msgid "New person"
 msgstr "Nuova persona"
 
@@ -4865,10 +4964,6 @@ msgstr "Ingrandisci"
 #: LifeLineChartView/lifelinechartview.py:518
 msgid "Zoom out"
 msgstr "Rimpicciolisci"
-
-#: DynamicWeb/dynamicweb.py:3167
-msgid "all"
-msgstr "tutto"
 
 #: DynamicWeb/dynamicweb.py:3580
 #, python-format
@@ -16315,366 +16410,6 @@ msgstr ""
 "Abbina gli oggetti per cui l'espressione where in gramps-object-query-"
 "language indicata risulta vera"
 
-#: GWizardFileMerge/GWizardFileMerge.gpr.py:19
-msgid "GWizard File Merge"
-msgstr "GWizard File Merge"
-
-#: GWizardFileMerge/GWizardFileMerge.gpr.py:21
-msgid ""
-"Family Tree Processing Tool to compare another genealogy file (GEDCOM, "
-"Gramps XML, ...) side-by-side with the open Family Tree and merge selected "
-"differences person by person."
-msgstr ""
-"Strumento di elaborazione dell'albero genealogico per confrontare affiancato "
-"un altro file genealogico (GEDCOM, Gramps XML, ...) con l'albero genealogico "
-"aperto e fondere le differenze selezionate persona per persona."
-
-#: GWizardFileMerge/gwizard.py:120
-msgid "Configure Connection"
-msgstr "Configura la connessione"
-
-#: GWizardFileMerge/gwizard.py:121
-msgid "Load Data"
-msgstr "Carica i dati"
-
-#: GWizardFileMerge/gwizard.py:122
-msgid "Find Matching Persons"
-msgstr "Trova le persone corrispondenti"
-
-#: GWizardFileMerge/gwizard.py:123
-msgid "Compare Differences"
-msgstr "Confronta le differenze"
-
-#: GWizardFileMerge/gwizard.py:124
-msgid "Apply Changes"
-msgstr "Applica le modifiche"
-
-#: GWizardFileMerge/gwizard.py:137
-msgid "Configure file path or authenticate with online service."
-msgstr "Configura il percorso del file o autenticati con il servizio online."
-
-#: GWizardFileMerge/gwizard.py:138
-msgid "Load/parse the external genealogy data into memory."
-msgstr "Carica/analizza in memoria i dati genealogici esterni."
-
-#: GWizardFileMerge/gwizard.py:139
-msgid "Search for potential matches in your database."
-msgstr "Cerca possibili corrispondenze nel tuo database."
-
-#: GWizardFileMerge/gwizard.py:140
-msgid "Compare fields side-by-side between the source and target."
-msgstr "Confronta affiancati i campi di origine e di destinazione."
-
-#: GWizardFileMerge/gwizard.py:141
-msgid "Merge selected changes or add new records to the database."
-msgstr "Fondi le modifiche selezionate o aggiungi nuovi record al database."
-
-#: GWizardFileMerge/gwizardcompare.py:167
-#: GWizardFileMerge/gwizardcompare.py:187
-msgid "GWizard Compare"
-msgstr "Confronto GWizard"
-
-#: GWizardFileMerge/gwizardcompare.py:173
-msgid "No source database available for comparison"
-msgstr "Nessun database di origine disponibile per il confronto"
-
-#: GWizardFileMerge/gwizardcompare.py:208
-#: GWizardFileMerge/gwizardmergedialog.py:586
-msgid "Incoming GEDCOM"
-msgstr "GEDCOM in arrivo"
-
-#: GWizardFileMerge/gwizardcompare.py:213
-#: GWizardFileMerge/gwizardmergedialog.py:593
-#, python-format
-msgid "Incoming GEDCOM: %s"
-msgstr "GEDCOM in arrivo: %s"
-
-#: GWizardFileMerge/gwizardcompare.py:215
-#: GWizardFileMerge/gwizardmergedialog.py:597
-#, python-format
-msgid "Current Family Tree: %s"
-msgstr "Albero genealogico attuale: %s"
-
-#: GWizardFileMerge/gwizardcompare.py:426
-msgid "Populate Failed"
-msgstr "Popolamento non riuscito"
-
-#: GWizardFileMerge/gwizardcompare.py:876
-msgid "Merge..."
-msgstr "Fondi..."
-
-#: GWizardFileMerge/gwizardcompare.py:878
-msgid "Open the field-by-field merge dialog for the selected pair"
-msgstr "Apri la finestra di fusione campo per campo per la coppia selezionata"
-
-#: GWizardFileMerge/gwizardcompare.py:883
-#: GWizardFileMerge/gwizardcompare.py:1224
-msgid "Add as New..."
-msgstr "Aggiungi come nuovo..."
-
-#: GWizardFileMerge/gwizardcompare.py:885
-#: GWizardFileMerge/gwizardcompare.py:1226
-msgid "Add the selected incoming person as a new person"
-msgstr "Aggiungi la persona in arrivo selezionata come nuova persona"
-
-#: GWizardFileMerge/gwizardcompare.py:926
-msgid "Record"
-msgstr "Record"
-
-#: GWizardFileMerge/gwizardcompare.py:932
-msgid "Born"
-msgstr "Nato"
-
-#: GWizardFileMerge/gwizardcompare.py:933
-msgid "Died"
-msgstr "Morto"
-
-#: GWizardFileMerge/gwizardcompare.py:975
-#: GWizardFileMerge/gwizardmergedialog.py:740
-msgid "Individual Details"
-msgstr "Dettagli della persona"
-
-#: GWizardFileMerge/gwizardcompare.py:976
-#: GWizardFileMerge/gwizardmergedialog.py:813
-msgid "Family Relations"
-msgstr "Relazioni familiari"
-
-#: GWizardFileMerge/gwizardcompare.py:978
-#: GWizardFileMerge/gwizardmergedialog.py:859
-msgid "Events & Other Records"
-msgstr "Eventi e altri record"
-
-#: GWizardFileMerge/gwizardcompare.py:1216
-msgid "Not a Match"
-msgstr "Non corrisponde"
-
-#: GWizardFileMerge/gwizardcompare.py:1219
-msgid ""
-"These are different people: unpair them so the incoming person can be added "
-"as new"
-msgstr ""
-"Sono persone diverse: separale in modo che la persona in arrivo possa essere "
-"aggiunta come nuova"
-
-#: GWizardFileMerge/gwizardcompare.py:1232
-#, python-format
-msgid "Differences: %d of %d"
-msgstr "Differenze: %d di %d"
-
-#: GWizardFileMerge/gwizardcompare.py:1484
-msgid "(none)"
-msgstr "(nessuno)"
-
-#: GWizardFileMerge/gwizardcompare.py:1648
-#, python-format
-msgid "Gender: %s"
-msgstr "Sesso: %s"
-
-#: GWizardFileMerge/gwizardcompare.py:1650
-#, python-format
-msgid "ID: %s"
-msgstr "ID: %s"
-
-#: GWizardFileMerge/gwizardcompare.py:1677
-#, python-format
-msgid "FamilySearch: %s"
-msgstr "FamilySearch: %s"
-
-#: GWizardFileMerge/gwizardcompare.py:1751
-#: GWizardFileMerge/gwizardcompare.py:1768
-#: GWizardFileMerge/gwizardmergedialog.py:451 HistContext/HistContext.py:407
-#, python-format
-msgid "%s: %s"
-msgstr "%s: %s"
-
-#: GWizardFileMerge/gwizardcompare.py:2008
-msgid "Add as New failed"
-msgstr "Aggiunta come nuovo non riuscita"
-
-#: GWizardFileMerge/gwizardgedcom.py:351
-#: GWizardFileMerge/gwizardmergedialog.py:745
-msgid "Given Name"
-msgstr "Nome"
-
-#: GWizardFileMerge/gwizardgedcom.py:377
-#: GWizardFileMerge/gwizardmergedialog.py:761
-msgid "Surname Prefix"
-msgstr "Prefisso del cognome"
-
-#: GWizardFileMerge/gwizardgedcom.py:1068
-msgid "GWizard Data Merge"
-msgstr "Fusione dati GWizard"
-
-#: GWizardFileMerge/gwizardlauncher.py:113
-msgid "Genealogy files"
-msgstr "File genealogici"
-
-#: GWizardFileMerge/gwizardlauncher.py:129
-msgid "Select File to Compare"
-msgstr "Seleziona il file da confrontare"
-
-#: GWizardFileMerge/gwizardlauncher.py:158
-msgid "The selected file is missing."
-msgstr "Il file selezionato non esiste."
-
-#: GWizardFileMerge/gwizardlauncher.py:161
-msgid "Could not read the selected file."
-msgstr "Impossibile leggere il file selezionato."
-
-#: GWizardFileMerge/gwizardlauncher.py:201
-msgid "Loading Data Merge"
-msgstr "Caricamento della fusione dei dati"
-
-#: GWizardFileMerge/gwizardlauncher.py:202
-#: GWizardFileMerge/gwizardlauncher.py:206
-msgid "Reading the selected file..."
-msgstr "Lettura del file selezionato..."
-
-#: GWizardFileMerge/gwizardlauncher.py:214
-msgid "Load Failed"
-msgstr "Caricamento non riuscito"
-
-#: GWizardFileMerge/gwizardlauncher.py:216
-msgid "Building the comparison window..."
-msgstr "Creazione della finestra di confronto..."
-
-#: GWizardFileMerge/gwizardmergedialog.py:256
-msgid "Untitled source"
-msgstr "Fonte senza titolo"
-
-#: GWizardFileMerge/gwizardmergedialog.py:265
-#, python-format
-msgid "page %s"
-msgstr "pagina %s"
-
-#: GWizardFileMerge/gwizardmergedialog.py:287
-#, python-format
-msgid "via %s"
-msgstr "tramite %s"
-
-#: GWizardFileMerge/gwizardmergedialog.py:315
-#: GWizardFileMerge/gwizardmergedialog.py:327
-#: LifeLineChartView/_dummy_translation_string_po.py:98
-msgid "none"
-msgstr "nessuno"
-
-#: GWizardFileMerge/gwizardmergedialog.py:327
-#, python-format
-msgid "Sources: %s"
-msgstr "Fonti: %s"
-
-#: GWizardFileMerge/gwizardmergedialog.py:377
-msgid "GWizard Merge"
-msgstr "Fusione GWizard"
-
-#: GWizardFileMerge/gwizardmergedialog.py:385
-msgid "No source database available for merge"
-msgstr "Nessun database di origine disponibile per la fusione"
-
-#: GWizardFileMerge/gwizardmergedialog.py:394
-#, python-format
-msgid "Source person no longer exists: %s"
-msgstr "La persona di origine non esiste più: %s"
-
-#: GWizardFileMerge/gwizardmergedialog.py:400
-#, python-format
-msgid "Target person no longer exists: %s"
-msgstr "La persona di destinazione non esiste più: %s"
-
-#: GWizardFileMerge/gwizardmergedialog.py:531
-msgid "→"
-msgstr "→"
-
-#: GWizardFileMerge/gwizardmergedialog.py:599
-msgid "Current Family Tree"
-msgstr "Albero genealogico attuale"
-
-#: GWizardFileMerge/gwizardmergedialog.py:767
-msgid "Name Sources"
-msgstr "Fonti del nome"
-
-#: GWizardFileMerge/gwizardmergedialog.py:807
-msgid "Person Sources"
-msgstr "Fonti della persona"
-
-#: GWizardFileMerge/gwizardmergedialog.py:1093
-msgid "=>"
-msgstr "=>"
-
-#: GWizardFileMerge/gwizardmergedialog.py:1094
-#, python-format
-msgid "Move %s to current family tree"
-msgstr "Sposta %s nell'albero genealogico attuale"
-
-#: GWizardFileMerge/gwizardmergedialog.py:1102
-msgid "✓"
-msgstr "✓"
-
-#: GWizardFileMerge/gwizardmergedialog.py:1286
-#, python-format
-msgid "%d Citations"
-msgstr "%d citazioni"
-
-#: GWizardFileMerge/gwizardmergedialog.py:1288
-#, python-format
-msgid "%d Sources"
-msgstr "%d fonti"
-
-#: GWizardFileMerge/gwizardmergedialog.py:1290
-#, python-format
-msgid "%d Notes"
-msgstr "%d note"
-
-#: GWizardFileMerge/gwizardmergedialog.py:1292
-#, python-format
-msgid "%d Media Records"
-msgstr "%d record multimediali"
-
-#: GWizardFileMerge/gwizardmergedialog.py:1294
-#, python-format
-msgid "%d Repositories"
-msgstr "%d depositi"
-
-#: GWizardFileMerge/gwizardmergedialog.py:1297
-#, python-format
-msgid ""
-"The data being merged contains references to external objects that do not "
-"exist in your family tree:\n"
-"\n"
-"%s\n"
-"\n"
-"To prevent broken links, these missing references must be imported along "
-"with your selected details. Do you confirm importing these missing "
-"references?"
-msgstr ""
-"I dati da fondere contengono riferimenti a oggetti esterni che non esistono "
-"nel tuo albero genealogico:\n"
-"\n"
-"%s\n"
-"\n"
-"Per evitare collegamenti interrotti, questi riferimenti mancanti devono "
-"essere importati insieme ai dettagli selezionati. Confermi l'importazione "
-"dei riferimenti mancanti?"
-
-#: GWizardFileMerge/gwizardmergedialog.py:1310
-#, python-format
-msgid ""
-"%d source already in your family tree will be reused (matched by title, "
-"author and publication info)."
-msgid_plural ""
-"%d sources already in your family tree will be reused (matched by title, "
-"author and publication info)."
-msgstr[0] ""
-"%d fonte già presente nel tuo albero genealogico verrà riutilizzata "
-"(individuata per titolo, autore e informazioni di pubblicazione)."
-msgstr[1] ""
-"%d fonti già presenti nel tuo albero genealogico verranno riutilizzate "
-"(individuate per titolo, autore e informazioni di pubblicazione)."
-
-#: GWizardFileMerge/gwizardmergedialog.py:1324
-msgid "Confirm Importing Missing References"
-msgstr "Conferma l'importazione dei riferimenti mancanti"
-
 #: GedcomExtensions/GedcomExtensions.gpr.py:32
 msgid "Export GEDCOM Extensions (GED2)"
 msgstr "Esporta estensioni GEDCOM (GED2)"
@@ -16720,10 +16455,6 @@ msgstr "Ignora patronimico"
 #: GedcomExtensions/GedcomExtensions.py:208
 msgid "Type of surname:"
 msgstr "Tipo di cognome:"
-
-#: GedcomExtensions/GedcomExtensions.py:261
-msgid "Export failed"
-msgstr "Esportazione non riuscita"
 
 #: GenealogyTree/gt_ancestor.py:170 GenealogyTree/gt_descendant.py:187
 #: GenealogyTree/gt_grandparent.py:231 GenealogyTree/gt_sandclock.py:269
@@ -18972,6 +18703,11 @@ msgstr "Data non valida "
 msgid " in line: "
 msgstr " alla riga: "
 
+#: HistContext/HistContext.py:407
+#, python-format
+msgid "%s: %s"
+msgstr "%s: %s"
+
 #: HistContext/HistContext.py:445
 #, fuzzy
 #| msgid ""
@@ -19694,11 +19430,6 @@ msgstr "Ancoraggio dell'etichetta di nascita"
 msgid "Text alignment of the birth label."
 msgstr "Allineamento del testo dell'etichetta di nascita."
 
-#: LifeLineChartView/_dummy_translation_string_po.py:45
-#: LifeLineChartView/_dummy_translation_string_po.py:65
-msgid "Center"
-msgstr "Centro"
-
 #: LifeLineChartView/_dummy_translation_string_po.py:48
 msgid "Show death label"
 msgstr "Mostra l'etichetta di decesso"
@@ -19879,6 +19610,10 @@ msgstr "Peso delle linee"
 #: LifeLineChartView/_dummy_translation_string_po.py:97
 msgid "The line width can be configured."
 msgstr "La larghezza della linea può essere configurata."
+
+#: LifeLineChartView/_dummy_translation_string_po.py:98
+msgid "none"
+msgstr "nessuno"
 
 #: LifeLineChartView/_dummy_translation_string_po.py:99
 msgid "Show pedigree collapse"
@@ -21457,10 +21192,6 @@ msgid "(Rows only affect multi-row sections such as census household lists.)"
 msgstr ""
 "(Le righe riguardano solo le sezioni con più righe, come gli elenchi dei "
 "nuclei familiari del censimento.)"
-
-#: PDFForms/generatepdfform.py:200
-msgid "Generations:"
-msgstr "Generazioni:"
 
 #: PDFForms/generatepdfform.py:213
 msgid "Includes subject plus up to 5 ancestor generations (2–32 people)."
@@ -27098,6 +26829,36 @@ msgstr ""
 "Se vuoi modificarlo negli elementi a cui fa riferimento, utilizza la "
 "funzione 'Rinomina'."
 
+#: TypstDoc/TypstDoc.gpr.py:29
+#, fuzzy
+#| msgid "Export sources"
+msgid "Typst source"
+msgstr "Esporta fonti"
+
+#: TypstDoc/TypstDoc.gpr.py:31
+msgid ""
+"Generates documents as Typst source (.typ), with images in a folder next to "
+"it. Compile them with Typst to get a PDF."
+msgstr ""
+
+#: TypstDoc/TypstDoc.gpr.py:52
+msgid "PDF document (Typst)"
+msgstr ""
+
+#: TypstDoc/TypstDoc.gpr.py:53
+msgid "Generates documents in PDF format (.pdf), typeset by Typst."
+msgstr ""
+
+#: TypstDoc/TypstDoc.py:848 TypstDoc/TypstDoc.py:860
+msgid "Could not compile the Typst document"
+msgstr ""
+
+#: TypstDoc/TypstDoc.py:849
+#, fuzzy
+#| msgid "The place was not found."
+msgid "The typst program was not found."
+msgstr "Il luogo non è stato trovato."
+
 #: UAWebConnectPack/UAWebPack.gpr.py:11
 msgid "UA Web Connect Pack"
 msgstr "Pacchetto di connessioni web per UA"
@@ -28381,6 +28142,274 @@ msgstr ""
 "Prova ad aprire\n"
 " \"%s\"\n"
 " nel tuo navigatore web preferito ..."
+
+#~ msgid "GWizard File Merge"
+#~ msgstr "GWizard File Merge"
+
+#~ msgid ""
+#~ "Family Tree Processing Tool to compare another genealogy file (GEDCOM, "
+#~ "Gramps XML, ...) side-by-side with the open Family Tree and merge "
+#~ "selected differences person by person."
+#~ msgstr ""
+#~ "Strumento di elaborazione dell'albero genealogico per confrontare "
+#~ "affiancato un altro file genealogico (GEDCOM, Gramps XML, ...) con "
+#~ "l'albero genealogico aperto e fondere le differenze selezionate persona "
+#~ "per persona."
+
+#~ msgid "Configure Connection"
+#~ msgstr "Configura la connessione"
+
+#~ msgid "Load Data"
+#~ msgstr "Carica i dati"
+
+#~ msgid "Find Matching Persons"
+#~ msgstr "Trova le persone corrispondenti"
+
+#~ msgid "Compare Differences"
+#~ msgstr "Confronta le differenze"
+
+#~ msgid "Apply Changes"
+#~ msgstr "Applica le modifiche"
+
+#~ msgid "Configure file path or authenticate with online service."
+#~ msgstr ""
+#~ "Configura il percorso del file o autenticati con il servizio online."
+
+#~ msgid "Load/parse the external genealogy data into memory."
+#~ msgstr "Carica/analizza in memoria i dati genealogici esterni."
+
+#~ msgid "Search for potential matches in your database."
+#~ msgstr "Cerca possibili corrispondenze nel tuo database."
+
+#~ msgid "Compare fields side-by-side between the source and target."
+#~ msgstr "Confronta affiancati i campi di origine e di destinazione."
+
+#~ msgid "Merge selected changes or add new records to the database."
+#~ msgstr "Fondi le modifiche selezionate o aggiungi nuovi record al database."
+
+#~ msgid "GWizard Compare"
+#~ msgstr "Confronto GWizard"
+
+#~ msgid "No source database available for comparison"
+#~ msgstr "Nessun database di origine disponibile per il confronto"
+
+#~ msgid "Incoming GEDCOM"
+#~ msgstr "GEDCOM in arrivo"
+
+#, python-format
+#~ msgid "Incoming GEDCOM: %s"
+#~ msgstr "GEDCOM in arrivo: %s"
+
+#, python-format
+#~ msgid "Current Family Tree: %s"
+#~ msgstr "Albero genealogico attuale: %s"
+
+#~ msgid "Populate Failed"
+#~ msgstr "Popolamento non riuscito"
+
+#~ msgid "Merge..."
+#~ msgstr "Fondi..."
+
+#~ msgid "Open the field-by-field merge dialog for the selected pair"
+#~ msgstr ""
+#~ "Apri la finestra di fusione campo per campo per la coppia selezionata"
+
+#~ msgid "Add as New..."
+#~ msgstr "Aggiungi come nuovo..."
+
+#~ msgid "Add the selected incoming person as a new person"
+#~ msgstr "Aggiungi la persona in arrivo selezionata come nuova persona"
+
+#~ msgid "Record"
+#~ msgstr "Record"
+
+#~ msgid "Born"
+#~ msgstr "Nato"
+
+#~ msgid "Died"
+#~ msgstr "Morto"
+
+#~ msgid "Individual Details"
+#~ msgstr "Dettagli della persona"
+
+#~ msgid "Family Relations"
+#~ msgstr "Relazioni familiari"
+
+#~ msgid "Events & Other Records"
+#~ msgstr "Eventi e altri record"
+
+#~ msgid "Not a Match"
+#~ msgstr "Non corrisponde"
+
+#~ msgid ""
+#~ "These are different people: unpair them so the incoming person can be "
+#~ "added as new"
+#~ msgstr ""
+#~ "Sono persone diverse: separale in modo che la persona in arrivo possa "
+#~ "essere aggiunta come nuova"
+
+#, python-format
+#~ msgid "Differences: %d of %d"
+#~ msgstr "Differenze: %d di %d"
+
+#~ msgid "(none)"
+#~ msgstr "(nessuno)"
+
+#, python-format
+#~ msgid "Gender: %s"
+#~ msgstr "Sesso: %s"
+
+#, python-format
+#~ msgid "ID: %s"
+#~ msgstr "ID: %s"
+
+#, python-format
+#~ msgid "FamilySearch: %s"
+#~ msgstr "FamilySearch: %s"
+
+#~ msgid "Add as New failed"
+#~ msgstr "Aggiunta come nuovo non riuscita"
+
+#~ msgid "Given Name"
+#~ msgstr "Nome"
+
+#~ msgid "Surname Prefix"
+#~ msgstr "Prefisso del cognome"
+
+#~ msgid "GWizard Data Merge"
+#~ msgstr "Fusione dati GWizard"
+
+#~ msgid "Genealogy files"
+#~ msgstr "File genealogici"
+
+#~ msgid "Select File to Compare"
+#~ msgstr "Seleziona il file da confrontare"
+
+#~ msgid "The selected file is missing."
+#~ msgstr "Il file selezionato non esiste."
+
+#~ msgid "Could not read the selected file."
+#~ msgstr "Impossibile leggere il file selezionato."
+
+#~ msgid "Loading Data Merge"
+#~ msgstr "Caricamento della fusione dei dati"
+
+#~ msgid "Reading the selected file..."
+#~ msgstr "Lettura del file selezionato..."
+
+#~ msgid "Load Failed"
+#~ msgstr "Caricamento non riuscito"
+
+#~ msgid "Building the comparison window..."
+#~ msgstr "Creazione della finestra di confronto..."
+
+#~ msgid "Untitled source"
+#~ msgstr "Fonte senza titolo"
+
+#, python-format
+#~ msgid "page %s"
+#~ msgstr "pagina %s"
+
+#, python-format
+#~ msgid "via %s"
+#~ msgstr "tramite %s"
+
+#, python-format
+#~ msgid "Sources: %s"
+#~ msgstr "Fonti: %s"
+
+#~ msgid "GWizard Merge"
+#~ msgstr "Fusione GWizard"
+
+#~ msgid "No source database available for merge"
+#~ msgstr "Nessun database di origine disponibile per la fusione"
+
+#, python-format
+#~ msgid "Source person no longer exists: %s"
+#~ msgstr "La persona di origine non esiste più: %s"
+
+#, python-format
+#~ msgid "Target person no longer exists: %s"
+#~ msgstr "La persona di destinazione non esiste più: %s"
+
+#~ msgid "→"
+#~ msgstr "→"
+
+#~ msgid "Current Family Tree"
+#~ msgstr "Albero genealogico attuale"
+
+#~ msgid "Name Sources"
+#~ msgstr "Fonti del nome"
+
+#~ msgid "Person Sources"
+#~ msgstr "Fonti della persona"
+
+#~ msgid "=>"
+#~ msgstr "=>"
+
+#, python-format
+#~ msgid "Move %s to current family tree"
+#~ msgstr "Sposta %s nell'albero genealogico attuale"
+
+#~ msgid "✓"
+#~ msgstr "✓"
+
+#, python-format
+#~ msgid "%d Citations"
+#~ msgstr "%d citazioni"
+
+#, python-format
+#~ msgid "%d Sources"
+#~ msgstr "%d fonti"
+
+#, python-format
+#~ msgid "%d Notes"
+#~ msgstr "%d note"
+
+#, python-format
+#~ msgid "%d Media Records"
+#~ msgstr "%d record multimediali"
+
+#, python-format
+#~ msgid "%d Repositories"
+#~ msgstr "%d depositi"
+
+#, python-format
+#~ msgid ""
+#~ "The data being merged contains references to external objects that do not "
+#~ "exist in your family tree:\n"
+#~ "\n"
+#~ "%s\n"
+#~ "\n"
+#~ "To prevent broken links, these missing references must be imported along "
+#~ "with your selected details. Do you confirm importing these missing "
+#~ "references?"
+#~ msgstr ""
+#~ "I dati da fondere contengono riferimenti a oggetti esterni che non "
+#~ "esistono nel tuo albero genealogico:\n"
+#~ "\n"
+#~ "%s\n"
+#~ "\n"
+#~ "Per evitare collegamenti interrotti, questi riferimenti mancanti devono "
+#~ "essere importati insieme ai dettagli selezionati. Confermi l'importazione "
+#~ "dei riferimenti mancanti?"
+
+#, python-format
+#~ msgid ""
+#~ "%d source already in your family tree will be reused (matched by title, "
+#~ "author and publication info)."
+#~ msgid_plural ""
+#~ "%d sources already in your family tree will be reused (matched by title, "
+#~ "author and publication info)."
+#~ msgstr[0] ""
+#~ "%d fonte già presente nel tuo albero genealogico verrà riutilizzata "
+#~ "(individuata per titolo, autore e informazioni di pubblicazione)."
+#~ msgstr[1] ""
+#~ "%d fonti già presenti nel tuo albero genealogico verranno riutilizzate "
+#~ "(individuate per titolo, autore e informazioni di pubblicazione)."
+
+#~ msgid "Confirm Importing Missing References"
+#~ msgstr "Conferma l'importazione dei riferimenti mancanti"
 
 #~ msgid "Note on Family"
 #~ msgstr "Nota sulla famiglia"
