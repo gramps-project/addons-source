@@ -3,8 +3,9 @@ msgstr ""
 "Project-Id-Version: GRAMPS 3.1\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-09-03 12:17-0700\n"
-"PO-Revision-Date: 2026-07-24 05:14+0000\n"
-"Last-Translator: Juan Saavedra <jcsaaver@gmail.com>\n"
+"PO-Revision-Date: 2026-12-18 12:51+0000\n"
+"Last-Translator: \"Fco. Javier F. Serrador\" "
+"<fserrador@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Spanish <https://hosted.weblate.org/projects/gramps-project/"
 "addons/es/>\n"
 "Language: es\n"
@@ -12,7 +13,76 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.8.dev0\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
+
+msgid "Ancestor Tree Expanded"
+msgstr "Árbol Ancestro Expendido"
+
+msgid ""
+"Expanded Ancestor Graph showing direct ancestors, siblings, cousins and "
+"spouses."
+msgstr ""
+"Gráfico de Ancestro Expandido mostrando ancestros directos, hermanos/as, "
+"primos/as y esposos/es.."
+
+#, python-format
+msgid "Ancestor Tree Expanded for %s"
+msgstr "Árbol de Ancestro Expandido para %s"
+
+msgid "Tree Truncated"
+msgstr "Árbol Truncado"
+
+msgid ""
+"The generated tree reached the 400 people safety limit and has been "
+"truncated.\n"
+"\n"
+"Please reduce the number of generations or disable some options to see all "
+"branches."
+msgstr ""
+"El árbol generado alcanzó el límite de seguridad de 400 personas y ha sido "
+"truncado.\n"
+"\n"
+"Por favor, reduce el número de generaciones o desactiva algunas opciones "
+"para ver todas las ramas."
+
+msgid "Include descendants of the center person"
+msgstr "Incluir descendientes de la persona central"
+
+msgid ""
+"Whether to display the children and full descending lines of the center "
+"person"
+msgstr ""
+"Si desplegar el descendente y líneas de descendientes completas de la "
+"persona central"
+
+msgid "Include siblings of ancestors"
+msgstr "Incluye hermanos de ancestros"
+
+msgid "Whether to display the siblings of direct ancestors"
+msgstr "Si exhibe el número de hermanos de ancestros directos"
+
+msgid "Include cousins (collateral descendants)"
+msgstr "Incluir primos (descendientes colaterales)"
+
+msgid ""
+"Whether to display the cousins and descendants of the ancestors' siblings"
+msgstr ""
+"Si se exhiben los primos y descendientes de los hermanos de los antepasados"
 
 msgid "Descendant Generations"
 msgstr "Generaciones descendentes"
+
+msgid "The number of descendant generations to include"
+msgstr "El número de generaciones descendientes a incluir"
+
+msgid "Whether to resize the page to fit the size of the tree."
+msgstr "Indica redimensionar la página para caber el tamaño del árbol."
+
+msgid "Use random colors for family lines"
+msgstr "Utilice colores aleatorios para líneas de familia"
+
+msgid "Draw each family's connecting lines with a distinct color."
+msgstr "Dibuja cada línea de conexión de la familia con un color distinto."
+
+msgid "The bold style used for the names."
+msgstr "El estilo grueso utilizado para los nombres."
