@@ -13,7 +13,7 @@ msgstr ""
 "Project-Id-Version: GRAMPS 3.1.3\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-18 12:10-0800\n"
-"PO-Revision-Date: 2026-11-30 10:08+0000\n"
+"PO-Revision-Date: 2026-12-19 08:08+0000\n"
 "Last-Translator: Milan <milan@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Slovak <https://hosted.weblate.org/projects/gramps-project/"
 "addons/sk/>\n"
@@ -22,7 +22,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=((n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2);\n"
-"X-Generator: Weblate 2026.12.dev0\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 #: AllNamesQuickview/AllNames.gpr.py:4 AllNamesQuickview/AllNames.py:51
 msgid "All Names of All People"
@@ -1308,20 +1308,20 @@ msgid "Place titles"
 msgstr "Názvy miest"
 
 #: CircleTreeView/CircleTreeView.gpr.py:30
-#, fuzzy
-#| msgid "Family Tree file"
 msgid "Circle Tree View"
-msgstr "Súbor rodostromu"
+msgstr "Pohľad Kruhový strom"
 
 #: CircleTreeView/CircleTreeView.gpr.py:33
 msgid ""
 "Descendant tree with circular nodes, spouse infinity mark, auto generation "
 "depth (max 6), SVG/PNG export"
 msgstr ""
+"Strom potomkov s kruhovými uzlami, symbolom nekonečna pre manželov, "
+"automatickou hĺbkou generácií (max. 6), exportom do SVG/PNG"
 
 #: CircleTreeView/circletreeview.py:780 CircleTreeView/circletreeview.py:1161
 msgid "Circle Tree"
-msgstr ""
+msgstr "Kruhový strom"
 
 #: CircleTreeView/circletreeview.py:821 PDFForms/generatepdfform.py:200
 msgid "Generations:"
@@ -1329,23 +1329,19 @@ msgstr "Generácie:"
 
 #: CircleTreeView/circletreeview.py:824
 msgid "Auto (<=6)"
-msgstr ""
+msgstr "Automaticky (<=6)"
 
 #: CircleTreeView/circletreeview.py:830
 msgid "Unlimited"
-msgstr ""
+msgstr "Neobmedzené"
 
 #: CircleTreeView/circletreeview.py:839
-#, fuzzy
-#| msgid "Export"
 msgid "Export PNG"
-msgstr "Exportovať"
+msgstr "Exportovať PNG"
 
 #: CircleTreeView/circletreeview.py:842
-#, fuzzy
-#| msgid "Export"
 msgid "Export SVG"
-msgstr "Exportovať"
+msgstr "Exportovať SVG"
 
 #: CircleTreeView/circletreeview.py:848
 #: LifeLineChartView/_dummy_translation_string_po.py:45
@@ -1355,19 +1351,15 @@ msgstr "Na stred"
 
 #: CircleTreeView/circletreeview.py:849
 msgid "Move the chart back to the middle"
-msgstr ""
+msgstr "Presunúť graf späť do stredu"
 
 #: CircleTreeView/circletreeview.py:869
-#, fuzzy
-#| msgid "MongoDB Database"
 msgid "No database"
-msgstr "Databáza MongoDB"
+msgstr "Nie je žiadna databáza"
 
 #: CircleTreeView/circletreeview.py:886
-#, fuzzy
-#| msgid "Select tags for person"
 msgid "Select a person"
-msgstr "Vyberte štítky pre osobu"
+msgstr "Vybrať osobu"
 
 #: CircleTreeView/circletreeview.py:899 DynamicWeb/dynamicweb.py:3167
 msgid "all"
@@ -1376,13 +1368,12 @@ msgstr "všetko"
 #: CircleTreeView/circletreeview.py:912
 #, python-format
 msgid "People: %(s)d / %(t)d · gen: %(g)s · %(w)d×%(h)d"
-msgstr ""
+msgstr "Osoby: %(s)d / %(t)d · gen: %(g)s · %(w)d×%(h)d"
 
 #: CircleTreeView/circletreeview.py:1047
-#, fuzzy, python-format
-#| msgid "Export"
+#, python-format
 msgid "Export %s"
-msgstr "Exportovať"
+msgstr "Exportovať %s"
 
 #: CircleTreeView/circletreeview.py:1071
 #: GedcomExtensions/GedcomExtensions.py:261
@@ -1390,22 +1381,16 @@ msgid "Export failed"
 msgstr "Export neúspešný"
 
 #: CircleTreeView/circletreeview.py:1145
-#, fuzzy
-#| msgid "Show death label"
 msgid "Show dates in labels"
-msgstr "Zobraziť štítok úmrtia"
+msgstr "Zobraziť dátumy v štítkoch"
 
 #: CircleTreeView/circletreeview.py:1151
-#, fuzzy
-#| msgid "Patronymic names:"
 msgid "Strip patronymics in labels"
-msgstr "Patronymické mená:"
+msgstr "Vynechať patronymiká v štítkoch"
 
 #: CircleTreeView/circletreeview.py:1157
-#, fuzzy
-#| msgid "Show places"
 msgid "Show spouses"
-msgstr "Zobraziť miesta"
+msgstr "Zobraziť mamželov"
 
 #: CiteEnhanced/citeenhanced.gpr.py:33
 msgid "Enhanced"
@@ -26578,28 +26563,31 @@ msgstr ""
 "Ak ho chcete zmeniť v odkazovaných položkách, použite funkciu 'Premenovať'."
 
 #: TypstDoc/TypstDoc.gpr.py:29
-#, fuzzy
-#| msgid "Export sources"
 msgid "Typst source"
-msgstr "Exportovať zdroje"
+msgstr "Zdroj Typst"
 
 #: TypstDoc/TypstDoc.gpr.py:31
 msgid ""
 "Generates documents as Typst source (.typ), with images in a folder next to "
 "it. Compile them with Typst to get a PDF."
 msgstr ""
+"Vygeneruje dokumenty ako zdroj pre Typst (.typ), pričom obrázky sú uložené v "
+"priečinku vedľa nich. Skompilujte ich pomocou jazyka Typst, aby ste získali "
+"súbor PDF."
 
 #: TypstDoc/TypstDoc.gpr.py:52
 msgid "PDF document (Typst)"
-msgstr ""
+msgstr "Dokument PDF (Typst)"
 
 #: TypstDoc/TypstDoc.gpr.py:53
 msgid "Generates documents in PDF format (.pdf), typeset by Typst."
 msgstr ""
+"Vygeneruje dokumenty vo formáte PDF (.pdf), ktoré sú vysádzané v jazyku "
+"Typst."
 
 #: TypstDoc/TypstDoc.py:848 TypstDoc/TypstDoc.py:860
 msgid "Could not compile the Typst document"
-msgstr ""
+msgstr "Nepodarilo sa skompilovať dokument Typst"
 
 #: TypstDoc/TypstDoc.py:849
 #, fuzzy
