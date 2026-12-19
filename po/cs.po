@@ -13,7 +13,7 @@ msgstr ""
 "Project-Id-Version: gramps 3.2.x\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-18 12:10-0800\n"
-"PO-Revision-Date: 2026-11-16 02:21+0000\n"
+"PO-Revision-Date: 2026-12-19 08:08+0000\n"
 "Last-Translator: Milan <milan@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Czech <https://hosted.weblate.org/projects/gramps-project/"
 "addons/cs/>\n"
@@ -22,7 +22,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=((n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2);\n"
-"X-Generator: Weblate 2026.12.dev0\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 "X-Poedit-Language: Czech\n"
 "X-Poedit-Country: CZECH REPUBLIC\n"
 "X-Poedit-Bookmarks: 2035,-1,-1,-1,-1,-1,-1,-1,-1,-1\n"
@@ -1310,20 +1310,20 @@ msgid "Place titles"
 msgstr "Názvy míst"
 
 #: CircleTreeView/CircleTreeView.gpr.py:30
-#, fuzzy
-#| msgid "Family Tree file"
 msgid "Circle Tree View"
-msgstr "Soubor rodokmenu"
+msgstr "Pohled Kruhový strom"
 
 #: CircleTreeView/CircleTreeView.gpr.py:33
 msgid ""
 "Descendant tree with circular nodes, spouse infinity mark, auto generation "
 "depth (max 6), SVG/PNG export"
 msgstr ""
+"Strom potomků s kruhovými uzly, symbolem nekonečna u manželů, automatickou "
+"hloubkou generací (max. 6), exportem do SVG/PNG"
 
 #: CircleTreeView/circletreeview.py:780 CircleTreeView/circletreeview.py:1161
 msgid "Circle Tree"
-msgstr ""
+msgstr "Kruhový strom"
 
 #: CircleTreeView/circletreeview.py:821 PDFForms/generatepdfform.py:200
 msgid "Generations:"
@@ -1331,23 +1331,19 @@ msgstr "Generace:"
 
 #: CircleTreeView/circletreeview.py:824
 msgid "Auto (<=6)"
-msgstr ""
+msgstr "Automaticky (<=6)"
 
 #: CircleTreeView/circletreeview.py:830
 msgid "Unlimited"
-msgstr ""
+msgstr "Neomezeně"
 
 #: CircleTreeView/circletreeview.py:839
-#, fuzzy
-#| msgid "Export notes"
 msgid "Export PNG"
-msgstr "Exportovat poznámky"
+msgstr "Exportovat PNG"
 
 #: CircleTreeView/circletreeview.py:842
-#, fuzzy
-#| msgid "Export notes"
 msgid "Export SVG"
-msgstr "Exportovat poznámky"
+msgstr "Exportovat SVG"
 
 #: CircleTreeView/circletreeview.py:848
 #: LifeLineChartView/_dummy_translation_string_po.py:45
@@ -1357,19 +1353,15 @@ msgstr "Na střed"
 
 #: CircleTreeView/circletreeview.py:849
 msgid "Move the chart back to the middle"
-msgstr ""
+msgstr "Přesunout graf zpět do středu"
 
 #: CircleTreeView/circletreeview.py:869
-#, fuzzy
-#| msgid "MongoDB Database"
 msgid "No database"
-msgstr "Databáze MongoDB"
+msgstr "Není žádná databáze"
 
 #: CircleTreeView/circletreeview.py:886
-#, fuzzy
-#| msgid "Select tags for person"
 msgid "Select a person"
-msgstr "Vybrat štítky pro osobu"
+msgstr "Vybrat osobu"
 
 #: CircleTreeView/circletreeview.py:899 DynamicWeb/dynamicweb.py:3167
 msgid "all"
@@ -1378,13 +1370,12 @@ msgstr "vše"
 #: CircleTreeView/circletreeview.py:912
 #, python-format
 msgid "People: %(s)d / %(t)d · gen: %(g)s · %(w)d×%(h)d"
-msgstr ""
+msgstr "Osoby: %(s)d / %(t)d · gen: %(g)s · %(w)d×%(h)d"
 
 #: CircleTreeView/circletreeview.py:1047
-#, fuzzy, python-format
-#| msgid "Export notes"
+#, python-format
 msgid "Export %s"
-msgstr "Exportovat poznámky"
+msgstr "Exportovat %s"
 
 #: CircleTreeView/circletreeview.py:1071
 #: GedcomExtensions/GedcomExtensions.py:261
@@ -1392,22 +1383,16 @@ msgid "Export failed"
 msgstr "Export selhal"
 
 #: CircleTreeView/circletreeview.py:1145
-#, fuzzy
-#| msgid "Show death label"
 msgid "Show dates in labels"
-msgstr "Zobrazovat popisek úmrtí"
+msgstr "Zobrazit data v popiscích"
 
 #: CircleTreeView/circletreeview.py:1151
-#, fuzzy
-#| msgid "Patronymic names:"
 msgid "Strip patronymics in labels"
-msgstr "Patronymická jména:"
+msgstr "Odebrat patronymika z popisků"
 
 #: CircleTreeView/circletreeview.py:1157
-#, fuzzy
-#| msgid "Show places"
 msgid "Show spouses"
-msgstr "Zobrazit místa"
+msgstr "Zobrazit manžele"
 
 #: CiteEnhanced/citeenhanced.gpr.py:33
 msgid "Enhanced"
@@ -26581,10 +26566,8 @@ msgstr ""
 "Pokud jej chcete změnit v odkazujících položkách, použijte 'Přejmenovat'."
 
 #: TypstDoc/TypstDoc.gpr.py:29
-#, fuzzy
-#| msgid "Export sources"
 msgid "Typst source"
-msgstr "Exportovat prameny"
+msgstr "Zdroj Typst"
 
 #: TypstDoc/TypstDoc.gpr.py:31
 msgid ""
