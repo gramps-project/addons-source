@@ -13,7 +13,7 @@ msgstr ""
 "Project-Id-Version: gramps 3.2.x\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-18 12:10-0800\n"
-"PO-Revision-Date: 2026-11-16 02:21+0000\n"
+"PO-Revision-Date: 2026-12-19 11:17+0000\n"
 "Last-Translator: Milan <milan@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Czech <https://hosted.weblate.org/projects/gramps-project/"
 "addons/cs/>\n"
@@ -22,7 +22,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=((n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2);\n"
-"X-Generator: Weblate 2026.12.dev0\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 "X-Poedit-Language: Czech\n"
 "X-Poedit-Country: CZECH REPUBLIC\n"
 "X-Poedit-Bookmarks: 2035,-1,-1,-1,-1,-1,-1,-1,-1,-1\n"
@@ -1310,20 +1310,20 @@ msgid "Place titles"
 msgstr "Názvy míst"
 
 #: CircleTreeView/CircleTreeView.gpr.py:30
-#, fuzzy
-#| msgid "Family Tree file"
 msgid "Circle Tree View"
-msgstr "Soubor rodokmenu"
+msgstr "Pohled Kruhový strom"
 
 #: CircleTreeView/CircleTreeView.gpr.py:33
 msgid ""
 "Descendant tree with circular nodes, spouse infinity mark, auto generation "
 "depth (max 6), SVG/PNG export"
 msgstr ""
+"Strom potomků s kruhovými uzly, symbolem nekonečna u manželů, automatickou "
+"hloubkou generací (max. 6), exportem do SVG/PNG"
 
 #: CircleTreeView/circletreeview.py:780 CircleTreeView/circletreeview.py:1161
 msgid "Circle Tree"
-msgstr ""
+msgstr "Kruhový strom"
 
 #: CircleTreeView/circletreeview.py:821 PDFForms/generatepdfform.py:200
 msgid "Generations:"
@@ -1331,23 +1331,19 @@ msgstr "Generace:"
 
 #: CircleTreeView/circletreeview.py:824
 msgid "Auto (<=6)"
-msgstr ""
+msgstr "Automaticky (<=6)"
 
 #: CircleTreeView/circletreeview.py:830
 msgid "Unlimited"
-msgstr ""
+msgstr "Neomezeně"
 
 #: CircleTreeView/circletreeview.py:839
-#, fuzzy
-#| msgid "Export notes"
 msgid "Export PNG"
-msgstr "Exportovat poznámky"
+msgstr "Exportovat PNG"
 
 #: CircleTreeView/circletreeview.py:842
-#, fuzzy
-#| msgid "Export notes"
 msgid "Export SVG"
-msgstr "Exportovat poznámky"
+msgstr "Exportovat SVG"
 
 #: CircleTreeView/circletreeview.py:848
 #: LifeLineChartView/_dummy_translation_string_po.py:45
@@ -1357,19 +1353,15 @@ msgstr "Na střed"
 
 #: CircleTreeView/circletreeview.py:849
 msgid "Move the chart back to the middle"
-msgstr ""
+msgstr "Přesunout graf zpět do středu"
 
 #: CircleTreeView/circletreeview.py:869
-#, fuzzy
-#| msgid "MongoDB Database"
 msgid "No database"
-msgstr "Databáze MongoDB"
+msgstr "Není žádná databáze"
 
 #: CircleTreeView/circletreeview.py:886
-#, fuzzy
-#| msgid "Select tags for person"
 msgid "Select a person"
-msgstr "Vybrat štítky pro osobu"
+msgstr "Vybrat osobu"
 
 #: CircleTreeView/circletreeview.py:899 DynamicWeb/dynamicweb.py:3167
 msgid "all"
@@ -1378,13 +1370,12 @@ msgstr "vše"
 #: CircleTreeView/circletreeview.py:912
 #, python-format
 msgid "People: %(s)d / %(t)d · gen: %(g)s · %(w)d×%(h)d"
-msgstr ""
+msgstr "Osoby: %(s)d / %(t)d · gen: %(g)s · %(w)d×%(h)d"
 
 #: CircleTreeView/circletreeview.py:1047
-#, fuzzy, python-format
-#| msgid "Export notes"
+#, python-format
 msgid "Export %s"
-msgstr "Exportovat poznámky"
+msgstr "Exportovat %s"
 
 #: CircleTreeView/circletreeview.py:1071
 #: GedcomExtensions/GedcomExtensions.py:261
@@ -1392,22 +1383,16 @@ msgid "Export failed"
 msgstr "Export selhal"
 
 #: CircleTreeView/circletreeview.py:1145
-#, fuzzy
-#| msgid "Show death label"
 msgid "Show dates in labels"
-msgstr "Zobrazovat popisek úmrtí"
+msgstr "Zobrazit data v popiscích"
 
 #: CircleTreeView/circletreeview.py:1151
-#, fuzzy
-#| msgid "Patronymic names:"
 msgid "Strip patronymics in labels"
-msgstr "Patronymická jména:"
+msgstr "Odebrat patronymika z popisků"
 
 #: CircleTreeView/circletreeview.py:1157
-#, fuzzy
-#| msgid "Show places"
 msgid "Show spouses"
-msgstr "Zobrazit místa"
+msgstr "Zobrazit manžele"
 
 #: CiteEnhanced/citeenhanced.gpr.py:33
 msgid "Enhanced"
@@ -5967,10 +5952,8 @@ msgstr ""
 
 #: FamilioPrepTool/FamilioPrepTool.py:101
 #: FamilioPrepTool/FamilioPrepTool.py:151
-#, fuzzy
-#| msgid "Set Attribute"
 msgid "_UID attribute"
-msgstr "Nastavit atribut"
+msgstr "Atribut _UID"
 
 #: FamilioPrepTool/FamilioPrepTool.py:103
 msgid "Add _UID attribute to persons who don't have one"
@@ -5981,10 +5964,8 @@ msgid "Existing _UID attributes are never modified or overwritten"
 msgstr ""
 
 #: FamilioPrepTool/FamilioPrepTool.py:107
-#, fuzzy
-#| msgid "Attribute updated"
 msgid "Attribute type"
-msgstr "Atribut aktualizován"
+msgstr "Typ atributu"
 
 #: FamilioPrepTool/FamilioPrepTool.py:108
 msgid "Name of the attribute type to add"
@@ -8867,7 +8848,7 @@ msgstr "35. Datum návštěvy"
 
 #: Form/form_ca.xml.h:611
 msgid "Reason"
-msgstr ""
+msgstr "Důvod"
 
 #: Form/form_ca.xml.h:612
 msgid "36. The reason, if not enumerated on first visit"
@@ -8920,7 +8901,7 @@ msgstr "9. Poštovní adresa"
 #: Form/form_ca.xml.h:642 Form/form_us.xml.h:1252
 #, fuzzy
 msgid "Section"
-msgstr "Výběr nástroje"
+msgstr "Sekce"
 
 #: Form/form_ca.xml.h:643
 msgid "10. Location: Section"
@@ -9038,7 +9019,7 @@ msgstr "28. Celkový výdělek mimo hlavní zaměstnání nebo živnost v roce 1
 #, fuzzy
 #| msgid "Pages"
 msgid "Wages"
-msgstr "Stránky"
+msgstr "Platy"
 
 #: Form/form_ca.xml.h:728
 msgid "29. Rate of earnings per hour when employed by the hour-Cents"
@@ -10030,10 +10011,8 @@ msgstr ""
 
 #: Form/form_gb.xml.h:199 Form/form_gb.xml.h:233 Form/form_gb.xml.h:332
 #: Form/form_gb.xml.h:368
-#, fuzzy
-#| msgid "Number of pages"
 msgid "Number of Rooms"
-msgstr "Počet stránek"
+msgstr "Počet pokojů"
 
 #: Form/form_gb.xml.h:201 Form/form_gb.xml.h:334
 msgid "NAME AND SURNAME"
@@ -10085,10 +10064,8 @@ msgid "Children who have Died."
 msgstr "Děti, které zemřely."
 
 #: Form/form_gb.xml.h:217 Form/form_gb.xml.h:350 Form/form_ie.xml.h:30
-#, fuzzy
-#| msgid "Person page"
 msgid "Personal Occupation"
-msgstr "Stránka osoby"
+msgstr "Osobní povolání"
 
 #: Form/form_gb.xml.h:218 Form/form_gb.xml.h:351 Form/form_us.xml.h:778
 #: Form/form_us.xml.h:817 Form/form_us.xml.h:864 Form/form_us.xml.h:1617
@@ -10169,10 +10146,8 @@ msgid ""
 msgstr "Uveďte zde přesné odvětví povolání, živnosti, výroby, služeb atd."
 
 #: Form/form_gb.xml.h:254 Form/form_gb.xml.h:389
-#, fuzzy
-#| msgid "Number of pages"
 msgid "Number of living children"
-msgstr "Počet stránek"
+msgstr "Počet žijících dětí"
 
 #: Form/form_gb.xml.h:255 Form/form_gb.xml.h:390
 msgid "Total number under sixteen years of age. If none write \"None.\""
@@ -10278,10 +10253,8 @@ msgid "House Schedule No"
 msgstr ""
 
 #: Form/form_gb.xml.h:412
-#, fuzzy
-#| msgid "Relationship to Father"
 msgid "Relation to Head"
-msgstr "Vztah k otci"
+msgstr "Vztah k hlavě rodiny"
 
 #: Form/form_gb.xml.h:417
 msgid "Blind, or Deaf and Dumb"
@@ -10440,10 +10413,8 @@ msgid "Urban District"
 msgstr ""
 
 #: Form/form_gb.xml.h:606
-#, fuzzy
-#| msgid "Used for family"
 msgid "Head of Family"
-msgstr "Použito pro rodinu"
+msgstr "Hlavs rodiny"
 
 #: Form/form_gb.xml.h:618
 msgid "Total Children"
@@ -10614,10 +10585,8 @@ msgid "(9.) Date when birth was registered"
 msgstr "(9.) Datum zápisu narození"
 
 #: Form/form_ie.xml.h:71
-#, fuzzy
-#| msgid "Year only"
 msgid "Year"
-msgstr "Pouze rok"
+msgstr "Rok"
 
 #: Form/form_ie.xml.h:72
 msgid "Solemnized at the Catholic"
@@ -10628,10 +10597,8 @@ msgid "Certificate number"
 msgstr "Číslo osvědčení"
 
 #: Form/form_ie.xml.h:77 Form/form_ie.xml.h:108
-#, fuzzy
-#| msgid "Show page numbers"
 msgid "Page number"
-msgstr "Zobrazit čísla stran"
+msgstr "Strana číslo"
 
 #: Form/form_ie.xml.h:78 Form/form_ie.xml.h:109
 msgid "(1.) Entry No."
@@ -10827,10 +10794,8 @@ msgstr ""
 #: Form/form_us.xml.h:2233 Form/form_us.xml.h:2245 Form/form_us.xml.h:2257
 #: Form/form_us.xml.h:2268 Form/form_us.xml.h:2286 Form/form_us.xml.h:2296
 #: Form/form_us.xml.h:2315 Form/form_us.xml.h:2325 Form/form_us.xml.h:2502
-#, fuzzy
-#| msgid "Pages"
 msgid "Page No."
-msgstr "Stránky"
+msgstr "Strana č."
 
 #: Form/form_us.xml.h:4 Form/form_us.xml.h:17 Form/form_us.xml.h:38
 #: Form/form_us.xml.h:59 Form/form_us.xml.h:99 Form/form_us.xml.h:168
@@ -10841,7 +10806,7 @@ msgstr "Stránky"
 #: Form/form_us.xml.h:1678
 #, fuzzy
 msgid "Sheet No."
-msgstr "Vybrat poznámku"
+msgstr "Arch č."
 
 #: Form/form_us.xml.h:5 Form/form_us.xml.h:18 Form/form_us.xml.h:39
 #: Form/form_us.xml.h:60 Form/form_us.xml.h:100 Form/form_us.xml.h:169
@@ -11328,10 +11293,8 @@ msgid "Universities or college"
 msgstr ""
 
 #: Form/form_us.xml.h:245
-#, fuzzy
-#| msgid "Number of pages"
 msgid "Number of students"
-msgstr "Počet stránek"
+msgstr "Počet studentů"
 
 #: Form/form_us.xml.h:246
 msgid "Academies and Grammar Schools"
@@ -11373,10 +11336,8 @@ msgstr ""
 #: Form/form_us.xml.h:260 Form/form_us.xml.h:336 Form/form_us.xml.h:435
 #: Form/form_us.xml.h:465 Form/form_us.xml.h:615 Form/form_us.xml.h:1105
 #: Form/form_us.xml.h:1848
-#, fuzzy
-#| msgid "Family Nick Name"
 msgid "Family No."
-msgstr "Přezdívka rodiny"
+msgstr "Rodina č."
 
 #: Form/form_us.xml.h:266 Form/form_us.xml.h:342 Form/form_us.xml.h:441
 msgid "Value of real estate"
@@ -11449,10 +11410,8 @@ msgid "Working Oxen"
 msgstr ""
 
 #: Form/form_us.xml.h:290 Form/form_us.xml.h:368
-#, fuzzy
-#| msgid "Other participants"
 msgid "Other Cattle"
-msgstr "Ostatní účastníci"
+msgstr "Jiný dobytek"
 
 #: Form/form_us.xml.h:292 Form/form_us.xml.h:370
 msgid "Swine"
@@ -11492,9 +11451,8 @@ msgid "Wool"
 msgstr ""
 
 #: Form/form_us.xml.h:301
-#, fuzzy
 msgid "Peas and Beans"
-msgstr "Zahrnout obrázky a mediální objekty"
+msgstr "Hrách a fazole"
 
 #: Form/form_us.xml.h:302
 msgid "Irish Potatoes"
@@ -11764,10 +11722,8 @@ msgid "Cause of death"
 msgstr ""
 
 #: Form/form_us.xml.h:424
-#, fuzzy
-#| msgid "Number of pages"
 msgid "Number of days ill"
-msgstr "Počet stránek"
+msgstr "Počet dní nemoci"
 
 #: Form/form_us.xml.h:444 Form/form_us.xml.h:1643
 msgid "Father of foreign birth"
@@ -11830,10 +11786,8 @@ msgstr ""
 #: Form/form_us.xml.h:757 Form/form_us.xml.h:797 Form/form_us.xml.h:1075
 #: Form/form_us.xml.h:1111 Form/form_us.xml.h:1854 Form/form_us.xml.h:1884
 #: Form/form_us.xml.h:1906 Form/form_us.xml.h:1935 Form/form_us.xml.h:2331
-#, fuzzy
-#| msgid "Relationship to Father"
 msgid "Relationship to head"
-msgstr "Vztah k otci"
+msgstr "Vztah k hlavě rodiny"
 
 #: Form/form_us.xml.h:472 Form/form_us.xml.h:1112 Form/form_us.xml.h:1522
 #: Form/form_us.xml.h:1855 Form/form_us.xml.h:1912 Form/form_us.xml.h:1939
@@ -12313,10 +12267,8 @@ msgid "Mother of how many children and number of children living"
 msgstr ""
 
 #: Form/form_us.xml.h:628 Form/form_us.xml.h:687
-#, fuzzy
-#| msgid "Number of pages"
 msgid "Number of years in US"
-msgstr "Počet stránek"
+msgstr "Počet let v USA"
 
 #: Form/form_us.xml.h:629 Form/form_us.xml.h:1438
 msgid "Naturalized"
@@ -12328,10 +12280,8 @@ msgstr ""
 
 #: Form/form_us.xml.h:633 Form/form_us.xml.h:733 Form/form_us.xml.h:768
 #: Form/form_us.xml.h:1619
-#, fuzzy
-#| msgid "File ready"
 msgid "Able to read"
-msgstr "Soubor připraven"
+msgstr "Umí číst"
 
 #: Form/form_us.xml.h:634 Form/form_us.xml.h:734 Form/form_us.xml.h:769
 #: Form/form_us.xml.h:1620
@@ -12430,10 +12380,8 @@ msgid "Street Address"
 msgstr "Exportovat adresy"
 
 #: Form/form_us.xml.h:673 Form/form_us.xml.h:1604
-#, fuzzy
-#| msgid "Relationship to Father"
 msgid "Relation to head"
-msgstr "Vztah k otci"
+msgstr "Vztah k hlavě rodiny"
 
 #: Form/form_us.xml.h:676
 msgid "Month of birth"
@@ -13385,10 +13333,8 @@ msgid "Can not write"
 msgstr ""
 
 #: Form/form_us.xml.h:1103
-#, fuzzy
-#| msgid "Alternate Name"
 msgid "Street Name"
-msgstr "Alternativní jméno"
+msgstr "Název ulice"
 
 #: Form/form_us.xml.h:1104
 msgid "House No."
@@ -13411,10 +13357,8 @@ msgid "Age Female"
 msgstr ""
 
 #: Form/form_us.xml.h:1140
-#, fuzzy
-#| msgid "Relationship to Father"
 msgid "Relation to Family"
-msgstr "Vztah k otci"
+msgstr "Vztah k rodině"
 
 #: Form/form_us.xml.h:1142 Form/form_us.xml.h:1156
 msgid "Degree of Education"
@@ -13543,10 +13487,8 @@ msgid "Number of Colleges"
 msgstr "Počet stránek"
 
 #: Form/form_us.xml.h:1189 Form/form_us.xml.h:1191
-#, fuzzy
-#| msgid "Number of pages"
 msgid "Number of Pupils"
-msgstr "Počet stránek"
+msgstr "Počet žáků"
 
 #: Form/form_us.xml.h:1190
 msgid "Number of Common Schools"
@@ -13654,7 +13596,7 @@ msgstr ""
 #, fuzzy
 #| msgid "Number of pages"
 msgid "Number of hogs sold"
-msgstr "Počet stránek"
+msgstr "Počet prodaných prasat"
 
 #: Form/form_us.xml.h:1235
 msgid "Value of hogs sold"
@@ -13664,7 +13606,7 @@ msgstr ""
 #, fuzzy
 #| msgid "Number of pages"
 msgid "Number of cattle sold"
-msgstr "Počet stránek"
+msgstr "Počet prodaného skotu"
 
 #: Form/form_us.xml.h:1237
 msgid "Value of cattle sold"
@@ -13776,7 +13718,7 @@ msgstr ""
 #, fuzzy
 #| msgid "Web site template"
 msgid "White Female"
-msgstr "Šablona pro WWW stránky"
+msgstr "Bílá žena"
 
 #: Form/form_us.xml.h:1283
 msgid "Colored Male"
@@ -14272,10 +14214,8 @@ msgid "Mother's Place of Birth"
 msgstr ""
 
 #: Form/form_us.xml.h:1459
-#, fuzzy
-#| msgid "Print place pages"
 msgid "Parents Place of Marriage"
-msgstr "Tisknout stránky míst"
+msgstr "Místo sňatku rodičů"
 
 #: Form/form_us.xml.h:1460
 msgid "Civil War Veteran"
@@ -14366,7 +14306,7 @@ msgstr ""
 #, fuzzy
 #| msgid "Person page"
 msgid "Personal Estate"
-msgstr "Stránka osoby"
+msgstr "Osobní nemovitý majetek"
 
 #: Form/form_us.xml.h:1495
 msgid "Attended School"
@@ -14377,10 +14317,8 @@ msgid "Illiterate"
 msgstr ""
 
 #: Form/form_us.xml.h:1504
-#, fuzzy
-#| msgid "Person page"
 msgid "Personal Property"
-msgstr "Stránka osoby"
+msgstr "Osobní majetek"
 
 #: Form/form_us.xml.h:1506 Form/form_us.xml.h:1526
 msgid "Where From"
@@ -14527,10 +14465,8 @@ msgid "Number of volumes in home library"
 msgstr ""
 
 #: Form/form_us.xml.h:1603
-#, fuzzy
-#| msgid "Number of pages"
 msgid "Number of house"
-msgstr "Počet stránek"
+msgstr "Číslo domu"
 
 #: Form/form_us.xml.h:1613
 msgid "Year of immigration to the United States"
@@ -14609,7 +14545,7 @@ msgstr ""
 #, fuzzy
 #| msgid "Number of pages"
 msgid "Name of Village"
-msgstr "Počet stránek"
+msgstr "Název vesnice"
 
 #: Form/form_us.xml.h:1672
 msgid "Name of City"
@@ -14624,16 +14560,12 @@ msgid "Precincts"
 msgstr ""
 
 #: Form/form_us.xml.h:1676
-#, fuzzy
-#| msgid "Estimated date"
 msgid "Enumerated date from"
-msgstr "Odhadovaná data"
+msgstr "Datum sčítání od"
 
 #: Form/form_us.xml.h:1677
-#, fuzzy
-#| msgid "Estimated date"
 msgid "Enumerated date to"
-msgstr "Odhadovaná data"
+msgstr "Datum sčítání do"
 
 #: Form/form_us.xml.h:1680
 msgid "Enumeration number"
@@ -15008,7 +14940,7 @@ msgstr ""
 #, fuzzy
 #| msgid "Number of pages"
 msgid "Number of times married"
-msgstr "Počet stránek"
+msgstr "Počet sñatků"
 
 #: Form/form_us.xml.h:1914
 msgid "Place of Occupation"
@@ -15067,7 +14999,7 @@ msgstr ""
 #: Form/form_us.xml.h:1970 Form/form_us.xml.h:1989 Form/form_us.xml.h:2009
 #, fuzzy
 msgid "Number of years in the US"
-msgstr "Počet položek v tabulkách"
+msgstr "Počet let v USA"
 
 #: Form/form_us.xml.h:1973 Form/form_us.xml.h:1992 Form/form_us.xml.h:2013
 msgid "Class"
@@ -15340,10 +15272,8 @@ msgstr ""
 
 #: Form/form_us.xml.h:2238 Form/form_us.xml.h:2250 Form/form_us.xml.h:2262
 #: Form/form_us.xml.h:2274 Form/form_us.xml.h:2303
-#, fuzzy
-#| msgid "Web site template"
 msgid "White females"
-msgstr "Šablona pro WWW stránky"
+msgstr "Bílé ženy"
 
 #: Form/form_us.xml.h:2239 Form/form_us.xml.h:2251 Form/form_us.xml.h:2263
 #: Form/form_us.xml.h:2275 Form/form_us.xml.h:2304
@@ -15407,7 +15337,7 @@ msgstr ""
 #, fuzzy
 #| msgid "Descending tree"
 msgid "Residing in the"
-msgstr "Strom potomků"
+msgstr "Sídlící v"
 
 #: Form/form_us.xml.h:2292 Form/form_us.xml.h:2321
 msgid "Co."
@@ -15562,7 +15492,7 @@ msgstr ""
 #, fuzzy
 #| msgid "General Data"
 msgid "Burial Date"
-msgstr "Obecná data"
+msgstr "Datum pohřbu"
 
 #: Form/form_us.xml.h:2481
 msgid "Burial Place"
@@ -15576,7 +15506,7 @@ msgstr ""
 #, fuzzy
 #| msgid "Print the notes type"
 msgid "in the Counties of"
-msgstr "Tisknout typ poznámek"
+msgstr "V krajích (Counties)"
 
 #: Form/form_us.xml.h:2506
 msgid "in the month of"
@@ -15643,7 +15573,7 @@ msgstr ""
 #: Form/form_us.xml.h:2534
 #, fuzzy
 msgid "Nearest Relative"
-msgstr "Příbuzní"
+msgstr "Nejbližší příbuzný"
 
 #: Form/form_us.xml.h:2535
 msgid "Dependants & Address"
@@ -15698,10 +15628,8 @@ msgid "Order Number"
 msgstr ""
 
 #: Form/form_us.xml.h:2551
-#, fuzzy
-#| msgid "Relationship to Father"
 msgid "Registration Card"
-msgstr "Vztah k otci"
+msgstr "Registrační karta"
 
 #: Form/form_us.xml.h:2552
 msgid ""
@@ -15822,20 +15750,16 @@ msgstr ""
 "(8) Na D.S.S. Form 1 (Rev. 6-9-41)"
 
 #: Form/form_us.xml.h:2571
-#, fuzzy
-#| msgid "Relationship to Father"
 msgid "Relationship "
-msgstr "Relationship Type"
+msgstr "Vztah "
 
 #: Form/form_us.xml.h:2572
 msgid "(8) Only on D.S.S. Form 1"
 msgstr "(8) Pouze na D.S.S. Form 1"
 
 #: Form/form_us.xml.h:2573
-#, fuzzy
-#| msgid "Include Occupation"
 msgid "Occupation "
-msgstr "Zahrnout povolání"
+msgstr "Povolání "
 
 #: Form/form_us.xml.h:2574
 msgid "(7) Only on D.S.S. Form 1 (Rev. 6-9-41)"
@@ -15942,10 +15866,8 @@ msgstr ""
 "Bez vlasů"
 
 #: Form/form_us.xml.h:2589
-#, fuzzy
-#| msgid "Other participants"
 msgid "Other characteristics"
-msgstr "Ostatní účastníci"
+msgstr "Další charakteristiky"
 
 #: Form/form_us.xml.h:2596
 msgid "Date entered"
@@ -15955,7 +15877,7 @@ msgstr ""
 #, fuzzy
 #| msgid "Places Index"
 msgid "Place entered"
-msgstr "Rejstřík míst"
+msgstr "Místo vstupu"
 
 #: Form/form_us.xml.h:2598
 msgid "Term of enlistment"
@@ -26581,34 +26503,32 @@ msgstr ""
 "Pokud jej chcete změnit v odkazujících položkách, použijte 'Přejmenovat'."
 
 #: TypstDoc/TypstDoc.gpr.py:29
-#, fuzzy
-#| msgid "Export sources"
 msgid "Typst source"
-msgstr "Exportovat prameny"
+msgstr "Zdroj Typst"
 
 #: TypstDoc/TypstDoc.gpr.py:31
 msgid ""
 "Generates documents as Typst source (.typ), with images in a folder next to "
 "it. Compile them with Typst to get a PDF."
 msgstr ""
+"Generuje dokumenty jako zdroj Typst (.typ), přičemž obrázky jsou uloženy ve "
+"složce vedle nich. Zkompilujte je pomocí jazyka Typst a získáte soubor PDF."
 
 #: TypstDoc/TypstDoc.gpr.py:52
 msgid "PDF document (Typst)"
-msgstr ""
+msgstr "Dokument PDF (Typst)"
 
 #: TypstDoc/TypstDoc.gpr.py:53
 msgid "Generates documents in PDF format (.pdf), typeset by Typst."
-msgstr ""
+msgstr "Generuje dokumenty ve formátu PDF (.pdf), sazené pomocí jazyka Typst."
 
 #: TypstDoc/TypstDoc.py:848 TypstDoc/TypstDoc.py:860
 msgid "Could not compile the Typst document"
-msgstr ""
+msgstr "Nepodařilo se zkompilovat dokument Typst"
 
 #: TypstDoc/TypstDoc.py:849
-#, fuzzy
-#| msgid "The place was not found."
 msgid "The typst program was not found."
-msgstr "Místo nebylo nalezeno."
+msgstr "Program Typst nebyl nalezen."
 
 #: UAWebConnectPack/UAWebPack.gpr.py:11
 msgid "UA Web Connect Pack"
