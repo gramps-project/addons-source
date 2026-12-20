@@ -50,7 +50,6 @@ from gramps.gen.plug.menu import (
     NumberOption,
     BooleanOption,
     EnumeratedListOption,
-    StringOption,
     PersonOption,
 )
 from gramps.gen.plug.report import Report, MenuReportOptions, stdoptions, utils
@@ -74,6 +73,7 @@ from gramps.plugins.lib.libtreebase import (
     TitleBox,
     TitleNoDisplay,
 )
+from gramps.gen.lib import Person
 from gramps.gen.proxy import CacheProxyDb
 from gramps.gen.display.name import displayer as _nd
 
@@ -149,18 +149,6 @@ class PersonBox(BoxBase):
             if self.idx > 0:
                 text_str = f"[{self.idx}] {text_str}"
             doc.draw_box(self.boxstr, text_str, x, y, self.width, self.height)
-
-class FamilyBox(BoxBase):
-    """Marriage/family box inherited from the original report.
-    """
-
-    def __init__(self, level):
-        BoxBase.__init__(self)
-        self.boxstr = "AC2-fam-box"
-        self.level = level
-
-    def __lt__(self, other):
-        return self.level[LVL_Y] < other.level[LVL_Y]
 
 
 class TitleN(TitleNoDisplay):
@@ -417,8 +405,6 @@ class CalcItems:
         self.center_use = _gui.get_val("center_uses")
         self.disp_father = _gui.get_val("father_disp")
         self.disp_mother = _gui.get_val("mother_disp")
-        self.disp_marr = [_gui.get_val("marr_disp")]
-        self.__blank_marriage = self.__calc_l.calc_lines(None, None, self.disp_marr)
 
     def calc_person(self, index, indi_handle, fams_handle):
         """Return the formatted text lines for one person box.
@@ -718,12 +704,19 @@ class MakeExpandedTree:
 
             #  create one box per node -------------------------
             for n in self.flat_nodes:
-                box = PersonBox((n.gen - 1, 1, n.y))
+                person = self.database.get_person_from_handle(n.handle)
+                if n.is_center:
+                    lvl_idx = 1
+                elif person and person.get_gender() == Person.FEMALE:
+                    lvl_idx = 3
+                else:
+                    lvl_idx = 2
+
+                box = PersonBox((n.gen - 1, lvl_idx, n.y))
                 if show_idx and not n.is_spouse:
                     box.idx = curr_idx
                     curr_idx += 1
-                box.text = self.calc_items.calc_person((n.gen, 1, n.y), n.handle, None)
-                person = self.database.get_person_from_handle(n.handle)
+                box.text = self.calc_items.calc_person((n.gen, lvl_idx, n.y), n.handle, None)
                 if person:
                     box.add_mark(self.database, person)
 
@@ -906,9 +899,6 @@ class GUIConnect:
         else:
             return TitleN(doc, self.locale)
 
-    def inc_marr(self):
-        return self.get_val("inc_marr")
-
     def inc_sib(self):
         return self.get_val("inc_siblings")
 
@@ -920,9 +910,6 @@ class GUIConnect:
 
     def maxgen(self):
         return self.get_val("maxgen")
-
-    def fill_out(self):
-        return self.get_val("fill_out")
 
     def compress_tree(self):
         return self.get_val("compress_tree")
@@ -966,7 +953,6 @@ class ExpandedAncestorTree(Report):
         if self.connect.get_val("show_idx"):
             self.canvas.report_opts.littleoffset += 1.0
 
-        self.canvas.report_opts.box_shadow *= self.connect.get_val("shadowscale")
         self.canvas.report_opts.box_pgap *= self.connect.get_val("box_Yscale")
         self.canvas.report_opts.box_mgap *= self.connect.get_val("box_Yscale")
 
@@ -1012,8 +998,57 @@ class ExpandedAncestorTree(Report):
             scale = self.canvas.scale_report(one_page, scale_report != 0, scale_report == 2)
             step()
 
-            if scale != 1 or self.connect.get_val("shadowscale") != 1.0:
+            if scale != 1:
                 self.scale_styles(scale)
+
+    def _line_crosses_page(self, line, px, py, pw, ph):
+        """Return True if *line* has any segment intersecting the page bounds."""
+        if not isinstance(line, TreeConnectionLine):
+            return True
+
+        y_offsets = [
+            b.page.page_y_offset
+            for b in line.start_boxes + line.end_boxes
+            if getattr(b, "page", None)
+        ]
+        x_offsets = [
+            b.page.page_x_offset
+            for b in line.start_boxes + line.end_boxes
+            if getattr(b, "page", None)
+        ]
+        if y_offsets and (py < min(y_offsets) or py > max(y_offsets)):
+            return False
+        if x_offsets and (px < min(x_offsets) or px > max(x_offsets)):
+            return False
+
+        trunk = line.get_vertical_trunk(self.canvas)
+        if not trunk:
+            return False
+        abs_x, abs_min_y, abs_max_y = trunk
+
+        if 0 <= (abs_x - px) < pw and abs_max_y >= py and abs_min_y <= py + ph:
+            if abs_min_y < abs_max_y:
+                return True
+
+        for b in line.start_boxes:
+            if getattr(b, "page", None) and b.page.page_y_offset != py:
+                continue
+            by = b.y_cm + b.height / 2.0
+            if py <= by <= py + ph:
+                x1 = b.x_cm + b.width
+                if max(x1, abs_x) >= px - 0.1 and min(x1, abs_x) <= px + pw + 0.1:
+                    return True
+
+        for b in line.end_boxes:
+            if getattr(b, "page", None) and b.page.page_y_offset != py:
+                continue
+            by = b.y_cm + b.height / 2.0
+            if py <= by <= py + ph:
+                x2 = b.x_cm
+                if max(x2, abs_x) >= px - 0.1 and min(x2, abs_x) <= px + pw + 0.1:
+                    return True
+
+        return False
 
     def write_report(self):
         """Paginate the finished canvas and draw every page."""
@@ -1023,7 +1058,6 @@ class ExpandedAncestorTree(Report):
         prnnum = self.connect.get_val("inc_pagenum")
 
         doc_type_str = str(type(self.doc)).lower()
-        is_vector = any(v in doc_type_str for v in ['pdf', 'svg', 'cairo', 'psdoc', 'image'])
 
         if "svg" in doc_type_str:
             one_page = True
@@ -1042,16 +1076,43 @@ class ExpandedAncestorTree(Report):
 
         self.canvas.paginate(colsperpage, one_page)
 
-        if is_vector:
-            try:
-                for page in self.canvas.page_iter_gen(True):
-                    page.lines = self.canvas.lines
-            except Exception:
-                pass
+        all_pages = list(self.canvas.page_iter_gen(True))
+        for page in all_pages:
+            page.lines = self.canvas.lines
 
-        pages = self.canvas.page_count(incblank)
-        with self._user.progress(_("Ancestor Tree Expanded"), _("Printing the Tree..."), pages) as step:
-            for page in self.canvas.page_iter_gen(incblank):
+        x_offsets = sorted({p.page_x_offset for p in all_pages})
+        y_offsets = sorted({p.page_y_offset for p in all_pages})
+        page_grid = {(p.page_x_offset, p.page_y_offset): p for p in all_pages}
+        ordered_pages = [
+            page_grid[(x_off, y_off)]
+            for y_off in y_offsets
+            for x_off in x_offsets
+            if (x_off, y_off) in page_grid
+        ]
+
+        if incblank:
+            pages_to_print = ordered_pages
+        else:
+            usable_width = self.doc.get_usable_width()
+            usable_height = self.doc.get_usable_height()
+            pages_to_print = [
+                page
+                for page in ordered_pages
+                if getattr(page, "boxes", None)
+                or any(
+                    self._line_crosses_page(
+                        line,
+                        page.page_x_offset,
+                        page.page_y_offset,
+                        usable_width,
+                        usable_height,
+                    )
+                    for line in self.canvas.lines
+                )
+            ]
+
+        with self._user.progress(_("Ancestor Tree Expanded"), _("Printing the Tree..."), len(pages_to_print)) as step:
+            for page in pages_to_print:
                 self.doc.start_page()
                 if inc_border:
                     page.draw_border("AC2-line")
@@ -1090,11 +1151,6 @@ class ExpandedAncestorTree(Report):
         graph_style.set_shadow(graph_style.get_shadow(), self.canvas.report_opts.box_shadow * scale)
         graph_style.set_line_width(graph_style.get_line_width() * scale)
         style_sheet.add_draw_style("AC2-spouse-box", graph_style)
-
-        graph_style = style_sheet.get_draw_style("AC2-fam-box")
-        graph_style.set_shadow(graph_style.get_shadow(), self.canvas.report_opts.box_shadow * scale)
-        graph_style.set_line_width(graph_style.get_line_width() * scale)
-        style_sheet.add_draw_style("AC2-fam-box", graph_style)
 
         graph_style = style_sheet.get_draw_style("AC2-note-box")
         graph_style.set_line_width(graph_style.get_line_width() * scale)
@@ -1156,15 +1212,14 @@ class ExpandedAncestorTreeOptions(MenuReportOptions):
                            generations, index numbering)
       Report Options     - title, border, page numbers, tree scaling
       Report Options (2) - name format, living people, private data, locale
-      Display            - per-role display formats, marriage box, line colours
-      Advanced           - replace list, note box, spacing/shadow factors
+      Display            - per-role display formats, line colours
+      Advanced           - replace list, note box, spacing factor
     """
 
     def __init__(self, name, dbase):
         self.__db = dbase
         self.__pid = None
         self.box_Y_sf = None
-        self.box_shadow_sf = None
         MenuReportOptions.__init__(self, name, dbase)
 
     def get_subject(self):
@@ -1277,16 +1332,6 @@ class ExpandedAncestorTreeOptions(MenuReportOptions):
         center_disp.set_help(_("The display format for the center person"))
         menu.add_option(category_name, "center_uses", center_disp)
 
-        self.incmarr = BooleanOption(_("Include Marriage box"), False)
-        self.incmarr.set_help(_("Whether to include a separate marital box in the report"))
-        menu.add_option(category_name, "inc_marr", self.incmarr)
-        self.incmarr.connect("value-changed", self._incmarr_changed)
-
-        self.marrdisp = StringOption(_("Marriage\nDisplay Format"), "%s $m" % _MARR)
-        self.marrdisp.set_help(_("Display format for the marital box."))
-        menu.add_option(category_name, "marr_disp", self.marrdisp)
-        self._incmarr_changed()
-
         category_name = _("Advanced")
         repldisp = TextOption(_("Replace Display Format:\n'Replace this'/' with this'"), [])
         repldisp.set_help(_("i.e.\nUnited States of America/U.S.A."))
@@ -1313,14 +1358,6 @@ class ExpandedAncestorTreeOptions(MenuReportOptions):
         self.box_Y_sf.set_help(_("Make the inter-box spacing bigger or smaller"))
         menu.add_option(category_name, "box_Yscale", self.box_Y_sf)
 
-        self.box_shadow_sf = NumberOption(_("box shadow scale factor"), 1.00, 0.00, 2.00, 0.01)
-        self.box_shadow_sf.set_help(_("Make the box shadow bigger or smaller"))
-        menu.add_option(category_name, "shadowscale", self.box_shadow_sf)
-
-    def _incmarr_changed(self):
-        value = self.incmarr.get_value()
-        self.marrdisp.set_available(value)
-
     def _usenote_changed(self):
         value = self.usenote.get_value()
         self.notelocal.set_available(value)
@@ -1336,19 +1373,6 @@ class ExpandedAncestorTreeOptions(MenuReportOptions):
             value = True
         off = value and (self.scale.get_value() != 2)
         self.__blank.set_available(off)
-
-    def __fillout_vals(self):
-
-        max_gen = self.max_gen.get_value()
-        old_val = self.fillout.get_value()
-        item_list = []
-        item_list.append([0, _("No generations of empty boxes for unknown ancestors")])
-        if max_gen > 1:
-            item_list.append([1, _("One Generation of empty boxes for unknown ancestors")])
-        item_list.extend([itr, str(itr) + _(" Generations of empty boxes for unknown ancestors")] for itr in range(2, max_gen))
-        self.fillout.set_items(item_list)
-        if old_val + 2 > len(item_list):
-            self.fillout.set_value(len(item_list) - 2)
 
     def make_default_style(self, default_style):
         """Register every named style used by the drawing code.
@@ -1419,11 +1443,6 @@ class ExpandedAncestorTreeOptions(MenuReportOptions):
         default_style.add_draw_style("AC2-spouse-box", graph_style_spouse)
 
         graph_style = GraphicsStyle()
-        graph_style.set_paragraph_style("AC2-Normal")
-        graph_style.set_fill_color((255, 255, 255))
-        default_style.add_draw_style("AC2-fam-box", graph_style)
-
-        graph_style = GraphicsStyle()
         graph_style.set_paragraph_style("AC2-Note")
         graph_style.set_fill_color((255, 255, 255))
         default_style.add_draw_style("AC2-note-box", graph_style)
@@ -1449,7 +1468,7 @@ class ExpandedAncestorTreeOptions(MenuReportOptions):
         default_style.add_draw_style("AC2-line", graph_style)
 
         # Palette behind the "Use random colors for family lines" option:
-        # family connection N picks AC2-line-color-{N % 15}.
+        # family connection N picks AC2-line-color-{N % 30}.
         colors = [
             (220, 20, 60),   # 0: Crimson
             (0, 100, 0),     # 1: DarkGreen
