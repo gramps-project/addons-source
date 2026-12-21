@@ -26,7 +26,7 @@ register(
     description=_(
         "Expanded Ancestor Graph showing direct ancestors, siblings, cousins and spouses."
     ),
-    version="1.0.6",
+    version = '1.0.7',
     gramps_target_version="6.1",
     status=STABLE,
     fname="ExpandedAncestorTree.py",
