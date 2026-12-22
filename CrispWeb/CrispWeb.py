@@ -575,6 +575,7 @@ class _CrispHeatmapCheckGrid(Gtk.Box):
         scrolled.set_policy(
             Gtk.PolicyType.NEVER, Gtk.PolicyType.AUTOMATIC
         )
+        scrolled.set_overlay_scrolling(False)
         scrolled.set_propagate_natural_height(False)
         scrolled.set_min_content_height(min_height)
         scrolled.set_max_content_height(min_height)
@@ -805,6 +806,12 @@ def _crisp_suppress_wheel_mutation(dialog):
             pending.extend(current.get_children())
 
 
+# Minimum height of one page of the report dialog, so the reader can
+# shrink the dialog below the height of its settings and scroll the
+# tab.
+_CRISP_DIALOG_PAGE_MIN_HEIGHT = 200
+
+
 def _crisp_find_notebook(dialog):
     """
     Returns the notebook of the report dialog, or None when the dialog
@@ -834,9 +841,9 @@ def _crisp_find_notebook(dialog):
 
 def _crisp_dialog_page_height(toplevel):
     """
-    Returns the height of one notebook page that fits the screen of the
-    report dialog, so the dialog leaves room for its title bar, its tab
-    strip, and the buttons of its action area.
+    Returns the maximum height of one notebook page that fits the
+    screen of the report dialog, so the dialog leaves room for its
+    title bar, its tab strip, and the buttons of its action area.
     """
     height = 0
     display = toplevel.get_display()
@@ -875,8 +882,11 @@ def _crisp_wrap_notebook_page(notebook, index, page, height):
     scrolled.set_policy(
         Gtk.PolicyType.NEVER, Gtk.PolicyType.AUTOMATIC
     )
-    scrolled.set_propagate_natural_height(False)
-    scrolled.set_min_content_height(height)
+    scrolled.set_overlay_scrolling(False)
+    scrolled.set_propagate_natural_height(True)
+    scrolled.set_min_content_height(
+        _CRISP_DIALOG_PAGE_MIN_HEIGHT
+    )
     scrolled.set_max_content_height(height)
     scrolled.set_vexpand(True)
     scrolled.add(page)
@@ -921,10 +931,10 @@ def _crisp_fit_report_dialog(widget):
         index += 1
     if current_page >= 0:
         notebook.set_current_page(current_page)
+    natural = toplevel.get_preferred_height()[1]
     width, current = toplevel.get_size()
-    limit = height + 160
-    if width > 1 and current > limit:
-        toplevel.resize(width, limit)
+    if width > 1 and current > natural:
+        toplevel.resize(width, natural)
     return False
 
 
