@@ -35,7 +35,8 @@ from gramps.gen.lib import EventType as _ET
 
 DATA_DIR = os.path.expanduser("~/.local/share/gramps/genealogy_harness")
 FIELDS = ("birth_date", "birth_place", "death_date", "death_place",
-          "burial_place", "marriage_date", "marriage_place")
+          "burial_date", "burial_place",
+          "marriage_date", "marriage_place")
 
 DISPATCH_TEMPLATE = """SYSTEM CONTRACT — genealogy research agent:
 1. You are researching the people in the MANIFEST below: missing vital-record
