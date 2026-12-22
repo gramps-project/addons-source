@@ -351,7 +351,7 @@ class lxmlGramplet(Gramplet):
         self.text.set_text('copy the file...')
         try:
             copyfile(os.path.join(self.__base_path, self.__file_name), filename)
-        except FileNotFoundError or IsADirectoryError:
+        except (FileNotFoundError, IsADirectoryError):
             entry = str(self.__file_name)
             ErrorDialog(_('Is it a .gramps?'), _(f'Cannot copy "{entry}"'),parent=self.uistate.window)
             LOG.error('Cannot copy the file')
