@@ -36,7 +36,7 @@ import re
 import tarfile
 import tempfile
 
-from gi.repository import Gtk, Pango
+from gi.repository import GLib, Gtk, Pango
 from gramps.gen.config import config
 from gramps.gen.const import GRAMPS_LOCALE as glocale
 from gramps.gen.constfunc import get_curr_dir
@@ -575,7 +575,9 @@ class _CrispHeatmapCheckGrid(Gtk.Box):
         scrolled.set_policy(
             Gtk.PolicyType.NEVER, Gtk.PolicyType.AUTOMATIC
         )
+        scrolled.set_propagate_natural_height(False)
         scrolled.set_min_content_height(min_height)
+        scrolled.set_max_content_height(min_height)
         scrolled.set_vexpand(True)
 
         flow = Gtk.FlowBox()
@@ -683,7 +685,7 @@ class _CrispHeatmapEventsGrid(_CrispHeatmapCheckGrid):
         custom_types = [name for name in dbstate.db.get_event_types()]
         items = sorted([*default_types, *custom_types])
         super().__init__(
-            option, dbstate, uistate, track, items, 140,
+            option, dbstate, uistate, track, items, 110,
             override=override,
         )
 
@@ -699,7 +701,7 @@ class _CrispHeatmapSurnamesGrid(_CrispHeatmapCheckGrid):
         )[:10]
         items = ["%s (%s)" % (item[0], item[1]) for item in ranked]
         super().__init__(
-            option, dbstate, uistate, track, items, 96,
+            option, dbstate, uistate, track, items, 72,
             override=override,
         )
 
@@ -710,7 +712,7 @@ class _CrispHeatmapTagsGrid(_CrispHeatmapCheckGrid):
     def __init__(self, option, dbstate, uistate, track, override=False):
         items = [item[0] for item in get_tags_list(dbstate.db)]
         super().__init__(
-            option, dbstate, uistate, track, items, 96,
+            option, dbstate, uistate, track, items, 72,
             override=override,
         )
 
@@ -763,11 +765,24 @@ except ImportError:  # pragma: no cover - a console session states no form
     SelectorFactory = None
 
 
+def _crisp_let_wheel_scroll_page(widget, event):
+    """
+    Stops the wheel of the pointer from changing the value of a control
+    while the event reaches the scrolled window of the page that holds
+    the control. The control's own handler is skipped, so a dropdown or
+    a spin button keeps its value, and the event continues to the parent
+    widget, so the page of the dialog scrolls under the wheel.
+    """
+    widget.stop_emission_by_name("scroll-event")
+    return False
+
+
 def _crisp_suppress_wheel_mutation(dialog):
     """
-    Stops the wheel of the pointer from changing a value. The walk
-    enumerates the containers of the dialog, so a dropdown or a spin
-    button that the base report states follows the same rule as one
+    Stops the wheel of the pointer from changing a value while the event
+    reaches the scrolled window of the page that holds the control. The
+    walk enumerates the containers of the dialog, so a dropdown or a
+    spin button that the base report states follows the same rule as one
     that this report states.
     """
     if not isinstance(dialog, Gtk.Widget):
@@ -783,9 +798,134 @@ def _crisp_suppress_wheel_mutation(dialog):
             current, "_crisp_wheel_guard", False
         ):
             current._crisp_wheel_guard = True
-            current.connect("scroll-event", lambda *args: True)
+            current.connect(
+                "scroll-event", _crisp_let_wheel_scroll_page
+            )
         if isinstance(current, Gtk.Container):
             pending.extend(current.get_children())
+
+
+def _crisp_find_notebook(dialog):
+    """
+    Returns the notebook of the report dialog, or None when the dialog
+    states no notebook. The walk starts at the content area of the
+    dialog, since the dialog states its box as an internal child.
+    """
+    root = dialog
+    get_content = getattr(dialog, "get_content_area", None)
+    if callable(get_content):
+        content = get_content()
+        if content is not None:
+            root = content
+    pending = [root]
+    while pending:
+        current = pending.pop()
+        if isinstance(current, Gtk.Notebook):
+            return current
+        get_child = getattr(current, "get_child", None)
+        if callable(get_child):
+            child = get_child()
+            if child is not None:
+                pending.append(child)
+        if isinstance(current, Gtk.Container):
+            pending.extend(current.get_children())
+    return None
+
+
+def _crisp_dialog_page_height(toplevel):
+    """
+    Returns the height of one notebook page that fits the screen of the
+    report dialog, so the dialog leaves room for its title bar, its tab
+    strip, and the buttons of its action area.
+    """
+    height = 0
+    display = toplevel.get_display()
+    if display is not None:
+        monitor = None
+        window = toplevel.get_window()
+        if window is not None:
+            monitor = display.get_monitor_at_window(window)
+        if monitor is None:
+            monitor = display.get_primary_monitor()
+        if monitor is not None:
+            height = monitor.get_workarea().height
+    if height <= 0:
+        screen = toplevel.get_screen()
+        if screen is not None:
+            height = screen.get_height()
+    if height <= 0:
+        height = 900
+    return max(280, min(520, height - 200))
+
+
+def _crisp_wrap_notebook_page(notebook, index, page, height):
+    """
+    Wraps one notebook page in a scrolled window of a bounded height
+    and states its tab label again, so every page of the dialog scrolls
+    while the dialog stays within the screen.
+    """
+    label = notebook.get_tab_label(page)
+    text = ""
+    markup = False
+    if isinstance(label, Gtk.Label):
+        text = label.get_label()
+        markup = label.get_use_markup()
+    notebook.remove_page(index)
+    scrolled = Gtk.ScrolledWindow()
+    scrolled.set_policy(
+        Gtk.PolicyType.NEVER, Gtk.PolicyType.AUTOMATIC
+    )
+    scrolled.set_propagate_natural_height(False)
+    scrolled.set_min_content_height(height)
+    scrolled.set_max_content_height(height)
+    scrolled.set_vexpand(True)
+    scrolled.add(page)
+    tab = Gtk.Label(label=text)
+    tab.set_use_markup(markup)
+    tab.show()
+    notebook.insert_page(scrolled, tab, index)
+    scrolled.show_all()
+
+
+def _crisp_fit_report_dialog(widget):
+    """
+    Fits the report dialog of an option widget within the screen of its
+    monitor. Every notebook page is wrapped in a scrolled window of a
+    bounded height, so the dialog fits a laptop screen while every tab
+    scrolls and the buttons of the action area stay visible. The fit
+    runs once per dialog from an idle source and returns False to stop
+    the source.
+    """
+    if widget is None:
+        return False
+    toplevel = widget.get_toplevel()
+    if not isinstance(toplevel, Gtk.Window):
+        return False
+    if getattr(toplevel, "_crisp_dialog_fitted", False):
+        return False
+    notebook = _crisp_find_notebook(toplevel)
+    if notebook is None:
+        return False
+    toplevel._crisp_dialog_fitted = True
+    height = _crisp_dialog_page_height(toplevel)
+    current_page = notebook.get_current_page()
+    index = 0
+    while index < notebook.get_n_pages():
+        page = notebook.get_nth_page(index)
+        if page is not None and not isinstance(
+            page, Gtk.ScrolledWindow
+        ):
+            _crisp_wrap_notebook_page(
+                notebook, index, page, height
+            )
+        index += 1
+    if current_page >= 0:
+        notebook.set_current_page(current_page)
+    width, current = toplevel.get_size()
+    limit = height + 160
+    if width > 1 and current > limit:
+        toplevel.resize(width, limit)
+    return False
 
 
 class _CrispScrollQuiet:
@@ -799,12 +939,23 @@ class _CrispScrollQuiet:
     def __init__(self, option, dbstate, uistate, track, override=False):
         super().__init__(option, dbstate, uistate, track, override)
         self._crisp_wheel_guard = True
-        self.connect("scroll-event", lambda *args: True)
+        self.connect(
+            "scroll-event", _crisp_let_wheel_scroll_page
+        )
         self.connect("map", self._crisp_guard_dialog)
 
     def _crisp_guard_dialog(self, *args):
-        """Guards the dropdowns and spin buttons of the dialog."""
-        _crisp_suppress_wheel_mutation(self.get_toplevel())
+        """
+        Guards the dropdowns and spin buttons of the dialog and fits the
+        dialog to the screen of its monitor.
+        """
+        dialog = self.get_toplevel()
+        _crisp_suppress_wheel_mutation(dialog)
+        if isinstance(dialog, Gtk.Window) and not getattr(
+            dialog, "_crisp_dialog_fit_queued", False
+        ):
+            dialog._crisp_dialog_fit_queued = True
+            GLib.idle_add(_crisp_fit_report_dialog, self)
 
 
 if GuiEnumeratedListOption is not None:
@@ -825,7 +976,9 @@ if GuiEnumeratedListOption is not None:
                 self, "_GuiEnumeratedListOption__combo", None
             )
             if combo is not None:
-                combo.connect("scroll-event", lambda *args: True)
+                combo.connect(
+                    "scroll-event", _crisp_let_wheel_scroll_page
+                )
 
 else:  # pragma: no cover - a console session states no option dialog
     _CrispGuiEnumeratedListOption = None
