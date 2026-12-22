@@ -261,7 +261,7 @@ class etreeGramplet(Gramplet):
         """
         try:
             copyfile(entry, filename)
-        except FileNotFoundError or IsADirectoryError as e:
+        except (FileNotFoundError, IsADirectoryError) as e:
             ErrorDialog(_('Is it a .gramps?'), _('Cannot copy "%s"') % entry, parent=self.uistate.window)
             raise e
 
