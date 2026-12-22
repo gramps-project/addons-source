@@ -203,7 +203,7 @@ def _crisp_bcp47_lang(code):
 
 _trans = _crisp_get_translator(glocale)
 _ = _trans.gettext
-_n = _trans.ngettext
+ngettext = _trans.ngettext
 
 
 # Length that a description meta tag states in full and the count of
@@ -2738,7 +2738,7 @@ class CrispBasePage(BasePage):
         """
         trans = _crisp_get_translator(self.rlocale)
         self._ = trans.sgettext
-        self._n = trans.ngettext
+        self.ngettext = trans.ngettext
 
     def get_name(self, person, maiden_name=None):
         """
@@ -7711,7 +7711,9 @@ class CrispRecordMixin:
             )
         segments = match.get("segments")
         if segments is not None:
-            label = self._n("%d segment", "%d segments", segments)
+            label = self.ngettext(
+                "%d segment", "%d segments", segments
+            )
             parts.append(label % segments)
         if not parts:
             return ""
@@ -8678,7 +8680,9 @@ class CrispRecordMixin:
             )
         count = self._crisp_place_event_count(place)
         if count:
-            label = self._n("%d event", "%d events", count) % count
+            label = self.ngettext(
+                "%d event", "%d events", count
+            ) % count
             spans.append(
                 Html(
                     "span",

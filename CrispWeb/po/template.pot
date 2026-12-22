@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: CrispWeb\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-21 11:03+0000\n"
+"POT-Creation-Date: 2026-12-22 18:27+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -18,11 +18,11 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
 
-#: addon/CrispWeb.gpr.py:27 addon/crisp_pages.py:2035
+#: CrispWeb/CrispWeb.gpr.py:25 CrispWeb/crisp_pages.py:2035
 msgid "Crisp Web Site"
 msgstr ""
 
-#: addon/CrispWeb.gpr.py:29
+#: CrispWeb/CrispWeb.gpr.py:27
 msgid ""
 "Generates a clean, responsive static web site with dark mode, print-ready "
 "pages, interactive maps with historical layers, compact UTF-8 pedigree and "
@@ -30,164 +30,165 @@ msgid ""
 "privacy controls."
 msgstr ""
 
-#: addon/CrispWeb.py:360
+#: CrispWeb/CrispWeb.py:355
 msgid "Slate"
 msgstr ""
 
-#: addon/CrispWeb.py:361
+#: CrispWeb/CrispWeb.py:356
 msgid "Gray"
 msgstr ""
 
-#: addon/CrispWeb.py:362
+#: CrispWeb/CrispWeb.py:357
 msgid "Zinc"
 msgstr ""
 
-#: addon/CrispWeb.py:363
+#: CrispWeb/CrispWeb.py:358
 msgid "Neutral"
 msgstr ""
 
-#: addon/CrispWeb.py:364
+#: CrispWeb/CrispWeb.py:359
 msgid "Stone"
 msgstr ""
 
-#: addon/CrispWeb.py:365
+#: CrispWeb/CrispWeb.py:360
 msgid "Red"
 msgstr ""
 
-#: addon/CrispWeb.py:366
+#: CrispWeb/CrispWeb.py:361
 msgid "Orange"
 msgstr ""
 
-#: addon/CrispWeb.py:367
+#: CrispWeb/CrispWeb.py:362
 msgid "Amber"
 msgstr ""
 
-#: addon/CrispWeb.py:368
+#: CrispWeb/CrispWeb.py:363
 msgid "Yellow"
 msgstr ""
 
-#: addon/CrispWeb.py:369
+#: CrispWeb/CrispWeb.py:364
 msgid "Lime"
 msgstr ""
 
-#: addon/CrispWeb.py:370
+#: CrispWeb/CrispWeb.py:365
 msgid "Green"
 msgstr ""
 
-#: addon/CrispWeb.py:371
+#: CrispWeb/CrispWeb.py:366
 msgid "Emerald"
 msgstr ""
 
-#: addon/CrispWeb.py:372
+#: CrispWeb/CrispWeb.py:367
 msgid "Teal"
 msgstr ""
 
-#: addon/CrispWeb.py:373
+#: CrispWeb/CrispWeb.py:368
 msgid "Cyan"
 msgstr ""
 
-#: addon/CrispWeb.py:374
+#: CrispWeb/CrispWeb.py:369
 msgid "Sky"
 msgstr ""
 
-#: addon/CrispWeb.py:375
+#: CrispWeb/CrispWeb.py:370
 msgid "Blue"
 msgstr ""
 
-#: addon/CrispWeb.py:376
+#: CrispWeb/CrispWeb.py:371
 msgid "Indigo"
 msgstr ""
 
-#: addon/CrispWeb.py:377
+#: CrispWeb/CrispWeb.py:372
 msgid "Violet"
 msgstr ""
 
-#: addon/CrispWeb.py:378
+#: CrispWeb/CrispWeb.py:373
 msgid "Purple"
 msgstr ""
 
-#: addon/CrispWeb.py:379
+#: CrispWeb/CrispWeb.py:374
 msgid "Fuchsia"
 msgstr ""
 
-#: addon/CrispWeb.py:380
+#: CrispWeb/CrispWeb.py:375
 msgid "Pink"
 msgstr ""
 
-#: addon/CrispWeb.py:381
+#: CrispWeb/CrispWeb.py:376
 msgid "Rose"
 msgstr ""
 
-#: addon/CrispWeb.py:570
+#: CrispWeb/CrispWeb.py:565
 msgid "Select all"
 msgstr ""
 
-#: addon/CrispWeb.py:572
+#: CrispWeb/CrispWeb.py:567
 msgid "Clear"
 msgstr ""
 
-#: addon/CrispWeb.py:882
+#: CrispWeb/CrispWeb.py:877
 msgid "Select a person for the report"
 msgstr ""
 
-#: addon/CrispWeb.py:1258 addon/CrispWeb.py:2443
+#: CrispWeb/CrispWeb.py:1253 CrispWeb/CrispWeb.py:2438
 msgid "Place Map Options"
 msgstr ""
 
-#: addon/CrispWeb.py:1272 addon/CrispWeb.py:2900
+#: CrispWeb/CrispWeb.py:1267 CrispWeb/CrispWeb.py:2895
 msgid "Crisp Options"
 msgstr ""
 
-#: addon/CrispWeb.py:1273 addon/CrispWeb.py:1274 addon/CrispWeb.py:2901
+#: CrispWeb/CrispWeb.py:1268 CrispWeb/CrispWeb.py:1269
+#: CrispWeb/CrispWeb.py:2896
 msgid "Site Identity"
 msgstr ""
 
-#: addon/CrispWeb.py:1275 addon/CrispWeb.py:2902 addon/crisp_base.py:6891
-#: addon/crisp_pages.py:3368 addon/crisp_pages.py:3370
-#: addon/crisp_pages.py:3381
+#: CrispWeb/CrispWeb.py:1270 CrispWeb/CrispWeb.py:2897
+#: CrispWeb/crisp_base.py:6891 CrispWeb/crisp_pages.py:3368
+#: CrispWeb/crisp_pages.py:3370 CrispWeb/crisp_pages.py:3381
 msgid "Contact"
 msgstr ""
 
-#: addon/CrispWeb.py:1343
+#: CrispWeb/CrispWeb.py:1338
 msgid "Include calendar pages"
 msgstr ""
 
-#: addon/CrispWeb.py:1346
+#: CrispWeb/CrispWeb.py:1341
 msgid ""
 "Generate a calendar section showing family birthdays, wedding anniversaries, "
 "and memorial dates across the year."
 msgstr ""
 
-#: addon/CrispWeb.py:1362
+#: CrispWeb/CrispWeb.py:1357
 msgid "CMS website URI"
 msgstr ""
 
-#: addon/CrispWeb.py:1365
+#: CrispWeb/CrispWeb.py:1360
 msgid ""
 "URI prefix where the site is hosted inside a content management system "
 "(default /crispweb)."
 msgstr ""
 
-#: addon/CrispWeb.py:1410
+#: CrispWeb/CrispWeb.py:1405
 msgid ""
 "Whether to display the website in multiple languages.\n"
 "See the Translations tab to add new languages to the default one defined in "
 "the next field."
 msgstr ""
 
-#: addon/CrispWeb.py:1415
+#: CrispWeb/CrispWeb.py:1410
 msgid "Include Partner lines beneath each person on Surname detail pages."
 msgstr ""
 
-#: addon/CrispWeb.py:1419
+#: CrispWeb/CrispWeb.py:1414
 msgid "Include Parents lines beneath each person on Surname detail pages."
 msgstr ""
 
-#: addon/CrispWeb.py:1458
+#: CrispWeb/CrispWeb.py:1453
 msgid "Add a footer line stating the site's scope"
 msgstr ""
 
-#: addon/CrispWeb.py:1462
+#: CrispWeb/CrispWeb.py:1457
 msgid ""
 "Adds one line at the end of every page footer stating the scope of the site "
 "as the Filter choice states it. The line links the Filter Person for the "
@@ -195,26 +196,27 @@ msgid ""
 "off when a person filter's Filter Person is not part of the site."
 msgstr ""
 
-#: addon/CrispWeb.py:1470 addon/CrispWeb.py:1472 addon/CrispWeb.py:2896
+#: CrispWeb/CrispWeb.py:1465 CrispWeb/CrispWeb.py:1467
+#: CrispWeb/CrispWeb.py:2891
 msgid "Report Options"
 msgstr ""
 
-#: addon/CrispWeb.py:1482
+#: CrispWeb/CrispWeb.py:1477
 msgid "Show each person's relationship to the Filter Person"
 msgstr ""
 
-#: addon/CrispWeb.py:1484
+#: CrispWeb/CrispWeb.py:1479
 msgid ""
 "Adds a card on each person page saying how that person is related to the "
 "Filter Person. The card is left off when the Filter Person is hidden by the "
 "living or privacy settings."
 msgstr ""
 
-#: addon/CrispWeb.py:1491
+#: CrispWeb/CrispWeb.py:1486
 msgid "Filter Person"
 msgstr ""
 
-#: addon/CrispWeb.py:1493
+#: CrispWeb/CrispWeb.py:1488
 msgid ""
 "The person the report centres on. The filters under Filter are built around "
 "this person, and the relationship card and footer line name this person. "
@@ -222,7 +224,7 @@ msgid ""
 "tree, and typing a name in the search box narrows the list."
 msgstr ""
 
-#: addon/CrispWeb.py:1523
+#: CrispWeb/CrispWeb.py:1518
 msgid ""
 "Select the filter that restricts the people who appear on the site. Every "
 "built-in choice is built around the Filter Person. The tree depth on the "
@@ -230,89 +232,89 @@ msgid ""
 "included by the filter."
 msgstr ""
 
-#: addon/CrispWeb.py:1531 addon/crisp_base.py:3334
+#: CrispWeb/CrispWeb.py:1526 CrispWeb/crisp_base.py:3334
 msgid "Shows the entire database"
 msgstr ""
 
-#: addon/CrispWeb.py:1532
+#: CrispWeb/CrispWeb.py:1527
 #, python-format
 msgid "Shows descendants of %s"
 msgstr ""
 
-#: addon/CrispWeb.py:1533
+#: CrispWeb/CrispWeb.py:1528
 #, python-format
 msgid "Shows descendants of %s and their spouses"
 msgstr ""
 
-#: addon/CrispWeb.py:1534
+#: CrispWeb/CrispWeb.py:1529
 #, python-format
 msgid "Shows ancestors of %s"
 msgstr ""
 
-#: addon/CrispWeb.py:1535
+#: CrispWeb/CrispWeb.py:1530
 #, python-format
 msgid "Shows people sharing an ancestor with %s"
 msgstr ""
 
-#: addon/CrispWeb.py:1602
+#: CrispWeb/CrispWeb.py:1597
 msgid "Surname style for married women"
 msgstr ""
 
-#: addon/CrispWeb.py:1605
+#: CrispWeb/CrispWeb.py:1600
 msgid ""
 "Select how married women are named on calendar entries. Using their own "
 "birth surname (default) ensures accuracy and consistency with the rest of "
 "the site."
 msgstr ""
 
-#: addon/CrispWeb.py:1614
+#: CrispWeb/CrispWeb.py:1609
 msgid ""
 "Wives use married surname (née previous surname), from first family listed"
 msgstr ""
 
-#: addon/CrispWeb.py:1621
+#: CrispWeb/CrispWeb.py:1616
 msgid ""
 "Wives use married surname (née previous surname), from last family listed"
 msgstr ""
 
-#: addon/CrispWeb.py:1653
+#: CrispWeb/CrispWeb.py:1648
 msgid "Color theme"
 msgstr ""
 
-#: addon/CrispWeb.py:1658
+#: CrispWeb/CrispWeb.py:1653
 msgid ""
 "Presentation palette of the site. Each theme restates the light, dark, and "
 "print ramps in the chosen color."
 msgstr ""
 
-#: addon/CrispWeb.py:1669
+#: CrispWeb/CrispWeb.py:1664
 msgid "Portrait size"
 msgstr ""
 
-#: addon/CrispWeb.py:1670
+#: CrispWeb/CrispWeb.py:1665
 msgid "Standard (240px)"
 msgstr ""
 
-#: addon/CrispWeb.py:1671
+#: CrispWeb/CrispWeb.py:1666
 msgid "Medium (300px)"
 msgstr ""
 
-#: addon/CrispWeb.py:1672
+#: CrispWeb/CrispWeb.py:1667
 msgid "Large (360px)"
 msgstr ""
 
-#: addon/CrispWeb.py:1675
+#: CrispWeb/CrispWeb.py:1670
 msgid ""
 "Maximum width of a portrait or lead image on desktop screens. Smaller image "
 "files are never stretched. Mobile screens and printed pages always stay "
 "compact."
 msgstr ""
 
-#: addon/CrispWeb.py:1685
+#: CrispWeb/CrispWeb.py:1680
 msgid "Portrait attribute"
 msgstr ""
 
-#: addon/CrispWeb.py:1688
+#: CrispWeb/CrispWeb.py:1683
 msgid ""
 "Attribute name used to choose a record's portrait or lead image. Add this "
 "attribute (blank or set to yes) to the chosen image in the record's Gallery "
@@ -320,32 +322,32 @@ msgid ""
 "no portrait is shown unless the fallback option below is turned on."
 msgstr ""
 
-#: addon/CrispWeb.py:1699
+#: CrispWeb/CrispWeb.py:1694
 msgid "Use first gallery image when no portrait is marked"
 msgstr ""
 
-#: addon/CrispWeb.py:1703
+#: CrispWeb/CrispWeb.py:1698
 msgid ""
 "When checked, a record with no Portrait marker uses the first public image "
 "in its gallery. Documents, missing files, and private items are skipped. Off "
 "by default."
 msgstr ""
 
-#: addon/CrispWeb.py:1712
+#: CrispWeb/CrispWeb.py:1707
 msgid "Show media gallery open"
 msgstr ""
 
-#: addon/CrispWeb.py:1715
+#: CrispWeb/CrispWeb.py:1710
 msgid ""
 "Display media gallery thumbnails open on record pages instead of closed "
 "under the band of its card."
 msgstr ""
 
-#: addon/CrispWeb.py:1725
+#: CrispWeb/CrispWeb.py:1720
 msgid "Base media path override"
 msgstr ""
 
-#: addon/CrispWeb.py:1730
+#: CrispWeb/CrispWeb.py:1725
 msgid ""
 "Optional folder used instead of Edit > Preferences > Family Tree > Base "
 "media path for this report run. Relative media paths resolve against this "
@@ -353,93 +355,93 @@ msgid ""
 "Tree preference."
 msgstr ""
 
-#: addon/CrispWeb.py:1745
+#: CrispWeb/CrispWeb.py:1740
 msgid "Ancestor tree on person pages"
 msgstr ""
 
-#: addon/CrispWeb.py:1749
+#: CrispWeb/CrispWeb.py:1744
 msgid "Include the collapsible ancestor text tree on person pages."
 msgstr ""
 
-#: addon/CrispWeb.py:1757
+#: CrispWeb/CrispWeb.py:1752
 msgid "Ancestor tree generations"
 msgstr ""
 
-#: addon/CrispWeb.py:1765 addon/CrispWeb.py:1794
+#: CrispWeb/CrispWeb.py:1760 CrispWeb/CrispWeb.py:1789
 msgid "Number of generations to display in the ancestor tree on person pages."
 msgstr ""
 
-#: addon/CrispWeb.py:1771
+#: CrispWeb/CrispWeb.py:1766
 msgid "Show ancestor tree open"
 msgstr ""
 
-#: addon/CrispWeb.py:1774 addon/CrispWeb.py:1805
+#: CrispWeb/CrispWeb.py:1769 CrispWeb/CrispWeb.py:1800
 msgid ""
 "Display the ancestor tree open on person pages instead of closed under the "
 "band of its card."
 msgstr ""
 
-#: addon/CrispWeb.py:1784
+#: CrispWeb/CrispWeb.py:1779
 msgid "Requires 'Ancestor tree on person pages' to be enabled."
 msgstr ""
 
-#: addon/CrispWeb.py:1822
+#: CrispWeb/CrispWeb.py:1817
 msgid "Descendant tree on person pages"
 msgstr ""
 
-#: addon/CrispWeb.py:1826
+#: CrispWeb/CrispWeb.py:1821
 msgid "Include the collapsible descendant text tree on person pages."
 msgstr ""
 
-#: addon/CrispWeb.py:1834
+#: CrispWeb/CrispWeb.py:1829
 msgid "Descendant tree generations (0 for all)"
 msgstr ""
 
-#: addon/CrispWeb.py:1842 addon/CrispWeb.py:1871
+#: CrispWeb/CrispWeb.py:1837 CrispWeb/CrispWeb.py:1866
 msgid ""
 "Generations to display in the descendant tree on person pages. Set to 0 to "
 "show all."
 msgstr ""
 
-#: addon/CrispWeb.py:1849
+#: CrispWeb/CrispWeb.py:1844
 msgid "Show descendant tree open"
 msgstr ""
 
-#: addon/CrispWeb.py:1853 addon/CrispWeb.py:1882
+#: CrispWeb/CrispWeb.py:1848 CrispWeb/CrispWeb.py:1877
 msgid ""
 "Display the descendant tree open on person pages instead of closed under the "
 "band of its card."
 msgstr ""
 
-#: addon/CrispWeb.py:1861
+#: CrispWeb/CrispWeb.py:1856
 msgid "Requires 'Descendant tree on person pages' to be enabled."
 msgstr ""
 
-#: addon/CrispWeb.py:1902
+#: CrispWeb/CrispWeb.py:1897
 msgid "Group sources by tag"
 msgstr ""
 
-#: addon/CrispWeb.py:1905
+#: CrispWeb/CrispWeb.py:1900
 msgid ""
 "Group the sources directory by Gramps tags by default when sources carry "
 "tags, with a companion By title directory."
 msgstr ""
 
-#: addon/CrispWeb.py:1912
+#: CrispWeb/CrispWeb.py:1907
 msgid "Show source references open"
 msgstr ""
 
-#: addon/CrispWeb.py:1915
+#: CrispWeb/CrispWeb.py:1910
 msgid ""
 "Display source references open on record pages instead of closed under the "
 "band of their card."
 msgstr ""
 
-#: addon/CrispWeb.py:1925
+#: CrispWeb/CrispWeb.py:1920
 msgid "Include tag directory"
 msgstr ""
 
-#: addon/CrispWeb.py:1928
+#: CrispWeb/CrispWeb.py:1923
 msgid ""
 "Generate a tag directory page listing the records of every tag, and link the "
 "tag of a record to it. Together with the Include tags option of the report, "
@@ -447,61 +449,61 @@ msgid ""
 "tags of a record as plain text."
 msgstr ""
 
-#: addon/CrispWeb.py:1938
+#: CrispWeb/CrispWeb.py:1933
 msgid "Hide tags"
 msgstr ""
 
-#: addon/CrispWeb.py:1941
+#: CrispWeb/CrispWeb.py:1936
 msgid ""
 "Comma-separated tag names to omit from record pages and from the tag "
 "directory, for example: To Do, Needs Verification"
 msgstr ""
 
-#: addon/CrispWeb.py:1949
+#: CrispWeb/CrispWeb.py:1944
 msgid "Remap event types"
 msgstr ""
 
-#: addon/CrispWeb.py:1952
+#: CrispWeb/CrispWeb.py:1947
 msgid ""
 "Comma-separated event type replacements (old=new), for example: LVG=Living, "
 "CENS=Census"
 msgstr ""
 
-#: addon/CrispWeb.py:1959
+#: CrispWeb/CrispWeb.py:1954
 msgid "Hide event types"
 msgstr ""
 
-#: addon/CrispWeb.py:1962
+#: CrispWeb/CrispWeb.py:1957
 msgid ""
 "Comma-separated event types to omit from event lists and directories, for "
 "example: LVG"
 msgstr ""
 
-#: addon/CrispWeb.py:1972
+#: CrispWeb/CrispWeb.py:1967
 msgid "Include DNA directory"
 msgstr ""
 
-#: addon/CrispWeb.py:1975
+#: CrispWeb/CrispWeb.py:1970
 msgid ""
 "Generate a DNA directory page listing tested subjects and their associated "
 "DNA matches ordered by genetic closeness."
 msgstr ""
 
-#: addon/CrispWeb.py:1981
+#: CrispWeb/CrispWeb.py:1976
 msgid "Show DNA matches open"
 msgstr ""
 
-#: addon/CrispWeb.py:1984
+#: CrispWeb/CrispWeb.py:1979
 msgid ""
 "Display DNA matches open on individual pages instead of closed under the "
 "band of their card."
 msgstr ""
 
-#: addon/CrispWeb.py:1991
+#: CrispWeb/CrispWeb.py:1986
 msgid "Minimum DNA match cM threshold"
 msgstr ""
 
-#: addon/CrispWeb.py:1999
+#: CrispWeb/CrispWeb.py:1994
 msgid ""
 "Minimum shared centimorgans (cM) to include in the DNA directory and cards "
 "(default 40, set to 0 for all). Matches below 20 cM are frequently distant "
@@ -511,11 +513,11 @@ msgid ""
 "cM, so a threshold of 40 to 90 cM is recommended."
 msgstr ""
 
-#: addon/CrispWeb.py:2012
+#: CrispWeb/CrispWeb.py:2007
 msgid "Minimum DNA longest segment (cM)"
 msgstr ""
 
-#: addon/CrispWeb.py:2020
+#: CrispWeb/CrispWeb.py:2015
 msgid ""
 "Minimum longest shared segment in centimorgans (cM) to include when segment "
 "length is recorded (default 15, set to 0 for all). Segments of 15 cM or more "
@@ -524,323 +526,325 @@ msgid ""
 "unless filtered by total cM."
 msgstr ""
 
-#: addon/CrispWeb.py:2033
+#: CrispWeb/CrispWeb.py:2028
 msgid "Show every DNA comparison"
 msgstr ""
 
-#: addon/CrispWeb.py:2036
+#: CrispWeb/CrispWeb.py:2031
 msgid ""
 "Show one row for each testing service that matches a person, instead of "
 "their closest figure once with the services named."
 msgstr ""
 
-#: addon/CrispWeb.py:2043
+#: CrispWeb/CrispWeb.py:2038
 msgid "Hide DNA match tags"
 msgstr ""
 
-#: addon/CrispWeb.py:2046
+#: CrispWeb/CrispWeb.py:2041
 msgid ""
 "Hide the visible Gramps tags of a DNA match from its row. A row states those "
 "tags by default."
 msgstr ""
 
-#: addon/CrispWeb.py:2056
+#: CrispWeb/CrispWeb.py:2051
 msgid "Ask search engines not to index this site"
 msgstr ""
 
-#: addon/CrispWeb.py:2060
+#: CrispWeb/CrispWeb.py:2055
 msgid ""
 "State a robots meta tag on every page that asks search engines to leave the "
 "site out of their results. A public site that should be found leaves this "
 "unticked."
 msgstr ""
 
-#: addon/CrispWeb.py:2068
+#: CrispWeb/CrispWeb.py:2063
 msgid "Open external links in new tab"
 msgstr ""
 
-#: addon/CrispWeb.py:2072
+#: CrispWeb/CrispWeb.py:2067
 msgid ""
 "Open external http:// and https:// links in a new browser tab instead of the "
 "current tab. Off by default."
 msgstr ""
 
-#: addon/CrispWeb.py:2083
+#: CrispWeb/CrispWeb.py:2078
 msgid "Site banner image"
 msgstr ""
 
-#: addon/CrispWeb.py:2087
+#: CrispWeb/CrispWeb.py:2082
 msgid ""
 "Optional wide horizontal banner image shown across the page header. Leave "
 "empty for no banner."
 msgstr ""
 
-#: addon/CrispWeb.py:2093
+#: CrispWeb/CrispWeb.py:2088
 msgid "Banner description (alt text)"
 msgstr ""
 
-#: addon/CrispWeb.py:2096
+#: CrispWeb/CrispWeb.py:2091
 msgid ""
 "Optional accessible description of the banner image. Leave empty if the "
 "banner is purely decorative."
 msgstr ""
 
-#: addon/CrispWeb.py:2102
+#: CrispWeb/CrispWeb.py:2097
 msgid "Site badge image"
 msgstr ""
 
-#: addon/CrispWeb.py:2106
+#: CrispWeb/CrispWeb.py:2101
 msgid ""
 "Optional square badge or crest shown in the page header. A transparent "
 "background is allowed. Leave empty for no badge."
 msgstr ""
 
-#: addon/CrispWeb.py:2113
+#: CrispWeb/CrispWeb.py:2108
 msgid "Badge description (alt text)"
 msgstr ""
 
-#: addon/CrispWeb.py:2116
+#: CrispWeb/CrispWeb.py:2111
 msgid ""
 "Optional accessible description of the badge image. Leave empty if it merely "
 "repeats the site name."
 msgstr ""
 
-#: addon/CrispWeb.py:2123
+#: CrispWeb/CrispWeb.py:2118
 msgid "Show border around site badge"
 msgstr ""
 
-#: addon/CrispWeb.py:2127
+#: CrispWeb/CrispWeb.py:2122
 msgid ""
 "Draws a 1px hairline border around the site badge, matching the rest of the "
 "site. Untick this when the badge has a transparent background."
 msgstr ""
 
-#: addon/CrispWeb.py:2134
+#: CrispWeb/CrispWeb.py:2129
 msgid "Footer line wording"
 msgstr ""
 
-#: addon/CrispWeb.py:2135
+#: CrispWeb/CrispWeb.py:2130
 msgid "Shows ..."
 msgstr ""
 
-#: addon/CrispWeb.py:2136
+#: CrispWeb/CrispWeb.py:2131
 msgid "Created for ..."
 msgstr ""
 
-#: addon/CrispWeb.py:2137
+#: CrispWeb/CrispWeb.py:2132
 msgid "Custom text"
 msgstr ""
 
-#: addon/CrispWeb.py:2140
+#: CrispWeb/CrispWeb.py:2135
 msgid ""
 "States the wording of the optional footer line on every page. The line is "
 "switched on with 'Add a footer line stating the site's scope' on the Report "
 "Options tab."
 msgstr ""
 
-#: addon/CrispWeb.py:2147
+#: CrispWeb/CrispWeb.py:2142
 msgid "Custom footer text"
 msgstr ""
 
-#: addon/CrispWeb.py:2150
+#: CrispWeb/CrispWeb.py:2145
 msgid "Requires 'Footer line wording' to be 'Custom text'."
 msgstr ""
 
-#: addon/CrispWeb.py:2159
+#: CrispWeb/CrispWeb.py:2154
 msgid ""
 "Text of the footer line when the footer wording is Custom text. Shown as "
 "written, without a link. Leave empty to use the Shows ... wording."
 msgstr ""
 
-#: addon/CrispWeb.py:2181
+#: CrispWeb/CrispWeb.py:2176
 msgid "Include contact page"
 msgstr ""
 
-#: addon/CrispWeb.py:2184
+#: CrispWeb/CrispWeb.py:2179
 msgid ""
 "Generate a Contact page and navigation entry from the details below. Off by "
 "default."
 msgstr ""
 
-#: addon/CrispWeb.py:2192
+#: CrispWeb/CrispWeb.py:2187
 msgid "Use Gramps Researcher details"
 msgstr ""
 
-#: addon/CrispWeb.py:2196
+#: CrispWeb/CrispWeb.py:2191
 msgid ""
 "Use the name, address, and email recorded in Edit > Preferences > "
 "Researcher. When unticked, only the fields below are used."
 msgstr ""
 
-#: addon/CrispWeb.py:2204
+#: CrispWeb/CrispWeb.py:2199
 msgid "Contact name"
 msgstr ""
 
-#: addon/CrispWeb.py:2207
+#: CrispWeb/CrispWeb.py:2202
 msgid ""
 "Name or organisation shown on the Contact page and in the site footer "
 "copyright notice. Leave empty to omit."
 msgstr ""
 
-#: addon/CrispWeb.py:2214 addon/crisp_pages.py:3446
+#: CrispWeb/CrispWeb.py:2209 CrispWeb/crisp_pages.py:3446
 msgid "Email"
 msgstr ""
 
-#: addon/CrispWeb.py:2217
+#: CrispWeb/CrispWeb.py:2212
 msgid ""
 "Email address shown on the Contact page. Standard addresses become mailto "
 "links. On public sites, enter obfuscated text such as 'info at example dot "
 "com' to prevent automated harvesting."
 msgstr ""
 
-#: addon/CrispWeb.py:2226 addon/crisp_pages.py:3448
+#: CrispWeb/CrispWeb.py:2221 CrispWeb/crisp_pages.py:3448
 msgid "Telephone"
 msgstr ""
 
-#: addon/CrispWeb.py:2229
+#: CrispWeb/CrispWeb.py:2224
 msgid "Telephone number shown on the Contact page. Leave empty to omit."
 msgstr ""
 
-#: addon/CrispWeb.py:2236 addon/crisp_pages.py:3450
+#: CrispWeb/CrispWeb.py:2231 CrispWeb/crisp_pages.py:3450
 msgid "Website"
 msgstr ""
 
-#: addon/CrispWeb.py:2239
+#: CrispWeb/CrispWeb.py:2234
 msgid ""
 "Website address or text shown on the Contact page. Separate multiple entries "
 "with commas or semicolons."
 msgstr ""
 
-#: addon/CrispWeb.py:2246 addon/crisp_pages.py:3452
+#: CrispWeb/CrispWeb.py:2241 CrispWeb/crisp_pages.py:3452
 msgid "Social media"
 msgstr ""
 
-#: addon/CrispWeb.py:2249
+#: CrispWeb/CrispWeb.py:2244
 msgid ""
 "Social media links or handles shown on the Contact page (for example "
 "Mastodon, GitHub, or BlueSky). Separate multiple entries with commas or "
 "semicolons."
 msgstr ""
 
-#: addon/CrispWeb.py:2257 addon/crisp_base.py:5316
-#: addon/crisp_directories.py:1765 addon/crisp_pages.py:3454
+#: CrispWeb/CrispWeb.py:2252 CrispWeb/crisp_base.py:5316
+#: CrispWeb/crisp_directories.py:1769 CrispWeb/crisp_pages.py:3454
 msgid "Address"
 msgstr ""
 
-#: addon/CrispWeb.py:2260
+#: CrispWeb/CrispWeb.py:2255
 msgid ""
 "Street or postal address shown on the Contact page. Leave empty to omit."
 msgstr ""
 
-#: addon/CrispWeb.py:2267 addon/crisp_base.py:8243 addon/crisp_pages.py:3458
+#: CrispWeb/CrispWeb.py:2262 CrispWeb/crisp_base.py:8245
+#: CrispWeb/crisp_pages.py:3458
 msgid "City"
 msgstr ""
 
-#: addon/CrispWeb.py:2270
+#: CrispWeb/CrispWeb.py:2265
 msgid "City or town shown on the Contact page. Leave empty to omit."
 msgstr ""
 
-#: addon/CrispWeb.py:2277
+#: CrispWeb/CrispWeb.py:2272
 msgid "State / Province"
 msgstr ""
 
-#: addon/CrispWeb.py:2280
+#: CrispWeb/CrispWeb.py:2275
 msgid ""
 "State, county, or province shown on the Contact page. Leave empty to omit."
 msgstr ""
 
-#: addon/CrispWeb.py:2287
+#: CrispWeb/CrispWeb.py:2282
 msgid "Postal / ZIP code"
 msgstr ""
 
-#: addon/CrispWeb.py:2290
+#: CrispWeb/CrispWeb.py:2285
 msgid "Postal or ZIP code shown on the Contact page. Leave empty to omit."
 msgstr ""
 
-#: addon/CrispWeb.py:2297 addon/crisp_base.py:8254 addon/crisp_pages.py:3464
+#: CrispWeb/CrispWeb.py:2292 CrispWeb/crisp_base.py:8256
+#: CrispWeb/crisp_pages.py:3464
 msgid "Country"
 msgstr ""
 
-#: addon/CrispWeb.py:2299
+#: CrispWeb/CrispWeb.py:2294
 msgid "Country shown on the Contact page. Leave empty to omit."
 msgstr ""
 
-#: addon/CrispWeb.py:2306 addon/CrispWeb.py:2307
+#: CrispWeb/CrispWeb.py:2301 CrispWeb/CrispWeb.py:2302
 msgid "Contact note"
 msgstr ""
 
-#: addon/CrispWeb.py:2309
+#: CrispWeb/CrispWeb.py:2304
 msgid "Optional Gramps Note displayed on the Contact page."
 msgstr ""
 
-#: addon/CrispWeb.py:2316 addon/CrispWeb.py:2317
+#: CrispWeb/CrispWeb.py:2311 CrispWeb/CrispWeb.py:2312
 msgid "Contact image"
 msgstr ""
 
-#: addon/CrispWeb.py:2319
+#: CrispWeb/CrispWeb.py:2314
 msgid "Optional Gramps Media image displayed on the Contact page."
 msgstr ""
 
-#: addon/CrispWeb.py:2473
+#: CrispWeb/CrispWeb.py:2468
 msgid "Map service"
 msgstr ""
 
-#: addon/CrispWeb.py:2476
+#: CrispWeb/CrispWeb.py:2471
 msgid ""
 "Choose the map service that draws the place and family maps of the site. "
 "Tick Include place map pages, Include family map pages, or Include heatmap "
 "pages first, since the service states the maps of those pages alone."
 msgstr ""
 
-#: addon/CrispWeb.py:2485
+#: CrispWeb/CrispWeb.py:2480
 msgid "OpenStreetMap (modern, free)"
 msgstr ""
 
-#: addon/CrispWeb.py:2488
+#: CrispWeb/CrispWeb.py:2483
 msgid "OpenTopoMap (topographic contours, free)"
 msgstr ""
 
-#: addon/CrispWeb.py:2492
+#: CrispWeb/CrispWeb.py:2487
 msgid "Stadia Maps (Stamen and Alidade styles)"
 msgstr ""
 
-#: addon/CrispWeb.py:2494
+#: CrispWeb/CrispWeb.py:2489
 msgid "Google Maps (API key required)"
 msgstr ""
 
-#: addon/CrispWeb.py:2495
+#: CrispWeb/CrispWeb.py:2490
 msgid "Custom Map URL (XYZ tiles)"
 msgstr ""
 
-#: addon/CrispWeb.py:2503
+#: CrispWeb/CrispWeb.py:2498
 msgid "Stadia map style"
 msgstr ""
 
-#: addon/CrispWeb.py:2505
+#: CrispWeb/CrispWeb.py:2500
 msgid "Choose the Stadia Maps style of the modern map."
 msgstr ""
 
-#: addon/CrispWeb.py:2509
+#: CrispWeb/CrispWeb.py:2504
 msgid "Toner"
 msgstr ""
 
-#: addon/CrispWeb.py:2510
+#: CrispWeb/CrispWeb.py:2505
 msgid "Terrain"
 msgstr ""
 
-#: addon/CrispWeb.py:2511
+#: CrispWeb/CrispWeb.py:2506
 msgid "Watercolor"
 msgstr ""
 
-#: addon/CrispWeb.py:2512
+#: CrispWeb/CrispWeb.py:2507
 msgid "Alidade Smooth"
 msgstr ""
 
-#: addon/CrispWeb.py:2520
+#: CrispWeb/CrispWeb.py:2515
 msgid "Stadia Maps API key"
 msgstr ""
 
-#: addon/CrispWeb.py:2523
+#: CrispWeb/CrispWeb.py:2518
 msgid ""
 "The API key of your Stadia Maps account. Stadia Maps may authorise the "
 "request by key or by the domain of the site, so a key is optional when the "
@@ -849,1748 +853,1773 @@ msgid ""
 "client.stadiamaps.com/signup/"
 msgstr ""
 
-#: addon/CrispWeb.py:2539
+#: CrispWeb/CrispWeb.py:2534
 msgid ""
 "Select the Google Maps style of the family map: Family Links draws the "
 "family of the subject as linked markers, Drop places one marker on the map, "
 "and Markers labels every place."
 msgstr ""
 
-#: addon/CrispWeb.py:2552
+#: CrispWeb/CrispWeb.py:2547
 msgid ""
 "The API key used for the Google maps. This key is mandatory and must be "
 "valid. Create a key at https://developers.google.com/maps/documentation/"
 "javascript/get-api-key"
 msgstr ""
 
-#: addon/CrispWeb.py:2564
+#: CrispWeb/CrispWeb.py:2559
 msgid "Custom map URL"
 msgstr ""
 
-#: addon/CrispWeb.py:2567
+#: CrispWeb/CrispWeb.py:2562
 #, python-brace-format
 msgid ""
 "The XYZ tile template of a custom map service, stating {z}, {x}, and {y} for "
 "the tile coordinates, for example https://tiles.example.com/{z}/{x}/{y}.png"
 msgstr ""
 
-#: addon/CrispWeb.py:2575
+#: CrispWeb/CrispWeb.py:2570
 msgid "Custom map attribution"
 msgstr ""
 
-#: addon/CrispWeb.py:2578
+#: CrispWeb/CrispWeb.py:2573
 msgid "The attribution line that a custom map service requires."
 msgstr ""
 
-#: addon/CrispWeb.py:2583
+#: CrispWeb/CrispWeb.py:2578
 msgid "Custom map API key"
 msgstr ""
 
-#: addon/CrispWeb.py:2587
+#: CrispWeb/CrispWeb.py:2582
 #, python-brace-format
 msgid ""
 "An optional API key for a custom map service. The URL may state {key}, or "
 "the key appends to the request."
 msgstr ""
 
-#: addon/CrispWeb.py:2594
+#: CrispWeb/CrispWeb.py:2589
 msgid "Historical map layer"
 msgstr ""
 
-#: addon/CrispWeb.py:2597
+#: CrispWeb/CrispWeb.py:2592
 msgid "None (modern map only)"
 msgstr ""
 
-#: addon/CrispWeb.py:2600
+#: CrispWeb/CrispWeb.py:2595
 msgid "UK Ordnance Survey 6-inch, 1888-1913 (MapTiler key)"
 msgstr ""
 
-#: addon/CrispWeb.py:2604
+#: CrispWeb/CrispWeb.py:2599
 msgid "UK Ordnance Survey 1-inch, 1919-1947 (MapTiler key)"
 msgstr ""
 
-#: addon/CrispWeb.py:2608
+#: CrispWeb/CrispWeb.py:2603
 msgid "UK Ordnance Survey 1-inch, 1885-1900 (MapTiler key)"
 msgstr ""
 
-#: addon/CrispWeb.py:2612
+#: CrispWeb/CrispWeb.py:2607
 msgid "UK London 5-foot, 1893-1896 (MapTiler key)"
 msgstr ""
 
-#: addon/CrispWeb.py:2614
+#: CrispWeb/CrispWeb.py:2609
 msgid "Custom Historical Map URL (XYZ tiles)"
 msgstr ""
 
-#: addon/CrispWeb.py:2619
+#: CrispWeb/CrispWeb.py:2614
 msgid ""
 "Add a historical map beneath the modern map of the site, so a reader "
 "switches between the two. Tick a map feature above and choose a service "
 "other than Google Maps first."
 msgstr ""
 
-#: addon/CrispWeb.py:2628
+#: CrispWeb/CrispWeb.py:2623
 msgid "Historical map API key"
 msgstr ""
 
-#: addon/CrispWeb.py:2632
+#: CrispWeb/CrispWeb.py:2627
 msgid ""
 "The MapTiler API key of a historical MapTiler layer. Restrict the key to "
 "your site domain before you upload."
 msgstr ""
 
-#: addon/CrispWeb.py:2639
+#: CrispWeb/CrispWeb.py:2634
 msgid "Custom historical map URL"
 msgstr ""
 
-#: addon/CrispWeb.py:2643
+#: CrispWeb/CrispWeb.py:2638
 #, python-brace-format
 msgid ""
 "The XYZ tile template of a custom historical map, stating {z}, {x}, and {y}."
 msgstr ""
 
-#: addon/CrispWeb.py:2650
+#: CrispWeb/CrispWeb.py:2645
 msgid "Custom historical attribution"
 msgstr ""
 
-#: addon/CrispWeb.py:2654
+#: CrispWeb/CrispWeb.py:2649
 msgid "The attribution line that a custom historical map service requires."
 msgstr ""
 
-#: addon/CrispWeb.py:2661
+#: CrispWeb/CrispWeb.py:2656
 msgid "Default map view"
 msgstr ""
 
-#: addon/CrispWeb.py:2663
+#: CrispWeb/CrispWeb.py:2658
 msgid "Modern map first"
 msgstr ""
 
-#: addon/CrispWeb.py:2664
+#: CrispWeb/CrispWeb.py:2659
 msgid "Historical map first"
 msgstr ""
 
-#: addon/CrispWeb.py:2666
+#: CrispWeb/CrispWeb.py:2661
 msgid "The layer that a map states when a reader opens it."
 msgstr ""
 
-#: addon/CrispWeb.py:2676
+#: CrispWeb/CrispWeb.py:2671
 msgid "Show National Library of Scotland links (UK & Ireland)"
 msgstr ""
 
-#: addon/CrispWeb.py:2681
+#: CrispWeb/CrispWeb.py:2676
 msgid ""
 "Add a National Library of Scotland link to the historical maps of a place in "
 "the United Kingdom and Ireland."
 msgstr ""
 
-#: addon/CrispWeb.py:2690
+#: CrispWeb/CrispWeb.py:2685
 msgid "Show Susudata historical links (pre-war Germany & Ostpreussen)"
 msgstr ""
 
-#: addon/CrispWeb.py:2697
+#: CrispWeb/CrispWeb.py:2692
 msgid ""
 "Add a Susudata link to the historical maps of a place in pre-war Germany and "
 "East Prussia."
 msgstr ""
 
-#: addon/CrispWeb.py:2704
+#: CrispWeb/CrispWeb.py:2699
 msgid "Show OpenHistoricalMap links (worldwide)"
 msgstr ""
 
-#: addon/CrispWeb.py:2708
+#: CrispWeb/CrispWeb.py:2703
 msgid "Add an OpenHistoricalMap link to the historical maps of every place."
 msgstr ""
 
-#: addon/CrispWeb.py:2716
+#: CrispWeb/CrispWeb.py:2711
 msgid "Fall back to enclosing place coordinates when missing"
 msgstr ""
 
-#: addon/CrispWeb.py:2722
+#: CrispWeb/CrispWeb.py:2717
 msgid ""
 "Draw a place on the map at the coordinates of the enclosing place that "
 "states them when the place states no coordinates of its own."
 msgstr ""
 
-#: addon/CrispWeb.py:2733
+#: CrispWeb/CrispWeb.py:2728
 msgid "Coordinate display format"
 msgstr ""
 
-#: addon/CrispWeb.py:2736
+#: CrispWeb/CrispWeb.py:2731
 msgid ""
 "How coordinates are formatted on generated web pages. Does not affect "
 "pasting decimal coordinates into Gramps."
 msgstr ""
 
-#: addon/CrispWeb.py:3065 addon/CrispWeb.py:3174
+#: CrispWeb/CrispWeb.py:3060 CrispWeb/CrispWeb.py:3169
 msgid "CrispWeb"
 msgstr ""
 
-#: addon/CrispWeb.py:3067
+#: CrispWeb/CrispWeb.py:3062
 #, python-format
 msgid "The base media path override %s does not exist or is not a directory."
 msgstr ""
 
-#: addon/CrispWeb.py:3148
+#: CrispWeb/CrispWeb.py:3143
 #, python-format
 msgid "%(husband)s and %(spouse)s"
 msgstr ""
 
-#: addon/CrispWeb.py:3175
+#: CrispWeb/CrispWeb.py:3170
 #, python-format
 msgid ""
 "The header image %s is missing or not a supported format, so the site states "
 "no such image."
 msgstr ""
 
-#: addon/CrispWeb.py:3228
+#: CrispWeb/CrispWeb.py:3223
 msgid "Place warnings"
 msgstr ""
 
-#: addon/CrispWeb.py:3370
+#: CrispWeb/CrispWeb.py:3365
 msgid "Invalid file name"
 msgstr ""
 
-#: addon/CrispWeb.py:3371
+#: CrispWeb/CrispWeb.py:3366
 msgid "The archive file must be a file, not a directory"
 msgstr ""
 
-#: addon/CrispWeb.py:3378
+#: CrispWeb/CrispWeb.py:3373
 #, python-format
 msgid "Could not create %s"
 msgstr ""
 
-#: addon/CrispWeb.py:3413
+#: CrispWeb/CrispWeb.py:3408
 #, python-format
 msgid "Neither %(current)s nor %(parent)s are directories"
 msgstr ""
 
-#: addon/CrispWeb.py:3433 addon/CrispWeb.py:3443
+#: CrispWeb/CrispWeb.py:3428 CrispWeb/CrispWeb.py:3438
 #, python-format
 msgid "Could not create the directory: %s"
 msgstr ""
 
-#: addon/CrispWeb.py:4571
+#: CrispWeb/CrispWeb.py:4566
 msgid "Creating thumbnail preview page..."
 msgstr ""
 
-#: addon/CrispWeb.py:4590
+#: CrispWeb/CrispWeb.py:4585
 msgid "Creating surname pages"
 msgstr ""
 
-#: addon/CrispWeb.py:4637
+#: CrispWeb/CrispWeb.py:4632
 msgid "Creating DNA directory..."
 msgstr ""
 
-#: addon/CrispWeb.py:4652
+#: CrispWeb/CrispWeb.py:4647
 msgid "Creating statistics page..."
 msgstr ""
 
-#: addon/CrispWeb.py:4664
+#: CrispWeb/CrispWeb.py:4659
 msgid "Creating updates page..."
 msgstr ""
 
-#: addon/CrispWeb.py:4690
+#: CrispWeb/CrispWeb.py:4685
 msgid "Creating address book pages ..."
 msgstr ""
 
-#: addon/crisp_base.py:1017 addon/crisp_pages.py:4052
+#: CrispWeb/crisp_base.py:1017 CrispWeb/crisp_pages.py:4052
 #, python-format
 msgid "%(section)s beginning %(letter)s"
 msgstr ""
 
-#: addon/crisp_base.py:1021
+#: CrispWeb/crisp_base.py:1021
 #, python-format
 msgid "Entries beginning %s"
 msgstr ""
 
-#: addon/crisp_base.py:1129 addon/crisp_directories.py:936
-#: addon/crisp_directories.py:2030 addon/crisp_pages.py:2094
-#: addon/crisp_pages.py:3176
+#: CrispWeb/crisp_base.py:1129 CrispWeb/crisp_directories.py:940
+#: CrispWeb/crisp_directories.py:2034 CrispWeb/crisp_pages.py:2094
+#: CrispWeb/crisp_pages.py:3176
 msgid "Alphabetical index"
 msgstr ""
 
-#: addon/crisp_base.py:1187
+#: CrispWeb/crisp_base.py:1187
 msgid "Page index"
 msgstr ""
 
-#: addon/crisp_base.py:1419 addon/crisp_directories.py:2216
-#: addon/crisp_directories.py:2320 addon/crisp_pages.py:453
+#: CrispWeb/crisp_base.py:1419 CrispWeb/crisp_directories.py:2220
+#: CrispWeb/crisp_directories.py:2324 CrispWeb/crisp_pages.py:453
 msgid "Source"
 msgstr ""
 
-#: addon/crisp_base.py:1420 addon/crisp_base.py:6858 addon/crisp_base.py:6919
-#: addon/crisp_base.py:10423 addon/crisp_directories.py:2128
-#: addon/crisp_directories.py:2130 addon/crisp_directories.py:2173
-#: addon/crisp_directories.py:2212 addon/crisp_pages.py:232
-#: addon/crisp_pages.py:434
+#: CrispWeb/crisp_base.py:1420 CrispWeb/crisp_base.py:6858
+#: CrispWeb/crisp_base.py:6919 CrispWeb/crisp_base.py:10427
+#: CrispWeb/crisp_directories.py:2132 CrispWeb/crisp_directories.py:2134
+#: CrispWeb/crisp_directories.py:2177 CrispWeb/crisp_directories.py:2216
+#: CrispWeb/crisp_pages.py:232 CrispWeb/crisp_pages.py:434
 msgid "Sources"
 msgstr ""
 
-#: addon/crisp_base.py:1429
+#: CrispWeb/crisp_base.py:1429
 #, python-format
 msgid "(%d)"
 msgstr ""
 
-#: addon/crisp_base.py:1952 addon/crisp_base.py:2782 addon/crisp_base.py:4995
-#: addon/crisp_base.py:7785 addon/crisp_base.py:10360 addon/crisp_base.py:10784
-#: addon/crisp_base.py:10798 addon/crisp_base.py:10920
-#: addon/crisp_base.py:12540 addon/crisp_base.py:12550
-#: addon/crisp_directories.py:482 addon/crisp_directories.py:1952
-#: addon/crisp_directories.py:1954 addon/crisp_directories.py:2510
-#: addon/crisp_person.py:1992 addon/crisp_person.py:2009
+#: CrispWeb/crisp_base.py:1952 CrispWeb/crisp_base.py:2782
+#: CrispWeb/crisp_base.py:4995 CrispWeb/crisp_base.py:7787
+#: CrispWeb/crisp_base.py:10364 CrispWeb/crisp_base.py:10788
+#: CrispWeb/crisp_base.py:10802 CrispWeb/crisp_base.py:10924
+#: CrispWeb/crisp_base.py:12544 CrispWeb/crisp_base.py:12554
+#: CrispWeb/crisp_directories.py:486 CrispWeb/crisp_directories.py:1956
+#: CrispWeb/crisp_directories.py:1958 CrispWeb/crisp_directories.py:2514
+#: CrispWeb/crisp_person.py:1992 CrispWeb/crisp_person.py:2009
 msgid "Unknown"
 msgstr ""
 
-#: addon/crisp_base.py:2937
+#: CrispWeb/crisp_base.py:2937
 msgid "Skip to content"
 msgstr ""
 
-#: addon/crisp_base.py:2987
+#: CrispWeb/crisp_base.py:2987
 msgid "Family History"
 msgstr ""
 
-#: addon/crisp_base.py:3012
+#: CrispWeb/crisp_base.py:3012
 #, python-format
 msgid "%(title)s in %(site)s."
 msgstr ""
 
-#: addon/crisp_base.py:3014 addon/crisp_base.py:6811 addon/crisp_base.py:6909
-#: addon/crisp_pages.py:3751
+#: CrispWeb/crisp_base.py:3014 CrispWeb/crisp_pages.py:3751
 msgid "Home"
 msgstr ""
 
-#: addon/crisp_base.py:3024
+#: CrispWeb/crisp_base.py:3024
 #, python-format
 msgid "%(section)s directory in %(site)s."
 msgstr ""
 
-#: addon/crisp_base.py:3035
+#: CrispWeb/crisp_base.py:3035
 #, python-format
 msgid "%(name)s: %(kind)s record in %(site)s."
 msgstr ""
 
-#: addon/crisp_base.py:3087
+#: CrispWeb/crisp_base.py:3087
 msgid "Individual"
 msgstr ""
 
-#: addon/crisp_base.py:3091
+#: CrispWeb/crisp_base.py:3091
 #, python-format
 msgid "%(name)s (%(span)s) in %(site)s."
 msgstr ""
 
-#: addon/crisp_base.py:3096
+#: CrispWeb/crisp_base.py:3096
 #, python-format
 msgid "%(name)s in %(site)s."
 msgstr ""
 
-#: addon/crisp_base.py:3126
+#: CrispWeb/crisp_base.py:3126
 #, python-format
 msgid "Family record in %(site)s."
 msgstr ""
 
-#: addon/crisp_base.py:3130
+#: CrispWeb/crisp_base.py:3130
 #, python-format
 msgid "Family of %(couple)s (m. %(span)s) in %(site)s."
 msgstr ""
 
-#: addon/crisp_base.py:3136
+#: CrispWeb/crisp_base.py:3136
 #, python-format
 msgid "Family of %(couple)s in %(site)s."
 msgstr ""
 
-#: addon/crisp_base.py:3168
+#: CrispWeb/crisp_base.py:3168
 #, python-format
 msgid "%(site)s: family history archive."
 msgstr ""
 
-#: addon/crisp_base.py:3174
+#: CrispWeb/crisp_base.py:3174
 #, python-format
 msgid "%(first)s and %(last)s"
 msgstr ""
 
-#: addon/crisp_base.py:3179
+#: CrispWeb/crisp_base.py:3179
 #, python-format
 msgid ""
 "%(site)s: family history archive featuring %(surnames)s and related families."
 msgstr ""
 
-#: addon/crisp_base.py:3207
+#: CrispWeb/crisp_base.py:3207
 msgid "Go to top"
 msgstr ""
 
-#: addon/crisp_base.py:3279 addon/crisp_base.py:3304 addon/crisp_base.py:3325
+#: CrispWeb/crisp_base.py:3279 CrispWeb/crisp_base.py:3304
+#: CrispWeb/crisp_base.py:3325
 msgid "Created for"
 msgstr ""
 
-#: addon/crisp_base.py:3342
+#: CrispWeb/crisp_base.py:3342
 #, python-format
 msgid "Shows %s"
 msgstr ""
 
-#: addon/crisp_base.py:3356
+#: CrispWeb/crisp_base.py:3356
 msgid "Shows descendants of"
 msgstr ""
 
-#: addon/crisp_base.py:3357
+#: CrispWeb/crisp_base.py:3357
 msgid "Shows descendants and spouses of"
 msgstr ""
 
-#: addon/crisp_base.py:3358
+#: CrispWeb/crisp_base.py:3358
 msgid "Shows ancestors of"
 msgstr ""
 
-#: addon/crisp_base.py:3359
+#: CrispWeb/crisp_base.py:3359
 msgid "Shows people sharing an ancestor with"
 msgstr ""
 
-#: addon/crisp_base.py:3515 addon/crisp_pages.py:3788
+#: CrispWeb/crisp_base.py:3515 CrispWeb/crisp_pages.py:3788
 msgid "Language"
 msgstr ""
 
-#: addon/crisp_base.py:3622
+#: CrispWeb/crisp_base.py:3622
 #, python-format
 msgid "Citation %(id)s: %(title)s"
 msgstr ""
 
-#: addon/crisp_base.py:3627
+#: CrispWeb/crisp_base.py:3627
 #, python-format
 msgid "Citation %s"
 msgstr ""
 
-#: addon/crisp_base.py:4190
+#: CrispWeb/crisp_base.py:4190
 #, python-format
 msgid "Event %s."
 msgstr ""
 
-#: addon/crisp_base.py:4248
+#: CrispWeb/crisp_base.py:4248
 msgid ""
 "The event has no date and the place has dated names or enclosures. The "
 "latest name is shown."
 msgstr ""
 
-#: addon/crisp_base.py:4267
+#: CrispWeb/crisp_base.py:4267
 msgid "until"
 msgstr ""
 
-#: addon/crisp_base.py:4270
+#: CrispWeb/crisp_base.py:4270
 msgid "from"
 msgstr ""
 
-#: addon/crisp_base.py:4332
+#: CrispWeb/crisp_base.py:4332
 msgid ""
 "The place has no name in its latest era. The latest recorded name is shown."
 msgstr ""
 
-#: addon/crisp_base.py:4351 addon/crisp_base.py:8108 addon/crisp_base.py:10269
-#: addon/crisp_directories.py:2321 addon/crisp_pages.py:454
-#: addon/crisp_pages.py:2966
+#: CrispWeb/crisp_base.py:4351 CrispWeb/crisp_base.py:8110
+#: CrispWeb/crisp_base.py:10273 CrispWeb/crisp_directories.py:2325
+#: CrispWeb/crisp_pages.py:454 CrispWeb/crisp_pages.py:2966
 msgid "Repository"
 msgstr ""
 
-#: addon/crisp_base.py:4371 addon/crisp_family.py:648 addon/crisp_person.py:875
-#: addon/crisp_person.py:945 addon/crisp_person.py:947
+#: CrispWeb/crisp_base.py:4371 CrispWeb/crisp_family.py:648
+#: CrispWeb/crisp_person.py:875 CrispWeb/crisp_person.py:945
+#: CrispWeb/crisp_person.py:947
 msgid "Family Map"
 msgstr ""
 
-#: addon/crisp_base.py:4599
+#: CrispWeb/crisp_base.py:4599
 msgid "(approximate)"
 msgstr ""
 
-#: addon/crisp_base.py:4701
+#: CrispWeb/crisp_base.py:4701
 msgid "Cited by"
 msgstr ""
 
-#: addon/crisp_base.py:4702
+#: CrispWeb/crisp_base.py:4702
 msgid "Sources held here"
 msgstr ""
 
-#: addon/crisp_base.py:4703
+#: CrispWeb/crisp_base.py:4703
 msgid "Appears on"
 msgstr ""
 
-#: addon/crisp_base.py:4708
+#: CrispWeb/crisp_base.py:4708
 msgid "People and families"
 msgstr ""
 
-#: addon/crisp_base.py:4731
+#: CrispWeb/crisp_base.py:4731
 msgid "this source"
 msgstr ""
 
-#: addon/crisp_base.py:4734
+#: CrispWeb/crisp_base.py:4734
 #, python-format
 msgid ""
 "DNA matches in %(source)s. Closest matches first (minimums of %(cm)s total "
 "and %(longest)s longest segment)."
 msgstr ""
 
-#: addon/crisp_base.py:4744
+#: CrispWeb/crisp_base.py:4744
 #, python-format
 msgid ""
 "DNA matches in %(source)s. Closest matches first (minimum of %(cm)s total)."
 msgstr ""
 
-#: addon/crisp_base.py:4749
+#: CrispWeb/crisp_base.py:4749
 #, python-format
 msgid ""
 "DNA matches in %(source)s. Closest matches first (minimum of %(longest)s "
 "longest segment)."
 msgstr ""
 
-#: addon/crisp_base.py:4753
+#: CrispWeb/crisp_base.py:4753
 #, python-format
 msgid "DNA matches in %(source)s. Closest matches first."
 msgstr ""
 
-#: addon/crisp_base.py:4829
+#: CrispWeb/crisp_base.py:4829
 msgid "between"
 msgstr ""
 
-#: addon/crisp_base.py:4830 addon/crisp_base.py:10877 addon/crisp_family.py:418
+#: CrispWeb/crisp_base.py:4830 CrispWeb/crisp_base.py:10881
+#: CrispWeb/crisp_family.py:418
 msgid "and"
 msgstr ""
 
-#: addon/crisp_base.py:4834
+#: CrispWeb/crisp_base.py:4834
 msgid "after"
 msgstr ""
 
-#: addon/crisp_base.py:4836
+#: CrispWeb/crisp_base.py:4836
 msgid "before"
 msgstr ""
 
-#: addon/crisp_base.py:4838
+#: CrispWeb/crisp_base.py:4838
 msgid "about"
 msgstr ""
 
-#: addon/crisp_base.py:4840
+#: CrispWeb/crisp_base.py:4840
 msgid "circa"
 msgstr ""
 
-#: addon/crisp_base.py:4842
+#: CrispWeb/crisp_base.py:4842
 msgid "around"
 msgstr ""
 
-#: addon/crisp_base.py:5152
+#: CrispWeb/crisp_base.py:5152
 msgid "with"
 msgstr ""
 
-#: addon/crisp_base.py:5228 addon/crisp_base.py:5305 addon/crisp_pages.py:3444
-#: addon/crisp_person.py:378
+#: CrispWeb/crisp_base.py:5228 CrispWeb/crisp_base.py:5305
+#: CrispWeb/crisp_pages.py:3444 CrispWeb/crisp_person.py:378
 msgid "Name"
 msgstr ""
 
-#: addon/crisp_base.py:5300 addon/crisp_directories.py:602
-#: addon/crisp_directories.py:1616 addon/crisp_directories.py:2249
-#: addon/crisp_pages.py:2350 addon/crisp_pages.py:2983
-#: addon/crisp_person.py:336
+#: CrispWeb/crisp_base.py:5300 CrispWeb/crisp_directories.py:606
+#: CrispWeb/crisp_directories.py:1620 CrispWeb/crisp_directories.py:2253
+#: CrispWeb/crisp_pages.py:2350 CrispWeb/crisp_pages.py:2983
+#: CrispWeb/crisp_person.py:336
 msgid "Summary"
 msgstr ""
 
-#: addon/crisp_base.py:5334 addon/crisp_base.py:10890
-#: addon/crisp_directories.py:2318 addon/crisp_family.py:417
-#: addon/crisp_pages.py:450 addon/crisp_person.py:2379
+#: CrispWeb/crisp_base.py:5334 CrispWeb/crisp_base.py:10894
+#: CrispWeb/crisp_directories.py:2322 CrispWeb/crisp_family.py:417
+#: CrispWeb/crisp_pages.py:450 CrispWeb/crisp_person.py:2379
 msgid "Family"
 msgstr ""
 
-#: addon/crisp_base.py:5847
+#: CrispWeb/crisp_base.py:5847
 msgid "Could not add photo to page"
 msgstr ""
 
-#: addon/crisp_base.py:6084
+#: CrispWeb/crisp_base.py:6084
 msgid "Map layer"
 msgstr ""
 
-#: addon/crisp_base.py:6088
+#: CrispWeb/crisp_base.py:6088
 msgid "Modern"
 msgstr ""
 
-#: addon/crisp_base.py:6098
+#: CrispWeb/crisp_base.py:6098
 msgid "Historical"
 msgstr ""
 
-#: addon/crisp_base.py:6148 addon/crisp_base.py:8391
+#: CrispWeb/crisp_base.py:6148 CrispWeb/crisp_base.py:8393
 msgid ":"
 msgstr ""
 
-#: addon/crisp_base.py:6585
+#: CrispWeb/crisp_base.py:6585
 #, python-format
 msgid "Note %s"
 msgstr ""
 
-#: addon/crisp_base.py:6587 addon/crisp_pages.py:720 addon/crisp_pages.py:792
+#: CrispWeb/crisp_base.py:6587 CrispWeb/crisp_pages.py:720
+#: CrispWeb/crisp_pages.py:792
 msgid "Note"
 msgstr ""
 
-#: addon/crisp_base.py:6697 addon/crisp_base.py:11251 addon/crisp_pages.py:334
-#: addon/crisp_pages.py:768 addon/crisp_pages.py:3538
+#: CrispWeb/crisp_base.py:6697 CrispWeb/crisp_base.py:11255
+#: CrispWeb/crisp_pages.py:334 CrispWeb/crisp_pages.py:768
+#: CrispWeb/crisp_pages.py:3538
 msgid "Notes"
 msgstr ""
 
-#: addon/crisp_base.py:6788
+#: CrispWeb/crisp_base.py:6788
 msgid "Web Links"
 msgstr ""
 
-#: addon/crisp_base.py:6816
+#: CrispWeb/crisp_base.py:6811 CrispWeb/crisp_base.py:6909
+msgctxt "Html"
+msgid "Home"
+msgstr ""
+
+#: CrispWeb/crisp_base.py:6816
 msgid "Introduction"
 msgstr ""
 
-#: addon/crisp_base.py:6826 addon/crisp_base.py:6912
-#: addon/crisp_directories.py:859 addon/crisp_pages.py:3890
-#: addon/crisp_pages.py:3896
+#: CrispWeb/crisp_base.py:6826 CrispWeb/crisp_base.py:6912
+#: CrispWeb/crisp_directories.py:863 CrispWeb/crisp_pages.py:3890
+#: CrispWeb/crisp_pages.py:3896
 msgid "Surnames"
 msgstr ""
 
-#: addon/crisp_base.py:6831 addon/crisp_base.py:6916 addon/crisp_pages.py:172
-#: addon/crisp_pages.py:226 addon/crisp_person.py:240 addon/crisp_person.py:242
-#: addon/crisp_person.py:257
+#: CrispWeb/crisp_base.py:6831 CrispWeb/crisp_base.py:6916
+#: CrispWeb/crisp_pages.py:172 CrispWeb/crisp_pages.py:226
+#: CrispWeb/crisp_person.py:240 CrispWeb/crisp_person.py:242
+#: CrispWeb/crisp_person.py:257
 msgid "Individuals"
 msgstr ""
 
-#: addon/crisp_base.py:6836 addon/crisp_base.py:6918 addon/crisp_family.py:251
-#: addon/crisp_family.py:253 addon/crisp_family.py:269 addon/crisp_pages.py:228
-#: addon/crisp_pages.py:431 addon/crisp_person.py:2384
+#: CrispWeb/crisp_base.py:6836 CrispWeb/crisp_base.py:6918
+#: CrispWeb/crisp_family.py:251 CrispWeb/crisp_family.py:253
+#: CrispWeb/crisp_family.py:269 CrispWeb/crisp_pages.py:228
+#: CrispWeb/crisp_pages.py:431 CrispWeb/crisp_person.py:2384
 msgid "Families"
 msgstr ""
 
-#: addon/crisp_base.py:6841 addon/crisp_base.py:6917
+#: CrispWeb/crisp_base.py:6841 CrispWeb/crisp_base.py:6917
 msgid "DNA"
 msgstr ""
 
-#: addon/crisp_base.py:6844 addon/crisp_base.py:6921
-#: addon/crisp_directories.py:1626 addon/crisp_directories.py:2257
-#: addon/crisp_directories.py:2357 addon/crisp_directories.py:2359
-#: addon/crisp_family.py:514 addon/crisp_pages.py:2842
-#: addon/crisp_pages.py:3002 addon/crisp_pages.py:3900
-#: addon/crisp_pages.py:3903 addon/crisp_person.py:468
+#: CrispWeb/crisp_base.py:6844 CrispWeb/crisp_base.py:6921
+#: CrispWeb/crisp_directories.py:1630 CrispWeb/crisp_directories.py:2261
+#: CrispWeb/crisp_directories.py:2361 CrispWeb/crisp_directories.py:2363
+#: CrispWeb/crisp_family.py:514 CrispWeb/crisp_pages.py:2842
+#: CrispWeb/crisp_pages.py:3002 CrispWeb/crisp_pages.py:3900
+#: CrispWeb/crisp_pages.py:3903 CrispWeb/crisp_person.py:468
 msgid "Tags"
 msgstr ""
 
-#: addon/crisp_base.py:6847 addon/crisp_base.py:6923 addon/crisp_base.py:9421
-#: addon/crisp_base.py:10999 addon/crisp_directories.py:1386
-#: addon/crisp_directories.py:1388 addon/crisp_directories.py:1578
-#: addon/crisp_pages.py:230 addon/crisp_pages.py:432 addon/crisp_pages.py:1802
-#: addon/crisp_pages.py:3881 addon/crisp_pages.py:3884
-#: addon/crisp_person.py:595
+#: CrispWeb/crisp_base.py:6847 CrispWeb/crisp_base.py:6923
+#: CrispWeb/crisp_base.py:9425 CrispWeb/crisp_base.py:11003
+#: CrispWeb/crisp_directories.py:1390 CrispWeb/crisp_directories.py:1392
+#: CrispWeb/crisp_directories.py:1582 CrispWeb/crisp_pages.py:230
+#: CrispWeb/crisp_pages.py:432 CrispWeb/crisp_pages.py:1802
+#: CrispWeb/crisp_pages.py:3881 CrispWeb/crisp_pages.py:3884
+#: CrispWeb/crisp_person.py:595
 msgid "Events"
 msgstr ""
 
-#: addon/crisp_base.py:6852 addon/crisp_base.py:6922
-#: addon/crisp_directories.py:119 addon/crisp_directories.py:121
-#: addon/crisp_directories.py:516 addon/crisp_pages.py:231
-#: addon/crisp_pages.py:433
+#: CrispWeb/crisp_base.py:6852 CrispWeb/crisp_base.py:6922
+#: CrispWeb/crisp_directories.py:119 CrispWeb/crisp_directories.py:121
+#: CrispWeb/crisp_directories.py:520 CrispWeb/crisp_pages.py:231
+#: CrispWeb/crisp_pages.py:433
 msgid "Places"
 msgstr ""
 
-#: addon/crisp_base.py:6855 addon/crisp_base.py:6932 addon/crisp_pages.py:3857
-#: addon/crisp_pages.py:3859
+#: CrispWeb/crisp_base.py:6855 CrispWeb/crisp_base.py:6932
+#: CrispWeb/crisp_pages.py:3857 CrispWeb/crisp_pages.py:3859
 msgid "Heatmaps"
 msgstr ""
 
-#: addon/crisp_base.py:6861 addon/crisp_base.py:6920 addon/crisp_pages.py:235
-#: addon/crisp_pages.py:435 addon/crisp_pages.py:2901 addon/crisp_pages.py:2903
-#: addon/crisp_pages.py:2915 addon/crisp_pages.py:2964
+#: CrispWeb/crisp_base.py:6861 CrispWeb/crisp_base.py:6920
+#: CrispWeb/crisp_pages.py:235 CrispWeb/crisp_pages.py:435
+#: CrispWeb/crisp_pages.py:2901 CrispWeb/crisp_pages.py:2903
+#: CrispWeb/crisp_pages.py:2915 CrispWeb/crisp_pages.py:2964
 msgid "Repositories"
 msgstr ""
 
-#: addon/crisp_base.py:6864 addon/crisp_base.py:6924 addon/crisp_base.py:11561
-#: addon/crisp_directories.py:2322 addon/crisp_directories.py:2546
-#: addon/crisp_pages.py:436 addon/crisp_pages.py:455 addon/crisp_pages.py:622
-#: addon/crisp_pages.py:2010 addon/crisp_pages.py:2012
-#: addon/crisp_pages.py:2324 addon/crisp_pages.py:2327
-#: addon/crisp_pages.py:2329 addon/crisp_pages.py:3392
+#: CrispWeb/crisp_base.py:6864 CrispWeb/crisp_base.py:6924
+#: CrispWeb/crisp_base.py:11565 CrispWeb/crisp_directories.py:2326
+#: CrispWeb/crisp_directories.py:2550 CrispWeb/crisp_pages.py:436
+#: CrispWeb/crisp_pages.py:455 CrispWeb/crisp_pages.py:622
+#: CrispWeb/crisp_pages.py:2010 CrispWeb/crisp_pages.py:2012
+#: CrispWeb/crisp_pages.py:2324 CrispWeb/crisp_pages.py:2327
+#: CrispWeb/crisp_pages.py:2329 CrispWeb/crisp_pages.py:3392
 msgid "Media"
 msgstr ""
 
-#: addon/crisp_base.py:6874 addon/crisp_pages.py:3074 addon/crisp_pages.py:3076
+#: CrispWeb/crisp_base.py:6874 CrispWeb/crisp_pages.py:3074
+#: CrispWeb/crisp_pages.py:3076
 msgid "Thumbnails"
 msgstr ""
 
-#: addon/crisp_base.py:6880 addon/crisp_base.py:6928 addon/crisp_pages.py:1716
-#: addon/crisp_pages.py:1786 addon/crisp_pages.py:1822
-#: addon/crisp_pages.py:1825 addon/crisp_pages.py:1883
+#: CrispWeb/crisp_base.py:6880 CrispWeb/crisp_base.py:6928
+#: CrispWeb/crisp_pages.py:1716 CrispWeb/crisp_pages.py:1786
+#: CrispWeb/crisp_pages.py:1822 CrispWeb/crisp_pages.py:1825
+#: CrispWeb/crisp_pages.py:1883
 msgid "Calendar"
 msgstr ""
 
-#: addon/crisp_base.py:6883 addon/crisp_base.py:6925
-#: addon/crisp_directories.py:1723 addon/crisp_directories.py:1725
-#: addon/crisp_directories.py:1734 addon/crisp_directories.py:1881
-#: addon/crisp_directories.py:1883
+#: CrispWeb/crisp_base.py:6883 CrispWeb/crisp_base.py:6925
+#: CrispWeb/crisp_directories.py:1727 CrispWeb/crisp_directories.py:1729
+#: CrispWeb/crisp_directories.py:1738 CrispWeb/crisp_directories.py:1885
+#: CrispWeb/crisp_directories.py:1887
 msgid "Address Book"
 msgstr ""
 
-#: addon/crisp_base.py:6888 addon/crisp_pages.py:3569 addon/crisp_pages.py:3571
-#: addon/crisp_pages.py:3580
+#: CrispWeb/crisp_base.py:6888 CrispWeb/crisp_pages.py:3569
+#: CrispWeb/crisp_pages.py:3571 CrispWeb/crisp_pages.py:3580
 msgid "Download"
 msgstr ""
 
-#: addon/crisp_base.py:6892 addon/crisp_base.py:6927 addon/crisp_pages.py:137
-#: addon/crisp_pages.py:139
+#: CrispWeb/crisp_base.py:6892 CrispWeb/crisp_base.py:6927
+#: CrispWeb/crisp_pages.py:137 CrispWeb/crisp_pages.py:139
 msgid "Statistics"
 msgstr ""
 
-#: addon/crisp_base.py:6893 addon/crisp_base.py:6926
+#: CrispWeb/crisp_base.py:6893 CrispWeb/crisp_base.py:6926
 msgid "Updates"
 msgstr ""
 
-#: addon/crisp_base.py:6932
+#: CrispWeb/crisp_base.py:6932
 msgid "Heatmap"
 msgstr ""
 
-#: addon/crisp_base.py:6977
+#: CrispWeb/crisp_base.py:6977
 msgid "Site navigation"
 msgstr ""
 
-#: addon/crisp_base.py:6995 addon/crisp_base.py:11599 addon/crisp_pages.py:1603
-#: addon/crisp_pages.py:2415
+#: CrispWeb/crisp_base.py:6995 CrispWeb/crisp_base.py:11603
+#: CrispWeb/crisp_pages.py:1603 CrispWeb/crisp_pages.py:2415
 msgid "Previous"
 msgstr ""
 
-#: addon/crisp_base.py:6999 addon/crisp_base.py:11611 addon/crisp_pages.py:1621
-#: addon/crisp_pages.py:2435
+#: CrispWeb/crisp_base.py:6999 CrispWeb/crisp_base.py:11615
+#: CrispWeb/crisp_pages.py:1621 CrispWeb/crisp_pages.py:2435
 msgid "Next"
 msgstr ""
 
-#: addon/crisp_base.py:7164
+#: CrispWeb/crisp_base.py:7164
 msgid "German"
 msgstr ""
 
-#: addon/crisp_base.py:7165
+#: CrispWeb/crisp_base.py:7165
 msgid "Polish"
 msgstr ""
 
-#: addon/crisp_base.py:7166
+#: CrispWeb/crisp_base.py:7166
 msgid "French"
 msgstr ""
 
-#: addon/crisp_base.py:7167
+#: CrispWeb/crisp_base.py:7167
 msgid "English"
 msgstr ""
 
-#: addon/crisp_base.py:7168
+#: CrispWeb/crisp_base.py:7168
 msgid "Spanish"
 msgstr ""
 
-#: addon/crisp_base.py:7169
+#: CrispWeb/crisp_base.py:7169
 msgid "Italian"
 msgstr ""
 
-#: addon/crisp_base.py:7170
+#: CrispWeb/crisp_base.py:7170
 msgid "Latin"
 msgstr ""
 
-#: addon/crisp_base.py:7171
+#: CrispWeb/crisp_base.py:7171
 msgid "Portuguese"
 msgstr ""
 
-#: addon/crisp_base.py:7172
+#: CrispWeb/crisp_base.py:7172
 msgid "Dutch"
 msgstr ""
 
-#: addon/crisp_base.py:7173
+#: CrispWeb/crisp_base.py:7173
 msgid "Russian"
 msgstr ""
 
-#: addon/crisp_base.py:7174 addon/crisp_base.py:12587 addon/crisp_base.py:12588
+#: CrispWeb/crisp_base.py:7174 CrispWeb/crisp_base.py:12591
+#: CrispWeb/crisp_base.py:12592
 msgid "Japanese"
 msgstr ""
 
-#: addon/crisp_base.py:7175
+#: CrispWeb/crisp_base.py:7175
 msgid "Chinese"
 msgstr ""
 
-#: addon/crisp_base.py:7176
+#: CrispWeb/crisp_base.py:7176
 msgid "Arabic"
 msgstr ""
 
-#: addon/crisp_base.py:7177
+#: CrispWeb/crisp_base.py:7177
 msgid "Hebrew"
 msgstr ""
 
-#: addon/crisp_base.py:7178
+#: CrispWeb/crisp_base.py:7178
 msgid "Swedish"
 msgstr ""
 
-#: addon/crisp_base.py:7179
+#: CrispWeb/crisp_base.py:7179
 msgid "Danish"
 msgstr ""
 
-#: addon/crisp_base.py:7180
+#: CrispWeb/crisp_base.py:7180
 msgid "Norwegian"
 msgstr ""
 
-#: addon/crisp_base.py:7181
+#: CrispWeb/crisp_base.py:7181
 msgid "Finnish"
 msgstr ""
 
-#: addon/crisp_base.py:7182
+#: CrispWeb/crisp_base.py:7182
 msgid "Czech"
 msgstr ""
 
-#: addon/crisp_base.py:7183
+#: CrispWeb/crisp_base.py:7183
 msgid "Greek"
 msgstr ""
 
-#: addon/crisp_base.py:7184
+#: CrispWeb/crisp_base.py:7184
 msgid "Hungarian"
 msgstr ""
 
-#: addon/crisp_base.py:7185
+#: CrispWeb/crisp_base.py:7185
 msgid "Romanian"
 msgstr ""
 
-#: addon/crisp_base.py:7186
+#: CrispWeb/crisp_base.py:7186
 msgid "Ukrainian"
 msgstr ""
 
-#: addon/crisp_base.py:7187
+#: CrispWeb/crisp_base.py:7187
 msgid "Irish"
 msgstr ""
 
-#: addon/crisp_base.py:7188
+#: CrispWeb/crisp_base.py:7188
 msgid "Welsh"
 msgstr ""
 
-#: addon/crisp_base.py:7709
+#: CrispWeb/crisp_base.py:7709
 #, python-format
 msgid "longest segment %s"
 msgstr ""
 
-#: addon/crisp_base.py:7714
+#: CrispWeb/crisp_base.py:7715
 #, python-format
 msgid "%d segment"
 msgid_plural "%d segments"
 msgstr[0] ""
 msgstr[1] ""
 
-#: addon/crisp_base.py:7953
+#: CrispWeb/crisp_base.py:7955
 msgid "Phone"
 msgstr ""
 
-#: addon/crisp_base.py:8010
+#: CrispWeb/crisp_base.py:8012
 msgid "Addresses"
 msgstr ""
 
-#: addon/crisp_base.py:8027 addon/crisp_base.py:10494 addon/crisp_base.py:10502
+#: CrispWeb/crisp_base.py:8029 CrispWeb/crisp_base.py:10498
+#: CrispWeb/crisp_base.py:10506
 msgid "Other details"
 msgstr ""
 
-#: addon/crisp_base.py:8077
+#: CrispWeb/crisp_base.py:8079
 msgid "Held at"
 msgstr ""
 
-#: addon/crisp_base.py:8169 addon/crisp_directories.py:1766
+#: CrispWeb/crisp_base.py:8171 CrispWeb/crisp_directories.py:1770
 msgid "Residence"
 msgstr ""
 
-#: addon/crisp_base.py:8174 addon/crisp_directories.py:518
-#: addon/crisp_directories.py:1667 addon/crisp_directories.py:1673
-#: addon/crisp_pages.py:452
+#: CrispWeb/crisp_base.py:8176 CrispWeb/crisp_directories.py:522
+#: CrispWeb/crisp_directories.py:1671 CrispWeb/crisp_directories.py:1677
+#: CrispWeb/crisp_pages.py:452
 msgid "Place"
 msgstr ""
 
-#: addon/crisp_base.py:8177 addon/crisp_directories.py:1674
+#: CrispWeb/crisp_base.py:8179 CrispWeb/crisp_directories.py:1678
 msgid "Description"
 msgstr ""
 
-#: addon/crisp_base.py:8197 addon/crisp_base.py:8332
-#: addon/crisp_directories.py:1647 addon/crisp_directories.py:2280
-#: addon/crisp_pages.py:2819 addon/crisp_pages.py:2990
-#: addon/crisp_person.py:456
+#: CrispWeb/crisp_base.py:8199 CrispWeb/crisp_base.py:8334
+#: CrispWeb/crisp_directories.py:1651 CrispWeb/crisp_directories.py:2284
+#: CrispWeb/crisp_pages.py:2819 CrispWeb/crisp_pages.py:2990
+#: CrispWeb/crisp_person.py:456
 msgid "Gramps ID"
 msgstr ""
 
-#: addon/crisp_base.py:8201 addon/crisp_base.py:8328
+#: CrispWeb/crisp_base.py:8203 CrispWeb/crisp_base.py:8330
 msgid "Title"
 msgstr ""
 
-#: addon/crisp_base.py:8211
+#: CrispWeb/crisp_base.py:8213
 msgid "Active span"
 msgstr ""
 
-#: addon/crisp_base.py:8237
+#: CrispWeb/crisp_base.py:8239
 msgid "Street"
 msgstr ""
 
-#: addon/crisp_base.py:8242 addon/crisp_pages.py:3456
+#: CrispWeb/crisp_base.py:8244 CrispWeb/crisp_pages.py:3456
 msgid "Locality"
 msgstr ""
 
-#: addon/crisp_base.py:8245
+#: CrispWeb/crisp_base.py:8247
 msgid "Church Parish"
 msgstr ""
 
-#: addon/crisp_base.py:8248
+#: CrispWeb/crisp_base.py:8250
 msgid "County"
 msgstr ""
 
-#: addon/crisp_base.py:8250 addon/crisp_pages.py:3460
+#: CrispWeb/crisp_base.py:8252 CrispWeb/crisp_pages.py:3460
 msgid "State/ Province"
 msgstr ""
 
-#: addon/crisp_base.py:8253
+#: CrispWeb/crisp_base.py:8255
 msgid "Province"
 msgstr ""
 
-#: addon/crisp_base.py:8294
+#: CrispWeb/crisp_base.py:8296
 #, python-format
 msgid "(approximate, from %s)"
 msgstr ""
 
-#: addon/crisp_base.py:8298 addon/crisp_base.py:8300
+#: CrispWeb/crisp_base.py:8300 CrispWeb/crisp_base.py:8302
 msgid "Latitude"
 msgstr ""
 
-#: addon/crisp_base.py:8301
+#: CrispWeb/crisp_base.py:8303
 msgid "Longitude"
 msgstr ""
 
-#: addon/crisp_base.py:8309
+#: CrispWeb/crisp_base.py:8311
 msgid ", "
 msgstr ""
 
-#: addon/crisp_base.py:8317
+#: CrispWeb/crisp_base.py:8319
 msgid "Historical maps"
 msgstr ""
 
-#: addon/crisp_base.py:8338 addon/crisp_directories.py:1658
-#: addon/crisp_pages.py:233 addon/crisp_pages.py:2847
+#: CrispWeb/crisp_base.py:8340 CrispWeb/crisp_directories.py:1662
+#: CrispWeb/crisp_pages.py:233 CrispWeb/crisp_pages.py:2847
 msgid "Citations"
 msgstr ""
 
-#: addon/crisp_base.py:8351
+#: CrispWeb/crisp_base.py:8353
 msgid "Postcode"
 msgstr ""
 
-#: addon/crisp_base.py:8353
+#: CrispWeb/crisp_base.py:8355
 msgid "Eircode"
 msgstr ""
 
-#: addon/crisp_base.py:8355
+#: CrispWeb/crisp_base.py:8357
 msgid "ZIP code"
 msgstr ""
 
-#: addon/crisp_base.py:8356 addon/crisp_pages.py:3462
+#: CrispWeb/crisp_base.py:8358 CrispWeb/crisp_pages.py:3462
 msgid "Postal code"
 msgstr ""
 
-#: addon/crisp_base.py:8380
+#: CrispWeb/crisp_base.py:8382
 msgid ""
 "Invalid latitude\n"
 "(syntax: 18°9'48.21\"S, -18.2412 or -18:9:48.21)"
 msgstr ""
 
-#: addon/crisp_base.py:8386
+#: CrispWeb/crisp_base.py:8388
 msgid ""
 "Invalid longitude\n"
 "(syntax: 18°9'48.21\"E, -18.2412 or -18:9:48.21)"
 msgstr ""
 
-#: addon/crisp_base.py:8460
+#: CrispWeb/crisp_base.py:8462
 msgid "Alternative names"
 msgstr ""
 
-#: addon/crisp_base.py:8681 addon/crisp_directories.py:391
-#: addon/crisp_directories.py:430
+#: CrispWeb/crisp_base.py:8684 CrispWeb/crisp_directories.py:392
+#: CrispWeb/crisp_directories.py:433
 #, python-format
 msgid "%d event"
 msgid_plural "%d events"
 msgstr[0] ""
 msgstr[1] ""
 
-#: addon/crisp_base.py:9282
+#: CrispWeb/crisp_base.py:9286
 msgid "Breadcrumb"
 msgstr ""
 
-#: addon/crisp_base.py:9306
+#: CrispWeb/crisp_base.py:9310
 msgid "Additional breadcrumb"
 msgstr ""
 
-#: addon/crisp_base.py:9310
+#: CrispWeb/crisp_base.py:9314
 msgid "Also in"
 msgstr ""
 
-#: addon/crisp_base.py:9379
+#: CrispWeb/crisp_base.py:9383
 #, python-format
 msgid "Places in %s"
 msgstr ""
 
-#: addon/crisp_base.py:9534
+#: CrispWeb/crisp_base.py:9538
 #, python-format
 msgid "(recorded as %s)"
 msgstr ""
 
-#: addon/crisp_base.py:9760
+#: CrispWeb/crisp_base.py:9764
 #, python-format
 msgid "Age %s"
 msgstr ""
 
-#: addon/crisp_base.py:10163
+#: CrispWeb/crisp_base.py:10167
 #, python-format
 msgid "Confidence: %s"
 msgstr ""
 
-#: addon/crisp_base.py:10367 addon/crisp_directories.py:2569
-#: addon/crisp_pages.py:2126 addon/crisp_pages.py:2152
-#: addon/crisp_pages.py:2225 addon/crisp_pages.py:2341
-#: addon/crisp_pages.py:2934 addon/crisp_pages.py:2978
+#: CrispWeb/crisp_base.py:10371 CrispWeb/crisp_directories.py:2573
+#: CrispWeb/crisp_pages.py:2126 CrispWeb/crisp_pages.py:2152
+#: CrispWeb/crisp_pages.py:2225 CrispWeb/crisp_pages.py:2341
+#: CrispWeb/crisp_pages.py:2934 CrispWeb/crisp_pages.py:2978
 msgid "[untitled]"
 msgstr ""
 
-#: addon/crisp_base.py:10556
+#: CrispWeb/crisp_base.py:10560
 msgid "LDS Ordinance"
 msgstr ""
 
-#: addon/crisp_base.py:10697
+#: CrispWeb/crisp_base.py:10701
 #, python-format
 msgid "Family %s"
 msgstr ""
 
-#: addon/crisp_base.py:10775 addon/crisp_base.py:10782
-#: addon/crisp_base.py:10796
+#: CrispWeb/crisp_base.py:10779 CrispWeb/crisp_base.py:10786
+#: CrispWeb/crisp_base.py:10800
 msgid "Spouse"
 msgstr ""
 
-#: addon/crisp_base.py:10777 addon/crisp_base.py:10913
+#: CrispWeb/crisp_base.py:10781 CrispWeb/crisp_base.py:10917
 msgid "Unmarried"
 msgstr ""
 
-#: addon/crisp_base.py:10779 addon/crisp_base.py:10915
+#: CrispWeb/crisp_base.py:10783 CrispWeb/crisp_base.py:10919
 msgid "Civil Union"
 msgstr ""
 
-#: addon/crisp_base.py:10789
+#: CrispWeb/crisp_base.py:10793
 msgid "Other parent"
 msgstr ""
 
-#: addon/crisp_base.py:10793 addon/crisp_base.py:10928
+#: CrispWeb/crisp_base.py:10797 CrispWeb/crisp_base.py:10932
 msgid "Custom"
 msgstr ""
 
-#: addon/crisp_base.py:10911 addon/crisp_base.py:10918
-#: addon/crisp_base.py:10930
+#: CrispWeb/crisp_base.py:10915 CrispWeb/crisp_base.py:10922
+#: CrispWeb/crisp_base.py:10934
 msgid "Married"
 msgstr ""
 
-#: addon/crisp_base.py:10925
+#: CrispWeb/crisp_base.py:10929
 msgid "None"
 msgstr ""
 
-#: addon/crisp_base.py:11150 addon/crisp_base.py:11156
-#: addon/crisp_base.py:11162 addon/crisp_base.py:11174
-#: addon/crisp_person.py:1533 addon/crisp_person.py:1865
-#: addon/crisp_person.py:1871
+#: CrispWeb/crisp_base.py:11154 CrispWeb/crisp_base.py:11160
+#: CrispWeb/crisp_base.py:11166 CrispWeb/crisp_base.py:11178
+#: CrispWeb/crisp_person.py:1533 CrispWeb/crisp_person.py:1865
+#: CrispWeb/crisp_person.py:1871
 msgid "adopted"
 msgstr ""
 
-#: addon/crisp_base.py:11152 addon/crisp_base.py:11158
-#: addon/crisp_base.py:11164 addon/crisp_base.py:11176
-#: addon/crisp_person.py:1535 addon/crisp_person.py:1867
-#: addon/crisp_person.py:1873
+#: CrispWeb/crisp_base.py:11156 CrispWeb/crisp_base.py:11162
+#: CrispWeb/crisp_base.py:11168 CrispWeb/crisp_base.py:11180
+#: CrispWeb/crisp_person.py:1535 CrispWeb/crisp_person.py:1867
+#: CrispWeb/crisp_person.py:1873
 msgid "foster"
 msgstr ""
 
-#: addon/crisp_base.py:11167 addon/crisp_base.py:11179
+#: CrispWeb/crisp_base.py:11171 CrispWeb/crisp_base.py:11183
 #, python-format
 msgid "adopted by %s"
 msgstr ""
 
-#: addon/crisp_base.py:11169 addon/crisp_base.py:11181
+#: CrispWeb/crisp_base.py:11173 CrispWeb/crisp_base.py:11185
 #, python-format
 msgid "foster child of %s"
 msgstr ""
 
-#: addon/crisp_base.py:11197
+#: CrispWeb/crisp_base.py:11201
 msgid "Children"
 msgstr ""
 
-#: addon/crisp_base.py:11324 addon/crisp_pages.py:3242
-#: addon/crisp_pages.py:3307
+#: CrispWeb/crisp_base.py:11328 CrispWeb/crisp_pages.py:3242
+#: CrispWeb/crisp_pages.py:3307
 msgid "Document"
 msgstr ""
 
-#: addon/crisp_base.py:11587
+#: CrispWeb/crisp_base.py:11591
 msgid "Media viewer"
 msgstr ""
 
-#: addon/crisp_base.py:11625
+#: CrispWeb/crisp_base.py:11629
 msgid "Zoom Out"
 msgstr ""
 
-#: addon/crisp_base.py:11634
+#: CrispWeb/crisp_base.py:11638
 msgid "Reset Zoom"
 msgstr ""
 
-#: addon/crisp_base.py:11643
+#: CrispWeb/crisp_base.py:11647
 msgid "Zoom In"
 msgstr ""
 
-#: addon/crisp_base.py:11652
+#: CrispWeb/crisp_base.py:11656
 msgid "Download media file"
 msgstr ""
 
-#: addon/crisp_base.py:11661 addon/crisp_directories.py:721
-#: addon/crisp_pages.py:4183 addon/crisp_person.py:1159
+#: CrispWeb/crisp_base.py:11665 CrispWeb/crisp_directories.py:725
+#: CrispWeb/crisp_pages.py:4183 CrispWeb/crisp_person.py:1159
 msgid "Close"
 msgstr ""
 
-#: addon/crisp_base.py:11668 addon/crisp_pages.py:2674
+#: CrispWeb/crisp_base.py:11672 CrispWeb/crisp_pages.py:2674
 msgid "Open file"
 msgstr ""
 
-#: addon/crisp_base.py:11677
+#: CrispWeb/crisp_base.py:11681
 msgid "Details"
 msgstr ""
 
-#: addon/crisp_base.py:11743 addon/crisp_base.py:11744
+#: CrispWeb/crisp_base.py:11747 CrispWeb/crisp_base.py:11748
 msgid "PDF preview"
 msgstr ""
 
-#: addon/crisp_base.py:11792
+#: CrispWeb/crisp_base.py:11796
 msgid "Preview is unavailable in the viewer."
 msgstr ""
 
-#: addon/crisp_base.py:11795 addon/crisp_pages.py:2489
+#: CrispWeb/crisp_base.py:11799 CrispWeb/crisp_pages.py:2489
 msgid "The file has been moved or deleted."
 msgstr ""
 
-#: addon/crisp_base.py:12586
+#: CrispWeb/crisp_base.py:12590
 msgid "CJK"
 msgstr ""
 
-#: addon/crisp_base.py:12589
+#: CrispWeb/crisp_base.py:12593
 msgid "Korean"
 msgstr ""
 
-#: addon/crisp_base.py:12621 addon/crisp_directories.py:806
-#: addon/crisp_directories.py:988 addon/crisp_family.py:163
-#: addon/crisp_pages.py:4022 addon/crisp_person.py:170
+#: CrispWeb/crisp_base.py:12625 CrispWeb/crisp_directories.py:810
+#: CrispWeb/crisp_directories.py:992 CrispWeb/crisp_family.py:163
+#: CrispWeb/crisp_pages.py:4022 CrispWeb/crisp_person.py:170
 msgid "International"
 msgstr ""
 
-#: addon/crisp_directories.py:204 addon/crisp_directories.py:314
+#: CrispWeb/crisp_directories.py:204 CrispWeb/crisp_directories.py:314
 msgid "Other / Unassigned"
 msgstr ""
 
-#: addon/crisp_directories.py:333
+#: CrispWeb/crisp_directories.py:333
 msgid "Country index"
 msgstr ""
 
-#: addon/crisp_directories.py:702
+#: CrispWeb/crisp_directories.py:706
 msgid "Place Map"
 msgstr ""
 
-#: addon/crisp_directories.py:862
+#: CrispWeb/crisp_directories.py:866
 msgid "Surnames by person count"
 msgstr ""
 
-#: addon/crisp_directories.py:906
+#: CrispWeb/crisp_directories.py:910
 msgid "Surname ordering"
 msgstr ""
 
-#: addon/crisp_directories.py:909
+#: CrispWeb/crisp_directories.py:913
 msgid "By surname"
 msgstr ""
 
-#: addon/crisp_directories.py:914
+#: CrispWeb/crisp_directories.py:918
 msgid "By person count"
 msgstr ""
 
-#: addon/crisp_directories.py:945
+#: CrispWeb/crisp_directories.py:949
 #, python-format
 msgid "Surnames: %s"
 msgstr ""
 
-#: addon/crisp_directories.py:947
+#: CrispWeb/crisp_directories.py:951
 #, python-format
 msgid "Surnames beginning %s"
 msgstr ""
 
-#: addon/crisp_directories.py:1065
+#: CrispWeb/crisp_directories.py:1069
 #, python-brace-format
 msgid "{count} person"
 msgid_plural "{count} people"
 msgstr[0] ""
 msgstr[1] ""
 
-#: addon/crisp_directories.py:1088
+#: CrispWeb/crisp_directories.py:1092
 msgid "Single-Occurrence Surnames"
 msgstr ""
 
-#: addon/crisp_directories.py:1218 addon/crisp_directories.py:1222
+#: CrispWeb/crisp_directories.py:1222 CrispWeb/crisp_directories.py:1226
 msgid "Surname"
 msgstr ""
 
-#: addon/crisp_directories.py:1296
+#: CrispWeb/crisp_directories.py:1300
 msgid "Partner"
 msgstr ""
 
-#: addon/crisp_directories.py:1300 addon/crisp_person.py:2451
+#: CrispWeb/crisp_directories.py:1304 CrispWeb/crisp_person.py:2451
 msgid "Parents"
 msgstr ""
 
-#: addon/crisp_directories.py:1426
+#: CrispWeb/crisp_directories.py:1430
 msgid "Event index"
 msgstr ""
 
-#: addon/crisp_directories.py:1580 addon/crisp_directories.py:2319
-#: addon/crisp_pages.py:451
+#: CrispWeb/crisp_directories.py:1584 CrispWeb/crisp_directories.py:2323
+#: CrispWeb/crisp_pages.py:451
 msgid "Event"
 msgstr ""
 
-#: addon/crisp_directories.py:1672 addon/crisp_pages.py:2836
+#: CrispWeb/crisp_directories.py:1676 CrispWeb/crisp_pages.py:2836
 msgid "Date"
 msgstr ""
 
-#: addon/crisp_directories.py:1767
+#: CrispWeb/crisp_directories.py:1771
 msgid "Web link"
 msgstr ""
 
-#: addon/crisp_directories.py:1998
+#: CrispWeb/crisp_directories.py:2002
 msgid "Source ordering"
 msgstr ""
 
-#: addon/crisp_directories.py:2001
+#: CrispWeb/crisp_directories.py:2005
 msgid "By tag"
 msgstr ""
 
-#: addon/crisp_directories.py:2004
+#: CrispWeb/crisp_directories.py:2008
 msgid "By title"
 msgstr ""
 
-#: addon/crisp_directories.py:2028 addon/crisp_directories.py:2401
+#: CrispWeb/crisp_directories.py:2032 CrispWeb/crisp_directories.py:2405
 msgid "Tag index"
 msgstr ""
 
-#: addon/crisp_directories.py:2038 addon/crisp_directories.py:2042
+#: CrispWeb/crisp_directories.py:2042 CrispWeb/crisp_directories.py:2046
 #, python-format
 msgid "Sources: %s"
 msgstr ""
 
-#: addon/crisp_directories.py:2040
+#: CrispWeb/crisp_directories.py:2044
 #, python-format
 msgid "Sources beginning %s"
 msgstr ""
 
-#: addon/crisp_directories.py:2061
+#: CrispWeb/crisp_directories.py:2065
 #, python-brace-format
 msgid "{count} untagged source appears in the {link}."
 msgid_plural "{count} untagged sources appear in the {link}."
 msgstr[0] ""
 msgstr[1] ""
 
-#: addon/crisp_directories.py:2071
+#: CrispWeb/crisp_directories.py:2075
 msgid "By title directory"
 msgstr ""
 
-#: addon/crisp_directories.py:2137
+#: CrispWeb/crisp_directories.py:2141
 msgid "Untagged"
 msgstr ""
 
-#: addon/crisp_directories.py:2170
+#: CrispWeb/crisp_directories.py:2174
 msgid "Sources by title"
 msgstr ""
 
-#: addon/crisp_directories.py:2281
+#: CrispWeb/crisp_directories.py:2285
 msgid "Author"
 msgstr ""
 
-#: addon/crisp_directories.py:2282
+#: CrispWeb/crisp_directories.py:2286
 msgid "Abbreviation"
 msgstr ""
 
-#: addon/crisp_directories.py:2284
+#: CrispWeb/crisp_directories.py:2288
 msgid "Publication information"
 msgstr ""
 
-#: addon/crisp_directories.py:2317 addon/crisp_pages.py:449
+#: CrispWeb/crisp_directories.py:2321 CrispWeb/crisp_pages.py:449
 msgid "Person"
 msgstr ""
 
-#: addon/crisp_directories.py:2608 addon/crisp_directories.py:2610
+#: CrispWeb/crisp_directories.py:2612 CrispWeb/crisp_directories.py:2614
 msgid "DNA Directory"
 msgstr ""
 
-#: addon/crisp_directories.py:2640
+#: CrispWeb/crisp_directories.py:2644
 msgid "DNA kits"
 msgstr ""
 
-#: addon/crisp_directories.py:2694
+#: CrispWeb/crisp_directories.py:2698
 msgid "this kit"
 msgstr ""
 
-#: addon/crisp_family.py:596
+#: CrispWeb/crisp_family.py:596
 #, python-format
 msgid "Family Map for %s"
 msgstr ""
 
-#: addon/crisp_pages.py:162
+#: CrispWeb/crisp_pages.py:162
 msgid "less than 1"
 msgstr ""
 
-#: addon/crisp_pages.py:174
+#: CrispWeb/crisp_pages.py:174
 msgid "Number of individuals"
 msgstr ""
 
-#: addon/crisp_pages.py:176
+#: CrispWeb/crisp_pages.py:176
 msgid "Males"
 msgstr ""
 
-#: addon/crisp_pages.py:177
+#: CrispWeb/crisp_pages.py:177
 msgid "Females"
 msgstr ""
 
-#: addon/crisp_pages.py:178
+#: CrispWeb/crisp_pages.py:178
 msgid "Individuals with other gender"
 msgstr ""
 
-#: addon/crisp_pages.py:179
+#: CrispWeb/crisp_pages.py:179
 msgid "Individuals with unknown gender"
 msgstr ""
 
-#: addon/crisp_pages.py:184
+#: CrispWeb/crisp_pages.py:184
 msgid "Family Information"
 msgstr ""
 
-#: addon/crisp_pages.py:186
+#: CrispWeb/crisp_pages.py:186
 msgid "Number of families"
 msgstr ""
 
-#: addon/crisp_pages.py:188
+#: CrispWeb/crisp_pages.py:188
 msgid "Unique surnames"
 msgstr ""
 
-#: addon/crisp_pages.py:193
+#: CrispWeb/crisp_pages.py:193
 msgid "Images and documents"
 msgstr ""
 
-#: addon/crisp_pages.py:195
+#: CrispWeb/crisp_pages.py:195
 msgid "Total number of images and documents used"
 msgstr ""
 
-#: addon/crisp_pages.py:197
+#: CrispWeb/crisp_pages.py:197
 msgid "Number of different images and documents"
 msgstr ""
 
-#: addon/crisp_pages.py:199
+#: CrispWeb/crisp_pages.py:199
 msgid "Total size of images and documents"
 msgstr ""
 
-#: addon/crisp_pages.py:200
+#: CrispWeb/crisp_pages.py:200
+msgctxt "Megabyte"
 msgid "MB"
 msgstr ""
 
-#: addon/crisp_pages.py:201
+#: CrispWeb/crisp_pages.py:201
 msgid "Missing images and documents"
 msgstr ""
 
-#: addon/crisp_pages.py:206
+#: CrispWeb/crisp_pages.py:206
 msgid "Miscellaneous"
 msgstr ""
 
-#: addon/crisp_pages.py:208
+#: CrispWeb/crisp_pages.py:208
 msgid "Number of events"
 msgstr ""
 
-#: addon/crisp_pages.py:210
+#: CrispWeb/crisp_pages.py:210
 msgid "Number of places"
 msgstr ""
 
-#: addon/crisp_pages.py:212
+#: CrispWeb/crisp_pages.py:212
 msgid "Number of sources"
 msgstr ""
 
-#: addon/crisp_pages.py:214
+#: CrispWeb/crisp_pages.py:214
 msgid "Number of citations"
 msgstr ""
 
-#: addon/crisp_pages.py:216
+#: CrispWeb/crisp_pages.py:216
 msgid "Number of repositories"
 msgstr ""
 
-#: addon/crisp_pages.py:222
+#: CrispWeb/crisp_pages.py:222
 msgid "Site Content"
 msgstr ""
 
-#: addon/crisp_pages.py:224
+#: CrispWeb/crisp_pages.py:224
 msgid "Selection"
 msgstr ""
 
-#: addon/crisp_pages.py:319 addon/crisp_pages.py:321
+#: CrispWeb/crisp_pages.py:319 CrispWeb/crisp_pages.py:321
 msgid "New and updated objects"
 msgstr ""
 
-#: addon/crisp_pages.py:358 addon/crisp_pages.py:360
+#: CrispWeb/crisp_pages.py:358 CrispWeb/crisp_pages.py:360
 msgid "New and updated objects, by date"
 msgstr ""
 
-#: addon/crisp_pages.py:371
+#: CrispWeb/crisp_pages.py:371
 msgid "All changes"
 msgstr ""
 
-#: addon/crisp_pages.py:394
+#: CrispWeb/crisp_pages.py:394
 msgid "Updates view"
 msgstr ""
 
-#: addon/crisp_pages.py:397
+#: CrispWeb/crisp_pages.py:397
 msgid "By record type"
 msgstr ""
 
-#: addon/crisp_pages.py:400
+#: CrispWeb/crisp_pages.py:400
 msgid "By date"
 msgstr ""
 
-#: addon/crisp_pages.py:412
+#: CrispWeb/crisp_pages.py:412
 msgid "Updated record types"
 msgstr ""
 
-#: addon/crisp_pages.py:430
+#: CrispWeb/crisp_pages.py:430
 msgid "People"
 msgstr ""
 
-#: addon/crisp_pages.py:894
+#: CrispWeb/crisp_pages.py:894
 msgid "Citation"
 msgstr ""
 
-#: addon/crisp_pages.py:1149
+#: CrispWeb/crisp_pages.py:1149
 msgid "Web Calendar Report"
 msgstr ""
 
-#: addon/crisp_pages.py:1150
+#: CrispWeb/crisp_pages.py:1150
 msgid "Reading database..."
 msgstr ""
 
-#: addon/crisp_pages.py:1352 addon/crisp_pages.py:1364
+#: CrispWeb/crisp_pages.py:1352 CrispWeb/crisp_pages.py:1364
 #, python-format
 msgid "%(spouse)s and %(person)s"
 msgstr ""
 
-#: addon/crisp_pages.py:1420
+#: CrispWeb/crisp_pages.py:1420
 msgid "née"
 msgstr ""
 
-#: addon/crisp_pages.py:1497
+#: CrispWeb/crisp_pages.py:1497
 msgid "Birthday"
 msgstr ""
 
-#: addon/crisp_pages.py:1500
+#: CrispWeb/crisp_pages.py:1500
 msgid "Anniversary"
 msgstr ""
 
-#: addon/crisp_pages.py:1503 addon/crisp_person.py:480
+#: CrispWeb/crisp_pages.py:1503 CrispWeb/crisp_person.py:480
 msgid "Death"
 msgstr ""
 
-#: addon/crisp_pages.py:1514
+#: CrispWeb/crisp_pages.py:1514
 #, python-format
 msgid "Born %s"
 msgstr ""
 
-#: addon/crisp_pages.py:1526
+#: CrispWeb/crisp_pages.py:1526
 msgid "Wedding"
 msgstr ""
 
-#: addon/crisp_pages.py:1527
+#: CrispWeb/crisp_pages.py:1527
 #, python-format
 msgid "Married %s"
 msgstr ""
 
-#: addon/crisp_pages.py:1538
+#: CrispWeb/crisp_pages.py:1538
 #, python-format
 msgid "Died %s"
 msgstr ""
 
-#: addon/crisp_pages.py:1666
+#: CrispWeb/crisp_pages.py:1666
 msgid "Calendar months"
 msgstr ""
 
-#: addon/crisp_pages.py:1689 addon/crisp_pages.py:1697
-#: addon/crisp_pages.py:1713 addon/crisp_pages.py:1725
-#: addon/crisp_pages.py:1846
+#: CrispWeb/crisp_pages.py:1689 CrispWeb/crisp_pages.py:1697
+#: CrispWeb/crisp_pages.py:1713 CrispWeb/crisp_pages.py:1725
+#: CrispWeb/crisp_pages.py:1846
 msgid "All months"
 msgstr ""
 
-#: addon/crisp_pages.py:1909
+#: CrispWeb/crisp_pages.py:1909
 #, python-format
 msgid "No events recorded for %s."
 msgstr ""
 
-#: addon/crisp_pages.py:2033
+#: CrispWeb/crisp_pages.py:2033
 msgid "Creating list of media pages"
 msgstr ""
 
-#: addon/crisp_pages.py:2098
+#: CrispWeb/crisp_pages.py:2098
 #, python-format
 msgid "Media beginning %s"
 msgstr ""
 
-#: addon/crisp_pages.py:2100
+#: CrispWeb/crisp_pages.py:2100
 #, python-format
 msgid "Media: %s"
 msgstr ""
 
-#: addon/crisp_pages.py:2142
+#: CrispWeb/crisp_pages.py:2142
 msgid "Unused images and documents"
 msgstr ""
 
-#: addon/crisp_pages.py:2411
+#: CrispWeb/crisp_pages.py:2411
 msgid "Media navigation"
 msgstr ""
 
-#: addon/crisp_pages.py:2418
+#: CrispWeb/crisp_pages.py:2418
 #, python-format
 msgid ""
 "%(strong1_strt)s%(page_number)d%(strong_end)s of "
 "%(strong2_strt)s%(total_pages)d%(strong_end)s"
 msgstr ""
 
-#: addon/crisp_pages.py:2829
+#: CrispWeb/crisp_pages.py:2829
 msgid "File Type"
 msgstr ""
 
-#: addon/crisp_pages.py:2995
+#: CrispWeb/crisp_pages.py:2995
 msgid "Type"
 msgstr ""
 
-#: addon/crisp_pages.py:3180
+#: CrispWeb/crisp_pages.py:3180
 #, python-format
 msgid "Thumbnails beginning %s"
 msgstr ""
 
-#: addon/crisp_pages.py:3182
+#: CrispWeb/crisp_pages.py:3182
 #, python-format
 msgid "Thumbnails: %s"
 msgstr ""
 
-#: addon/crisp_pages.py:3604
+#: CrispWeb/crisp_pages.py:3604
 msgid "No file to download"
 msgstr ""
 
-#: addon/crisp_pages.py:3640 addon/crisp_pages.py:3650
+#: CrispWeb/crisp_pages.py:3640 CrispWeb/crisp_pages.py:3650
 msgid "Cannot open file"
 msgstr ""
 
-#: addon/crisp_pages.py:3643
+#: CrispWeb/crisp_pages.py:3643
 msgid "Last Modified"
 msgstr ""
 
-#: addon/crisp_pages.py:3647
+#: CrispWeb/crisp_pages.py:3647
 msgid "MD5"
 msgstr ""
 
-#: addon/crisp_pages.py:3992
+#: CrispWeb/crisp_pages.py:3992
 msgid "Heatmap categories"
 msgstr ""
 
-#: addon/crisp_pages.py:4045
+#: CrispWeb/crisp_pages.py:4045
 #, python-format
 msgid "%s index"
 msgstr ""
 
-#: addon/crisp_pages.py:4055
+#: CrispWeb/crisp_pages.py:4055
 #, python-format
 msgid "%(section)s: %(label)s"
 msgstr ""
 
-#: addon/crisp_person.py:438
+#: CrispWeb/crisp_person.py:438
 msgid "Call Name"
 msgstr ""
 
-#: addon/crisp_person.py:444
+#: CrispWeb/crisp_person.py:444
 msgid "Nickname"
 msgstr ""
 
-#: addon/crisp_person.py:460
+#: CrispWeb/crisp_person.py:460
 msgid "Gender"
 msgstr ""
 
-#: addon/crisp_person.py:478
+#: CrispWeb/crisp_person.py:478
 msgid "Birth"
 msgstr ""
 
-#: addon/crisp_person.py:557
+#: CrispWeb/crisp_person.py:557
 msgid "Related by DNA. No documented connection has been found so far."
 msgstr ""
 
-#: addon/crisp_person.py:627
+#: CrispWeb/crisp_person.py:627
 msgid "male"
 msgstr ""
 
-#: addon/crisp_person.py:628
+#: CrispWeb/crisp_person.py:628
 msgid "female"
 msgstr ""
 
-#: addon/crisp_person.py:629
+#: CrispWeb/crisp_person.py:629
 msgid "other"
 msgstr ""
 
-#: addon/crisp_person.py:630
+#: CrispWeb/crisp_person.py:630
 msgid "unknown"
 msgstr ""
 
-#: addon/crisp_person.py:973
+#: CrispWeb/crisp_person.py:973
 #, python-format
 msgid "Tracking %s"
 msgstr ""
 
-#: addon/crisp_person.py:994
+#: CrispWeb/crisp_person.py:994
 msgid "Drop Markers"
 msgstr ""
 
-#: addon/crisp_person.py:1182
+#: CrispWeb/crisp_person.py:1182
 msgid "Places on this map"
 msgstr ""
 
-#: addon/crisp_person.py:1382
+#: CrispWeb/crisp_person.py:1382
 msgid "b."
 msgstr ""
 
-#: addon/crisp_person.py:1391
+#: CrispWeb/crisp_person.py:1391
 msgid "d."
 msgstr ""
 
-#: addon/crisp_person.py:1421
+#. Translators: short union prefix in descendant tree
+#: CrispWeb/crisp_person.py:1421
 msgid "unm"
 msgstr ""
 
-#: addon/crisp_person.py:1424
+#. Translators: short union prefix in descendant tree
+#: CrispWeb/crisp_person.py:1424
 msgid "civ"
 msgstr ""
 
-#: addon/crisp_person.py:1429
+#. Translators: short union prefix in descendant tree
+#: CrispWeb/crisp_person.py:1429
 msgid "none"
 msgstr ""
 
-#: addon/crisp_person.py:1441 addon/crisp_person.py:1450
+#. Translators: short union prefix in descendant tree
+#: CrispWeb/crisp_person.py:1441 CrispWeb/crisp_person.py:1450
 msgid "unk"
 msgstr ""
 
-#: addon/crisp_person.py:1447
+#. Translators: short union prefix in descendant tree
+#: CrispWeb/crisp_person.py:1447
 msgid "m"
 msgstr ""
 
-#: addon/crisp_person.py:1537
+#: CrispWeb/crisp_person.py:1537
 msgid "stepchild"
 msgstr ""
 
-#: addon/crisp_person.py:1560 addon/crisp_person.py:1906
+#: CrispWeb/crisp_person.py:1560 CrispWeb/crisp_person.py:1906
 msgid "[Circular reference loop detected]"
 msgstr ""
 
-#: addon/crisp_person.py:1714
+#: CrispWeb/crisp_person.py:1714
 msgid "Ancestors"
 msgstr ""
 
-#: addon/crisp_person.py:1767
+#: CrispWeb/crisp_person.py:1767
 msgid "Biological Ancestors"
 msgstr ""
 
-#: addon/crisp_person.py:1924 addon/crisp_person.py:1986
-#: addon/crisp_person.py:1993
+#: CrispWeb/crisp_person.py:1924 CrispWeb/crisp_person.py:1986
+#: CrispWeb/crisp_person.py:1993
 msgid "see above"
 msgstr ""
 
-#: addon/crisp_person.py:2072
+#: CrispWeb/crisp_person.py:2072
 msgid "Descendants"
 msgstr ""
 
-#: addon/crisp_person.py:2199 addon/crisp_person.py:2248
+#: CrispWeb/crisp_person.py:2199 CrispWeb/crisp_person.py:2248
 msgid "DNA Matches"
 msgstr ""
 
-#: addon/crisp_person.py:2234
+#: CrispWeb/crisp_person.py:2234
 msgid "See this kit in the DNA directory."
 msgstr ""
 
-#: addon/crisp_person.py:2335
+#: CrispWeb/crisp_person.py:2335
 msgid "Associated people"
 msgstr ""
 
-#: addon/crisp_person.py:2429
+#: CrispWeb/crisp_person.py:2429
 #, python-format
 msgid "Relation to %s"
 msgstr ""
 
-#: addon/crisp_person.py:2550
+#: CrispWeb/crisp_person.py:2550
 #, python-format
 msgid "Parents %d (Adoptive)"
 msgstr ""
 
-#: addon/crisp_person.py:2552
+#: CrispWeb/crisp_person.py:2552
 #, python-format
 msgid "Parents %d (Foster)"
 msgstr ""
 
-#: addon/crisp_person.py:2554
+#: CrispWeb/crisp_person.py:2554
 #, python-format
 msgid "Parents %d (Birth)"
 msgstr ""
 
-#: addon/crisp_person.py:2556
+#: CrispWeb/crisp_person.py:2556
 #, python-format
 msgid "Parents %d (Stepfamily)"
 msgstr ""
 
-#: addon/crisp_person.py:2557
+#: CrispWeb/crisp_person.py:2557
 #, python-format
 msgid "Parents %d"
 msgstr ""
 
-#: addon/crisp_person.py:2583
+#: CrispWeb/crisp_person.py:2583
 msgid "Adoptive father"
 msgstr ""
 
-#: addon/crisp_person.py:2584
+#: CrispWeb/crisp_person.py:2584
 msgid "Adoptive mother"
 msgstr ""
 
-#: addon/crisp_person.py:2587
+#: CrispWeb/crisp_person.py:2587
 msgid "Foster father"
 msgstr ""
 
-#: addon/crisp_person.py:2588
+#: CrispWeb/crisp_person.py:2588
 msgid "Foster mother"
 msgstr ""
 
-#: addon/crisp_person.py:2591 addon/crisp_person.py:2749
-#: addon/crisp_person.py:2761
+#: CrispWeb/crisp_person.py:2591 CrispWeb/crisp_person.py:2749
+#: CrispWeb/crisp_person.py:2761
 msgid "Stepfather"
 msgstr ""
 
-#: addon/crisp_person.py:2592 addon/crisp_person.py:2751
-#: addon/crisp_person.py:2763
+#: CrispWeb/crisp_person.py:2592 CrispWeb/crisp_person.py:2751
+#: CrispWeb/crisp_person.py:2763
 msgid "Stepmother"
 msgstr ""
 
-#: addon/crisp_person.py:2595 addon/crisp_person.py:2755
+#: CrispWeb/crisp_person.py:2595 CrispWeb/crisp_person.py:2755
 msgid "Father"
 msgstr ""
 
-#: addon/crisp_person.py:2596 addon/crisp_person.py:2757
+#: CrispWeb/crisp_person.py:2596 CrispWeb/crisp_person.py:2757
 msgid "Mother"
 msgstr ""
 
-#: addon/crisp_person.py:2786
+#: CrispWeb/crisp_person.py:2786
 msgid "Self"
 msgstr ""
 
-#: addon/crisp_person.py:2812
+#: CrispWeb/crisp_person.py:2812
 msgid "Brother"
 msgstr ""
 
-#: addon/crisp_person.py:2814
+#: CrispWeb/crisp_person.py:2814
 msgid "Sister"
 msgstr ""
 
-#: addon/crisp_person.py:2816
+#: CrispWeb/crisp_person.py:2816
 msgid "Sibling"
 msgstr ""
 
-#: addon/crisp_person.py:2825
+#: CrispWeb/crisp_person.py:2825
 msgid "Not siblings"
 msgstr ""
 
-#: addon/crisp_person.py:2844 addon/crisp_person.py:2848
+#: CrispWeb/crisp_person.py:2844 CrispWeb/crisp_person.py:2848
 msgid "Paternal"
 msgstr ""
 
-#: addon/crisp_person.py:2846 addon/crisp_person.py:2850
+#: CrispWeb/crisp_person.py:2846 CrispWeb/crisp_person.py:2850
 msgid "Maternal"
 msgstr ""

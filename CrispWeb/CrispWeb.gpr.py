@@ -19,8 +19,6 @@
 # MA 02110-1301, USA.
 #
 
-MODULE_VERSION = "1.0.0"
-
 register(
     REPORT,
     id="CrispWeb",
@@ -31,7 +29,7 @@ register(
         "compact UTF-8 pedigree and descendant trees, inline citations, "
         "DNA match lists, a media viewer, and privacy controls."
     ),
-    version=MODULE_VERSION,
+    version="1.0.0",
     gramps_target_version="6.0",
     status=STABLE,
     fname="CrispWeb.py",

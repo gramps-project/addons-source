@@ -83,7 +83,7 @@ try:
 except ValueError:
     _trans = glocale.translation
 _ = _trans.gettext
-_n = _trans.ngettext
+ngettext = _trans.ngettext
 
 
 class CrispPlacePages(CrispRecordMixin, CrispBasePage, PlacePages):
@@ -388,7 +388,9 @@ class CrispPlacePages(CrispRecordMixin, CrispBasePage, PlacePages):
                 inline=True,
             )
         if count:
-            label = _n("%d event", "%d events", count) % count
+            label = ngettext(
+                "%d event", "%d events", count
+            ) % count
             heading += " "
             heading += Html(
                 "span",
@@ -427,7 +429,9 @@ class CrispPlacePages(CrispRecordMixin, CrispBasePage, PlacePages):
                 )
             )
         if era["count"]:
-            label = _n("%d event", "%d events", era["count"]) % era["count"]
+            label = ngettext(
+                "%d event", "%d events", era["count"]
+            ) % era["count"]
             spans.append(
                 Html(
                     "span",
@@ -1061,7 +1065,7 @@ class CrispSurnameListPage(CrispBasePage, SurnameListPage):
             if count == 1:
                 grid += self._singleton_card(rows, name_format)
                 continue
-            heading = self._n(
+            heading = self.ngettext(
                 "{count} person",
                 "{count} people",
                 count,
@@ -2057,7 +2061,7 @@ class CrispSourcePages(CrispRecordMixin, CrispBasePage, SourcePages):
         holding them. The paragraph states one string, so the full stop
         stays beside the link that it closes.
         """
-        template = self._n(
+        template = self.ngettext(
             "{count} untagged source appears in the {link}.",
             "{count} untagged sources appear in the {link}.",
             untagged_count,

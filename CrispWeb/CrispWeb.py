@@ -33,7 +33,6 @@ crisp modules beside it.
 import logging
 import os
 import re
-import sys
 import tarfile
 import tempfile
 
@@ -84,10 +83,6 @@ from gramps.plugins.webreport.narrativeweb import (
     NavWebOptions,
     NavWebReport,
 )
-
-_CRISP_PLUGIN_DIR = os.path.dirname(os.path.abspath(__file__))
-if _CRISP_PLUGIN_DIR not in sys.path:
-    sys.path.insert(0, _CRISP_PLUGIN_DIR)
 
 from crisp_base import (  # noqa: E402
     _CRISP_DNA_HIDE_TAG,
