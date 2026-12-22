@@ -113,10 +113,14 @@ class GenealogyHarnessGramplet(Gramplet):
 
     # ---- helpers
     def _log(self, msg):
+        if not hasattr(self, "logbuf"):  # db_changed can fire before build_gui
+            return False
         self.logbuf.insert(self.logbuf.get_end_iter(), msg + "\n")
         return False
 
     def _refresh_target(self, *a):
+        if not hasattr(self, "info"):  # not built yet
+            return False
         try:
             handle = self.get_active("Person")
         except Exception:
