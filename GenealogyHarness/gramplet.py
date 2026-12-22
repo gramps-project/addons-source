@@ -46,9 +46,17 @@ except ImportError:  # loaded as plain module by the plugin manager
 
 class GenealogyHarnessGramplet(Gramplet):
     def init(self):
+        # Gramps 6 pattern (see e.g. plugins/gramplet/children.py): build the
+        # form here — the framework never calls build_gui() itself — and
+        # swap it in for the gramplet's default textview.
+        self.gui.WIDGET = self._build_form()
+        self.gui.get_container_widget().remove(self.gui.textview)
+        self.gui.get_container_widget().add(self.gui.WIDGET)
+        self.gui.WIDGET.show()
         self.set_tooltip(_("Two-tier gated AI research harness"))
+        self._refresh_target()
 
-    def build_gui(self):
+    def _build_form(self):
         vbox = Gtk.Box(orientation=Gtk.Orientation.VERTICAL, spacing=6)
 
         self.info = Gtk.Label(label=_("Target: none (click a person below)"))
@@ -99,11 +107,7 @@ class GenealogyHarnessGramplet(Gramplet):
         self._thread = None
         self._run_dir = None
         vbox.show_all()
-
-        # swap out the gramplet's default textview for our form
-        self.gui.get_container_widget().remove(self.gui.textview)
-        self.gui.get_container_widget().add(vbox)
-        self._refresh_target()
+        return vbox
 
     def db_changed(self):
         self._refresh_target()
