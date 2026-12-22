@@ -933,9 +933,10 @@ def write_receipt(run_dir, meta, applied, skipped, gate_report):
 
 # ---------------------------------------------------------------- pipeline
 
-def run_pipeline(db, person_handle, user_prompt, max_depth=2,
-                 max_turns=60, run_budget=900, log=None):
-    """Full Tier-1 loop on an open Gramps db. Returns the receipt path."""
+def prepare_run(db, person_handle, user_prompt, max_depth=2, log=None):
+    """Phase 1 (main thread — touches the db): slice + manifest + prompt.
+
+    Returns (run_dir, dispatch_prompt, target)."""
     log = log or (lambda msg: None)
     os.makedirs(DATA_DIR, exist_ok=True)
     run_dir = os.path.join(DATA_DIR, "run_" + time.strftime("%Y%m%d_%H%M%S"))
@@ -950,19 +951,26 @@ def run_pipeline(db, person_handle, user_prompt, max_depth=2,
         f.write(manifest)
     log("Manifest: %d people" % manifest.count("PERSON gid="))
 
-    prompt = build_dispatch_prompt(user_prompt, manifest)
+    return run_dir, build_dispatch_prompt(user_prompt, manifest), target
+
+
+def execute_run(run_dir, prompt, max_turns=60, run_budget=900, log=None):
+    """Phase 2 (worker thread — no db access): dispatch agent + parse.
+
+    Returns (parsed entries, agent_exit_code)."""
+    log = log or (lambda msg: None)
     log("Dispatching agent (max %d turns, %ds budget)..." % (max_turns, run_budget))
     agent_out, rc = run_agent(prompt, run_dir, max_turns, run_budget)
     log("Agent finished (exit %d, %d chars)" % (rc, len(agent_out)))
-
     parsed = parse_proposal(agent_out)
-    facts = [e["entry"] for e in parsed if e["kind"] == "fact"]
-    person_entries = [e["entry"] for e in parsed if e["kind"] == "person"]
-    doc_entries = [e["entry"] for e in parsed if e["kind"] == "document"]
-    log("Parsed %d facts, %d new-person, %d document proposals" % (
-        len(facts), len(person_entries), len(doc_entries)))
+    log("Parsed %d proposals" % len(parsed))
+    return parsed, rc
 
-    # per-person manifest index: gid -> {name, birth_year, known fields}
+
+def _manifest_index(run_dir):
+    """Parse manifest.txt into the per-gid index used by the gates."""
+    with open(os.path.join(run_dir, "manifest.txt")) as f:
+        manifest = f.read()
     manifest_gids = {}
     relatives = {}
     for block in manifest.split("\n\n"):
@@ -995,12 +1003,26 @@ def run_pipeline(db, person_handle, user_prompt, max_depth=2,
                               "known": known, "relatives": rels}
         relatives[gid] = own_states
 
-    # context states = own states + states seen anywhere in relatives' blocks
     for gid, entry in manifest_gids.items():
         ctx = set(relatives.get(gid, set()))
         for rg in entry.get("relatives", []):
             ctx |= relatives.get(rg, set())
         entry["context_states"] = ctx
+    return manifest_gids
+
+
+def finalize_run(db, run_dir, parsed, meta=None, log=None):
+    """Phase 3 (main thread — touches the db): gates + apply + receipt.
+
+    Returns the receipt path."""
+    log = log or (lambda msg: None)
+    facts = [e["entry"] for e in parsed if e["kind"] == "fact"]
+    person_entries = [e["entry"] for e in parsed if e["kind"] == "person"]
+    doc_entries = [e["entry"] for e in parsed if e["kind"] == "document"]
+    log("Parsed %d facts, %d new-person, %d document proposals" % (
+        len(facts), len(person_entries), len(doc_entries)))
+
+    manifest_gids = _manifest_index(run_dir)
 
     gate_report = gate_facts(db, facts, manifest_gids)
     person_report = gate_persons(db, person_entries, manifest_gids)
@@ -1032,9 +1054,24 @@ def run_pipeline(db, person_handle, user_prompt, max_depth=2,
                                   s.get("field") or s.get("relation") or s.get("type"),
                                   s.get("reason")))
 
+    meta = dict(meta or {})
+    return write_receipt(run_dir, meta, applied, skipped, gate_report)
+
+
+def run_pipeline(db, person_handle, user_prompt, max_depth=2,
+                 max_turns=60, run_budget=900, log=None):
+    """Full Tier-1 loop on an open Gramps db. Returns the receipt path.
+
+    Headless convenience: composes prepare_run + execute_run + finalize_run.
+    GUI callers should use the phases separately so that all db access
+    (phases 1 and 3) stays on the main thread."""
+    log = log or (lambda msg: None)
+    run_dir, prompt, target = prepare_run(db, person_handle, user_prompt,
+                                          max_depth, log)
+    parsed, rc = execute_run(run_dir, prompt, max_turns, run_budget, log)
     meta = {"target": target, "person_handle": person_handle,
             "max_depth": max_depth, "agent_exit": rc}
-    return write_receipt(run_dir, meta, applied, skipped, gate_report)
+    return finalize_run(db, run_dir, parsed, meta, log)
 
 
 def _open_tree(tree_name):
