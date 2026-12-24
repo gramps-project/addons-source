@@ -380,4 +380,236 @@
             </column>
         </section>
     </form>
+    <form id='IEBaptism' type='Baptism' title='Irish Parish Register of Baptisms'>
+        <heading>
+            <_attribute>Denomination</_attribute>
+        </heading>
+        <heading>
+            <_attribute>Diocese</_attribute>
+        </heading>
+        <heading>
+            <_attribute>Parish</_attribute>
+        </heading>
+        <heading>
+            <_attribute>Church</_attribute>
+        </heading>
+        <heading>
+            <_attribute>County</_attribute>
+        </heading>
+        <heading>
+            <_attribute>Entry number</_attribute>
+        </heading>
+        <section role='Primary' type='person' title='Child'>
+            <column>
+                <_attribute>Name</_attribute>
+            </column>
+            <column>
+                <_attribute>Date of Birth</_attribute>
+            </column>
+            <column>
+                <_attribute>Residence</_attribute>
+            </column>
+        </section>
+        <section role='Father' type='person' title='Father'>
+            <column>
+                <_attribute>Name</_attribute>
+            </column>
+            <column>
+                <_attribute>Occupation</_attribute>
+            </column>
+        </section>
+        <section role='Mother' type='person' title='Mother'>
+            <column>
+                <_attribute>Name</_attribute>
+            </column>
+            <column>
+                <_attribute>Maiden Surname</_attribute>
+            </column>
+        </section>
+        <section role='Godparent' type='multi' title='Sponsors'>
+            <column>
+                <_attribute>Name</_attribute>
+            </column>
+            <column>
+                <_attribute>Residence</_attribute>
+            </column>
+        </section>
+        <section role='Clergy' type='person' title='Clergy'>
+            <column>
+                <_attribute>Name</_attribute>
+            </column>
+        </section>
+    </form>
+    <form id='IEParishMarriage' type='Marriage' title='Irish Parish Register of Marriages'>
+        <heading>
+            <_attribute>Denomination</_attribute>
+        </heading>
+        <heading>
+            <_attribute>Diocese</_attribute>
+        </heading>
+        <heading>
+            <_attribute>Parish</_attribute>
+        </heading>
+        <heading>
+            <_attribute>Church</_attribute>
+        </heading>
+        <heading>
+            <_attribute>County</_attribute>
+        </heading>
+        <heading>
+            <_attribute>Entry number</_attribute>
+        </heading>
+        <section role='Family' type='family' title='Groom/Bride'>
+            <column>
+                <_attribute>Name</_attribute>
+            </column>
+            <column>
+                <_attribute>Residence</_attribute>
+            </column>
+            <column>
+                <_attribute>Occupation</_attribute>
+            </column>
+            <column>
+                <_attribute>Father's Name</_attribute>
+            </column>
+            <column>
+                <_attribute>Mother's Name</_attribute>
+            </column>
+        </section>
+        <section role='Witness' type='multi' title='Witnesses'>
+            <column>
+                <_attribute>Name</_attribute>
+            </column>
+            <column>
+                <_attribute>Residence</_attribute>
+            </column>
+        </section>
+        <section role='Clergy' type='person' title='Clergy'>
+            <column>
+                <_attribute>Name</_attribute>
+            </column>
+        </section>
+    </form>
+    <form id='IEBurial' type='Burial' title='Irish Parish Register of Burials'>
+        <heading>
+            <_attribute>Denomination</_attribute>
+        </heading>
+        <heading>
+            <_attribute>Diocese</_attribute>
+        </heading>
+        <heading>
+            <_attribute>Parish</_attribute>
+        </heading>
+        <heading>
+            <_attribute>Church</_attribute>
+        </heading>
+        <heading>
+            <_attribute>County</_attribute>
+        </heading>
+        <heading>
+            <_attribute>Entry number</_attribute>
+        </heading>
+        <heading>
+            <_attribute>Burial place</_attribute>
+        </heading>
+        <section role='Primary' type='person' title='Deceased'>
+            <column>
+                <_attribute>Name</_attribute>
+            </column>
+            <column>
+                <_attribute>Age</_attribute>
+            </column>
+            <column>
+                <_attribute>Residence</_attribute>
+            </column>
+            <column>
+                <_attribute>Date of Death</_attribute>
+            </column>
+        </section>
+        <section role='Clergy' type='person' title='Clergy'>
+            <column>
+                <_attribute>Name</_attribute>
+            </column>
+        </section>
+    </form>
+    <form id='IEGriffith' type='Property' title='Griffith&apos;s Valuation of Ireland'>
+        <heading>
+            <_attribute>County</_attribute>
+        </heading>
+        <heading>
+            <_attribute>Barony</_attribute>
+        </heading>
+        <heading>
+            <_attribute>Civil parish</_attribute>
+        </heading>
+        <heading>
+            <_attribute>Townland</_attribute>
+        </heading>
+        <heading>
+            <_attribute>Poor Law Union</_attribute>
+        </heading>
+        <heading>
+            <_attribute>Street</_attribute>
+        </heading>
+        <heading>
+            <_attribute>Map reference</_attribute>
+        </heading>
+        <heading>
+            <_attribute>Immediate lessor</_attribute>
+        </heading>
+        <heading>
+            <_attribute>Description of tenement</_attribute>
+        </heading>
+        <heading>
+            <_attribute>Area (acres, roods, perches)</_attribute>
+        </heading>
+        <heading>
+            <_attribute>Annual valuation of land</_attribute>
+        </heading>
+        <heading>
+            <_attribute>Annual valuation of buildings</_attribute>
+        </heading>
+        <heading>
+            <_attribute>Total annual valuation</_attribute>
+        </heading>
+        <section role='Primary' type='multi' title='Occupiers'>
+            <column>
+                <_attribute>Name</_attribute>
+            </column>
+        </section>
+    </form>
+    <form id='IETithe' type='Property' title='Irish Tithe Applotment Books'>
+        <heading>
+            <_attribute>County</_attribute>
+        </heading>
+        <heading>
+            <_attribute>Barony</_attribute>
+        </heading>
+        <heading>
+            <_attribute>Civil parish</_attribute>
+        </heading>
+        <heading>
+            <_attribute>Townland</_attribute>
+        </heading>
+        <heading>
+            <_attribute>Entry number</_attribute>
+        </heading>
+        <heading>
+            <_attribute>Area as recorded</_attribute>
+        </heading>
+        <heading>
+            <_attribute>Land quality</_attribute>
+        </heading>
+        <heading>
+            <_attribute>Rate</_attribute>
+        </heading>
+        <heading>
+            <_attribute>Tithe</_attribute>
+        </heading>
+        <section role='Primary' type='multi' title='Occupiers'>
+            <column>
+                <_attribute>Name</_attribute>
+            </column>
+        </section>
+    </form>
 </forms>
