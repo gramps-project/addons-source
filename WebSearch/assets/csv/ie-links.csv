@@ -1,0 +1,15 @@
+Navigation type,Title,Is enabled,URL,Comment
+People,1901 census of Ireland,1,https://nationalarchives.ie/collections/search-the-census/search-results/#census_year=1901&surname__icontains=%(irish_surname)s&firstname__icontains=%(given)s&limit=30,All Ireland
+Places,1901 census of Ireland,1,https://nationalarchives.ie/collections/search-the-census/search-results/#census_year=1901&townland__icontains=%(place)s&limit=30,Townland or street (All Ireland)
+People,1911 census of Ireland,1,https://nationalarchives.ie/collections/search-the-census/search-results/#census_year=1911&surname__icontains=%(irish_surname)s&firstname__icontains=%(given)s&limit=30,All Ireland
+Places,1911 census of Ireland,1,https://nationalarchives.ie/collections/search-the-census/search-results/#census_year=1911&townland__icontains=%(place)s&limit=30,Townland or street (All Ireland)
+People,1926 census of Ireland,1,https://nationalarchives.ie/collections/search-the-1926-census/search-results/#surname__icontains=%(irish_surname)s&first_name__icontains=%(given)s&limit=30,Irish Free State only
+Places,1926 census of Ireland,1,https://nationalarchives.ie/collections/search-the-1926-census/search-results/#townland__icontains=%(place)s&limit=30,Townland or street (Irish Free State only)
+People,Griffith's Valuation,1,https://griffiths.librariesireland.ie/search/name/results?surname=%(irish_surname)s&firstname=%(given)s,Search occupiers by name
+Places,Griffith's Valuation,1,https://griffiths.librariesireland.ie/search/place/results?q=%(place)s,Search by place
+Places,Logainm,1,https://www.logainm.ie/en/s?txt=%(place)s,Placenames Database of Ireland
+"People,Places",IrishGenealogy.ie,1,https://www.irishgenealogy.ie/,Civil and church records
+"People,Places",Catholic Parish Registers,1,https://registers.nli.ie/,Browse National Library of Ireland parish images
+"People,Places",Tithe Applotment Books,1,https://www.nli.ie/family-history/further-research,National Library guide to land records and links to the collections
+"People,Places",GRONI,1,https://www.nidirect.gov.uk/services/go-groni-online,Northern Ireland civil registrations
+"People,Places",PRONI,1,https://www.nidirect.gov.uk/articles/public-record-office-northern-ireland,Public Record Office of Northern Ireland

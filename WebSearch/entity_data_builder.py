@@ -26,6 +26,7 @@ Provides the EntityDataBuilder class for constructing structured data dictionari
 used in WebSearch Gramplet.
 """
 
+import re
 import sys
 import traceback
 
@@ -114,6 +115,9 @@ class EntityDataBuilder:
             PersonDataKeys.GIVEN.value: given or "",
             PersonDataKeys.MIDDLE.value: middle or "",
             PersonDataKeys.SURNAME.value: surname or "",
+            # Gramps separates a stored prefix from the surname with a space.
+            # Match the apostrophe used by the Irish census search form.
+            PersonDataKeys.IRISH_SURNAME.value: re.sub(r"['’‘ʼ]\s*", "'", surname or ""),
             PersonDataKeys.BIRTH_YEAR.value: birth_year or "",
             PersonDataKeys.BIRTH_YEAR_FROM.value: birth_year_from or "",
             PersonDataKeys.BIRTH_YEAR_TO.value: birth_year_to or "",
