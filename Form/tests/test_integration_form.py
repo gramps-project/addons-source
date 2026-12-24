@@ -258,6 +258,37 @@ class TestEmptyFormsValidation(FormLoaderTestCase):
         self.assertEqual(list(instance.get_form_ids()), [])
 
 
+class TestIrishRecords(FormLoaderTestCase):
+    """Make sure the editor can use the Irish register and land forms."""
+
+    def test_event_types_and_sections(self) -> None:
+        from gramps.gen.lib import EventType
+
+        for code, event_type, role, kind in (
+            ("IEBaptism", EventType.BAPTISM, "Godparent", "multi"),
+            ("IEParishMarriage", EventType.MARRIAGE, "Family", "family"),
+            ("IEParishMarriage", EventType.MARRIAGE, "Witness", "multi"),
+            ("IEBurial", EventType.BURIAL, "Primary", "person"),
+            ("IEGriffith", EventType.PROPERTY, "Primary", "multi"),
+            ("IETithe", EventType.PROPERTY, "Primary", "multi"),
+        ):
+            with self.subTest(code=code, role=role):
+                self.assertEqual(
+                    self.form.get_form_type(code), EventType(event_type).xml_str()
+                )
+                self.assertEqual(self.form.get_section_type(code, role), kind)
+                self.assertIsNone(self.form.get_form_date(code))
+
+    def test_land_forms_describe_one_holding_with_multiple_occupiers(self) -> None:
+        for code, field in (("IEGriffith", "Map reference"), ("IETithe", "Tithe")):
+            with self.subTest(code=code):
+                headings = self.form.get_form_headings(code)
+                for label in ("Townland", "Civil parish", field):
+                    self.assertIn(self.form._(label), headings)
+                columns = self.form.get_section_columns(code, "Primary")
+                self.assertIn(self.form._("Name"), [name for name, _, _ in columns])
+
+
 # ---------------------------------------------------------------------------
 # Shipped files load cleanly
 # ---------------------------------------------------------------------------
