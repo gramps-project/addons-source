@@ -1,0 +1,98 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-24 15:35+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: IrishTownlands/IrishTownlands.gpr.py:25
+#: IrishTownlands/IrishTownlands.gpr.py:36
+msgid "Irish Townlands"
+msgstr ""
+
+#: IrishTownlands/IrishTownlands.gpr.py:27
+msgid ""
+"Find townlands matching the selected place in a local Townlands.ie file."
+msgstr ""
+
+#: IrishTownlands/IrishTownlands.py:60
+msgid "Townlands.ie downloads"
+msgstr ""
+
+#: IrishTownlands/IrishTownlands.py:64
+msgid "Choose the townlands no-geom CSV or ZIP"
+msgstr ""
+
+#: IrishTownlands/IrishTownlands.py:78
+msgid "Townland"
+msgstr ""
+
+#: IrishTownlands/IrishTownlands.py:79
+msgid "County"
+msgstr ""
+
+#: IrishTownlands/IrishTownlands.py:80
+msgid "Civil parish"
+msgstr ""
+
+#: IrishTownlands/IrishTownlands.py:81
+msgid "Barony"
+msgstr ""
+
+#: IrishTownlands/IrishTownlands.py:82
+msgid "Electoral division"
+msgstr ""
+
+#: IrishTownlands/IrishTownlands.py:83
+msgid "Latitude"
+msgstr ""
+
+#: IrishTownlands/IrishTownlands.py:84
+msgid "Longitude"
+msgstr ""
+
+#: IrishTownlands/IrishTownlands.py:96
+msgid "© OpenStreetMap contributors"
+msgstr ""
+
+#: IrishTownlands/IrishTownlands.py:132
+msgid "Choose the Townlands no-geom CSV or its ZIP from Townlands.ie."
+msgstr ""
+
+#: IrishTownlands/IrishTownlands.py:136 IrishTownlands/IrishTownlands.py:164
+msgid "Select a place to look up its names."
+msgstr ""
+
+#: IrishTownlands/IrishTownlands.py:142
+#, python-format
+msgid "Reading townlands… %d"
+msgstr ""
+
+#: IrishTownlands/IrishTownlands.py:155
+#, python-format
+msgid ""
+"Cannot read the townlands file. Choose a no-geom CSV or ZIP.\n"
+"%s"
+msgstr ""
+
+#: IrishTownlands/IrishTownlands.py:172
+#, python-format
+msgid ""
+"Matches for the selected place: %d. Double-click a row to open Townlands.ie."
+msgstr ""
+
+#: IrishTownlands/IrishTownlands.py:178
+msgid "No townland matched the selected place or its alternative names."
+msgstr ""
