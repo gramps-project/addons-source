@@ -275,6 +275,7 @@ These **Navigation Types** support dynamic URL generation based on real entity d
 - `given`: This field represents the first name of a person.
 - `middle`: Middle name. This field represents the middle name of a person. The handling of middle names is configurable, and the exact mechanics for extracting and displaying the middle name are described in more detail in the Settings section of the Gramplet. In the settings, you can choose how middle names should be processed, such as separating the first and middle names or removing the middle name entirely.
 - `surname`: This field represents the primary surname of a person.
+- `irish_surname` uses a straight apostrophe and joins the following surname to it. For example, `O’ Brien` becomes `O'Brien` while `Ní Bhriain` keeps the space. The regular `surname` key stays unchanged.
 - `birth_year_from`: The start year of the birth date range or span. This field is used when specifying a range for the birth year. If you are not working with a date range but a single birth year, this field will contain the year of birth. In that case, the birth_year_to will be the same value, as both values will represent the same year.
 - `birth_year`: This field is filled in only when the birth date is a single, specific year (i.e., not part of a date range). If the birth date is a range or span (e.g., "born between 1900 and 1910"), this field will remain empty. The birth_year_from and birth_year_to fields will contain the start and end years of the range, while birth_year will be left blank.
 - `birth_year_to`: The end year of the birth date range or span. Similar to birth_year_from, this field is used to define a range. If you are not using a range and instead have a specific birth year, this field will be the same as birth_year_from, indicating that both fields represent the same year.
@@ -893,6 +894,13 @@ In the image below, the highlighted links correspond to the paths mentioned in *
 
 ### 2.6.3. Enabling Files
 You can select which CSV files to use by enabling or disabling them in the Gramplet's settings.
+
+Enable `ie-links.csv` for Irish records. In **People**, open a census or
+Griffith's Valuation link to search by surname and given name. In **Places**,
+select a townland or street to search the censuses, Griffith's Valuation or
+Logainm. The 1926 census covers the Irish Free State. The other links open
+collection pages and research guides where you can continue by hand.
+Opening a search sends the selected name or place to the site in the URL.
 
 ## 2.7. AI Usage
 ![Settings](assets/img/ai.png)

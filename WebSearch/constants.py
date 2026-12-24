@@ -86,6 +86,7 @@ class PersonDataKeys(Enum):
     GIVEN = "given"
     MIDDLE = "middle"
     SURNAME = "surname"
+    IRISH_SURNAME = "irish_surname"
     BIRTH_YEAR = "birth_year"
     BIRTH_YEAR_FROM = "birth_year_from"
     BIRTH_YEAR_TO = "birth_year_to"
@@ -367,7 +368,8 @@ VIEW_IDS_MAPPING = {
 # --------------------------
 
 RIGHT_MOUSE_BUTTON = 3
-URL_SAFE_CHARS = ":/?&="
+# Keep template separators and already escaped values when opening the URL.
+URL_SAFE_CHARS = ":/?&=#%"
 
 COMMON_UID_SIGN = ""
 
