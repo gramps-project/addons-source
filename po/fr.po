@@ -38,13 +38,14 @@
 # Florian <geckoflume@outlook.com>, 2026.
 # leclercj <leclercj@users.noreply.hosted.weblate.org>, 2026.
 # tokipulan <rmlrnd@users.noreply.hosted.weblate.org>, 2026.
+# Da Vitoria <davitof@users.noreply.hosted.weblate.org>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: trunk\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-18 12:10-0800\n"
-"PO-Revision-Date: 2026-12-10 10:03+0000\n"
-"Last-Translator: tokipulan <rmlrnd@users.noreply.hosted.weblate.org>\n"
+"PO-Revision-Date: 2026-12-21 20:08+0000\n"
+"Last-Translator: Da Vitoria <davitof@users.noreply.hosted.weblate.org>\n"
 "Language-Team: French <https://hosted.weblate.org/projects/gramps-project/"
 "addons/fr/>\n"
 "Language: fr\n"
@@ -52,7 +53,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n!=1);\n"
-"X-Generator: Weblate 2026.12.2.dev0\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 #: AllNamesQuickview/AllNames.gpr.py:4 AllNamesQuickview/AllNames.py:51
 msgid "All Names of All People"
@@ -336,22 +337,19 @@ msgid "Processing associations..."
 msgstr "Traitement des associations..."
 
 #: AssociationsTool/associationstool.py:257
-#, fuzzy, python-format
-#| msgid "Could not create the directory: %(path)s"
+#, python-format
 msgid "Could not create progress dialog: %s"
-msgstr "Impossible de créer le répertoire : %(path)s"
+msgstr "Impossible de créer de dialogue de progression : %s"
 
 #: AssociationsTool/associationstool.py:281
-#, fuzzy, python-format
-#| msgid "Produces descendants lines of a person"
+#, python-format
 msgid "Processing %d of %d persons"
-msgstr "Produit les lignes de descendants de l'individu"
+msgstr "Traitement de %d sur %d personnes"
 
 #: AssociationsTool/associationstool.py:347
-#, fuzzy, python-format
-#| msgid "Error: login failed"
+#, python-format
 msgid "Error displaying associations: %s"
-msgstr "Erreur : échec de connexion"
+msgstr "Erreur d'affichage des associations : %s"
 
 #: AssociationsTool/associationstool.py:365
 #: AssociationsTool/associationstool.py:448
@@ -362,63 +360,46 @@ msgstr "Démarrage de la mise à jour..."
 
 #: AssociationsTool/associationstool.py:368
 #: AssociationsTool/associationstool.py:451
-#, fuzzy
-#| msgid "Sync Associations"
 msgid "Associate"
-msgstr "Synchroniser les associations"
+msgstr "Associer"
 
 #: AssociationsTool/associationstool.py:427
 #: AssociationsTool/associationstool.py:459
-#, fuzzy, python-format
-#| msgid "No source information found"
+#, python-format
 msgid "Total associations found: %d"
-msgstr "Pas d'information de la source trouvée"
+msgstr "Total des associations trouvées : %d"
 
 #: AssociationsTool/associationstool.py:553
-#, fuzzy
-#| msgid "Edit referenced Person"
 msgid "Edit Starting Person"
-msgstr "Modifier l'individu référencé"
+msgstr "Modifier la personne de départ"
 
 #: AssociationsTool/associationstool.py:554
-#, fuzzy
-#| msgid "Edit referenced Person"
 msgid "Edit Associate Person"
-msgstr "Modifier l'individu référencé"
+msgstr "Modifier la personne associée"
 
 #: AssociationsTool/associationstool.py:555
-#, fuzzy
-#| msgid "Edit selection"
 msgid "Edit Association"
-msgstr "Édition de la sélection"
+msgstr "Éditer l'association"
 
 #: AssociationsTool/associationstool.py:557
-#, fuzzy
-#| msgid "Copy link to clipboard"
 msgid "Copy row to clipboard"
-msgstr "Copier le lien vers le presse-papiers"
+msgstr "Copier la ligne vers le presse-papiers"
 
 #: AssociationsTool/associationstool.py:558
 msgid "Create Note from row"
-msgstr ""
+msgstr "Créer une note à partir de la ligne"
 
 #: AssociationsTool/associationstool.py:672
-#, fuzzy
-#| msgid "Sync Associations"
 msgid "Association:"
-msgstr "Synchroniser les associations"
+msgstr "Association :"
 
 #: AssociationsTool/associationstool.py:673
-#, fuzzy
-#| msgid "Starting migration..."
 msgid "Starting Person"
-msgstr "Démarrage de la migration..."
+msgstr "Personne de départ"
 
 #: AssociationsTool/associationstool.py:675
-#, fuzzy
-#| msgid "Lines type"
 msgid "Link type"
-msgstr "Types de ligne"
+msgstr "Type de lien"
 
 #: AttachSourceTool/AttachSourceTool.gpr.py:26
 #: AttachSourceTool/AttachSourceTool.py:137
@@ -915,10 +896,8 @@ msgid "a gramplet that displays the birthdays of the living people"
 msgstr "Ce Gramplet affiche les anniversaires des personnes en vie"
 
 #: BirthdaysGramplet/BirthdaysGramplet.py:47
-#, fuzzy
-#| msgid "Sort by "
 msgid "Sort birthdays by"
-msgstr "Tri par "
+msgstr "Trier les anniversaires par"
 
 #: BirthdaysGramplet/BirthdaysGramplet.py:49
 #: DateOfDeathGramplet/DateOfDeathGramplet.py:42
@@ -928,7 +907,7 @@ msgstr ""
 #: BirthdaysGramplet/BirthdaysGramplet.py:50
 #: DateOfDeathGramplet/DateOfDeathGramplet.py:43
 msgid "Month and day"
-msgstr ""
+msgstr "Mois et jour"
 
 #: BirthdaysGramplet/BirthdaysGramplet.py:53
 msgid "Ignore birthdays with tag"
@@ -1401,16 +1380,12 @@ msgid "Unlimited"
 msgstr ""
 
 #: CircleTreeView/circletreeview.py:839
-#, fuzzy
-#| msgid "Export"
 msgid "Export PNG"
-msgstr "Exporter"
+msgstr "Exporter en PNG"
 
 #: CircleTreeView/circletreeview.py:842
-#, fuzzy
-#| msgid "Export"
 msgid "Export SVG"
-msgstr "Exporter"
+msgstr "Exporter en SVG"
 
 #: CircleTreeView/circletreeview.py:848
 #: LifeLineChartView/_dummy_translation_string_po.py:45
@@ -1420,19 +1395,15 @@ msgstr "Centre"
 
 #: CircleTreeView/circletreeview.py:849
 msgid "Move the chart back to the middle"
-msgstr ""
+msgstr "Ramener le graphique au milieu"
 
 #: CircleTreeView/circletreeview.py:869
-#, fuzzy
-#| msgid "MongoDB Database"
 msgid "No database"
-msgstr "Base de données MongoDB"
+msgstr "Aucune base de données"
 
 #: CircleTreeView/circletreeview.py:886
-#, fuzzy
-#| msgid "Select tags for person"
 msgid "Select a person"
-msgstr "Sélectionnez les étiquettes pour l’individu"
+msgstr "Sélectionnez une personne"
 
 #: CircleTreeView/circletreeview.py:899 DynamicWeb/dynamicweb.py:3167
 msgid "all"
