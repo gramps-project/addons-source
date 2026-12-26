@@ -176,6 +176,13 @@ Follow these five rules whenever you add or edit a source. The tag names below a
 
 **Tag only the kit sharers.** A person states a DNA page when the record carries the tag `DNA`, which means that the test results or the exported match list of that person were shared with you. One person's kits and companies combine on that person's one page. A relative who is only a match of a kit states no tag and no DNA page of its own; their ordinary person and family pages state the kits that match them.
 
+**Getting matches from testing sites.** FamilyTreeDNA offers a free CSV download. MyHeritage, AncestryDNA, and 23andMe do not. To add matches from those sites:
+
+- **Small lists:** copy the matches you want to publish into Gramps by hand using the note format below.
+- **Large lists:** keep them in a spreadsheet first, or (after checking the site's terms of service and privacy settings) export them with a third-party browser extension such as Genealogy Assistant. Filter the list to the matches that matter, then use a spreadsheet or AI assistant to format the 2-line notes for Gramps.
+
+Do not import thousands of raw matches into Gramps, and back up your tree before running any script or bulk import. In endogamous populations (such as Ashkenazi Jewish, Romani, Acadian, island, or certain Middle Eastern and South Asian communities), total cM stacks up across many tiny segments and predicted cousin labels are unreliable. Filter by **longest shared segment** (for example, 15 to 30+ cM) rather than relying on total cM or predicted relationship labels alone, and keep only matches you have reviewed.
+
 - Double-click the person whose DNA was tested, open the **Associations** tab, and click **+**.
 - Choose the person they match, and replace the suggested word in **Association** with `DNA`, or with the shared amount, such as `89.4 cM`.
 - Open the **Notes** tab in the same window, click **+**, and state the figures on the first line, the company on the second, and your own notes from the third.
