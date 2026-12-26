@@ -11,13 +11,14 @@
 # Artur <wy66m6xm@anonaddy.me>, 2025, 2026.
 # Marcin Stefański <m_stefanski@icloud.com>, 2025.
 # Szymon John <jonek@users.noreply.hosted.weblate.org>, 2026.
+# Michał Stojek <stojex@users.noreply.hosted.weblate.org>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: GRAMPS 3.1\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-18 12:10-0800\n"
-"PO-Revision-Date: 2026-11-27 17:12+0000\n"
-"Last-Translator: Szymon John <jonek@users.noreply.hosted.weblate.org>\n"
+"PO-Revision-Date: 2026-12-20 14:51+0000\n"
+"Last-Translator: Michał Stojek <stojex@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Polish <https://hosted.weblate.org/projects/gramps-project/"
 "addons/pl/>\n"
 "Language: pl\n"
@@ -26,7 +27,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 "
 "|| n%100>=20) ? 1 : 2);\n"
-"X-Generator: Weblate 2026.12.dev0\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 "X-Poedit-Language: Polish\n"
 "X-Poedit-Country: POLAND\n"
 "X-Poedit-Basepath: .\n"
@@ -134,7 +135,7 @@ msgstr "Wyświetl teoretyczne"
 
 #: AncestorFill/AncestorFill.py:319
 msgid "Whether to display the theoretical number of ancestor by generation"
-msgstr "Czy wyświetlać teoretyczną liczbę przodków według generacji?"
+msgstr "Czy wyświetlać teoretyczną liczbę przodków według generacji"
 
 #: AncestorFill/AncestorFill.py:361 DescendantBooks/DescendantBookReport.py:575
 #: DescendantBooks/DetailedDescendantBookReport.py:1566
@@ -2738,7 +2739,7 @@ msgstr "  <b>%s</b> (Osoba domowa) i\n"
 #: DeepConnectionsGramplet/DeepConnectionsGramplet.py:417
 #, python-format
 msgid "  <b>%s</b> (Active Person)...\n"
-msgstr "Aktywna osoba: <b>%s</b>\n"
+msgstr "  Aktywna osoba: <b>%s</b>\n"
 
 #: DeepConnectionsGramplet/DeepConnectionsGramplet.py:429
 #, fuzzy
@@ -2759,14 +2760,9 @@ msgstr ""
 "Wyszukiwanie zakończone. %d relacji znaleziono."
 
 #: DeepConnectionsGramplet/DeepConnectionsGramplet.py:479
-#, fuzzy, python-brace-format
-#| msgid ""
-#| "\n"
-#| "Search completed. %d relations found."
+#, python-brace-format
 msgid "Search completed - {} relation paths found"
-msgstr ""
-"\n"
-"Wyszukiwanie zakończone. %d relacji znaleziono."
+msgstr "Wyszukiwanie zakończone – znaleziono {} ścieżki relacji"
 
 #: DeepConnectionsGramplet/DeepConnectionsGramplet.py:490
 #, python-brace-format
@@ -17210,17 +17206,12 @@ msgid "Gramps Web Sync %s"
 msgstr "Synchronizacja Gramps Web"
 
 #: GrampsWebSync/presentation.py:164
-#, fuzzy
-#| msgid ""
-#| "You have specified a URL with http scheme. If you continue, your password "
-#| "will be sent in clear text over the network. Use only for local testing!"
 msgid ""
 "This URL uses http, so your password will be sent in clear text. Use only "
 "for local testing."
 msgstr ""
-"Podałeś adres URL ze schematem http. Jeśli będziesz kontynuować, twoje hasło "
-"zostanie wysłane w postaci zwykłego tekstu przez sieć. Używaj tylko do "
-"testów lokalnych!"
+"Ten adres URL korzysta z protokołu HTTP, więc hasło zostanie przesłane w "
+"postaci jawnej. Należy go używać wyłącznie do testów lokalnych."
 
 #: GrampsWebSync/presentation.py:182
 #, python-format
