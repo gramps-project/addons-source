@@ -207,7 +207,7 @@ class UrlFormatter:
 
     def remove_url_query_params(self, url):
         """
-        Remove query parameters from the URL (everything after '?').
+        Remove query and fragment parameters from the URL.
 
         Args:
             url (str): The original URL.
@@ -215,7 +215,7 @@ class UrlFormatter:
         Returns:
             str: URL without query parameters.
         """
-        return url.split("?")[0]
+        return re.split(r"[?#]", url, maxsplit=1)[0]
 
     def append_keys_to_url(self, url, keys, show_attribute):
         """
