@@ -288,6 +288,38 @@ class TestIrishRecords(FormLoaderTestCase):
                 columns = self.form.get_section_columns(code, "Primary")
                 self.assertIn(self.form._("Name"), [name for name, _, _ in columns])
 
+    def test_parish_transcription_is_independent_of_linked_people(self) -> None:
+        for code in ("IEBaptism", "IEParishMarriage", "IEBurial"):
+            with self.subTest(code=code):
+                headings = self.form.get_form_headings(code)
+                self.assertIn(self.form._("Entry as written"), headings)
+                self.assertIn(self.form._("Marginal notes"), headings)
+
+    def test_griffith_printed_page_and_index(self) -> None:
+        # A printed reference can include letters missing from the index.
+        # Keep "Same" in the lessor column even when the index names the landlord.
+        headings = self.form.get_form_headings("IEGriffith")
+        for label in (
+            "Map reference",
+            "Map reference (index)",
+            "Townlands and occupiers as printed",
+            "Immediate lessor",
+            "Landlord family name",
+            "Landlord forename",
+            "Place name",
+            "Place type",
+            "Printing date",
+            "Act",
+            "Sheet number",
+        ):
+            self.assertIn(self.form._(label), headings)
+
+        # A holding can have multiple tenants with separate index entries.
+        columns = self.form.get_section_columns("IEGriffith", "Primary")
+        names = [name for name, _, _ in columns]
+        for label in ("Tenant family name", "Tenant forename", "Position on page"):
+            self.assertIn(self.form._(label), names)
+
 
 # ---------------------------------------------------------------------------
 # Shipped files load cleanly
