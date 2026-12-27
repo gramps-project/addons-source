@@ -65,6 +65,11 @@ from helpers import is_true
 from models import WebsiteEntry, LinkContext
 
 
+# Escape delimiters in search terms before they become indistinguishable
+# from those in the template. Leave ordinary text readable in the link list.
+_VALUE_ESCAPES = str.maketrans({"%": "%25", "#": "%23", "&": "%26"})
+
+
 class ModelRowGenerator:
     """
     A utility class to generate formatted rows for the WebSearch Gramplet's ListStore model.
@@ -507,7 +512,9 @@ class ModelRowGenerator:
 
         def replacer(match):
             key = match.group(1)
-            return str(data.get(key, f"%({key})s"))
+            if key not in data:
+                return match.group(0)
+            return str(data[key]).translate(_VALUE_ESCAPES)
 
         try:
             pattern = re.compile(r"%\(([a-zA-Z0-9_.-]+)\)s")
