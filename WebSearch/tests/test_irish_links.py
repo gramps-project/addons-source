@@ -25,6 +25,11 @@ import unittest
 from unittest.mock import Mock, patch
 from urllib.parse import parse_qs, quote, urlsplit
 
+try:
+    import gi
+except ImportError as err:
+    raise unittest.SkipTest("PyGObject not available: %s" % err)
+
 ADDON_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 if ADDON_DIR not in sys.path:
     sys.path.insert(0, ADDON_DIR)
@@ -74,13 +79,27 @@ class TestIrishLinks(unittest.TestCase):
         person.get_primary_name().add_surname(surname)
         values, _ = builder.get_person_data(person)
         self.assertEqual(values["surname"], "O’ Brien")
-        self.assertEqual(values["irish_surname"], "O'Brien")
+        self.assertEqual(values["surname_joined"], "O'Brien")
         url = self.link("People", "1911 census of Ireland", **values)
         self.assertEqual(parse_qs(url.fragment)["surname__icontains"], ["O'Brien"])
-        surname.set_prefix("Ní")
-        surname.set_surname("Bhriain")
-        values, _ = builder.get_person_data(person)
-        self.assertEqual(values["irish_surname"], "Ní Bhriain")
+
+    def test_surname_joined_only_removes_spaces_after_apostrophes(self):
+        builder = EntityDataBuilder(DbState(), Mock())
+        for prefix, name, expected in (
+            ("D’", "Angelo", "D'Angelo"),
+            ("L'", "Huillier", "L'Huillier"),
+            ("Ní", "Bhriain", "Ní Bhriain"),
+            ("van der", "Berg", "van der Berg"),
+        ):
+            with self.subTest(prefix=prefix):
+                person = Person()
+                surname = Surname()
+                surname.set_prefix(prefix)
+                surname.set_surname(name)
+                person.get_primary_name().add_surname(surname)
+                values, _ = builder.get_person_data(person)
+                self.assertEqual(values["surname"], f"{prefix} {name}")
+                self.assertEqual(values["surname_joined"], expected)
 
     def test_short_urls_hide_fragment_search_terms(self):
         formatter = UrlFormatter(Mock())
@@ -93,7 +112,7 @@ class TestIrishLinks(unittest.TestCase):
             with self.subTest(year=year):
                 title = year + " census of Ireland"
                 surname = "O'Brien & Ní #1"
-                url = self.link("People", title, irish_surname=surname, given="Áine")
+                url = self.link("People", title, surname_joined=surname, given="Áine")
                 self.assertEqual(url.hostname, "nationalarchives.ie")
                 self.assertFalse(url.query)
                 params = parse_qs(url.fragment)
@@ -113,7 +132,7 @@ class TestIrishLinks(unittest.TestCase):
 
     def test_query_values(self):
         title = "Griffith's Valuation"
-        person = self.link("People", title, irish_surname="O'Neill", given="Seán")
+        person = self.link("People", title, surname_joined="O'Neill", given="Seán")
         self.assertEqual(
             parse_qs(person.query), {"surname": ["O'Neill"], "firstname": ["Seán"]}
         )
