@@ -86,7 +86,7 @@ class PersonDataKeys(Enum):
     GIVEN = "given"
     MIDDLE = "middle"
     SURNAME = "surname"
-    IRISH_SURNAME = "irish_surname"
+    SURNAME_JOINED = "surname_joined"
     BIRTH_YEAR = "birth_year"
     BIRTH_YEAR_FROM = "birth_year_from"
     BIRTH_YEAR_TO = "birth_year_to"
