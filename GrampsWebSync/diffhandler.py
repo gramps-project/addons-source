@@ -28,6 +28,7 @@ from datetime import datetime
 
 from gramps.gen.db import DbTxn
 from gramps.gen.db.base import DbReadBase
+from gramps.gen.lib import Person
 from gramps.gen.merge.diff import diff_dbs
 from gramps.gen.user import User
 
@@ -283,33 +284,33 @@ class WebApiSyncDiffHandler:
             assert method  # for type checker
             method(handle, trans2)
         elif typ == A_ADD_LOC:
-            method = self.db1.method("add_%s", obj_type)
-            assert method  # for type checker
-            method(obj2, trans1)
+            self._write("add", self.db1, obj_type, obj2, trans1)
         elif typ == A_ADD_REM:
-            method = self.db2.method("add_%s", obj_type)
-            assert method  # for type checker
-            method(obj1, trans2)
+            self._write("add", self.db2, obj_type, obj1, trans2)
         elif typ == A_UPD_LOC:
-            method = self.db1.method("commit_%s", obj_type)
-            assert method  # for type checker
-            method(obj2, trans1)
+            self._write("commit", self.db1, obj_type, obj2, trans1)
         elif typ == A_UPD_REM:
-            method = self.db2.method("commit_%s", obj_type)
-            assert method  # for type checker
-            method(obj1, trans2)
+            self._write("commit", self.db2, obj_type, obj1, trans2)
         elif typ == A_MRG_REM:
             assert obj1 and obj2  # for type checker
             obj_merged = deepcopy(obj2)
             obj1_nogid = deepcopy(obj1)
             obj1_nogid.gramps_id = None
             obj_merged.merge(obj1_nogid)
-            method = self.db1.method("commit_%s", obj_type)
-            assert method  # for type checker
-            method(obj_merged, trans1)
-            method = self.db2.method("commit_%s", obj_type)
-            assert method  # for type checker
-            method(obj_merged, trans2)
+            self._write("commit", self.db1, obj_type, obj_merged, trans1)
+            self._write("commit", self.db2, obj_type, obj_merged, trans2)
+
+    @staticmethod
+    def _write(
+        verb: str, db: DbReadBase, obj_type: str, obj: GrampsObject, trans: DbTxn
+    ) -> None:
+        """Write an object to ``db``, keeping the data that belongs to ``db`` alone.
+
+        :param verb: ``"add"`` or ``"commit"``.
+        """
+        method = db.method(f"{verb}_%s", obj_type)
+        assert method  # for type checker
+        method(keep_familysearch_sync(db, obj), trans)
 
     def commit_actions(self, actions: Actions, trans1: DbTxn, trans2: DbTxn) -> None:
         """Commit several actions into local and remote transaction objects."""
@@ -388,6 +389,29 @@ class WebApiSyncDiffHandler:
             candidate = find_next()
             if taken[candidate] == 0:
                 return candidate
+
+
+def keep_familysearch_sync(db: DbReadBase, obj: GrampsObject) -> GrampsObject:
+    """Return ``obj`` with the FamilySearch sync status that ``db`` holds for it.
+
+    The status belongs to one tree and is never synced. A person that is new to
+    ``db`` gets an empty one.
+
+    :param db: The database ``obj`` is about to be written to.
+    :param obj: The object to write. It is not modified.
+    :returns: A copy for a person, ``obj`` itself for any other type.
+    """
+    if not isinstance(obj, Person):
+        return obj
+    if db.has_person_handle(obj.handle):
+        current = db.get_person_from_handle(obj.handle)
+    else:
+        current = Person()
+    result = deepcopy(obj)
+    # read from db now: a FamilySearch refresh leaves the change time alone, so
+    # the check for local edits made during the review does not notice it
+    result.familysearch_sync = current.familysearch_sync
+    return result
 
 
 def changes_to_actions(changes, sync_mode: int) -> Actions:

@@ -287,6 +287,15 @@ class FieldDifferencesTest(unittest.TestCase):
             field_differences(note("a", change=1), note("a", change=2)), []
         )
 
+    def test_the_familysearch_status_is_not_shown(self) -> None:
+        """It is never synced, so only the other differences matter."""
+        local, remote = person("I0001"), person("I0002")
+        local.set_familysearch_sync({"fsid": "ABCD-EFG"})
+        self.assertEqual(
+            field_differences(local, remote),
+            [FieldDifference("gramps_id", '"I0001"', '"I0002"')],
+        )
+
     def test_a_differing_id_is_named(self) -> None:
         self.assertEqual(
             field_differences(note("a", "N0850"), note("a", "N00850")),
