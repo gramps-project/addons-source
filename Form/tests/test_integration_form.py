@@ -258,6 +258,35 @@ class TestEmptyFormsValidation(FormLoaderTestCase):
         self.assertEqual(list(instance.get_form_ids()), [])
 
 
+class TestGriffithValuation(FormLoaderTestCase):
+    def test_printed_valuation(self) -> None:
+        """One property event holds the printed entry and its linked occupiers."""
+        from gramps.gen.lib import EventType
+
+        code = "IEGriffith"
+        self.assertEqual(
+            self.form.get_form_type(code), EventType(EventType.PROPERTY).xml_str()
+        )
+        self.assertIsNone(self.form.get_form_date(code))
+        headings = [
+            "Civil parish",
+            "Map reference",
+            "Townlands and occupiers as printed",
+            "Immediate lessor",
+            "Description of tenement",
+            "Area (acres, roods, perches)",
+            "Annual valuation of land",
+            "Annual valuation of buildings",
+            "Total annual valuation",
+        ]
+        self.assertEqual(
+            self.form.get_form_headings(code), [self.form._(h) for h in headings]
+        )
+        self.assertEqual(self.form.get_section_type(code, "Primary"), "multi")
+        columns = self.form.get_section_columns(code, "Primary")
+        self.assertEqual([name for name, _, _ in columns], [self.form._("Name")])
+
+
 # ---------------------------------------------------------------------------
 # Shipped files load cleanly
 # ---------------------------------------------------------------------------

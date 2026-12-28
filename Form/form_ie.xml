@@ -380,4 +380,41 @@
             </column>
         </section>
     </form>
+    <form id='IEGriffith' type='Property' title='Griffith&apos;s Valuation of Ireland (printed page)'>
+        <!-- One holding per event. Preserve the printed entry even when
+             it says "Unoccupied" or only some occupiers can be linked. -->
+        <heading>
+            <_attribute>Civil parish</_attribute>
+        </heading>
+        <heading>
+            <_attribute>Map reference</_attribute>
+        </heading>
+        <heading>
+            <_attribute>Townlands and occupiers as printed</_attribute>
+        </heading>
+        <heading>
+            <_attribute>Immediate lessor</_attribute>
+        </heading>
+        <heading>
+            <_attribute>Description of tenement</_attribute>
+        </heading>
+        <heading>
+            <_attribute>Area (acres, roods, perches)</_attribute>
+        </heading>
+        <heading>
+            <_attribute>Annual valuation of land</_attribute>
+        </heading>
+        <heading>
+            <_attribute>Annual valuation of buildings</_attribute>
+        </heading>
+        <heading>
+            <_attribute>Total annual valuation</_attribute>
+        </heading>
+        <section role='Primary' type='multi' title='Occupiers'>
+            <column>
+                <_attribute>Name</_attribute>
+                <_longname>Occupier as printed in the valuation</_longname>
+            </column>
+        </section>
+    </form>
 </forms>
