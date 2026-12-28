@@ -281,14 +281,15 @@ class TestShippedFilesLoadCleanly(FormLoaderTestCase):
             "no forms loaded from built-in definition files",
         )
 
-    def test_irish_1911_age_and_sex(self) -> None:
-        """Form A uses separate male and female age columns for each person."""
+    def test_irish_1911_age_columns(self) -> None:
+        """Keep the original Age key and follow the column order on Form A."""
         columns = self.form.get_section_columns("IE1911", "Primary")
         names = [name for name, _, _ in columns]
         translate = self.form._
-        age = names.index(translate("Age"))
-        self.assertEqual(names[age + 1], translate("Sex"))
-        self.assertEqual(names.count(translate("Sex")), 1)
+        start = names.index(translate("Education")) + 1
+        end = names.index(translate("Occupation"))
+        self.assertEqual(names[start:end], [translate("Age"), translate("Age (female)")])
+        self.assertNotIn(translate("Sex"), names)
 
 
 if __name__ == "__main__":

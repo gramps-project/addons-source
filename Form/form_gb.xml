@@ -1910,11 +1910,12 @@
             <column>
                 <_attribute>Age</_attribute>
                 <size>4</size>
+                <_longname>Copy the age from column 6 (males) on Form A. Older entries may contain ages from either column.</_longname>
             </column>
             <column>
-                <_attribute>Sex</_attribute>
+                <_attribute>Age (female)</_attribute>
                 <size>4</size>
-                <_longname>Sex as recorded by the age column on Form A (6 for males, 7 for females)</_longname>
+                <_longname>Copy the age from column 7 (females) on Form A.</_longname>
             </column>
             <column>
                 <_attribute>Occupation</_attribute>
