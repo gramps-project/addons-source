@@ -83,15 +83,15 @@ SYNC_MODES = (MODE_BIDIRECTIONAL, MODE_RESET_TO_LOCAL, MODE_RESET_TO_REMOTE)
 DESTRUCTIVE_MODES = frozenset({MODE_RESET_TO_LOCAL, MODE_RESET_TO_REMOTE})
 
 #: The Gramps Web API major version this branch of the addon speaks. Each
-#: Gramps release line pairs with one: Gramps 6.0, which this branch targets,
-#: pairs with Gramps Web API 3. A server on a later major therefore needs a
+#: Gramps release line pairs with one: Gramps 6.1, which this branch targets,
+#: pairs with Gramps Web API 4. A server on a later major therefore needs a
 #: later *Gramps*, not a later addon -- which is why the two version errors
 #: give opposite advice.
 #:
 #: Stated rather than derived from the minimum below: "the only major we speak
 #: is whichever the minimum happens to name" is an assumption that would hold
 #: silently until it did not.
-API_MAJOR = 3
+API_MAJOR = 4
 
 #: Oldest Gramps Web API this addon will sync against, as ``(major, minor)``.
 #: Checked at connect time so that an unsupported server says so, instead of
