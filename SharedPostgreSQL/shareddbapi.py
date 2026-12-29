@@ -74,6 +74,28 @@ from gramps.gen.const import GRAMPS_LOCALE as glocale
 LOG = logging.getLogger(".shareddbapi")
 _LOG = logging.getLogger(DBLOGNAME)
 
+# Fixed, table-size-independent autovacuum analyze settings applied to each
+# per-tree table at schema creation -- see _create_schema(). These are
+# per-table storage parameters, so once set they take precedence over any
+# autovacuum_analyze_scale_factor / autovacuum_analyze_threshold configured
+# server-wide in postgresql.conf for these 14 tables; an operator tuning
+# autovacuum globally will see no effect here unless they also change (or
+# reset, with "ALTER TABLE <table> RESET (...)") these table-level settings.
+#
+# They are applied only when a brand-new shared database's schema is first
+# created. To apply the same values to an existing deployment, run for each
+# of the 14 per-tree tables listed in the loop below:
+#
+#   ALTER TABLE <table> SET (
+#       autovacuum_analyze_scale_factor = 0,
+#       autovacuum_analyze_threshold = 1000
+#   );
+SHARED_TABLE_ANALYZE_SCALE_FACTOR = 0
+SHARED_TABLE_ANALYZE_THRESHOLD = 1000
+
+# How many handles _get_raw_data_many() reads with one query.
+RAW_DATA_BATCH_SIZE = 500
+
 
 class SharedDBAPI(DbGeneric):
     """
@@ -205,138 +227,132 @@ class SharedDBAPI(DbGeneric):
             "uuid VARCHAR(50) UNIQUE NOT NULL"
             ")"
         )
-        self.dbapi.execute(
-            "CREATE TABLE person "
-            "("
-            "treeid INTEGER NOT NULL, "
-            "handle VARCHAR(50) NOT NULL, "
-            "PRIMARY KEY (treeid, handle), "
-            "given_name TEXT, "
-            "surname TEXT, "
-            f"{col_data}"
-            ")"
-        )
-        self.dbapi.execute(
-            "CREATE TABLE family "
-            "("
-            "treeid INTEGER NOT NULL, "
-            "handle VARCHAR(50) NOT NULL, "
-            "PRIMARY KEY (treeid, handle), "
-            f"{col_data}"
-            ")"
-        )
-        self.dbapi.execute(
-            "CREATE TABLE source "
-            "("
-            "treeid INTEGER NOT NULL, "
-            "handle VARCHAR(50) NOT NULL, "
-            "PRIMARY KEY (treeid, handle), "
-            f"{col_data}"
-            ")"
-        )
-        self.dbapi.execute(
-            "CREATE TABLE citation "
-            "("
-            "treeid INTEGER NOT NULL, "
-            "handle VARCHAR(50) NOT NULL, "
-            "PRIMARY KEY (treeid, handle), "
-            f"{col_data}"
-            ")"
-        )
-        self.dbapi.execute(
-            "CREATE TABLE event "
-            "("
-            "treeid INTEGER NOT NULL, "
-            "handle VARCHAR(50) NOT NULL, "
-            "PRIMARY KEY (treeid, handle), "
-            f"{col_data}"
-            ")"
-        )
-        self.dbapi.execute(
-            "CREATE TABLE media "
-            "("
-            "treeid INTEGER NOT NULL, "
-            "handle VARCHAR(50) NOT NULL, "
-            "PRIMARY KEY (treeid, handle), "
-            f"{col_data}"
-            ")"
-        )
-        self.dbapi.execute(
-            "CREATE TABLE place "
-            "("
-            "treeid INTEGER NOT NULL, "
-            "handle VARCHAR(50) NOT NULL, "
-            "PRIMARY KEY (treeid, handle), "
-            "enclosed_by VARCHAR(50), "
-            f"{col_data}"
-            ")"
-        )
-        self.dbapi.execute(
-            "CREATE TABLE repository "
-            "("
-            "treeid INTEGER NOT NULL, "
-            "handle VARCHAR(50) NOT NULL, "
-            "PRIMARY KEY (treeid, handle), "
-            f"{col_data}"
-            ")"
-        )
-        self.dbapi.execute(
-            "CREATE TABLE note "
-            "("
-            "treeid INTEGER NOT NULL, "
-            "handle VARCHAR(50) NOT NULL, "
-            "PRIMARY KEY (treeid, handle), "
-            f"{col_data}"
-            ")"
-        )
-        self.dbapi.execute(
-            "CREATE TABLE tag "
-            "("
-            "treeid INTEGER NOT NULL, "
-            "handle VARCHAR(50) NOT NULL, "
-            "PRIMARY KEY (treeid, handle), "
-            f"{col_data}"
-            ")"
-        )
-        # Secondary:
-        self.dbapi.execute(
-            "CREATE TABLE reference "
-            "("
-            "treeid INTEGER, "
-            "obj_handle VARCHAR(50), "
-            "obj_class TEXT, "
-            "ref_handle VARCHAR(50), "
-            "ref_class TEXT"
-            ")"
-        )
-        self.dbapi.execute(
-            "CREATE TABLE name_group "
-            "("
-            "treeid INTEGER NOT NULL, "
-            "name VARCHAR(50) NOT NULL, "
-            "PRIMARY KEY (treeid, name), "
-            "grouping TEXT"
-            ")"
-        )
-        self.dbapi.execute(
-            "CREATE TABLE metadata "
-            "("
-            "treeid INTEGER NOT NULL, "
-            "setting VARCHAR(50) NOT NULL, "
-            "PRIMARY KEY (treeid, setting), "
-            f"{meta_col_data}"
-            ")"
-        )
-        self.dbapi.execute(
-            "CREATE TABLE gender_stats "
-            "("
-            "treeid INTEGER NOT NULL, "
-            "given_name TEXT, "
-            "female INTEGER, "
-            "male INTEGER, "
-            "unknown INTEGER"
-            ")"
-        )
+
+        # Column definitions for every table whose rows are shared across
+        # all trees (as opposed to "trees" itself, which holds one row per
+        # tree, not per-tree rows, so none of this applies to it). This
+        # dict is the single source of truth for which tables get created
+        # below and, via its keys, which tables get the fixed autovacuum
+        # analyze threshold applied further down -- see
+        # SHARED_TABLE_ANALYZE_* at the top of this module.
+        per_tree_table_schema = {
+            "person": (
+                "treeid INTEGER NOT NULL, "
+                "handle VARCHAR(50) NOT NULL, "
+                "PRIMARY KEY (treeid, handle), "
+                "given_name TEXT, "
+                "surname TEXT, "
+                f"{col_data}"
+            ),
+            "family": (
+                "treeid INTEGER NOT NULL, "
+                "handle VARCHAR(50) NOT NULL, "
+                "PRIMARY KEY (treeid, handle), "
+                f"{col_data}"
+            ),
+            "source": (
+                "treeid INTEGER NOT NULL, "
+                "handle VARCHAR(50) NOT NULL, "
+                "PRIMARY KEY (treeid, handle), "
+                f"{col_data}"
+            ),
+            "citation": (
+                "treeid INTEGER NOT NULL, "
+                "handle VARCHAR(50) NOT NULL, "
+                "PRIMARY KEY (treeid, handle), "
+                f"{col_data}"
+            ),
+            "event": (
+                "treeid INTEGER NOT NULL, "
+                "handle VARCHAR(50) NOT NULL, "
+                "PRIMARY KEY (treeid, handle), "
+                f"{col_data}"
+            ),
+            "media": (
+                "treeid INTEGER NOT NULL, "
+                "handle VARCHAR(50) NOT NULL, "
+                "PRIMARY KEY (treeid, handle), "
+                f"{col_data}"
+            ),
+            "place": (
+                "treeid INTEGER NOT NULL, "
+                "handle VARCHAR(50) NOT NULL, "
+                "PRIMARY KEY (treeid, handle), "
+                "enclosed_by VARCHAR(50), "
+                f"{col_data}"
+            ),
+            "repository": (
+                "treeid INTEGER NOT NULL, "
+                "handle VARCHAR(50) NOT NULL, "
+                "PRIMARY KEY (treeid, handle), "
+                f"{col_data}"
+            ),
+            "note": (
+                "treeid INTEGER NOT NULL, "
+                "handle VARCHAR(50) NOT NULL, "
+                "PRIMARY KEY (treeid, handle), "
+                f"{col_data}"
+            ),
+            "tag": (
+                "treeid INTEGER NOT NULL, "
+                "handle VARCHAR(50) NOT NULL, "
+                "PRIMARY KEY (treeid, handle), "
+                f"{col_data}"
+            ),
+            # Secondary:
+            "reference": (
+                "treeid INTEGER, "
+                "obj_handle VARCHAR(50), "
+                "obj_class TEXT, "
+                "ref_handle VARCHAR(50), "
+                "ref_class TEXT"
+            ),
+            "name_group": (
+                "treeid INTEGER NOT NULL, "
+                "name VARCHAR(50) NOT NULL, "
+                "PRIMARY KEY (treeid, name), "
+                "grouping TEXT"
+            ),
+            "metadata": (
+                "treeid INTEGER NOT NULL, "
+                "setting VARCHAR(50) NOT NULL, "
+                "PRIMARY KEY (treeid, setting), "
+                f"{meta_col_data}"
+            ),
+            "gender_stats": (
+                "treeid INTEGER NOT NULL, "
+                "given_name TEXT, "
+                "female INTEGER, "
+                "male INTEGER, "
+                "unknown INTEGER"
+            ),
+        }
+
+        for table, columns in per_tree_table_schema.items():
+            self.dbapi.execute(f"CREATE TABLE {table} ({columns})")
+
+        # Every one of these tables holds all trees' rows together, so
+        # autovacuum's default analyze threshold -- a fixed count plus a
+        # fraction of the *whole* table's row count -- is sized against all
+        # trees combined. A single tree's import or edit burst can leave
+        # the planner's statistics for that tree stale until enough
+        # unrelated activity elsewhere pushes the combined table past that
+        # threshold, which can make it pick a badly wrong plan (e.g. a
+        # secondary index instead of the primary key) for that tree's rows.
+        # A fixed, table-size-independent threshold lets autovacuum notice
+        # and re-analyze after any one tree's typical-sized batch of
+        # changes, regardless of how large the shared table has grown.
+        for table in per_tree_table_schema:
+            self.dbapi.execute(
+                f"ALTER TABLE {table} SET ("
+                f"autovacuum_analyze_scale_factor = {SHARED_TABLE_ANALYZE_SCALE_FACTOR}, "
+                f"autovacuum_analyze_threshold = {SHARED_TABLE_ANALYZE_THRESHOLD}"
+                ")"
+            )
+
+        # Exposed for tests: the definitive list of per-tree tables, as
+        # actually used above, rather than a second hardcoded copy.
+        self._per_tree_tables = tuple(per_tree_table_schema)
 
         self._create_secondary_columns()
 
@@ -1283,6 +1299,27 @@ class SharedDBAPI(DbGeneric):
         row = self.dbapi.fetchone()
         if row:
             return self.serializer.string_to_data(row[0])
+
+    def _get_raw_data_many(self, obj_key, handles):
+        """
+        Yield (handle, raw data) for the objects of this tree with the given
+        handles, leaving out handles that are not found. Reads up to
+        RAW_DATA_BATCH_SIZE objects per query.
+        """
+        table = KEY_TO_NAME_MAP[obj_key]
+        handles = list(dict.fromkeys(handles))
+        for start in range(0, len(handles), RAW_DATA_BATCH_SIZE):
+            batch = handles[start : start + RAW_DATA_BATCH_SIZE]
+            marks = ", ".join("?" * len(batch))
+            self.dbapi.execute(
+                f"SELECT handle, {self.serializer.data_field} FROM {table} "
+                f"WHERE handle IN ({marks}) AND treeid = ?",
+                [*batch, self.dbapi.treeid],
+            )
+            # all rows are fetched before yielding, so callers may query
+            # the database in between
+            for handle, data in self.dbapi.fetchall():
+                yield handle, self.serializer.string_to_data(data)
 
     def _get_raw_from_id_data(self, obj_key, gramps_id):
         table = KEY_TO_NAME_MAP[obj_key]
