@@ -501,5 +501,28 @@ class TestExistenceChecks(OpenTestCase):
         self.assertEqual(len(self.schema_checks()), 1)
 
 
+# -------------------------------------------------------------------------
+#
+# TestNameGroupColumn
+#
+# -------------------------------------------------------------------------
+class TestNameGroupColumn(OpenTestCase):
+    """name_group.name takes surnames of any length."""
+
+    def test_column_is_text(self):
+        # SQLite ignores length limits, so check the declared type
+        row = self.server.sqlite.execute(
+            "SELECT type FROM pragma_table_info('name_group') WHERE name = 'name'"
+        ).fetchone()
+        self.assertEqual(row[0], "TEXT")
+
+    def test_long_surname_round_trips(self):
+        surname = "Surname " * 10
+        db = self.open(DBMODE_W)
+        self.addCleanup(db.close)
+        db.set_name_group_mapping(surname, "Group")
+        self.assertEqual(db.get_name_group_mapping(surname), "Group")
+
+
 if __name__ == "__main__":
     unittest.main()

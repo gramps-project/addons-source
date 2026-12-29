@@ -309,11 +309,16 @@ class SharedDBAPI(DbGeneric):
             "ref_class TEXT"
             ")"
         )
+        # Databases created before name_group.name became TEXT have it as VARCHAR(50)
+        # and reject longer surnames. To fix an existing database, run once as the
+        # owner of the table:
+        #
+        #   ALTER TABLE name_group ALTER COLUMN name TYPE TEXT;
         self.dbapi.execute(
             "CREATE TABLE name_group "
             "("
             "treeid INTEGER NOT NULL, "
-            "name VARCHAR(50) NOT NULL, "
+            "name TEXT NOT NULL, "
             "PRIMARY KEY (treeid, name), "
             "grouping TEXT"
             ")"
