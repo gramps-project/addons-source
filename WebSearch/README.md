@@ -902,6 +902,14 @@ Logainm. The 1926 census covers the Irish Free State. The other links open
 collection pages and research guides where you can continue by hand.
 Opening a search sends the selected name or place to the site in the URL.
 
+Enable `pl-links.csv` for Polish records. In **People**, Geneteka has one link
+for each area, because the site cannot search the whole country at once. Hide
+the areas you don't need: right-click the link and choose **Hide link for all
+items**. BaSIA and the Poznan Project open with the surname filled in, and you
+press search there. In **Places**, the links look for parishes, archives, old
+descriptions and pictures of the selected place. Links without a name or place
+in the URL open a search page where you type it by hand.
+
 ## 2.7. AI Usage
 ![Settings](assets/img/ai.png)
 
