@@ -3159,6 +3159,22 @@ class CrispWebReport(NavWebReport):
         self._crisp_site_banner = None
         self._crisp_site_badge = None
 
+    def pgrs_title(self, the_lang):
+        """
+        Returns the title of the progress dialog for the report in the
+        given language, naming the site report and the language when the
+        report states one.
+        """
+        if the_lang:
+            languages = glocale.get_language_dict()
+            lang = "???"
+            for language in languages:
+                if languages[language] == the_lang:
+                    lang = language
+                    break
+            return _("Crisp Website Report for the %s language") % lang
+        return _("Crisp Website Report")
+
     def _crisp_has_contact_content(self):
         """
         Returns whether the Contact tab states a value for the contact

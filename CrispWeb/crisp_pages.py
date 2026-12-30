@@ -634,7 +634,9 @@ class CrispUpdatesPage(CrispBasePage, UpdatesPage):
             return self.new_person_link(r_handle)
         if r_handle not in self.report.bkref_dict[Family]:
             return None
-        family = self.r_db.get_family_from_handle(r_handle)
+        family = self._updates_safe_get(
+            self.r_db.get_family_from_handle, r_handle
+        )
         if family is None:
             return None
         return self.family_link(
@@ -964,7 +966,7 @@ class CrispUpdatesPage(CrispBasePage, UpdatesPage):
             return None
         if getter is None:
             return builder(r_handle, None)
-        obj = getter(r_handle)
+        obj = self._updates_safe_get(getter, r_handle)
         if obj is None:
             return None
         return builder(r_handle, obj)
@@ -1146,7 +1148,7 @@ class CrispCalendarPage(CrispRecordMixin, CrispBasePage, CalendarPage):
 
         total = len(self.report.obj_dict[Person]) + 1
         with self.r_user.progress(
-            _("Web Calendar Report"),
+            self.report.pgrs_title(self.the_lang),
             _("Reading database..."),
             total,
         ) as step:
@@ -2032,7 +2034,7 @@ class CrispMediaPages(CrispRecordMixin, CrispBasePage, MediaPages):
                 media_count = len(self.report.obj_dict[Media])
             message = self._("Creating list of media pages")
             with self.r_user.progress(
-                self._("Crisp Web Site"),
+                self.report.pgrs_title(the_lang),
                 message,
                 media_count + 1,
             ) as step:

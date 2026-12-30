@@ -39,6 +39,7 @@ from gramps.gen.const import GRAMPS_LOCALE as glocale
 from gramps.gen.datehandler import parser as _dp
 from gramps.gen.display.name import displayer as _nd
 from gramps.gen.display.place import displayer as _pd
+from gramps.gen.errors import HandleError
 from gramps.gen.lib import (
     ChildRefType,
     Citation,
@@ -8587,7 +8588,10 @@ class CrispRecordMixin:
         for _dummy_class, handle in self.r_db.find_backlink_handles(
             place.get_handle(), include_classes=["Event"]
         ):
-            event = self.r_db.get_event_from_handle(handle)
+            try:
+                event = self.r_db.get_event_from_handle(handle)
+            except HandleError:
+                continue
             if event is None:
                 continue
             if self._crisp_event_hidden(event):
@@ -9359,7 +9363,10 @@ class CrispRecordMixin:
         ):
             if handle == place.get_handle():
                 continue
-            child = self.r_db.get_place_from_handle(handle)
+            try:
+                child = self.r_db.get_place_from_handle(handle)
+            except HandleError:
+                continue
             if child is None:
                 continue
             name = self._crisp_place_short_name(child)
