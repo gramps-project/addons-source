@@ -26,8 +26,8 @@ register(
     description=_(
         "Find townlands matching the selected place in a local Townlands.ie file."
     ),
-    version="1.0.0",
-    gramps_target_version="6.0",
+    version = '1.0.1',
+    gramps_target_version="6.1",
     status=STABLE,
     fname="IrishTownlands.py",
     authors=["Omar Sarhan"],
