@@ -449,36 +449,6 @@ class PrerequisitesCheckerGramplet(Gramplet):
         # End check
         self.append_text(result)
 
-        import orjson
-
-        MIN_ORJSON_VERSION = (3, 8, 5)
-        min_str = verstr(MIN_ORJSON_VERSION)
-
-        # version to check against
-        # Gramps running version of orjson
-        orjson_str = orjson.__version__
-        orjson_ver = vertup(orjson_str)
-        check1 = " • orjson "
-
-        if not orjson_ver >= MIN_ORJSON_VERSION:
-            # print("Failed")
-            messagefailed1 = _(" (Requires version ")
-            messagefailed3 = _(" or greater installed.)\n")
-
-            messagefailed = messagefailed1 + min_str + messagefailed3
-
-            result = check1 + orjson_str + messagefailed
-        else:
-            # print("Success")
-            messagesuccess1 = _(" (Passed: version ")
-            messagesuccess3 = _(" or greater installed.)\n")
-
-            messagesuccess = messagesuccess1 + min_str + messagesuccess3
-
-            result = check1 + orjson_str + messagesuccess
-        # End check
-        self.append_text(result)
-
     def check2_gtk(self):
         """Check GTK+ version
 
