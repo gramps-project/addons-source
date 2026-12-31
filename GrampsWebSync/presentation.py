@@ -627,12 +627,15 @@ class FieldDifference:
 
 _MISSING = object()
 
+#: Fields that are not synced, so a difference in them is not shown.
+_NOT_SYNCED = frozenset({"change", "familysearch_sync"})
+
 
 def field_differences(obj1, obj2) -> list[FieldDifference]:
     """Return the fields in which two versions of an object differ.
 
-    Compares what the sync compares: change times are skipped, and dates
-    that :func:`~gramps.gen.merge.diff.diff_dates` deems equal are too.
+    Change times and the FamilySearch sync status are skipped, and so are dates
+    that :func:`~gramps.gen.merge.diff.diff_dates` deems equal.
     A list item only one side has is reported on its own.
     """
     found: list[FieldDifference] = []
@@ -646,7 +649,7 @@ def _walk(path: str, value1, value2, found: list[FieldDifference]) -> None:
         return
     if isinstance(value1, dict) and isinstance(value2, dict):
         for key in list(value1) + [key for key in value2 if key not in value1]:
-            if key == "change":
+            if key in _NOT_SYNCED:
                 continue
             child1 = value1.get(key, _MISSING)
             child2 = value2.get(key, _MISSING)
