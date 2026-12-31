@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: gramps51\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-29 18:39-0800\n"
-"PO-Revision-Date: 2026-12-19 08:08+0000\n"
+"PO-Revision-Date: 2026-12-30 06:47+0000\n"
 "Last-Translator: Pedro Albuquerque "
 "<pedroalbuquerque@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Portuguese (Portugal) <https://hosted.weblate.org/projects/"
@@ -16091,50 +16091,40 @@ msgid "Created by the GOQL Filter gramplet on {today}"
 msgstr "Criado pelo gramplet GOQL Filter a {today}"
 
 #: GOQLFilter/goql_completion_popup.py:408
-#, fuzzy
-#| msgid "Open list"
 msgid "list"
-msgstr "Abrir lista"
+msgstr "lista"
 
 #: GOQLFilter/goql_completion_popup.py:408
-#, fuzzy
-#| msgid "Context"
 msgid "text"
-msgstr "Contexto"
+msgstr "texto"
 
 #: GOQLFilter/goql_completion_popup.py:410
 msgid "first item"
-msgstr ""
+msgstr "primeiro item"
 
 #: GOQLFilter/goql_completion_popup.py:417
 msgid "keyword"
-msgstr ""
+msgstr "palavra-chave"
 
 #: GOQLFilter/goql_completion_popup.py:418
-#, fuzzy
-#| msgid "Section"
 msgid "function"
-msgstr "Secção"
+msgstr "função"
 
 #: GOQLFilter/goql_completion_popup.py:419
-#, fuzzy
-#| msgid "Enumerator"
 msgid "operator"
-msgstr "Recenseador"
+msgstr "operador"
 
 #: GOQLFilter/goql_completion_popup.py:420
 msgid "constants"
-msgstr ""
+msgstr "constantes"
 
 #: GOQLFilter/goql_completion_popup.py:421
 msgid "value"
-msgstr ""
+msgstr "valor"
 
 #: GOQLFilter/goql_completion_popup.py:422
-#, fuzzy
-#| msgid "*Available"
 msgid "variable"
-msgstr "*Disponível"
+msgstr "variável"
 
 #: GOQLFilter/whereexprrule.gpr.py:30 GOQLFilter/whereexprrule.py:261
 msgid "People matching the <GOQL expression>"
@@ -17068,11 +17058,6 @@ msgstr ""
 "as duas árvores a partir do início."
 
 #: GrampsWebSync/grampswebsync.py:400
-#, fuzzy
-#| msgid ""
-#| "The address, user name and password stored for this server will be "
-#| "removed, along with the record of when this family tree last synchronized "
-#| "with it. The next synchronization will compare the two trees from scratch."
 msgid ""
 "The address and user name stored for this server will be removed, along with "
 "the record of when this family tree last synchronized with it. The next "
@@ -17081,10 +17066,13 @@ msgid ""
 "This computer stays signed in to Gramps Web until you remove it there, under "
 "Settings, Access tokens, Desktop sync."
 msgstr ""
-"O endereço, o utilizador e a senha gravados para este servidor serão "
-"eliminados, juntamente com o registo da última vez que esta árvore "
-"genealógica foi sincronizada com o mesmo. A próxima sincronização comparará "
-"as duas árvores a partir do início."
+"O endereço e o utilizador gravados para este servidor serão eliminados, "
+"juntamente com o registo da última vez que esta árvore genealógica foi "
+"sincronizada. A próxima sincronização comparará as duas árvores a partir do "
+"início.\n"
+"\n"
+"Este computador permanece em sessão no Gramps Web até que o remova lá, em "
+"Definições, Símbolos de acesso, Sincronização com o PC."
 
 #: GrampsWebSync/grampswebsync.py:408
 msgid "Forget this server?"
@@ -17119,10 +17107,8 @@ msgid "Password:"
 msgstr "Senha:"
 
 #: GrampsWebSync/grampswebsync.py:701
-#, fuzzy
-#| msgid "Signed"
 msgid "Stay signed in"
-msgstr "Assinado"
+msgstr "Manter a sessão"
 
 #: GrampsWebSync/grampswebsync.py:715
 msgid "Forget this server"
@@ -17168,11 +17154,8 @@ msgstr ""
 "de importação."
 
 #: GrampsWebSync/grampswebsync.py:822
-#, fuzzy
-#| msgid "Will change on this computer (%s object)"
-#| msgid_plural "Will change on this computer (%s objects)"
 msgid "Saved on this computer"
-msgstr "Vai mudar neste computador (%s objecto)"
+msgstr "Gravada neste computador"
 
 #: GrampsWebSync/grampswebsync.py:842 HistContext/HistContext.py:360
 #: HistContext/HistContext.py:451 HistContext/HistContext.py:549
@@ -17218,12 +17201,16 @@ msgid ""
 "Couldn't keep you signed in: too many devices. Remove one in Gramps Web "
 "under Settings, Access tokens, Desktop sync."
 msgstr ""
+"Impossível manter a sessão activa: demasiados dispositivos. Remova um no "
+"Gramps Web, em Definições, Símbolos de acesso, Sincronização com o PC."
 
 #: GrampsWebSync/presentation.py:189
 msgid ""
 "Couldn't keep you signed in on this computer, so the password will be asked "
 "for next time. Details are in the log."
 msgstr ""
+"Impossível manter a sessão activa neste computador, pelo que lhe será "
+"solicitada a senha na próxima vez. Os detalhes encontram-se no diário."
 
 #: GrampsWebSync/presentation.py:202
 #, python-format
@@ -17247,12 +17234,12 @@ msgid ""
 "The saved sign-in for this server is no longer valid, for example because it "
 "was revoked in Gramps Web. Please enter your password."
 msgstr ""
+"Os dados de início de sessão gravados para este servidor já não são válidos, "
+"por exemplo, porque foram revogados no Gramps Web. Insira a senha."
 
 #: GrampsWebSync/presentation.py:230
-#, fuzzy
-#| msgid "Access forbidden. Please check username and password."
 msgid "Access forbidden. The account may be disabled."
-msgstr "Acesso proibido. Por favor, verifique o utilizador e a senha."
+msgstr "Acesso proibido. A conta pode estar desactivada."
 
 #: GrampsWebSync/presentation.py:233
 msgid "Authentication failed. Please check your username and password."
@@ -17358,10 +17345,9 @@ msgid "The server could not apply the changes: %s"
 msgstr "O servidor não conseguiu aplicar as alterações: %s"
 
 #: GrampsWebSync/presentation.py:288
-#, fuzzy, python-format
-#| msgid "The server could not apply the changes: %s"
+#, python-format
 msgid "The server could not export the family tree: %s"
-msgstr "O servidor não conseguiu aplicar as alterações: %s"
+msgstr "O servidor não conseguiu exportar a árvore: %s"
 
 #: GrampsWebSync/presentation.py:290
 #, python-format
@@ -17689,7 +17675,7 @@ msgstr ""
 
 #: GrampyScript/GrampyScript.py:823
 msgid "Make Active"
-msgstr ""
+msgstr "Activar"
 
 #: GrampyScript/GrampyScript.py:1405
 msgid "Gram.py Script Edited Data"
@@ -17700,6 +17686,8 @@ msgid ""
 "where= and order= need the Python module gramps_object_query_language (pip "
 "install gramps-object-query-language)."
 msgstr ""
+"where= e order= requerem o módulo Python gramps_object_query_language (pip "
+"install gramps-object-query-language)."
 
 #: GrampyScript/script_descriptions.py:44
 msgid "List All People"
@@ -17718,10 +17706,6 @@ msgid "Filter By Surname"
 msgstr "Filtrar por apelido"
 
 #: GrampyScript/script_descriptions.py:53
-#, fuzzy
-#| msgid ""
-#| "List only the people whose surname matches a given value — a starting "
-#| "point for narrowing any report down by a condition."
 msgid ""
 "List only the people whose surname matches a given value — a starting point "
 "for narrowing any report down by a condition. The condition is a where= "
@@ -17729,7 +17713,9 @@ msgid ""
 "every person."
 msgstr ""
 "Listar só indivíduos cujo apelido corresponda a um dado valor — um ponto de "
-"partida para restringir qualquer relatório com base numa condição."
+"partida para restringir qualquer relatório com base numa condição. A "
+"condição é uma consulta where=, a base de dados identifica os resultados "
+"correspondentes, em vez de ser o script a verificar cada indivíduo."
 
 #: GrampyScript/script_descriptions.py:60 Overview/Overview.gpr.py:45
 msgid "Family Overview"
@@ -17884,10 +17870,8 @@ msgstr ""
 "begin_changes()/end_changes() como uma única transação reversível."
 
 #: GrampyScript/script_descriptions.py:152
-#, fuzzy
-#| msgid "Edit Families"
 msgid "Immediate Families"
-msgstr "Editar famílias"
+msgstr "Famílias próximas"
 
 #: GrampyScript/script_descriptions.py:154
 msgid ""
@@ -17897,6 +17881,11 @@ msgid ""
 "family. Written with db.get_raw_..._data() and get_selected(), so the same "
 "script also runs as a Gramplet in Gramps Connect."
 msgstr ""
+"No painel Famílias: as famílias adjacentes à família activa — as famílias "
+"dos filhos, as outras famílias dos pais e as famílias em que os pais "
+"cresceram. Faça clique direito numa linha e seleccione Tornar activa para "
+"passar para essa família. Escrito com db.get_raw_..._data() e get_selected()"
+", pelo que o mesmo script também funciona como um Gramplet no Gramps Connect."
 
 #: GraphView/avatars.py:60
 msgid "Dark (default)"
@@ -19102,52 +19091,48 @@ msgstr "Importar e unir"
 
 #: IrishTownlands/IrishTownlands.gpr.py:25
 #: IrishTownlands/IrishTownlands.gpr.py:36
-#, fuzzy
-#| msgid "Townland"
 msgid "Irish Townlands"
-msgstr "Concelho"
+msgstr "Townlands irlandeses"
 
 #: IrishTownlands/IrishTownlands.gpr.py:27
 msgid ""
 "Find townlands matching the selected place in a local Townlands.ie file."
 msgstr ""
+"Encontre os townlands que correspondem ao local seleccionado num ficheiro "
+"local do Townlands.ie."
 
 #: IrishTownlands/IrishTownlands.py:60
 msgid "Townlands.ie downloads"
-msgstr ""
+msgstr "Transferências de Townlands.ie"
 
 #: IrishTownlands/IrishTownlands.py:64
 msgid "Choose the townlands no-geom CSV or ZIP"
-msgstr ""
+msgstr "Escolha o ficheiro CSV ou ZIP townlands no-geom"
 
 #: IrishTownlands/IrishTownlands.py:80
-#, fuzzy
-#| msgid "Civil Parish"
 msgid "Civil parish"
 msgstr "Paróquia civil"
 
 #: IrishTownlands/IrishTownlands.py:82
-#, fuzzy
-#| msgid "District Electoral Division"
 msgid "Electoral division"
-msgstr "Divisão eleitoral distrital"
+msgstr "Divisão eleitoral"
 
 #: IrishTownlands/IrishTownlands.py:96
 msgid "© OpenStreetMap contributors"
-msgstr ""
+msgstr "Colaboradores © OpenStreetMap"
 
 #: IrishTownlands/IrishTownlands.py:132
 msgid "Choose the Townlands no-geom CSV or its ZIP from Townlands.ie."
-msgstr ""
+msgstr "Escolha o ficheiro CSV ou ZIP Townlands no-geom no Townlands.ie."
 
 #: IrishTownlands/IrishTownlands.py:136 IrishTownlands/IrishTownlands.py:164
 msgid "Select a place to look up its names."
-msgstr ""
+msgstr "Seleccione um local para consultar os seus nomes."
 
 #: IrishTownlands/IrishTownlands.py:142
 #, python-format
 msgid "Reading townlands… %d"
-msgstr ""
+msgstr "A ler townlands...%d"
 
 #: IrishTownlands/IrishTownlands.py:155
 #, python-format
@@ -19155,16 +19140,23 @@ msgid ""
 "Cannot read the townlands file. Choose a no-geom CSV or ZIP.\n"
 "%s"
 msgstr ""
+"Impossível ler o ficheiro de townlands. Escolha um ficheiro CSV ou ZIP no-"
+"geom.\n"
+"%s"
 
 #: IrishTownlands/IrishTownlands.py:172
 #, python-format
 msgid ""
 "Matches for the selected place: %d. Double-click a row to open Townlands.ie."
 msgstr ""
+"Resultados para o local seleccionado: %d. Faça duplo clique numa linha para "
+"abrir o Townlands.ie."
 
 #: IrishTownlands/IrishTownlands.py:178
 msgid "No townland matched the selected place or its alternative names."
 msgstr ""
+"Nenhum townland corresponde ao local seleccionado ou aos seus nomes "
+"alternativos."
 
 #: JSON/JSON.gpr.py:4
 msgid "JSON Export"
