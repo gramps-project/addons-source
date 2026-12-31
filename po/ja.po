@@ -9,8 +9,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Gramps 3.3.1\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-18 12:10-0800\n"
-"PO-Revision-Date: 2026-11-16 21:09+0000\n"
+"POT-Creation-Date: 2026-12-29 18:39-0800\n"
+"PO-Revision-Date: 2026-12-20 14:51+0000\n"
 "Last-Translator: coolvitto <cool.vitto@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Japanese <https://hosted.weblate.org/projects/gramps-project/"
 "addons/ja/>\n"
@@ -19,7 +19,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=0;\n"
-"X-Generator: Weblate 2026.12.dev0\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 "X-Poedit-Language: Japanese\n"
 "X-Poedit-Country: JAPAN\n"
 "X-Poedit-SourceCharset: utf-8\n"
@@ -1245,6 +1245,7 @@ msgid "Attach a tag on selected places."
 msgstr "選択した場所にタグを添付します。"
 
 #: CheckPlaceTitles/checkplacetitles.glade:177
+#: GOQLFilter/goql_completion_popup.py:416
 msgid "column"
 msgstr "列"
 
@@ -1293,20 +1294,20 @@ msgid "Place titles"
 msgstr "場所のタイトル"
 
 #: CircleTreeView/CircleTreeView.gpr.py:30
-#, fuzzy
-#| msgid "Family Tree file"
 msgid "Circle Tree View"
-msgstr "家系図ファイル"
+msgstr "系図ツリービュー"
 
 #: CircleTreeView/CircleTreeView.gpr.py:33
 msgid ""
 "Descendant tree with circular nodes, spouse infinity mark, auto generation "
 "depth (max 6), SVG/PNG export"
 msgstr ""
+"円形のノードを用いた子孫ツリー、配偶者を示す無限大記号、自動生成の階層深度"
+"（最大6）、SVG/PNG 形式でのエクスポート"
 
 #: CircleTreeView/circletreeview.py:780 CircleTreeView/circletreeview.py:1161
 msgid "Circle Tree"
-msgstr ""
+msgstr "サークルツリー"
 
 #: CircleTreeView/circletreeview.py:821 PDFForms/generatepdfform.py:200
 msgid "Generations:"
@@ -1314,23 +1315,19 @@ msgstr "世代数:"
 
 #: CircleTreeView/circletreeview.py:824
 msgid "Auto (<=6)"
-msgstr ""
+msgstr "自動 (<=6)"
 
 #: CircleTreeView/circletreeview.py:830
 msgid "Unlimited"
-msgstr ""
+msgstr "無制限"
 
 #: CircleTreeView/circletreeview.py:839
-#, fuzzy
-#| msgid "Export"
 msgid "Export PNG"
-msgstr "エクスポート"
+msgstr "PNG のエクスポート"
 
 #: CircleTreeView/circletreeview.py:842
-#, fuzzy
-#| msgid "Export"
 msgid "Export SVG"
-msgstr "エクスポート"
+msgstr "SVG のエクスポート"
 
 #: CircleTreeView/circletreeview.py:848
 #: LifeLineChartView/_dummy_translation_string_po.py:45
@@ -1340,19 +1337,15 @@ msgstr "中央"
 
 #: CircleTreeView/circletreeview.py:849
 msgid "Move the chart back to the middle"
-msgstr ""
+msgstr "グラフを中央に戻す"
 
 #: CircleTreeView/circletreeview.py:869
-#, fuzzy
-#| msgid "MongoDB Database"
 msgid "No database"
-msgstr "MongoDB データベース"
+msgstr "データベースなし"
 
 #: CircleTreeView/circletreeview.py:886
-#, fuzzy
-#| msgid "Select tags for person"
 msgid "Select a person"
-msgstr "人物のタグを選択"
+msgstr "人物の選択"
 
 #: CircleTreeView/circletreeview.py:899 DynamicWeb/dynamicweb.py:3167
 msgid "all"
@@ -1361,13 +1354,12 @@ msgstr "すべて"
 #: CircleTreeView/circletreeview.py:912
 #, python-format
 msgid "People: %(s)d / %(t)d · gen: %(g)s · %(w)d×%(h)d"
-msgstr ""
+msgstr "人物 : %(s)d / %(t)d · 世代 : %(g)s · %(w)d×%(h)d"
 
 #: CircleTreeView/circletreeview.py:1047
-#, fuzzy, python-format
-#| msgid "Export"
+#, python-format
 msgid "Export %s"
-msgstr "エクスポート"
+msgstr "エクスポート %s"
 
 #: CircleTreeView/circletreeview.py:1071
 #: GedcomExtensions/GedcomExtensions.py:261
@@ -1375,22 +1367,16 @@ msgid "Export failed"
 msgstr "エクスポートに失敗しました"
 
 #: CircleTreeView/circletreeview.py:1145
-#, fuzzy
-#| msgid "Show death label"
 msgid "Show dates in labels"
-msgstr "死亡ラベルを表示"
+msgstr "ラベルに日付を表示"
 
 #: CircleTreeView/circletreeview.py:1151
-#, fuzzy
-#| msgid "Patronymic names:"
 msgid "Strip patronymics in labels"
-msgstr "父称名:"
+msgstr "ラベルから父称を除去する"
 
 #: CircleTreeView/circletreeview.py:1157
-#, fuzzy
-#| msgid "Show places"
 msgid "Show spouses"
-msgstr "場所を表示"
+msgstr "配偶者を表示"
 
 #: CiteEnhanced/citeenhanced.gpr.py:33
 msgid "Enhanced"
@@ -1503,7 +1489,7 @@ msgstr "このリンクをクリックしてアクセス"
 msgid ": "
 msgstr ": "
 
-#: ContextView/ContextView.gpr.py:29 ContextView/ContextView.py:502
+#: ContextView/ContextView.gpr.py:29 ContextView/ContextView.py:508
 msgid "Context"
 msgstr "コンテキスト"
 
@@ -1520,58 +1506,58 @@ msgstr ""
 "を上にして表示します。ボックスをクリックすると、その人物を中心にチャートを再"
 "描画します。太字の名前はホームパーソンへ戻る経路を示します。"
 
-#: ContextView/ContextView.py:572
+#: ContextView/ContextView.py:578
 msgid "Show the previous family"
 msgstr "前の家族を表示"
 
-#: ContextView/ContextView.py:575
+#: ContextView/ContextView.py:581
 msgid "Show the next family"
 msgstr "次の家族を表示"
 
-#: ContextView/ContextView.py:899
+#: ContextView/ContextView.py:905
 msgid "No person is active."
 msgstr "アクティブな人物がありません。"
 
-#: ContextView/ContextView.py:915
+#: ContextView/ContextView.py:921
 #, python-format
 msgid "Family %(current)d of %(total)d"
 msgstr "家族 %(current)d / %(total)d"
 
-#: ContextView/ContextView.py:922
+#: ContextView/ContextView.py:928
 #, python-format
 msgid "family %d lies toward the home person"
 msgstr "家族 %d はホームパーソンの方向にあります"
 
-#: ContextView/ContextView.py:980
+#: ContextView/ContextView.py:986
 msgid "<b>Bold</b> marks the way to the home person"
 msgstr "<b>太字</b> はホームパーソンへの経路を示します"
 
-#: ContextView/ContextView.py:1389 ContextView/ContextView.py:1599
+#: ContextView/ContextView.py:1395 ContextView/ContextView.py:1605
 #: LifeLineChartView/lifelinechart.py:2622
 msgid "Show siblings"
 msgstr "兄弟姉妹を表示"
 
-#: ContextView/ContextView.py:1402
+#: ContextView/ContextView.py:1408
 msgid "About Context View"
 msgstr "コンテキストビューについて"
 
-#: ContextView/ContextView.py:1592
+#: ContextView/ContextView.py:1598
 msgid "Show tag colour"
 msgstr "タグの色を表示"
 
-#: ContextView/ContextView.py:1613
+#: ContextView/ContextView.py:1619
 msgid "Details in each box"
 msgstr "各ボックス内の詳細"
 
-#: ContextView/ContextView.py:1617
+#: ContextView/ContextView.py:1623
 msgid "Name only"
 msgstr "名前のみ"
 
-#: ContextView/ContextView.py:1618
+#: ContextView/ContextView.py:1624
 msgid "Name and dates"
 msgstr "名前と日付"
 
-#: ContextView/ContextView.py:1619
+#: ContextView/ContextView.py:1625
 msgid "Name, dates and places"
 msgstr "名前、日付、場所"
 
@@ -2217,8 +2203,8 @@ msgstr "ソース?"
 msgid "Surname, Given"
 msgstr "姓、名"
 
-#: DataEntryGramplet/DataEntryGramplet.py:89 GrampyScript/GrampyScript.py:155
-#: GrampyScript/GrampyScript.py:175 GrampyScript/GrampyScript.py:337
+#: DataEntryGramplet/DataEntryGramplet.py:89 GrampyScript/GrampyScript.py:157
+#: GrampyScript/GrampyScript.py:177 GrampyScript/GrampyScript.py:342
 #: NoteGramplet/NoteGramplet.py:111 PDFForms/generatepdfform.py:258
 #: RelID/relation_tab.py:363
 msgid "Save"
@@ -2426,7 +2412,7 @@ msgstr "計算"
 
 #: DateCalculator/DateCalculator.py:107
 #: EditExifMetadata/editexifmetadata.py:219
-#: GrampsWebApiDb/mintapikeytool.py:176 GrampsWebSync/grampswebsync.py:1114
+#: GrampsWebApiDb/mintapikeytool.py:176 GrampsWebSync/grampswebsync.py:1204
 #: GraphView/graphview.py:3866
 msgid "Copy"
 msgstr "コピー"
@@ -3957,7 +3943,7 @@ msgstr ""
 
 #: DescendantsLines/DescendantsLines.py:1710
 #: EventDescriptionEditor/EventDescriptionEditor.py:142
-#: ImportMerge/importmerge.glade:407 ImportMerge/importmerge.py:912
+#: ImportMerge/importmerge.glade:407 ImportMerge/importmerge.py:917
 msgid "Replace"
 msgstr "置き換え"
 
@@ -5052,7 +5038,7 @@ msgstr "Gramps IDを非表示にするかどうか"
 msgid "List"
 msgstr "リスト"
 
-#: DynamicWeb/dynamicweb.py:4997 GrampyScript/GrampyScript.py:443
+#: DynamicWeb/dynamicweb.py:4997 GrampyScript/GrampyScript.py:448
 msgid "Table"
 msgstr "表"
 
@@ -10297,6 +10283,7 @@ msgid "District Electoral Division"
 msgstr "選挙区"
 
 #: Form/form_gb.xml.h:576 Form/form_gb.xml.h:599 Form/form_ie.xml.h:10
+#: IrishTownlands/IrishTownlands.py:78
 msgid "Townland"
 msgstr "タウンランド"
 
@@ -10328,7 +10315,7 @@ msgstr "「聾唖」「唖のみ」「盲目」「低能または白痴」「精
 msgid "Poor Law Union"
 msgstr "救貧法連合"
 
-#: Form/form_gb.xml.h:597
+#: Form/form_gb.xml.h:597 IrishTownlands/IrishTownlands.py:81
 msgid "Barony"
 msgstr "男爵領"
 
@@ -15943,6 +15930,52 @@ msgstr "まず式を入力してください"
 msgid "Created by the GOQL Filter gramplet on {today}"
 msgstr "{today} に GOQL フィルターグランプレットによって作成されました"
 
+#: GOQLFilter/goql_completion_popup.py:408
+#, fuzzy
+#| msgid "Open list"
+msgid "list"
+msgstr "オープンリスト"
+
+#: GOQLFilter/goql_completion_popup.py:408
+#, fuzzy
+#| msgid "Context"
+msgid "text"
+msgstr "コンテキスト"
+
+#: GOQLFilter/goql_completion_popup.py:410
+msgid "first item"
+msgstr ""
+
+#: GOQLFilter/goql_completion_popup.py:417
+msgid "keyword"
+msgstr ""
+
+#: GOQLFilter/goql_completion_popup.py:418
+#, fuzzy
+#| msgid "Section"
+msgid "function"
+msgstr "セクション"
+
+#: GOQLFilter/goql_completion_popup.py:419
+#, fuzzy
+#| msgid "Enumerator"
+msgid "operator"
+msgstr "調査員"
+
+#: GOQLFilter/goql_completion_popup.py:420
+msgid "constants"
+msgstr ""
+
+#: GOQLFilter/goql_completion_popup.py:421
+msgid "value"
+msgstr ""
+
+#: GOQLFilter/goql_completion_popup.py:422
+#, fuzzy
+#| msgid "*Available"
+msgid "variable"
+msgstr "*利用可能"
+
 #: GOQLFilter/whereexprrule.gpr.py:30 GOQLFilter/whereexprrule.py:261
 msgid "People matching the <GOQL expression>"
 msgstr "<GOQL式> に一致する人物"
@@ -16838,8 +16871,8 @@ msgstr ""
 "家系図 \"%s\" を作成しました。同期を開始するには、家系図 -> 家系図の管理 から"
 "開いてください。"
 
-#: GrampsWebSync/grampswebsync.gpr.py:29 GrampsWebSync/grampswebsync.py:230
-#: GrampsWebSync/grampswebsync.py:295
+#: GrampsWebSync/grampswebsync.gpr.py:29 GrampsWebSync/grampswebsync.py:246
+#: GrampsWebSync/grampswebsync.py:311
 msgid "Gramps Web Sync"
 msgstr "Gramps Web Sync"
 
@@ -16847,19 +16880,15 @@ msgstr "Gramps Web Sync"
 msgid "Synchronizes a local database with a Gramps Web instance."
 msgstr "ローカルデータベースをGramps Webインスタンスと同期します。"
 
-#: GrampsWebSync/grampswebsync.py:275
+#: GrampsWebSync/grampswebsync.py:291
 msgid "_Try again"
 msgstr "_再試行"
 
-#: GrampsWebSync/grampswebsync.py:276
+#: GrampsWebSync/grampswebsync.py:292
 msgid "C_onnect"
 msgstr "接続(_O)"
 
-#: GrampsWebSync/grampswebsync.py:371
-msgid "Forget this server?"
-msgstr "このサーバーを忘れますか?"
-
-#: GrampsWebSync/grampswebsync.py:373
+#: GrampsWebSync/grampswebsync.py:392
 msgid ""
 "The address, user name and password stored for this server will be removed, "
 "along with the record of when this family tree last synchronized with it. "
@@ -16869,11 +16898,33 @@ msgstr ""
 "にサーバーと同期した時刻の記録とともに削除されます。次の同期では、2つのツリー"
 "を最初から比較します。"
 
-#: GrampsWebSync/grampswebsync.py:378
+#: GrampsWebSync/grampswebsync.py:400
+#, fuzzy
+#| msgid ""
+#| "The address, user name and password stored for this server will be "
+#| "removed, along with the record of when this family tree last synchronized "
+#| "with it. The next synchronization will compare the two trees from scratch."
+msgid ""
+"The address and user name stored for this server will be removed, along with "
+"the record of when this family tree last synchronized with it. The next "
+"synchronization will compare the two trees from scratch.\n"
+"\n"
+"This computer stays signed in to Gramps Web until you remove it there, under "
+"Settings, Access tokens, Desktop sync."
+msgstr ""
+"このサーバーに保存されたアドレス、ユーザー名、パスワードは、この家系図が最後"
+"にサーバーと同期した時刻の記録とともに削除されます。次の同期では、2つのツリー"
+"を最初から比較します。"
+
+#: GrampsWebSync/grampswebsync.py:408
+msgid "Forget this server?"
+msgstr "このサーバーを忘れますか?"
+
+#: GrampsWebSync/grampswebsync.py:410
 msgid "Forget"
 msgstr "忘れる"
 
-#: GrampsWebSync/grampswebsync.py:508
+#: GrampsWebSync/grampswebsync.py:572
 msgid ""
 "These credentials were last used with a different family tree. Check the "
 "server before continuing."
@@ -16881,39 +16932,41 @@ msgstr ""
 "これらの認証情報は最後に別の家系図で使用されました。続行する前にサーバーを確"
 "認してください。"
 
-#: GrampsWebSync/grampswebsync.py:585
+#: GrampsWebSync/grampswebsync.py:653
 msgid "Change server…"
 msgstr "サーバーを変更…"
 
-#: GrampsWebSync/grampswebsync.py:620
+#: GrampsWebSync/grampswebsync.py:694
 msgid "Server URL:"
 msgstr "サーバー URL:"
 
-#: GrampsWebSync/grampswebsync.py:622 PhpGedView/phpgedview.glade:170
+#: GrampsWebSync/grampswebsync.py:696 PhpGedView/phpgedview.glade:170
 msgid "Username:"
 msgstr "ユーザー名:"
 
-#: GrampsWebSync/grampswebsync.py:623 PhpGedView/phpgedview.glade:182
+#: GrampsWebSync/grampswebsync.py:697 PhpGedView/phpgedview.glade:182
 msgid "Password:"
 msgstr "パスワード:"
 
-#: GrampsWebSync/grampswebsync.py:627
-msgid "Remember password"
-msgstr "パスワードを記憶"
+#: GrampsWebSync/grampswebsync.py:701
+#, fuzzy
+#| msgid "Signed"
+msgid "Stay signed in"
+msgstr "署名"
 
-#: GrampsWebSync/grampswebsync.py:639
+#: GrampsWebSync/grampswebsync.py:715
 msgid "Forget this server"
 msgstr "このサーバーを忘れる"
 
-#: GrampsWebSync/grampswebsync.py:670
+#: GrampsWebSync/grampswebsync.py:746
 msgid "About this tool"
 msgstr "このツールについて"
 
-#: GrampsWebSync/grampswebsync.py:674
+#: GrampsWebSync/grampswebsync.py:750
 msgid "Open the online manual"
 msgstr "オンラインマニュアルを開く"
 
-#: GrampsWebSync/grampswebsync.py:687
+#: GrampsWebSync/grampswebsync.py:763
 msgid ""
 "This tool allows to synchronize the currently opened family tree with a "
 "remote family tree served by Gramps Web.\n"
@@ -16942,38 +16995,45 @@ msgstr ""
 "代わりに、手動で修正するオプションを付けて2つの大幅に異なるツリーをマージした"
 "い場合は、代わりにインポートマージツールを使用してください。"
 
-#: GrampsWebSync/grampswebsync.py:758 HistContext/HistContext.py:360
+#: GrampsWebSync/grampswebsync.py:822
+#, fuzzy
+#| msgid "Will change on this computer (%s object)"
+#| msgid_plural "Will change on this computer (%s objects)"
+msgid "Saved on this computer"
+msgstr "このコンピュータで変更されます (%s オブジェクト)"
+
+#: GrampsWebSync/grampswebsync.py:842 HistContext/HistContext.py:360
 #: HistContext/HistContext.py:451 HistContext/HistContext.py:549
 msgid "Error:"
 msgstr "エラー:"
 
-#: GrampsWebSync/grampswebsync.py:785 GrampsWebSync/grampswebsync.py:1065
+#: GrampsWebSync/grampswebsync.py:869 GrampsWebSync/grampswebsync.py:1155
 msgid "Warning:"
 msgstr "警告:"
 
-#: GrampsWebSync/grampswebsync.py:947
+#: GrampsWebSync/grampswebsync.py:1037
 msgid "Sync mode:"
 msgstr "同期モード:"
 
-#: GrampsWebSync/grampswebsync.py:1129
+#: GrampsWebSync/grampswebsync.py:1219
 msgid "Synchronization complete"
 msgstr "同期が完了しました"
 
-#: GrampsWebSync/grampswebsync.py:1136
+#: GrampsWebSync/grampswebsync.py:1226
 msgid "Synchronization failed"
 msgstr "同期に失敗しました"
 
-#: GrampsWebSync/presentation.py:128
+#: GrampsWebSync/presentation.py:131
 #, python-format
 msgid "Gramps Web Sync %(addon)s, Web API %(api)s"
 msgstr "Gramps Web Sync %(addon)s, Web API %(api)s"
 
-#: GrampsWebSync/presentation.py:132
+#: GrampsWebSync/presentation.py:135
 #, python-format
 msgid "Gramps Web Sync %s"
 msgstr "Gramps Web Sync %s"
 
-#: GrampsWebSync/presentation.py:164
+#: GrampsWebSync/presentation.py:167
 msgid ""
 "This URL uses http, so your password will be sent in clear text. Use only "
 "for local testing."
@@ -16981,7 +17041,19 @@ msgstr ""
 "このURLはhttpを使用するため、パスワードは平文で送信されます。ローカルテストの"
 "みに使用してください。"
 
-#: GrampsWebSync/presentation.py:182
+#: GrampsWebSync/presentation.py:185
+msgid ""
+"Couldn't keep you signed in: too many devices. Remove one in Gramps Web "
+"under Settings, Access tokens, Desktop sync."
+msgstr ""
+
+#: GrampsWebSync/presentation.py:189
+msgid ""
+"Couldn't keep you signed in on this computer, so the password will be asked "
+"for next time. Details are in the log."
+msgstr ""
+
+#: GrampsWebSync/presentation.py:202
 #, python-format
 msgid ""
 "The system keyring could not be used. Snap confinement blocks access until "
@@ -16990,7 +17062,7 @@ msgstr ""
 "システムキーリングを使用できませんでした。Snapの制限により、以下を実行するま"
 "でアクセスがブロックされます: %s"
 
-#: GrampsWebSync/presentation.py:186
+#: GrampsWebSync/presentation.py:206
 msgid ""
 "The system keyring could not be used. You will need to enter your password "
 "each time."
@@ -16998,52 +17070,64 @@ msgstr ""
 "システムキーリングを使用できませんでした。毎回パスワードを入力する必要があり"
 "ます。"
 
-#: GrampsWebSync/presentation.py:203
+#: GrampsWebSync/presentation.py:225
+msgid ""
+"The saved sign-in for this server is no longer valid, for example because it "
+"was revoked in Gramps Web. Please enter your password."
+msgstr ""
+
+#: GrampsWebSync/presentation.py:230
+#, fuzzy
+#| msgid "Access forbidden. Please check username and password."
+msgid "Access forbidden. The account may be disabled."
+msgstr "アクセスが拒否されました。ユーザー名とパスワードを確認してください。"
+
+#: GrampsWebSync/presentation.py:233
 msgid "Authentication failed. Please check your username and password."
 msgstr "認証に失敗しました。ユーザー名とパスワードを確認してください。"
 
-#: GrampsWebSync/presentation.py:206
+#: GrampsWebSync/presentation.py:236
 msgid "Access forbidden. Please check username and password."
 msgstr "アクセスが拒否されました。ユーザー名とパスワードを確認してください。"
 
-#: GrampsWebSync/presentation.py:208
+#: GrampsWebSync/presentation.py:238
 msgid "GrampsWeb service not found. Please check the URL."
 msgstr "GrampsWebサービスが見つかりません。URLを確認してください。"
 
-#: GrampsWebSync/presentation.py:210
+#: GrampsWebSync/presentation.py:240
 msgid "Too many requests, please try again in a few seconds."
 msgstr "リクエストが多すぎます。数秒後に再試行してください。"
 
-#: GrampsWebSync/presentation.py:212
+#: GrampsWebSync/presentation.py:242
 msgid "GrampsWeb tree is disabled."
 msgstr "GrampsWebツリーは無効になっています。"
 
-#: GrampsWebSync/presentation.py:214
+#: GrampsWebSync/presentation.py:244
 msgid "Connection failed. Please check the URL and your internet connection."
 msgstr "接続に失敗しました。URLとインターネット接続を確認してください。"
 
-#: GrampsWebSync/presentation.py:217
+#: GrampsWebSync/presentation.py:247
 msgid "Invalid server response. Please check the URL."
 msgstr "無効なサーバーレスポンスです。URLを確認してください。"
 
-#: GrampsWebSync/presentation.py:220
+#: GrampsWebSync/presentation.py:250
 msgid "Your user does not have sufficient server permissions to use sync."
 msgstr ""
 "あなたのユーザーには同期を使用するための十分なサーバー権限がありません。"
 
-#: GrampsWebSync/presentation.py:222
+#: GrampsWebSync/presentation.py:252
 msgid "Failed importing downloaded XML file."
 msgstr "ダウンロードしたXMLファイルのインポートに失敗しました。"
 
-#: GrampsWebSync/presentation.py:224
+#: GrampsWebSync/presentation.py:254
 msgid "Unable to synchronize changes to server: objects have been modified."
 msgstr "変更をサーバーに同期できません: オブジェクトが変更されています。"
 
-#: GrampsWebSync/presentation.py:226
+#: GrampsWebSync/presentation.py:256
 msgid "Unexpected error while applying changes."
 msgstr "変更適用中に予期しないエラーが発生しました。"
 
-#: GrampsWebSync/presentation.py:228
+#: GrampsWebSync/presentation.py:258
 msgid ""
 "The family tree was modified while the changes were being reviewed. Nothing "
 "has been applied. Please compare again."
@@ -17051,7 +17135,7 @@ msgstr ""
 "変更のレビュー中に家系図が変更されました。何も適用されていません。再度比較し"
 "てください。"
 
-#: GrampsWebSync/presentation.py:235
+#: GrampsWebSync/presentation.py:265
 #, python-format
 msgid ""
 "This server runs Gramps Web API %(found)s, but synchronization needs "
@@ -17060,7 +17144,7 @@ msgstr ""
 "このサーバーはGramps Web API %(found)s を実行していますが、同期には "
 "%(needed)s 以上が必要です。サーバーを更新してください。"
 
-#: GrampsWebSync/presentation.py:239
+#: GrampsWebSync/presentation.py:269
 #, python-format
 msgid ""
 "This server did not report a Gramps Web API version, so it is too old to "
@@ -17069,7 +17153,7 @@ msgstr ""
 "このサーバーはGramps Web APIバージョンを報告しなかったため、同期するには古す"
 "ぎます。バージョン %s 以上が必要です。"
 
-#: GrampsWebSync/presentation.py:244
+#: GrampsWebSync/presentation.py:274
 #, python-format
 msgid ""
 "This server runs Gramps Web API %(found)s. This version of Gramps works with "
@@ -17080,7 +17164,7 @@ msgstr ""
 "GrampsはGramps Web API %(major)s で動作するため、このサーバーと同期するには新"
 "しいバージョンのGrampsが必要です。"
 
-#: GrampsWebSync/presentation.py:250
+#: GrampsWebSync/presentation.py:280
 msgid ""
 "This server is not configured to use a background task queue. "
 "Synchronization needs one: without it, applying changes times out before the "
@@ -17090,78 +17174,84 @@ msgstr ""
 "ん。同期にはそれが必要です: これがないと、サーバーが完了する前に変更の適用が"
 "タイムアウトします。サーバーで有効にしてください。"
 
-#: GrampsWebSync/presentation.py:256
+#: GrampsWebSync/presentation.py:286
 #, python-format
 msgid "The server could not apply the changes: %s"
 msgstr "サーバーは変更を適用できませんでした: %s"
 
-#: GrampsWebSync/presentation.py:258
+#: GrampsWebSync/presentation.py:288
+#, fuzzy, python-format
+#| msgid "The server could not apply the changes: %s"
+msgid "The server could not export the family tree: %s"
+msgstr "サーバーは変更を適用できませんでした: %s"
+
+#: GrampsWebSync/presentation.py:290
 #, python-format
 msgid "Server error %s. Please check your connection."
 msgstr "サーバーエラー %s。接続を確認してください。"
 
-#: GrampsWebSync/presentation.py:260 GrampsWebSync/presentation.py:261
+#: GrampsWebSync/presentation.py:292 GrampsWebSync/presentation.py:293
 #, python-format
 msgid "Unexpected error: %s"
 msgstr "予期しないエラー: %s"
 
-#: GrampsWebSync/presentation.py:267
+#: GrampsWebSync/presentation.py:299
 msgid "Signing in…"
 msgstr "サインイン中…"
 
-#: GrampsWebSync/presentation.py:268
+#: GrampsWebSync/presentation.py:300
 msgid "Downloading the remote family tree…"
 msgstr "リモートの家系図をダウンロード中…"
 
-#: GrampsWebSync/presentation.py:269
+#: GrampsWebSync/presentation.py:301
 msgid "Comparing the two family trees…"
 msgstr "2つの家系図を比較中…"
 
-#: GrampsWebSync/presentation.py:270
+#: GrampsWebSync/presentation.py:302
 msgid "Checking which media files are missing…"
 msgstr "不足しているメディアファイルを確認中…"
 
-#: GrampsWebSync/presentation.py:271
+#: GrampsWebSync/presentation.py:303
 msgid "Applied the changes to this computer."
 msgstr "このコンピュータに変更を適用しました。"
 
-#: GrampsWebSync/presentation.py:272
+#: GrampsWebSync/presentation.py:304
 msgid "Sending the changes to the server…"
 msgstr "変更をサーバーに送信中…"
 
-#: GrampsWebSync/presentation.py:284
+#: GrampsWebSync/presentation.py:316
 msgid "Downloading media files…"
 msgstr "メディアファイルをダウンロード中…"
 
-#: GrampsWebSync/presentation.py:285
+#: GrampsWebSync/presentation.py:317
 msgid "Uploading media files…"
 msgstr "メディアファイルをアップロード中…"
 
-#: GrampsWebSync/presentation.py:293
+#: GrampsWebSync/presentation.py:325
 msgid "Connect"
 msgstr "接続"
 
-#: GrampsWebSync/presentation.py:295
+#: GrampsWebSync/presentation.py:327
 msgid "Apply changes"
 msgstr "変更を適用"
 
-#: GrampsWebSync/presentation.py:296
+#: GrampsWebSync/presentation.py:328
 msgid "Transfer media files"
 msgstr "メディアファイルを転送"
 
-#: GrampsWebSync/presentation.py:304
+#: GrampsWebSync/presentation.py:336
 msgid "Bidirectional synchronization"
 msgstr "双方向同期"
 
-#: GrampsWebSync/presentation.py:305
+#: GrampsWebSync/presentation.py:337
 msgid "Reset the server to match this computer"
 msgstr "このコンピュータに合わせてサーバーをリセット"
 
-#: GrampsWebSync/presentation.py:306
+#: GrampsWebSync/presentation.py:338
 msgid "Reset this computer to match the server"
 msgstr "サーバーに合わせてこのコンピュータをリセット"
 
-#: GrampsWebSync/presentation.py:319
+#: GrampsWebSync/presentation.py:351
 msgid ""
 "Changes from both sides are combined. Objects edited in both places are "
 "merged."
@@ -17169,7 +17259,7 @@ msgstr ""
 "両方からの変更が結合されます。両方の場所で編集されたオブジェクトはマージされ"
 "ます。"
 
-#: GrampsWebSync/presentation.py:323
+#: GrampsWebSync/presentation.py:355
 msgid ""
 "The server is made to match this computer. Anything changed only on the "
 "server is discarded."
@@ -17177,7 +17267,7 @@ msgstr ""
 "サーバーはこのコンピュータに合わせて調整されます。サーバーでのみ変更されたも"
 "のはすべて破棄されます。"
 
-#: GrampsWebSync/presentation.py:327
+#: GrampsWebSync/presentation.py:359
 msgid ""
 "This computer is made to match the server. Anything changed only here is "
 "discarded."
@@ -17185,75 +17275,75 @@ msgstr ""
 "このコンピュータはサーバーに合わせて調整されます。ここでのみ変更されたものは"
 "すべて破棄されます。"
 
-#: GrampsWebSync/presentation.py:574
+#: GrampsWebSync/presentation.py:606
 #, python-format
 msgid "Will change on this computer (%s object)"
 msgid_plural "Will change on this computer (%s objects)"
 msgstr[0] "このコンピュータで変更されます (%s オブジェクト)"
 msgstr[1] "このコンピュータで変更されます (%s オブジェクト)"
 
-#: GrampsWebSync/presentation.py:582
+#: GrampsWebSync/presentation.py:614
 #, python-format
 msgid "Will change on the server (%s object)"
 msgid_plural "Will change on the server (%s objects)"
 msgstr[0] "サーバーで変更されます (%s オブジェクト)"
 msgstr[1] "サーバーで変更されます (%s オブジェクト)"
 
-#: GrampsWebSync/presentation.py:593
+#: GrampsWebSync/presentation.py:625
 #, python-format
 msgid "Add %s object"
 msgid_plural "Add %s objects"
 msgstr[0] "%s オブジェクトを追加"
 msgstr[1] "%s オブジェクトを追加"
 
-#: GrampsWebSync/presentation.py:594
+#: GrampsWebSync/presentation.py:626
 #, python-format
 msgid "Update %s object"
 msgid_plural "Update %s objects"
 msgstr[0] "%s オブジェクトを更新"
 msgstr[1] "%s オブジェクトを更新"
 
-#: GrampsWebSync/presentation.py:595
+#: GrampsWebSync/presentation.py:627
 #, python-format
 msgid "Merge %s object"
 msgid_plural "Merge %s objects"
 msgstr[0] "%s オブジェクトをマージ"
 msgstr[1] "%s オブジェクトをマージ"
 
-#: GrampsWebSync/presentation.py:596
+#: GrampsWebSync/presentation.py:628
 #, python-format
 msgid "Delete %s object"
 msgid_plural "Delete %s objects"
 msgstr[0] "%s オブジェクトを削除"
 msgstr[1] "%s オブジェクトを削除"
 
-#: GrampsWebSync/presentation.py:615
+#: GrampsWebSync/presentation.py:647
 #, python-format
 msgid "%s object will be deleted on this computer."
 msgid_plural "%s objects will be deleted on this computer."
 msgstr[0] "%s オブジェクトがこのコンピュータで削除されます。"
 msgstr[1] "%s オブジェクトがこのコンピュータで削除されます。"
 
-#: GrampsWebSync/presentation.py:624
+#: GrampsWebSync/presentation.py:656
 #, python-format
 msgid "%s object will be deleted on the server."
 msgid_plural "%s objects will be deleted on the server."
 msgstr[0] "%s オブジェクトがサーバーで削除されます。"
 msgstr[1] "%s オブジェクトがサーバーで削除されます。"
 
-#: GrampsWebSync/presentation.py:636
+#: GrampsWebSync/presentation.py:668
 #, python-format
 msgid "%(down)s to download, %(up)s to upload"
 msgstr "%(down)s ダウンロード、%(up)s アップロード"
 
-#: GrampsWebSync/presentation.py:642
+#: GrampsWebSync/presentation.py:674
 #, python-format
 msgid "Also transfer %(total)s media file (%(counts)s)"
 msgid_plural "Also transfer %(total)s media files (%(counts)s)"
 msgstr[0] "また %(total)s メディアファイルを転送 (%(counts)s)"
 msgstr[1] "また %(total)s メディアファイルを転送 (%(counts)s)"
 
-#: GrampsWebSync/presentation.py:658
+#: GrampsWebSync/presentation.py:690
 #, python-format
 msgid "%s media file is missing on both sides and cannot be transferred."
 msgid_plural ""
@@ -17261,93 +17351,93 @@ msgid_plural ""
 msgstr[0] "%s メディアファイルが両方の場所で不足しており、転送できません。"
 msgstr[1] "%s メディアファイルが両方の場所で不足しており、転送できません。"
 
-#: GrampsWebSync/presentation.py:681
+#: GrampsWebSync/presentation.py:713
 #, python-format
 msgid "Applied %s change."
 msgid_plural "Applied %s changes."
 msgstr[0] "%s 件の変更を適用しました。"
 msgstr[1] "%s 件の変更を適用しました。"
 
-#: GrampsWebSync/presentation.py:684
+#: GrampsWebSync/presentation.py:716
 msgid "Both trees are already in sync."
 msgstr "両方のツリーは既に同期しています。"
 
-#: GrampsWebSync/presentation.py:689
+#: GrampsWebSync/presentation.py:721
 msgid "Media files are in sync."
 msgstr "メディアファイルは同期しています。"
 
-#: GrampsWebSync/presentation.py:708
+#: GrampsWebSync/presentation.py:740
 #, python-format
 msgid "Successfully downloaded %s media file."
 msgid_plural "Successfully downloaded %s media files."
 msgstr[0] "%s メディアファイルのダウンロードに成功しました。"
 msgstr[1] "%s メディアファイルのダウンロードに成功しました。"
 
-#: GrampsWebSync/presentation.py:717
+#: GrampsWebSync/presentation.py:749
 #, python-format
 msgid "Encountered %s error during download."
 msgid_plural "Encountered %s errors during download."
 msgstr[0] "ダウンロード中に %s 件のエラーが発生しました。"
 msgstr[1] "ダウンロード中に %s 件のエラーが発生しました。"
 
-#: GrampsWebSync/presentation.py:727
+#: GrampsWebSync/presentation.py:759
 #, python-format
 msgid "Successfully uploaded %s media file."
 msgid_plural "Successfully uploaded %s media files."
 msgstr[0] "%s メディアファイルのアップロードに成功しました。"
 msgstr[1] "%s メディアファイルのアップロードに成功しました。"
 
-#: GrampsWebSync/presentation.py:736
+#: GrampsWebSync/presentation.py:768
 #, python-format
 msgid "Encountered %s error during upload."
 msgid_plural "Encountered %s errors during upload."
 msgstr[0] "アップロード中に %s 件のエラーが発生しました。"
 msgstr[1] "アップロード中に %s 件のエラーが発生しました。"
 
-#: GrampsWebSync/presentation.py:768
+#: GrampsWebSync/presentation.py:800
 msgid "No server configured"
 msgstr "サーバーが設定されていません"
 
-#: GrampsWebSync/presentation.py:769
+#: GrampsWebSync/presentation.py:801
 #, python-format
 msgid "%(user)s on %(server)s"
 msgstr "%(server)s 上の %(user)s"
 
-#: GrampsWebSync/presentation.py:774
+#: GrampsWebSync/presentation.py:806
 #, python-format
 msgid "%(where)s — %(synced)s"
 msgstr "%(where)s — %(synced)s"
 
-#: GrampsWebSync/presentation.py:788
+#: GrampsWebSync/presentation.py:820
 msgid "Never synced"
 msgstr "一度も同期していません"
 
-#: GrampsWebSync/presentation.py:792
+#: GrampsWebSync/presentation.py:824
 msgid "Last synced just now"
 msgstr "最終同期: たった今"
 
-#: GrampsWebSync/presentation.py:795
+#: GrampsWebSync/presentation.py:827
 #, python-format
 msgid "Last synced %s minute ago"
 msgid_plural "Last synced %s minutes ago"
 msgstr[0] "最終同期: %s 分前"
 msgstr[1] "最終同期: %s 分前"
 
-#: GrampsWebSync/presentation.py:801
+#: GrampsWebSync/presentation.py:833
 #, python-format
 msgid "Last synced %s hour ago"
 msgid_plural "Last synced %s hours ago"
 msgstr[0] "最終同期: %s 時間前"
 msgstr[1] "最終同期: %s 時間前"
 
-#: GrampsWebSync/presentation.py:806
+#: GrampsWebSync/presentation.py:838
 #, python-format
 msgid "Last synced %s day ago"
 msgid_plural "Last synced %s days ago"
 msgstr[0] "最終同期: %s 日前"
 msgstr[1] "最終同期: %s 日前"
 
-#: GrampsWebSync/presentation.py:807
+#: GrampsWebSync/presentation.py:839
 #, python-format
 msgid "Last synced on %s"
 msgstr "最終同期: %s"
@@ -17360,63 +17450,73 @@ msgstr "Gram.py スクリプト"
 msgid "Run a special Gramps Python script"
 msgstr "特別なGramps Pythonスクリプトを実行"
 
-#: GrampyScript/GrampyScript.py:88
+#: GrampyScript/GrampyScript.py:90
 msgid "Load query from a .script file"
 msgstr ".script ファイルからクエリを読み込む"
 
-#: GrampyScript/GrampyScript.py:149
+#: GrampyScript/GrampyScript.py:151
 msgid "Save query to a .script file"
 msgstr "クエリを .script ファイルとして保存"
 
-#: GrampyScript/GrampyScript.py:169
+#: GrampyScript/GrampyScript.py:171
 msgid "Download results as a CSV file"
 msgstr "結果をCSVファイルとしてダウンロード"
 
-#: GrampyScript/GrampyScript.py:336
+#: GrampyScript/GrampyScript.py:341
 msgid "Open..."
 msgstr "開く..."
 
-#: GrampyScript/GrampyScript.py:338
+#: GrampyScript/GrampyScript.py:343
 msgid "Save as..."
 msgstr "名前を付けて保存..."
 
-#: GrampyScript/GrampyScript.py:356
+#: GrampyScript/GrampyScript.py:361
 msgid "Save as CSV"
 msgstr "CSVとして保存"
 
-#: GrampyScript/GrampyScript.py:357
+#: GrampyScript/GrampyScript.py:362
 msgid "Copy to clipboard"
 msgstr "クリップボードにコピー"
 
-#: GrampyScript/GrampyScript.py:424
+#: GrampyScript/GrampyScript.py:429
 msgid "Execute <Alt+Enter>"
 msgstr "実行 <Alt+Enter>"
 
-#: GrampyScript/GrampyScript.py:426
+#: GrampyScript/GrampyScript.py:431
 msgid "Execute the script"
 msgstr "スクリプトを実行"
 
-#: GrampyScript/GrampyScript.py:456
+#: GrampyScript/GrampyScript.py:461
 msgid "Chart"
 msgstr "チャート"
 
-#: GrampyScript/GrampyScript.py:480 GrampyScript/GrampyScript.py:551
+#: GrampyScript/GrampyScript.py:485 GrampyScript/GrampyScript.py:556
 msgid "Ready... (Tab for completions)"
 msgstr "準備完了... (Tabキーで補完)"
 
-#: GrampyScript/GrampyScript.py:505
+#: GrampyScript/GrampyScript.py:510
 msgid "Untitled"
 msgstr "無題"
 
-#: GrampyScript/GrampyScript.py:534
+#: GrampyScript/GrampyScript.py:539
 msgid ""
 "If you continue without saving, the changes you have made to this script "
 "will be lost."
 msgstr "保存せずに続行すると、このスクリプトに加えた変更は失われます。"
 
-#: GrampyScript/GrampyScript.py:1332
+#: GrampyScript/GrampyScript.py:823
+msgid "Make Active"
+msgstr ""
+
+#: GrampyScript/GrampyScript.py:1405
 msgid "Gram.py Script Edited Data"
 msgstr "Gram.py スクリプト編集データ"
+
+#: GrampyScript/goql_support.py:77
+msgid ""
+"where= and order= need the Python module gramps_object_query_language (pip "
+"install gramps-object-query-language)."
+msgstr ""
 
 #: GrampyScript/script_descriptions.py:44
 msgid "List All People"
@@ -17435,18 +17535,24 @@ msgid "Filter By Surname"
 msgstr "姓で絞り込み"
 
 #: GrampyScript/script_descriptions.py:53
+#, fuzzy
+#| msgid ""
+#| "List only the people whose surname matches a given value — a starting "
+#| "point for narrowing any report down by a condition."
 msgid ""
 "List only the people whose surname matches a given value — a starting point "
-"for narrowing any report down by a condition."
+"for narrowing any report down by a condition. The condition is a where= "
+"query, so the database finds the matches instead of the script checking "
+"every person."
 msgstr ""
 "姓が指定した値に一致する人物のみを一覧表示します。条件でレポートを絞り込むた"
 "めの出発点となります。"
 
-#: GrampyScript/script_descriptions.py:58 Overview/Overview.gpr.py:45
+#: GrampyScript/script_descriptions.py:60 Overview/Overview.gpr.py:45
 msgid "Family Overview"
 msgstr "家族概要"
 
-#: GrampyScript/script_descriptions.py:60
+#: GrampyScript/script_descriptions.py:62
 msgid ""
 "List every family together with the father, the mother, and how many "
 "children they have — a quick way to spot families that look incomplete."
@@ -17454,11 +17560,11 @@ msgstr ""
 "すべての家族を、父親、母親、子供の数とともに一覧表示します。不完全に見える家"
 "族をすばやく見つけるのに便利です。"
 
-#: GrampyScript/script_descriptions.py:66
+#: GrampyScript/script_descriptions.py:68
 msgid "Gender Breakdown (Pie Chart)"
 msgstr "性別の内訳 (円グラフ)"
 
-#: GrampyScript/script_descriptions.py:68
+#: GrampyScript/script_descriptions.py:70
 msgid ""
 "Count how many people are male, female, or of unknown gender, then draw a "
 "pie chart of the totals. Check the Chart tab after running."
@@ -17466,11 +17572,11 @@ msgstr ""
 "男性、女性、性別不明の人数を数え、合計を円グラフで描画します。実行後にチャー"
 "トタブを確認してください。"
 
-#: GrampyScript/script_descriptions.py:74
+#: GrampyScript/script_descriptions.py:76
 msgid "Age At Death Histogram"
 msgstr "死亡時年齢のヒストグラム"
 
-#: GrampyScript/script_descriptions.py:76
+#: GrampyScript/script_descriptions.py:78
 msgid ""
 "For everyone with both a birth and a death event recorded, compute their age "
 "in whole years and draw a histogram of the distribution. Check the Chart tab "
@@ -17480,11 +17586,11 @@ msgstr ""
 "を計算し、分布をヒストグラムで描画します。実行後にチャートタブを確認してくだ"
 "さい。"
 
-#: GrampyScript/script_descriptions.py:82
+#: GrampyScript/script_descriptions.py:84
 msgid "Mark Unsourced People As Private"
 msgstr "出典のない人物を非公開に設定"
 
-#: GrampyScript/script_descriptions.py:84
+#: GrampyScript/script_descriptions.py:86
 msgid ""
 "Batch-edit example: find every person who has no citations attached and flag "
 "them as private, wrapped in begin_changes()/end_changes() so the edits "
@@ -17494,11 +17600,11 @@ msgstr ""
 "す。begin_changes()/end_changes()で囲むことで、編集は1回の取り消し可能なトラ"
 "ンザクション内で行われます。"
 
-#: GrampyScript/script_descriptions.py:91
+#: GrampyScript/script_descriptions.py:93
 msgid "CSV-Ready People Report"
 msgstr "CSV用の人物レポート"
 
-#: GrampyScript/script_descriptions.py:93
+#: GrampyScript/script_descriptions.py:95
 msgid ""
 "Build a simple tabular report — ID, name, gender, birth year — for every "
 "person. Once it runs, use Data > Save as CSV or Copy to clipboard to export "
@@ -17508,11 +17614,11 @@ msgstr ""
 "作成します。実行後、データ > CSVとして保存 または クリップボードにコピー を使"
 "うと、表タブの内容をエクスポートできます。"
 
-#: GrampyScript/script_descriptions.py:99
+#: GrampyScript/script_descriptions.py:101
 msgid "Active Person Summary"
 msgstr "アクティブな人物のサマリー"
 
-#: GrampyScript/script_descriptions.py:101
+#: GrampyScript/script_descriptions.py:103
 msgid ""
 "Show a compact family summary for the currently active person: their record, "
 "parents, spouse, and children."
@@ -17520,11 +17626,11 @@ msgstr ""
 "現在アクティブな人物の簡易的な家族サマリーを表示します: 本人の記録、両親、配"
 "偶者、子供。"
 
-#: GrampyScript/script_descriptions.py:106
+#: GrampyScript/script_descriptions.py:108
 msgid "Report On Selected People"
 msgstr "選択した人物のレポート"
 
-#: GrampyScript/script_descriptions.py:108
+#: GrampyScript/script_descriptions.py:110
 msgid ""
 "List just the people currently selected (highlighted) in the People view. "
 "Select some rows in the People view before running this script."
@@ -17533,11 +17639,11 @@ msgstr ""
 "す。このスクリプトを実行する前に、人物ビューでいくつかの行を選択してくださ"
 "い。"
 
-#: GrampyScript/script_descriptions.py:114
+#: GrampyScript/script_descriptions.py:116
 msgid "Find People Missing A Birth Date"
 msgstr "出生日がない人物を検索"
 
-#: GrampyScript/script_descriptions.py:116
+#: GrampyScript/script_descriptions.py:118
 msgid ""
 "Data-quality check: list every person who has no recorded birth event, so "
 "you can prioritize research on those records."
@@ -17545,11 +17651,11 @@ msgstr ""
 "データ品質チェック: 出生イベントが記録されていないすべての人物を一覧表示しま"
 "す。これらの記録の調査を優先するのに役立ちます。"
 
-#: GrampyScript/script_descriptions.py:121
+#: GrampyScript/script_descriptions.py:123
 msgid "Births Per Decade (Import Example)"
 msgstr "10年ごとの出生数 (インポートの例)"
 
-#: GrampyScript/script_descriptions.py:123
+#: GrampyScript/script_descriptions.py:125
 msgid ""
 "Counts births by decade, using a decade() function imported from "
 "script_helpers.py in this same folder — a template for sharing helper code "
@@ -17559,11 +17665,11 @@ msgstr ""
 "年ごとの出生数を集計します。通常のimport文で自作スクリプト間でヘルパーコード"
 "を共有するためのテンプレートです。"
 
-#: GrampyScript/script_descriptions.py:130
+#: GrampyScript/script_descriptions.py:132
 msgid "Custom Filter Example"
 msgstr "カスタムフィルターの例"
 
-#: GrampyScript/script_descriptions.py:132
+#: GrampyScript/script_descriptions.py:134
 msgid ""
 "Runs one of your own custom filters (from the Filters gramplet/editor) by "
 "name using custom_filter(). Change 'example filter' to the name of a filter "
@@ -17575,11 +17681,11 @@ msgstr ""
 "ター名に変更してください。名前が一致しない場合は、代わりに出力タブに警告が表"
 "示されます。"
 
-#: GrampyScript/script_descriptions.py:140
+#: GrampyScript/script_descriptions.py:142
 msgid "Delete Unused Repositories (Delete Example)"
 msgstr "未使用のリポジトリを削除 (削除の例)"
 
-#: GrampyScript/script_descriptions.py:142
+#: GrampyScript/script_descriptions.py:144
 msgid ""
 "Demonstrates delete(): removes any Repository record that nothing else in "
 "the tree refers to. Most trees have no unused repositories, so this is "
@@ -17591,6 +17697,21 @@ msgstr ""
 "削除されることはまずありません。パターンを示すためのもので、begin_changes()/"
 "end_changes()で囲んで、1回の取り消し可能なトランザクションとして実行されま"
 "す。"
+
+#: GrampyScript/script_descriptions.py:152
+#, fuzzy
+#| msgid "Edit Families"
+msgid "Immediate Families"
+msgstr "家族を編集"
+
+#: GrampyScript/script_descriptions.py:154
+msgid ""
+"From the Families view: the families next to the active family -- the "
+"children's own families, the parents' other families, and the families the "
+"parents grew up in. Right-click a row and choose Make Active to move to that "
+"family. Written with db.get_raw_..._data() and get_selected(), so the same "
+"script also runs as a Gramplet in Gramps Connect."
+msgstr ""
 
 #: GraphView/avatars.py:60
 msgid "Dark (default)"
@@ -18547,7 +18668,7 @@ msgstr ""
 msgid "Object and item"
 msgstr "オブジェクトとアイテム"
 
-#: ImportMerge/importmerge.glade:293 ImportMerge/importmerge.py:116
+#: ImportMerge/importmerge.glade:293 ImportMerge/importmerge.py:117
 msgid ""
 "Use buttons below to set the 'Action' for each difference.  No changes will "
 "be made to your tree until you press 'Done' and confirm."
@@ -18555,7 +18676,7 @@ msgstr ""
 "以下のボタンを使用して各差分の「アクション」を設定します。「完了」を押して確"
 "認するまで、ツリーに変更は加えられません。"
 
-#: ImportMerge/importmerge.glade:334 ImportMerge/importmerge.py:110
+#: ImportMerge/importmerge.glade:334 ImportMerge/importmerge.py:111
 msgid "Ignore"
 msgstr "無視"
 
@@ -18631,8 +18752,8 @@ msgstr "家族を自動マーク"
 msgid "Automark Parent Families"
 msgstr "親家族を自動マーク"
 
-#: ImportMerge/importmerge.gpr.py:31 ImportMerge/importmerge.py:329
-#: ImportMerge/importmerge.py:708
+#: ImportMerge/importmerge.gpr.py:31 ImportMerge/importmerge.py:334
+#: ImportMerge/importmerge.py:713
 msgid "Import and Merge tool"
 msgstr "インポートおよびマージツール"
 
@@ -18643,39 +18764,39 @@ msgid ""
 msgstr ""
 "Gramps XMLデータベースを現在のものと比較し、差分のマージを可能にします。"
 
-#: ImportMerge/importmerge.py:81
+#: ImportMerge/importmerge.py:82
 msgid "Import and merge a Gramps XML"
 msgstr "Gramps XMLをインポートしてマージ"
 
-#: ImportMerge/importmerge.py:90
+#: ImportMerge/importmerge.py:91
 msgid "Missing"
 msgstr "欠落"
 
-#: ImportMerge/importmerge.py:109
+#: ImportMerge/importmerge.py:110
 msgid "Delete original"
 msgstr "元のものを削除"
 
-#: ImportMerge/importmerge.py:111
+#: ImportMerge/importmerge.py:112
 msgid "Add Import"
 msgstr "インポートを追加"
 
-#: ImportMerge/importmerge.py:112
+#: ImportMerge/importmerge.py:113
 msgid "Merge into original"
 msgstr "元のものにマージ"
 
-#: ImportMerge/importmerge.py:113
+#: ImportMerge/importmerge.py:114
 msgid "Merge into import"
 msgstr "インポートにマージ"
 
-#: ImportMerge/importmerge.py:114
+#: ImportMerge/importmerge.py:115
 msgid "Replace with import"
 msgstr "インポートで置き換え"
 
-#: ImportMerge/importmerge.py:115
+#: ImportMerge/importmerge.py:116
 msgid "Keep original"
 msgstr "オリジナルを保持"
 
-#: ImportMerge/importmerge.py:119
+#: ImportMerge/importmerge.py:120
 msgid ""
 "This item will be deleted from your tree.  Any referenced items were also "
 "marked for deletion."
@@ -18683,7 +18804,7 @@ msgstr ""
 "この項目はツリーから削除されます。参照されている項目も削除対象としてマークさ"
 "れています。"
 
-#: ImportMerge/importmerge.py:121
+#: ImportMerge/importmerge.py:122
 msgid ""
 "This item will not be changed in your tree.  Any referenced items were also "
 "marked for Ignore."
@@ -18691,7 +18812,7 @@ msgstr ""
 "この項目はツリーで変更されません。参照されている項目も無視対象としてマークさ"
 "れています。"
 
-#: ImportMerge/importmerge.py:123
+#: ImportMerge/importmerge.py:124
 msgid ""
 "This item will be added to your tree.  Any referenced items were also marked "
 "for adding."
@@ -18699,7 +18820,7 @@ msgstr ""
 "この項目はツリーに追加されます。参照されている項目も追加対象としてマークされ"
 "ています。"
 
-#: ImportMerge/importmerge.py:125
+#: ImportMerge/importmerge.py:126
 msgid ""
 "This item will be merged, saving data from your tree.  Any referenced items "
 "were also marked for merging or adding."
@@ -18707,7 +18828,7 @@ msgstr ""
 "この項目はマージされ、ツリーのデータが保存されます。参照されている項目もマー"
 "ジまたは追加対象としてマークされています。"
 
-#: ImportMerge/importmerge.py:127
+#: ImportMerge/importmerge.py:128
 msgid ""
 "This item will be merged, using data from the import.  Any referenced items "
 "were also marked for merging or adding."
@@ -18715,7 +18836,7 @@ msgstr ""
 "この項目はマージされ、インポートのデータが使用されます。参照されている項目も"
 "マージまたは追加対象としてマークされています。"
 
-#: ImportMerge/importmerge.py:129
+#: ImportMerge/importmerge.py:130
 msgid ""
 "The import data will entirely replace the data in your tree.  Any referenced "
 "items were also marked for replacement or removal."
@@ -18723,7 +18844,7 @@ msgstr ""
 "インポートデータはツリーのデータを完全に置き換えます。参照されている項目も置"
 "き換えまたは削除対象としてマークされています。"
 
-#: ImportMerge/importmerge.py:131
+#: ImportMerge/importmerge.py:132
 msgid ""
 "This item will not be changed in your tree.  Any referenced items were also "
 "marked to keep."
@@ -18731,42 +18852,108 @@ msgstr ""
 "この項目はツリーで変更されません。参照されている項目も保持対象としてマークさ"
 "れています。"
 
-#: ImportMerge/importmerge.py:339
+#: ImportMerge/importmerge.py:344
 msgid "Import Failure"
 msgstr "インポート失敗"
 
-#: ImportMerge/importmerge.py:407
+#: ImportMerge/importmerge.py:412
 msgid "Your Tree and import are the same."
 msgstr "ツリーとインポートは同一です。"
 
-#: ImportMerge/importmerge.py:452 ImportMerge/importmerge.py:461
-#: ImportMerge/importmerge.py:469 ImportMerge/importmerge.py:477
+#: ImportMerge/importmerge.py:457 ImportMerge/importmerge.py:466
+#: ImportMerge/importmerge.py:474 ImportMerge/importmerge.py:482
 msgid "your tree "
 msgstr "あなたのツリー "
 
-#: ImportMerge/importmerge.py:459 ImportMerge/importmerge.py:467
-#: ImportMerge/importmerge.py:475
+#: ImportMerge/importmerge.py:464 ImportMerge/importmerge.py:472
+#: ImportMerge/importmerge.py:480
 msgid "imported "
 msgstr "インポート済み "
 
-#: ImportMerge/importmerge.py:482 ImportMerge/importmerge.py:962
-#: ImportMerge/importmerge.py:983
+#: ImportMerge/importmerge.py:487 ImportMerge/importmerge.py:967
+#: ImportMerge/importmerge.py:988
 msgid "Original"
 msgstr "オリジナル"
 
-#: ImportMerge/importmerge.py:483 ImportMerge/importmerge.py:963
-#: ImportMerge/importmerge.py:984
+#: ImportMerge/importmerge.py:488 ImportMerge/importmerge.py:968
+#: ImportMerge/importmerge.py:989
 msgid "Imported"
 msgstr "インポート済み"
 
-#: ImportMerge/importmerge.py:485 ImportMerge/importmerge.py:965
-#: ImportMerge/importmerge.py:986
+#: ImportMerge/importmerge.py:490 ImportMerge/importmerge.py:970
+#: ImportMerge/importmerge.py:991
 msgid "Result  "
 msgstr "結果  "
 
-#: ImportMerge/importmerge.py:711
+#: ImportMerge/importmerge.py:716
 msgid "Import and Merge"
 msgstr "インポートとマージ"
+
+#: IrishTownlands/IrishTownlands.gpr.py:25
+#: IrishTownlands/IrishTownlands.gpr.py:36
+#, fuzzy
+#| msgid "Townland"
+msgid "Irish Townlands"
+msgstr "タウンランド"
+
+#: IrishTownlands/IrishTownlands.gpr.py:27
+msgid ""
+"Find townlands matching the selected place in a local Townlands.ie file."
+msgstr ""
+
+#: IrishTownlands/IrishTownlands.py:60
+msgid "Townlands.ie downloads"
+msgstr ""
+
+#: IrishTownlands/IrishTownlands.py:64
+msgid "Choose the townlands no-geom CSV or ZIP"
+msgstr ""
+
+#: IrishTownlands/IrishTownlands.py:80
+#, fuzzy
+#| msgid "Civil Parish"
+msgid "Civil parish"
+msgstr "行政教区"
+
+#: IrishTownlands/IrishTownlands.py:82
+#, fuzzy
+#| msgid "District Electoral Division"
+msgid "Electoral division"
+msgstr "選挙区"
+
+#: IrishTownlands/IrishTownlands.py:96
+msgid "© OpenStreetMap contributors"
+msgstr ""
+
+#: IrishTownlands/IrishTownlands.py:132
+msgid "Choose the Townlands no-geom CSV or its ZIP from Townlands.ie."
+msgstr ""
+
+#: IrishTownlands/IrishTownlands.py:136 IrishTownlands/IrishTownlands.py:164
+msgid "Select a place to look up its names."
+msgstr ""
+
+#: IrishTownlands/IrishTownlands.py:142
+#, python-format
+msgid "Reading townlands… %d"
+msgstr ""
+
+#: IrishTownlands/IrishTownlands.py:155
+#, python-format
+msgid ""
+"Cannot read the townlands file. Choose a no-geom CSV or ZIP.\n"
+"%s"
+msgstr ""
+
+#: IrishTownlands/IrishTownlands.py:172
+#, python-format
+msgid ""
+"Matches for the selected place: %d. Double-click a row to open Townlands.ie."
+msgstr ""
+
+#: IrishTownlands/IrishTownlands.py:178
+msgid "No townland matched the selected place or its alternative names."
+msgstr ""
 
 #: JSON/JSON.gpr.py:4
 msgid "JSON Export"
@@ -20901,12 +21088,12 @@ msgstr "系図"
 msgid "Alternate version of the traditional pedigree chart."
 msgstr "従来の系図の代替バージョン。"
 
-#: PedigreeChart/PedigreeChart.py:391
+#: PedigreeChart/PedigreeChart.py:390
 #, python-format
 msgid "Pedigree Chart for %s"
 msgstr "%s の系図"
 
-#: PedigreeChart/PedigreeChart.py:585
+#: PedigreeChart/PedigreeChart.py:584
 #, python-format
 msgid "Page %d"
 msgstr "ページ %d"
@@ -24592,8 +24779,8 @@ msgstr "SQLiteは一般的なローカルデータベース形式です"
 msgid "SQLite Export"
 msgstr "SQLite エクスポート"
 
-#: StoryExport/StoryExport.gpr.py:24 StoryExport/StoryExport.py:170
-#: StoryExport/StoryExport.py:281
+#: StoryExport/StoryExport.gpr.py:24 StoryExport/StoryExport.py:174
+#: StoryExport/StoryExport.py:285
 msgid "Generate Story"
 msgstr "ストーリーを生成"
 
@@ -24607,19 +24794,19 @@ msgstr ""
 "真とともにスライドショーにしたもので、Gramps Connect Story Viewer で表示でき"
 "ます"
 
-#: StoryExport/StoryExport.py:82
+#: StoryExport/StoryExport.py:86
 msgid "Select the person whose story to generate, then try again."
 msgstr "ストーリーを生成する人物を選択してから、もう一度試してください。"
 
-#: StoryExport/StoryExport.py:98 StoryExport/StoryExport.py:114
+#: StoryExport/StoryExport.py:102 StoryExport/StoryExport.py:118
 msgid "Couldn't generate the story"
 msgstr "ストーリーを生成できませんでした"
 
-#: StoryExport/StoryExport.py:117
+#: StoryExport/StoryExport.py:121
 msgid "Story saved"
 msgstr "ストーリーを保存しました"
 
-#: StoryExport/StoryExport.py:120
+#: StoryExport/StoryExport.py:124
 #, python-format
 msgid ""
 "%(count)d slides saved to %(path)s.\n"
@@ -24632,28 +24819,28 @@ msgstr ""
 "Gramps Connect Story Viewer で開く: https://dsblank.github.io/gramps-connect-"
 "stories/"
 
-#: StoryExport/StoryExport.py:126
+#: StoryExport/StoryExport.py:130
 msgid "_Open in Browser"
 msgstr "ブラウザで開く(_O)"
 
-#: StoryExport/StoryExport.py:159
+#: StoryExport/StoryExport.py:163
 msgid "Story"
 msgstr "ストーリー"
 
-#: StoryExport/StoryExport.py:180
+#: StoryExport/StoryExport.py:184
 msgid "Generate the story of:"
 msgstr "ストーリーを生成する対象："
 
-#: StoryExport/StoryExport.py:185
+#: StoryExport/StoryExport.py:189
 #, python-format
 msgid "Family: %s"
 msgstr "家族：%s"
 
-#: StoryExport/StoryExport.py:195
+#: StoryExport/StoryExport.py:199
 msgid "Include families"
 msgstr "家族を含める"
 
-#: StoryExport/StoryExport.py:198
+#: StoryExport/StoryExport.py:202
 msgid ""
 "Also draw on this person's own families: a spouse's and children's births "
 "and deaths, and their parents' and siblings'."
@@ -24661,19 +24848,19 @@ msgstr ""
 "この人物自身の家族からも取り込みます：配偶者と子どもの出生・死亡、およびその"
 "両親と兄弟姉妹の情報です。"
 
-#: StoryExport/StoryExport.py:223
+#: StoryExport/StoryExport.py:227
 msgid "Include each person's own birth and death in this family's story:"
 msgstr "この家族のストーリーに各人物自身の出生と死亡を含める："
 
-#: StoryExport/StoryExport.py:248
+#: StoryExport/StoryExport.py:252
 msgid "Include living people (and photos they appear in)"
 msgstr "存命の人物を含める（およびその人物が写っている写真）"
 
-#: StoryExport/StoryExport.py:292
+#: StoryExport/StoryExport.py:296
 msgid "Stories (*.story.zip)"
 msgstr "ストーリー (*.story.zip)"
 
-#: StoryExport/storyexport_builder.py:427
+#: StoryExport/storyexport_builder.py:430
 msgid ""
 "This family is marked private. To generate its story, check \"Include data "
 "marked private\"."
@@ -24681,7 +24868,7 @@ msgstr ""
 "この家族は非公開に設定されています。ストーリーを生成するには、「非公開データ"
 "を含める」をオンにしてください。"
 
-#: StoryExport/storyexport_builder.py:438
+#: StoryExport/storyexport_builder.py:441
 #, python-format
 msgid ""
 "%s is marked private. To generate their story, check \"Include data marked "
@@ -24690,7 +24877,7 @@ msgstr ""
 "%s は非公開に設定されています。ストーリーを生成するには、「非公開データを含め"
 "る」をオンにしてください。"
 
-#: StoryExport/storyexport_builder.py:446
+#: StoryExport/storyexport_builder.py:449
 #, python-format
 msgid ""
 "%s is probably living. To generate their story, check \"Include living "
@@ -24699,250 +24886,250 @@ msgstr ""
 "%s はおそらく存命です。ストーリーを生成するには、「存命の人物を含める」をオン"
 "にしてください。"
 
-#: StoryExport/storyexport_builder.py:460
+#: StoryExport/storyexport_builder.py:463
 #, python-format
 msgid "%(who)s was born"
 msgstr "%(who)s が誕生しました"
 
-#: StoryExport/storyexport_builder.py:461
+#: StoryExport/storyexport_builder.py:464
 #, python-format
 msgid "%(who)s was stillborn"
 msgstr "%(who)s は死産でした"
 
-#: StoryExport/storyexport_builder.py:462
+#: StoryExport/storyexport_builder.py:465
 #, python-format
 msgid "%(who)s was baptized"
 msgstr "%(who)s は洗礼を受けました"
 
-#: StoryExport/storyexport_builder.py:463
-#: StoryExport/storyexport_builder.py:464
+#: StoryExport/storyexport_builder.py:466
+#: StoryExport/storyexport_builder.py:467
 #, python-format
 msgid "%(who)s was christened"
 msgstr "%(who)s は洗礼命名を受けました"
 
-#: StoryExport/storyexport_builder.py:465
+#: StoryExport/storyexport_builder.py:468
 #, python-format
 msgid "%(who)s was blessed"
 msgstr "%(who)s は祝福を受けました"
 
-#: StoryExport/storyexport_builder.py:466
+#: StoryExport/storyexport_builder.py:469
 #, python-format
 msgid "%(who)s was confirmed"
 msgstr "%(who)s は堅信を受けました"
 
-#: StoryExport/storyexport_builder.py:467
+#: StoryExport/storyexport_builder.py:470
 #, python-format
 msgid "%(who)s took First Communion"
 msgstr "%(who)s は初聖体を受けました"
 
-#: StoryExport/storyexport_builder.py:468
+#: StoryExport/storyexport_builder.py:471
 #, python-format
 msgid "%(who)s celebrated their Bar Mitzvah"
 msgstr "%(who)s はバル・ミツワーを行いました"
 
-#: StoryExport/storyexport_builder.py:469
+#: StoryExport/storyexport_builder.py:472
 #, python-format
 msgid "%(who)s celebrated their Bas Mitzvah"
 msgstr "%(who)s はバト・ミツワーを行いました"
 
-#: StoryExport/storyexport_builder.py:470
+#: StoryExport/storyexport_builder.py:473
 #, python-format
 msgid "%(who)s was adopted"
 msgstr "%(who)s は養子縁組しました"
 
-#: StoryExport/storyexport_builder.py:471
+#: StoryExport/storyexport_builder.py:474
 #, python-format
 msgid "%(who)s graduated"
 msgstr "%(who)s は卒業しました"
 
-#: StoryExport/storyexport_builder.py:472
+#: StoryExport/storyexport_builder.py:475
 #, python-format
 msgid "%(who)s was awarded a degree"
 msgstr "\"%(who)s は学位を取得しました"
 
-#: StoryExport/storyexport_builder.py:473
+#: StoryExport/storyexport_builder.py:476
 #, python-format
 msgid "%(who)s emigrated"
 msgstr "%(who)s は移住（出国）しました"
 
-#: StoryExport/storyexport_builder.py:474
+#: StoryExport/storyexport_builder.py:477
 #, python-format
 msgid "%(who)s immigrated"
 msgstr "%(who)s は移住（入国）しました"
 
-#: StoryExport/storyexport_builder.py:475
+#: StoryExport/storyexport_builder.py:478
 #, python-format
 msgid "%(who)s was naturalized"
 msgstr "%(who)s は帰化しました"
 
-#: StoryExport/storyexport_builder.py:476
+#: StoryExport/storyexport_builder.py:479
 #, python-format
 msgid "%(who)s was ordained"
 msgstr "%(who)s は聖職に叙任されました"
 
-#: StoryExport/storyexport_builder.py:477
+#: StoryExport/storyexport_builder.py:480
 #, python-format
 msgid "%(who)s was elected"
 msgstr "%(who)s は選出されました"
 
-#: StoryExport/storyexport_builder.py:478
+#: StoryExport/storyexport_builder.py:481
 #, python-format
 msgid "%(who)s retired"
 msgstr "%(who)s は退職しました"
 
-#: StoryExport/storyexport_builder.py:479
+#: StoryExport/storyexport_builder.py:482
 #, python-format
 msgid "%(who)s died"
 msgstr "%(who)s が死去しました"
 
-#: StoryExport/storyexport_builder.py:480
+#: StoryExport/storyexport_builder.py:483
 #, python-format
 msgid "%(who)s was buried"
 msgstr "%(who)s は埋葬されました"
 
-#: StoryExport/storyexport_builder.py:481
+#: StoryExport/storyexport_builder.py:484
 #, python-format
 msgid "%(who)s was cremated"
 msgstr "%(who)s は火葬されました"
 
-#: StoryExport/storyexport_builder.py:482
+#: StoryExport/storyexport_builder.py:485
 #, python-format
 msgid "%(who)s had their estate probated"
 msgstr "%(who)s の遺産が検認されました"
 
-#: StoryExport/storyexport_builder.py:487
-#: StoryExport/storyexport_builder.py:488
+#: StoryExport/storyexport_builder.py:490
+#: StoryExport/storyexport_builder.py:491
 #, python-format
 msgid "%(who)s were married"
 msgstr "%(who)s は結婚しました"
 
-#: StoryExport/storyexport_builder.py:489
+#: StoryExport/storyexport_builder.py:492
 #, python-format
 msgid "%(who)s had their banns read"
 msgstr "%(who)s の婚姻予告が読み上げられました"
 
-#: StoryExport/storyexport_builder.py:490
+#: StoryExport/storyexport_builder.py:493
 #, python-format
 msgid "%(who)s signed a marriage contract"
 msgstr "%(who)s は婚姻契約を結びました"
 
-#: StoryExport/storyexport_builder.py:491
+#: StoryExport/storyexport_builder.py:494
 #, python-format
 msgid "%(who)s took out a marriage license"
 msgstr "%(who)s は結婚許可証を取得しました"
 
-#: StoryExport/storyexport_builder.py:492
+#: StoryExport/storyexport_builder.py:495
 #, python-format
 msgid "%(who)s agreed a marriage settlement"
 msgstr "%(who)s は婚姻財産契約に合意しました"
 
-#: StoryExport/storyexport_builder.py:493
+#: StoryExport/storyexport_builder.py:496
 #, python-format
 msgid "%(who)s were engaged"
 msgstr "%(who)s は婚約しました"
 
-#: StoryExport/storyexport_builder.py:494
+#: StoryExport/storyexport_builder.py:497
 #, python-format
 msgid "%(who)s were divorced"
 msgstr "%(who)s は離婚しました"
 
-#: StoryExport/storyexport_builder.py:495
+#: StoryExport/storyexport_builder.py:498
 #, python-format
 msgid "%(who)s filed for divorce"
 msgstr "%(who)s は離婚を申請しました"
 
-#: StoryExport/storyexport_builder.py:496
+#: StoryExport/storyexport_builder.py:499
 #, python-format
 msgid "%(who)s had their marriage annulled"
 msgstr "%(who)s の婚姻は無効とされました"
 
-#: StoryExport/storyexport_builder.py:497
+#: StoryExport/storyexport_builder.py:500
 #, python-format
 msgid "%(who)s were recorded in the census"
 msgstr "%(who)s は国勢調査に記録されました"
 
-#: StoryExport/storyexport_builder.py:498
+#: StoryExport/storyexport_builder.py:501
 #, python-format
 msgid "%(who)s lived"
 msgstr "%(who)s は住んでいました"
 
-#: StoryExport/storyexport_builder.py:530
+#: StoryExport/storyexport_builder.py:533
 #, python-format
 msgid "%(names)s and %(last)s"
 msgstr "%(names)s と %(last)s"
 
-#: StoryExport/storyexport_builder.py:568
+#: StoryExport/storyexport_builder.py:571
 #, python-format
 msgid "%(type)s (%(role)s)"
 msgstr "%(type)s（%(role)s）"
 
-#: StoryExport/storyexport_builder.py:570
-#: StoryExport/storyexport_builder.py:589
+#: StoryExport/storyexport_builder.py:573
+#: StoryExport/storyexport_builder.py:592
 #, python-format
 msgid "%(type)s of %(who)s"
 msgstr "%(who)s の %(type)s"
 
-#: StoryExport/storyexport_builder.py:581
+#: StoryExport/storyexport_builder.py:584
 #, python-format
 msgid "%(who)s took part in this %(type)s as %(role)s"
 msgstr "%(who)s は %(role)s としてこの %(type)s に参加しました"
 
-#: StoryExport/storyexport_builder.py:595
+#: StoryExport/storyexport_builder.py:598
 #, python-format
 msgid "%(moment)s on %(date)s"
 msgstr "%(date)s の %(moment)s"
 
-#: StoryExport/storyexport_builder.py:597
+#: StoryExport/storyexport_builder.py:600
 #, python-format
 msgid "%(moment)s in %(date)s"
 msgstr "%(date)s における %(moment)s"
 
-#: StoryExport/storyexport_builder.py:599
+#: StoryExport/storyexport_builder.py:602
 #, python-format
 msgid "%(moment)s %(date)s"
 msgstr "%(moment)s（%(date)s）"
 
-#: StoryExport/storyexport_builder.py:602
+#: StoryExport/storyexport_builder.py:605
 #, python-format
 msgid "%(moment)s in %(place)s"
 msgstr "%(place)s での %(moment)s"
 
-#: StoryExport/storyexport_builder.py:750
+#: StoryExport/storyexport_builder.py:753
 #, python-format
 msgid "%d moment"
 msgid_plural "%d moments"
 msgstr[0] "%d つの場面"
 msgstr[1] "%d つの場面"
 
-#: StoryExport/storyexport_builder.py:790
+#: StoryExport/storyexport_builder.py:793
 msgid "This person isn't included with the chosen privacy settings."
 msgstr "この人物は、選択されたプライバシー設定では含まれません。"
 
-#: StoryExport/storyexport_builder.py:810
+#: StoryExport/storyexport_builder.py:813
 #, python-format
 msgid "%s has no events to build a story from."
 msgstr "%s にはストーリーを組み立てるための出来事がありません。"
 
-#: StoryExport/storyexport_builder.py:813
-#: StoryExport/storyexport_builder.py:862
+#: StoryExport/storyexport_builder.py:816
+#: StoryExport/storyexport_builder.py:865
 #, python-format
 msgid "The Story of %s"
 msgstr "%s のストーリー"
 
-#: StoryExport/storyexport_builder.py:817
+#: StoryExport/storyexport_builder.py:820
 #, python-format
 msgid "%(moments)s from %(name)s's recorded life."
 msgstr "%(name)s の記録された人生からの %(moments)s。"
 
-#: StoryExport/storyexport_builder.py:840
+#: StoryExport/storyexport_builder.py:843
 msgid "This family isn't included with the chosen privacy settings."
 msgstr "この家族は、選択されたプライバシー設定では含まれません。"
 
-#: StoryExport/storyexport_builder.py:844
+#: StoryExport/storyexport_builder.py:847
 msgid "this family"
 msgstr "この家族"
 
-#: StoryExport/storyexport_builder.py:854
+#: StoryExport/storyexport_builder.py:857
 msgid ""
 "This family has no events to build a story from: not on the family itself, "
 "and no births or deaths recorded for its members."
@@ -24950,24 +25137,24 @@ msgstr ""
 "この家族にはストーリーを組み立てるための出来事がありません：家族自体に出来事"
 "がなく、構成員の出生・死亡も記録されていません。"
 
-#: StoryExport/storyexport_builder.py:865
+#: StoryExport/storyexport_builder.py:868
 #, python-format
 msgid "%(moments)s from the life of %(couple)s and %(children)s."
 msgstr "%(couple)s と %(children)s の人生からの %(moments)s。"
 
-#: StoryExport/storyexport_builder.py:869
+#: StoryExport/storyexport_builder.py:872
 #, python-format
 msgid "their child"
 msgid_plural "their %(count)d children"
 msgstr[0] "その子ども"
 msgstr[1] "その %(count)d 子ども"
 
-#: StoryExport/storyexport_builder.py:874
+#: StoryExport/storyexport_builder.py:877
 #, python-format
 msgid "%(moments)s from the life of %(couple)s."
 msgstr "%(couple)s の人生からの %(moments)s。"
 
-#: StoryExport/storyexport_builder.py:888
+#: StoryExport/storyexport_builder.py:891
 #, python-format
 msgid "Family %s"
 msgstr "家族 %s"
@@ -26286,34 +26473,32 @@ msgstr ""
 "参照項目内で変更したい場合は、「名前変更」を使用してください。"
 
 #: TypstDoc/TypstDoc.gpr.py:29
-#, fuzzy
-#| msgid "Export sources"
 msgid "Typst source"
-msgstr "ソースのエクスポート"
+msgstr "Typst ソース"
 
 #: TypstDoc/TypstDoc.gpr.py:31
 msgid ""
 "Generates documents as Typst source (.typ), with images in a folder next to "
 "it. Compile them with Typst to get a PDF."
 msgstr ""
+"Typstソースファイル (.typ) としてドキュメントを生成します。画像は同じフォル"
+"ダー内に配置されます。Typst でコンパイルすることで、PDF を作成できます。"
 
 #: TypstDoc/TypstDoc.gpr.py:52
 msgid "PDF document (Typst)"
-msgstr ""
+msgstr "PDF ドキュメント (Typst)"
 
 #: TypstDoc/TypstDoc.gpr.py:53
 msgid "Generates documents in PDF format (.pdf), typeset by Typst."
-msgstr ""
+msgstr "Typst で組版された PDF 形式 (.pdf) の文書を生成します。"
 
 #: TypstDoc/TypstDoc.py:848 TypstDoc/TypstDoc.py:860
 msgid "Could not compile the Typst document"
-msgstr ""
+msgstr "Typst ドキュメントをコンパイルできませんでした"
 
 #: TypstDoc/TypstDoc.py:849
-#, fuzzy
-#| msgid "The place was not found."
 msgid "The typst program was not found."
-msgstr "場所が見つかりませんでした。"
+msgstr "typst プログラムが見つかりませんでした。"
 
 #: UAWebConnectPack/UAWebPack.gpr.py:11
 msgid "UA Web Connect Pack"
@@ -27582,6 +27767,9 @@ msgstr ""
 "お好みの Web ナビゲータで\n"
 " \"%s\"\n"
 " を開いてみてください ..."
+
+#~ msgid "Remember password"
+#~ msgstr "パスワードを記憶"
 
 #~ msgid "GWizard File Merge"
 #~ msgstr "GWizard ファイル統合"

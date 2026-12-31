@@ -12,8 +12,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: gramps 3.2.x\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-18 12:10-0800\n"
-"PO-Revision-Date: 2026-11-16 02:21+0000\n"
+"POT-Creation-Date: 2026-12-29 18:39-0800\n"
+"PO-Revision-Date: 2026-12-20 14:51+0000\n"
 "Last-Translator: Milan <milan@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Czech <https://hosted.weblate.org/projects/gramps-project/"
 "addons/cs/>\n"
@@ -22,7 +22,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=((n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2);\n"
-"X-Generator: Weblate 2026.12.dev0\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 "X-Poedit-Language: Czech\n"
 "X-Poedit-Country: CZECH REPUBLIC\n"
 "X-Poedit-Bookmarks: 2035,-1,-1,-1,-1,-1,-1,-1,-1,-1\n"
@@ -1262,6 +1262,7 @@ msgid "Attach a tag on selected places."
 msgstr "Připojit štítek k vybraným místům."
 
 #: CheckPlaceTitles/checkplacetitles.glade:177
+#: GOQLFilter/goql_completion_popup.py:416
 msgid "column"
 msgstr "sloupec"
 
@@ -1310,20 +1311,20 @@ msgid "Place titles"
 msgstr "Názvy míst"
 
 #: CircleTreeView/CircleTreeView.gpr.py:30
-#, fuzzy
-#| msgid "Family Tree file"
 msgid "Circle Tree View"
-msgstr "Soubor rodokmenu"
+msgstr "Pohled Kruhový strom"
 
 #: CircleTreeView/CircleTreeView.gpr.py:33
 msgid ""
 "Descendant tree with circular nodes, spouse infinity mark, auto generation "
 "depth (max 6), SVG/PNG export"
 msgstr ""
+"Strom potomků s kruhovými uzly, symbolem nekonečna u manželů, automatickou "
+"hloubkou generací (max. 6), exportem do SVG/PNG"
 
 #: CircleTreeView/circletreeview.py:780 CircleTreeView/circletreeview.py:1161
 msgid "Circle Tree"
-msgstr ""
+msgstr "Kruhový strom"
 
 #: CircleTreeView/circletreeview.py:821 PDFForms/generatepdfform.py:200
 msgid "Generations:"
@@ -1331,23 +1332,19 @@ msgstr "Generace:"
 
 #: CircleTreeView/circletreeview.py:824
 msgid "Auto (<=6)"
-msgstr ""
+msgstr "Automaticky (<=6)"
 
 #: CircleTreeView/circletreeview.py:830
 msgid "Unlimited"
-msgstr ""
+msgstr "Neomezeně"
 
 #: CircleTreeView/circletreeview.py:839
-#, fuzzy
-#| msgid "Export notes"
 msgid "Export PNG"
-msgstr "Exportovat poznámky"
+msgstr "Exportovat PNG"
 
 #: CircleTreeView/circletreeview.py:842
-#, fuzzy
-#| msgid "Export notes"
 msgid "Export SVG"
-msgstr "Exportovat poznámky"
+msgstr "Exportovat SVG"
 
 #: CircleTreeView/circletreeview.py:848
 #: LifeLineChartView/_dummy_translation_string_po.py:45
@@ -1357,19 +1354,15 @@ msgstr "Na střed"
 
 #: CircleTreeView/circletreeview.py:849
 msgid "Move the chart back to the middle"
-msgstr ""
+msgstr "Přesunout graf zpět do středu"
 
 #: CircleTreeView/circletreeview.py:869
-#, fuzzy
-#| msgid "MongoDB Database"
 msgid "No database"
-msgstr "Databáze MongoDB"
+msgstr "Není žádná databáze"
 
 #: CircleTreeView/circletreeview.py:886
-#, fuzzy
-#| msgid "Select tags for person"
 msgid "Select a person"
-msgstr "Vybrat štítky pro osobu"
+msgstr "Vybrat osobu"
 
 #: CircleTreeView/circletreeview.py:899 DynamicWeb/dynamicweb.py:3167
 msgid "all"
@@ -1378,13 +1371,12 @@ msgstr "vše"
 #: CircleTreeView/circletreeview.py:912
 #, python-format
 msgid "People: %(s)d / %(t)d · gen: %(g)s · %(w)d×%(h)d"
-msgstr ""
+msgstr "Osoby: %(s)d / %(t)d · gen: %(g)s · %(w)d×%(h)d"
 
 #: CircleTreeView/circletreeview.py:1047
-#, fuzzy, python-format
-#| msgid "Export notes"
+#, python-format
 msgid "Export %s"
-msgstr "Exportovat poznámky"
+msgstr "Exportovat %s"
 
 #: CircleTreeView/circletreeview.py:1071
 #: GedcomExtensions/GedcomExtensions.py:261
@@ -1392,22 +1384,16 @@ msgid "Export failed"
 msgstr "Export selhal"
 
 #: CircleTreeView/circletreeview.py:1145
-#, fuzzy
-#| msgid "Show death label"
 msgid "Show dates in labels"
-msgstr "Zobrazovat popisek úmrtí"
+msgstr "Zobrazit data v popiscích"
 
 #: CircleTreeView/circletreeview.py:1151
-#, fuzzy
-#| msgid "Patronymic names:"
 msgid "Strip patronymics in labels"
-msgstr "Patronymická jména:"
+msgstr "Odebrat patronymika z popisků"
 
 #: CircleTreeView/circletreeview.py:1157
-#, fuzzy
-#| msgid "Show places"
 msgid "Show spouses"
-msgstr "Zobrazit místa"
+msgstr "Zobrazit manžele"
 
 #: CiteEnhanced/citeenhanced.gpr.py:33
 msgid "Enhanced"
@@ -1522,7 +1508,7 @@ msgstr "Kliknutím otevřete tento odkaz"
 msgid ": "
 msgstr ": "
 
-#: ContextView/ContextView.gpr.py:29 ContextView/ContextView.py:502
+#: ContextView/ContextView.gpr.py:29 ContextView/ContextView.py:508
 msgid "Context"
 msgstr "Kontext"
 
@@ -1540,58 +1526,58 @@ msgstr ""
 "rámeček se schéma přesune k dané osobě; tučné jméno označuje cestu zpět k "
 "výchozí osobě."
 
-#: ContextView/ContextView.py:572
+#: ContextView/ContextView.py:578
 msgid "Show the previous family"
 msgstr "Zobrazit předchozí rodinu"
 
-#: ContextView/ContextView.py:575
+#: ContextView/ContextView.py:581
 msgid "Show the next family"
 msgstr "Zobrazit následující rodinu"
 
-#: ContextView/ContextView.py:899
+#: ContextView/ContextView.py:905
 msgid "No person is active."
 msgstr "Není aktivní žádná osoba."
 
-#: ContextView/ContextView.py:915
+#: ContextView/ContextView.py:921
 #, python-format
 msgid "Family %(current)d of %(total)d"
 msgstr "Rodina %(current)d z %(total)d"
 
-#: ContextView/ContextView.py:922
+#: ContextView/ContextView.py:928
 #, python-format
 msgid "family %d lies toward the home person"
 msgstr "rodina č. %d vede směrem k výchozí osobě"
 
-#: ContextView/ContextView.py:980
+#: ContextView/ContextView.py:986
 msgid "<b>Bold</b> marks the way to the home person"
 msgstr "<b>Tučné písmo</b> označuje cestu k výchozí osobě"
 
-#: ContextView/ContextView.py:1389 ContextView/ContextView.py:1599
+#: ContextView/ContextView.py:1395 ContextView/ContextView.py:1605
 #: LifeLineChartView/lifelinechart.py:2622
 msgid "Show siblings"
 msgstr "Zobrazit sourozence"
 
-#: ContextView/ContextView.py:1402
+#: ContextView/ContextView.py:1408
 msgid "About Context View"
 msgstr "O kontextovém pohledu"
 
-#: ContextView/ContextView.py:1592
+#: ContextView/ContextView.py:1598
 msgid "Show tag colour"
 msgstr "Zobrazit barvu štítku"
 
-#: ContextView/ContextView.py:1613
+#: ContextView/ContextView.py:1619
 msgid "Details in each box"
 msgstr "Podrobnosti v jednotlivých rámečcích"
 
-#: ContextView/ContextView.py:1617
+#: ContextView/ContextView.py:1623
 msgid "Name only"
 msgstr "Pouze jméno"
 
-#: ContextView/ContextView.py:1618
+#: ContextView/ContextView.py:1624
 msgid "Name and dates"
 msgstr "Jméno a data"
 
-#: ContextView/ContextView.py:1619
+#: ContextView/ContextView.py:1625
 msgid "Name, dates and places"
 msgstr "Jméno, data a místa"
 
@@ -2238,8 +2224,8 @@ msgstr "Prameny?"
 msgid "Surname, Given"
 msgstr "Příjmení, křestní jméno"
 
-#: DataEntryGramplet/DataEntryGramplet.py:89 GrampyScript/GrampyScript.py:155
-#: GrampyScript/GrampyScript.py:175 GrampyScript/GrampyScript.py:337
+#: DataEntryGramplet/DataEntryGramplet.py:89 GrampyScript/GrampyScript.py:157
+#: GrampyScript/GrampyScript.py:177 GrampyScript/GrampyScript.py:342
 #: NoteGramplet/NoteGramplet.py:111 PDFForms/generatepdfform.py:258
 #: RelID/relation_tab.py:363
 msgid "Save"
@@ -2447,7 +2433,7 @@ msgstr "Vypočítat"
 
 #: DateCalculator/DateCalculator.py:107
 #: EditExifMetadata/editexifmetadata.py:219
-#: GrampsWebApiDb/mintapikeytool.py:176 GrampsWebSync/grampswebsync.py:1114
+#: GrampsWebApiDb/mintapikeytool.py:176 GrampsWebSync/grampswebsync.py:1204
 #: GraphView/graphview.py:3866
 msgid "Copy"
 msgstr "Zkopírovat"
@@ -3987,7 +3973,7 @@ msgstr ""
 
 #: DescendantsLines/DescendantsLines.py:1710
 #: EventDescriptionEditor/EventDescriptionEditor.py:142
-#: ImportMerge/importmerge.glade:407 ImportMerge/importmerge.py:912
+#: ImportMerge/importmerge.glade:407 ImportMerge/importmerge.py:917
 msgid "Replace"
 msgstr "Nahradit"
 
@@ -5092,7 +5078,7 @@ msgstr "Zda skrýt ID Gramps"
 msgid "List"
 msgstr "Seznam"
 
-#: DynamicWeb/dynamicweb.py:4997 GrampyScript/GrampyScript.py:443
+#: DynamicWeb/dynamicweb.py:4997 GrampyScript/GrampyScript.py:448
 msgid "Table"
 msgstr "Tabulka"
 
@@ -5967,10 +5953,8 @@ msgstr ""
 
 #: FamilioPrepTool/FamilioPrepTool.py:101
 #: FamilioPrepTool/FamilioPrepTool.py:151
-#, fuzzy
-#| msgid "Set Attribute"
 msgid "_UID attribute"
-msgstr "Nastavit atribut"
+msgstr "Atribut _UID"
 
 #: FamilioPrepTool/FamilioPrepTool.py:103
 msgid "Add _UID attribute to persons who don't have one"
@@ -5981,10 +5965,8 @@ msgid "Existing _UID attributes are never modified or overwritten"
 msgstr ""
 
 #: FamilioPrepTool/FamilioPrepTool.py:107
-#, fuzzy
-#| msgid "Attribute updated"
 msgid "Attribute type"
-msgstr "Atribut aktualizován"
+msgstr "Typ atributu"
 
 #: FamilioPrepTool/FamilioPrepTool.py:108
 msgid "Name of the attribute type to add"
@@ -8867,7 +8849,7 @@ msgstr "35. Datum návštěvy"
 
 #: Form/form_ca.xml.h:611
 msgid "Reason"
-msgstr ""
+msgstr "Důvod"
 
 #: Form/form_ca.xml.h:612
 msgid "36. The reason, if not enumerated on first visit"
@@ -8920,7 +8902,7 @@ msgstr "9. Poštovní adresa"
 #: Form/form_ca.xml.h:642 Form/form_us.xml.h:1252
 #, fuzzy
 msgid "Section"
-msgstr "Výběr nástroje"
+msgstr "Sekce"
 
 #: Form/form_ca.xml.h:643
 msgid "10. Location: Section"
@@ -8948,7 +8930,7 @@ msgstr "14. Hospodářská zvířata: koně všech věkových kategorií"
 
 #: Form/form_ca.xml.h:652
 msgid "Cows"
-msgstr ""
+msgstr "Krávy"
 
 #: Form/form_ca.xml.h:653
 msgid "15. Livestock: Milch cows"
@@ -9038,7 +9020,7 @@ msgstr "28. Celkový výdělek mimo hlavní zaměstnání nebo živnost v roce 1
 #, fuzzy
 #| msgid "Pages"
 msgid "Wages"
-msgstr "Stránky"
+msgstr "Platy"
 
 #: Form/form_ca.xml.h:728
 msgid "29. Rate of earnings per hour when employed by the hour-Cents"
@@ -9634,11 +9616,11 @@ msgstr "Datum sňatku"
 #: Form/form_fr.xml.h:26 Form/form_fr.xml.h:138 Form/form_fr.xml.h:210
 #: Form/form_us.xml.h:2352 Form/form_us.xml.h:2527
 msgid "Date of birth"
-msgstr ""
+msgstr "Datum narození"
 
 #: Form/form_fr.xml.h:38 Form/form_fr.xml.h:55 Form/form_fr.xml.h:220
 msgid "Can read and write"
-msgstr ""
+msgstr "Umí číst a psát"
 
 #: Form/form_fr.xml.h:42 Form/form_fr.xml.h:47
 msgid "Military"
@@ -9648,15 +9630,15 @@ msgstr ""
 #: Form/form_fr.xml.h:182 Form/form_fr.xml.h:191 Form/form_fr.xml.h:200
 #: Form/form_us.xml.h:677
 msgid "Year of birth"
-msgstr ""
+msgstr "Rok narození"
 
 #: Form/form_fr.xml.h:56 Form/form_fr.xml.h:221
 msgid "Taxes"
-msgstr ""
+msgstr "Daně"
 
 #: Form/form_fr.xml.h:57 Form/form_fr.xml.h:67 Form/form_fr.xml.h:222
 msgid "Type of roof"
-msgstr ""
+msgstr "Typ střechy"
 
 #: Form/form_fr.xml.h:81 Form/form_fr.xml.h:219 Form/form_gb.xml.h:83
 #: Form/form_gb.xml.h:101 Form/form_gb.xml.h:122 Form/form_gb.xml.h:143
@@ -10030,10 +10012,8 @@ msgstr ""
 
 #: Form/form_gb.xml.h:199 Form/form_gb.xml.h:233 Form/form_gb.xml.h:332
 #: Form/form_gb.xml.h:368
-#, fuzzy
-#| msgid "Number of pages"
 msgid "Number of Rooms"
-msgstr "Počet stránek"
+msgstr "Počet pokojů"
 
 #: Form/form_gb.xml.h:201 Form/form_gb.xml.h:334
 msgid "NAME AND SURNAME"
@@ -10085,10 +10065,8 @@ msgid "Children who have Died."
 msgstr "Děti, které zemřely."
 
 #: Form/form_gb.xml.h:217 Form/form_gb.xml.h:350 Form/form_ie.xml.h:30
-#, fuzzy
-#| msgid "Person page"
 msgid "Personal Occupation"
-msgstr "Stránka osoby"
+msgstr "Osobní povolání"
 
 #: Form/form_gb.xml.h:218 Form/form_gb.xml.h:351 Form/form_us.xml.h:778
 #: Form/form_us.xml.h:817 Form/form_us.xml.h:864 Form/form_us.xml.h:1617
@@ -10169,10 +10147,8 @@ msgid ""
 msgstr "Uveďte zde přesné odvětví povolání, živnosti, výroby, služeb atd."
 
 #: Form/form_gb.xml.h:254 Form/form_gb.xml.h:389
-#, fuzzy
-#| msgid "Number of pages"
 msgid "Number of living children"
-msgstr "Počet stránek"
+msgstr "Počet žijících dětí"
 
 #: Form/form_gb.xml.h:255 Form/form_gb.xml.h:390
 msgid "Total number under sixteen years of age. If none write \"None.\""
@@ -10278,10 +10254,8 @@ msgid "House Schedule No"
 msgstr ""
 
 #: Form/form_gb.xml.h:412
-#, fuzzy
-#| msgid "Relationship to Father"
 msgid "Relation to Head"
-msgstr "Vztah k otci"
+msgstr "Vztah k hlavě rodiny"
 
 #: Form/form_gb.xml.h:417
 msgid "Blind, or Deaf and Dumb"
@@ -10398,6 +10372,7 @@ msgid "District Electoral Division"
 msgstr ""
 
 #: Form/form_gb.xml.h:576 Form/form_gb.xml.h:599 Form/form_ie.xml.h:10
+#: IrishTownlands/IrishTownlands.py:78
 msgid "Townland"
 msgstr ""
 
@@ -10431,7 +10406,7 @@ msgstr ""
 msgid "Poor Law Union"
 msgstr ""
 
-#: Form/form_gb.xml.h:597
+#: Form/form_gb.xml.h:597 IrishTownlands/IrishTownlands.py:81
 msgid "Barony"
 msgstr ""
 
@@ -10440,10 +10415,8 @@ msgid "Urban District"
 msgstr ""
 
 #: Form/form_gb.xml.h:606
-#, fuzzy
-#| msgid "Used for family"
 msgid "Head of Family"
-msgstr "Použito pro rodinu"
+msgstr "Hlavs rodiny"
 
 #: Form/form_gb.xml.h:618
 msgid "Total Children"
@@ -10614,10 +10587,8 @@ msgid "(9.) Date when birth was registered"
 msgstr "(9.) Datum zápisu narození"
 
 #: Form/form_ie.xml.h:71
-#, fuzzy
-#| msgid "Year only"
 msgid "Year"
-msgstr "Pouze rok"
+msgstr "Rok"
 
 #: Form/form_ie.xml.h:72
 msgid "Solemnized at the Catholic"
@@ -10628,10 +10599,8 @@ msgid "Certificate number"
 msgstr "Číslo osvědčení"
 
 #: Form/form_ie.xml.h:77 Form/form_ie.xml.h:108
-#, fuzzy
-#| msgid "Show page numbers"
 msgid "Page number"
-msgstr "Zobrazit čísla stran"
+msgstr "Strana číslo"
 
 #: Form/form_ie.xml.h:78 Form/form_ie.xml.h:109
 msgid "(1.) Entry No."
@@ -10827,10 +10796,8 @@ msgstr ""
 #: Form/form_us.xml.h:2233 Form/form_us.xml.h:2245 Form/form_us.xml.h:2257
 #: Form/form_us.xml.h:2268 Form/form_us.xml.h:2286 Form/form_us.xml.h:2296
 #: Form/form_us.xml.h:2315 Form/form_us.xml.h:2325 Form/form_us.xml.h:2502
-#, fuzzy
-#| msgid "Pages"
 msgid "Page No."
-msgstr "Stránky"
+msgstr "Strana č."
 
 #: Form/form_us.xml.h:4 Form/form_us.xml.h:17 Form/form_us.xml.h:38
 #: Form/form_us.xml.h:59 Form/form_us.xml.h:99 Form/form_us.xml.h:168
@@ -10841,7 +10808,7 @@ msgstr "Stránky"
 #: Form/form_us.xml.h:1678
 #, fuzzy
 msgid "Sheet No."
-msgstr "Vybrat poznámku"
+msgstr "Arch č."
 
 #: Form/form_us.xml.h:5 Form/form_us.xml.h:18 Form/form_us.xml.h:39
 #: Form/form_us.xml.h:60 Form/form_us.xml.h:100 Form/form_us.xml.h:169
@@ -11328,10 +11295,8 @@ msgid "Universities or college"
 msgstr ""
 
 #: Form/form_us.xml.h:245
-#, fuzzy
-#| msgid "Number of pages"
 msgid "Number of students"
-msgstr "Počet stránek"
+msgstr "Počet studentů"
 
 #: Form/form_us.xml.h:246
 msgid "Academies and Grammar Schools"
@@ -11373,10 +11338,8 @@ msgstr ""
 #: Form/form_us.xml.h:260 Form/form_us.xml.h:336 Form/form_us.xml.h:435
 #: Form/form_us.xml.h:465 Form/form_us.xml.h:615 Form/form_us.xml.h:1105
 #: Form/form_us.xml.h:1848
-#, fuzzy
-#| msgid "Family Nick Name"
 msgid "Family No."
-msgstr "Přezdívka rodiny"
+msgstr "Rodina č."
 
 #: Form/form_us.xml.h:266 Form/form_us.xml.h:342 Form/form_us.xml.h:441
 msgid "Value of real estate"
@@ -11449,10 +11412,8 @@ msgid "Working Oxen"
 msgstr ""
 
 #: Form/form_us.xml.h:290 Form/form_us.xml.h:368
-#, fuzzy
-#| msgid "Other participants"
 msgid "Other Cattle"
-msgstr "Ostatní účastníci"
+msgstr "Jiný dobytek"
 
 #: Form/form_us.xml.h:292 Form/form_us.xml.h:370
 msgid "Swine"
@@ -11492,9 +11453,8 @@ msgid "Wool"
 msgstr ""
 
 #: Form/form_us.xml.h:301
-#, fuzzy
 msgid "Peas and Beans"
-msgstr "Zahrnout obrázky a mediální objekty"
+msgstr "Hrách a fazole"
 
 #: Form/form_us.xml.h:302
 msgid "Irish Potatoes"
@@ -11764,10 +11724,8 @@ msgid "Cause of death"
 msgstr ""
 
 #: Form/form_us.xml.h:424
-#, fuzzy
-#| msgid "Number of pages"
 msgid "Number of days ill"
-msgstr "Počet stránek"
+msgstr "Počet dní nemoci"
 
 #: Form/form_us.xml.h:444 Form/form_us.xml.h:1643
 msgid "Father of foreign birth"
@@ -11830,10 +11788,8 @@ msgstr ""
 #: Form/form_us.xml.h:757 Form/form_us.xml.h:797 Form/form_us.xml.h:1075
 #: Form/form_us.xml.h:1111 Form/form_us.xml.h:1854 Form/form_us.xml.h:1884
 #: Form/form_us.xml.h:1906 Form/form_us.xml.h:1935 Form/form_us.xml.h:2331
-#, fuzzy
-#| msgid "Relationship to Father"
 msgid "Relationship to head"
-msgstr "Vztah k otci"
+msgstr "Vztah k hlavě rodiny"
 
 #: Form/form_us.xml.h:472 Form/form_us.xml.h:1112 Form/form_us.xml.h:1522
 #: Form/form_us.xml.h:1855 Form/form_us.xml.h:1912 Form/form_us.xml.h:1939
@@ -12313,10 +12269,8 @@ msgid "Mother of how many children and number of children living"
 msgstr ""
 
 #: Form/form_us.xml.h:628 Form/form_us.xml.h:687
-#, fuzzy
-#| msgid "Number of pages"
 msgid "Number of years in US"
-msgstr "Počet stránek"
+msgstr "Počet let v USA"
 
 #: Form/form_us.xml.h:629 Form/form_us.xml.h:1438
 msgid "Naturalized"
@@ -12328,10 +12282,8 @@ msgstr ""
 
 #: Form/form_us.xml.h:633 Form/form_us.xml.h:733 Form/form_us.xml.h:768
 #: Form/form_us.xml.h:1619
-#, fuzzy
-#| msgid "File ready"
 msgid "Able to read"
-msgstr "Soubor připraven"
+msgstr "Umí číst"
 
 #: Form/form_us.xml.h:634 Form/form_us.xml.h:734 Form/form_us.xml.h:769
 #: Form/form_us.xml.h:1620
@@ -12430,10 +12382,8 @@ msgid "Street Address"
 msgstr "Exportovat adresy"
 
 #: Form/form_us.xml.h:673 Form/form_us.xml.h:1604
-#, fuzzy
-#| msgid "Relationship to Father"
 msgid "Relation to head"
-msgstr "Vztah k otci"
+msgstr "Vztah k hlavě rodiny"
 
 #: Form/form_us.xml.h:676
 msgid "Month of birth"
@@ -13385,10 +13335,8 @@ msgid "Can not write"
 msgstr ""
 
 #: Form/form_us.xml.h:1103
-#, fuzzy
-#| msgid "Alternate Name"
 msgid "Street Name"
-msgstr "Alternativní jméno"
+msgstr "Název ulice"
 
 #: Form/form_us.xml.h:1104
 msgid "House No."
@@ -13411,10 +13359,8 @@ msgid "Age Female"
 msgstr ""
 
 #: Form/form_us.xml.h:1140
-#, fuzzy
-#| msgid "Relationship to Father"
 msgid "Relation to Family"
-msgstr "Vztah k otci"
+msgstr "Vztah k rodině"
 
 #: Form/form_us.xml.h:1142 Form/form_us.xml.h:1156
 msgid "Degree of Education"
@@ -13543,10 +13489,8 @@ msgid "Number of Colleges"
 msgstr "Počet stránek"
 
 #: Form/form_us.xml.h:1189 Form/form_us.xml.h:1191
-#, fuzzy
-#| msgid "Number of pages"
 msgid "Number of Pupils"
-msgstr "Počet stránek"
+msgstr "Počet žáků"
 
 #: Form/form_us.xml.h:1190
 msgid "Number of Common Schools"
@@ -13654,7 +13598,7 @@ msgstr ""
 #, fuzzy
 #| msgid "Number of pages"
 msgid "Number of hogs sold"
-msgstr "Počet stránek"
+msgstr "Počet prodaných prasat"
 
 #: Form/form_us.xml.h:1235
 msgid "Value of hogs sold"
@@ -13664,7 +13608,7 @@ msgstr ""
 #, fuzzy
 #| msgid "Number of pages"
 msgid "Number of cattle sold"
-msgstr "Počet stránek"
+msgstr "Počet prodaného skotu"
 
 #: Form/form_us.xml.h:1237
 msgid "Value of cattle sold"
@@ -13776,7 +13720,7 @@ msgstr ""
 #, fuzzy
 #| msgid "Web site template"
 msgid "White Female"
-msgstr "Šablona pro WWW stránky"
+msgstr "Bílá žena"
 
 #: Form/form_us.xml.h:1283
 msgid "Colored Male"
@@ -14272,10 +14216,8 @@ msgid "Mother's Place of Birth"
 msgstr ""
 
 #: Form/form_us.xml.h:1459
-#, fuzzy
-#| msgid "Print place pages"
 msgid "Parents Place of Marriage"
-msgstr "Tisknout stránky míst"
+msgstr "Místo sňatku rodičů"
 
 #: Form/form_us.xml.h:1460
 msgid "Civil War Veteran"
@@ -14366,7 +14308,7 @@ msgstr ""
 #, fuzzy
 #| msgid "Person page"
 msgid "Personal Estate"
-msgstr "Stránka osoby"
+msgstr "Osobní nemovitý majetek"
 
 #: Form/form_us.xml.h:1495
 msgid "Attended School"
@@ -14377,10 +14319,8 @@ msgid "Illiterate"
 msgstr ""
 
 #: Form/form_us.xml.h:1504
-#, fuzzy
-#| msgid "Person page"
 msgid "Personal Property"
-msgstr "Stránka osoby"
+msgstr "Osobní majetek"
 
 #: Form/form_us.xml.h:1506 Form/form_us.xml.h:1526
 msgid "Where From"
@@ -14527,10 +14467,8 @@ msgid "Number of volumes in home library"
 msgstr ""
 
 #: Form/form_us.xml.h:1603
-#, fuzzy
-#| msgid "Number of pages"
 msgid "Number of house"
-msgstr "Počet stránek"
+msgstr "Číslo domu"
 
 #: Form/form_us.xml.h:1613
 msgid "Year of immigration to the United States"
@@ -14609,7 +14547,7 @@ msgstr ""
 #, fuzzy
 #| msgid "Number of pages"
 msgid "Name of Village"
-msgstr "Počet stránek"
+msgstr "Název vesnice"
 
 #: Form/form_us.xml.h:1672
 msgid "Name of City"
@@ -14624,16 +14562,12 @@ msgid "Precincts"
 msgstr ""
 
 #: Form/form_us.xml.h:1676
-#, fuzzy
-#| msgid "Estimated date"
 msgid "Enumerated date from"
-msgstr "Odhadovaná data"
+msgstr "Datum sčítání od"
 
 #: Form/form_us.xml.h:1677
-#, fuzzy
-#| msgid "Estimated date"
 msgid "Enumerated date to"
-msgstr "Odhadovaná data"
+msgstr "Datum sčítání do"
 
 #: Form/form_us.xml.h:1680
 msgid "Enumeration number"
@@ -15008,7 +14942,7 @@ msgstr ""
 #, fuzzy
 #| msgid "Number of pages"
 msgid "Number of times married"
-msgstr "Počet stránek"
+msgstr "Počet sñatků"
 
 #: Form/form_us.xml.h:1914
 msgid "Place of Occupation"
@@ -15067,7 +15001,7 @@ msgstr ""
 #: Form/form_us.xml.h:1970 Form/form_us.xml.h:1989 Form/form_us.xml.h:2009
 #, fuzzy
 msgid "Number of years in the US"
-msgstr "Počet položek v tabulkách"
+msgstr "Počet let v USA"
 
 #: Form/form_us.xml.h:1973 Form/form_us.xml.h:1992 Form/form_us.xml.h:2013
 msgid "Class"
@@ -15340,10 +15274,8 @@ msgstr ""
 
 #: Form/form_us.xml.h:2238 Form/form_us.xml.h:2250 Form/form_us.xml.h:2262
 #: Form/form_us.xml.h:2274 Form/form_us.xml.h:2303
-#, fuzzy
-#| msgid "Web site template"
 msgid "White females"
-msgstr "Šablona pro WWW stránky"
+msgstr "Bílé ženy"
 
 #: Form/form_us.xml.h:2239 Form/form_us.xml.h:2251 Form/form_us.xml.h:2263
 #: Form/form_us.xml.h:2275 Form/form_us.xml.h:2304
@@ -15407,7 +15339,7 @@ msgstr ""
 #, fuzzy
 #| msgid "Descending tree"
 msgid "Residing in the"
-msgstr "Strom potomků"
+msgstr "Sídlící v"
 
 #: Form/form_us.xml.h:2292 Form/form_us.xml.h:2321
 msgid "Co."
@@ -15562,7 +15494,7 @@ msgstr ""
 #, fuzzy
 #| msgid "General Data"
 msgid "Burial Date"
-msgstr "Obecná data"
+msgstr "Datum pohřbu"
 
 #: Form/form_us.xml.h:2481
 msgid "Burial Place"
@@ -15576,7 +15508,7 @@ msgstr ""
 #, fuzzy
 #| msgid "Print the notes type"
 msgid "in the Counties of"
-msgstr "Tisknout typ poznámek"
+msgstr "V krajích (Counties)"
 
 #: Form/form_us.xml.h:2506
 msgid "in the month of"
@@ -15643,7 +15575,7 @@ msgstr ""
 #: Form/form_us.xml.h:2534
 #, fuzzy
 msgid "Nearest Relative"
-msgstr "Příbuzní"
+msgstr "Nejbližší příbuzný"
 
 #: Form/form_us.xml.h:2535
 msgid "Dependants & Address"
@@ -15698,10 +15630,8 @@ msgid "Order Number"
 msgstr ""
 
 #: Form/form_us.xml.h:2551
-#, fuzzy
-#| msgid "Relationship to Father"
 msgid "Registration Card"
-msgstr "Vztah k otci"
+msgstr "Registrační karta"
 
 #: Form/form_us.xml.h:2552
 msgid ""
@@ -15822,20 +15752,16 @@ msgstr ""
 "(8) Na D.S.S. Form 1 (Rev. 6-9-41)"
 
 #: Form/form_us.xml.h:2571
-#, fuzzy
-#| msgid "Relationship to Father"
 msgid "Relationship "
-msgstr "Relationship Type"
+msgstr "Vztah "
 
 #: Form/form_us.xml.h:2572
 msgid "(8) Only on D.S.S. Form 1"
 msgstr "(8) Pouze na D.S.S. Form 1"
 
 #: Form/form_us.xml.h:2573
-#, fuzzy
-#| msgid "Include Occupation"
 msgid "Occupation "
-msgstr "Zahrnout povolání"
+msgstr "Povolání "
 
 #: Form/form_us.xml.h:2574
 msgid "(7) Only on D.S.S. Form 1 (Rev. 6-9-41)"
@@ -15942,10 +15868,8 @@ msgstr ""
 "Bez vlasů"
 
 #: Form/form_us.xml.h:2589
-#, fuzzy
-#| msgid "Other participants"
 msgid "Other characteristics"
-msgstr "Ostatní účastníci"
+msgstr "Další charakteristiky"
 
 #: Form/form_us.xml.h:2596
 msgid "Date entered"
@@ -15955,7 +15879,7 @@ msgstr ""
 #, fuzzy
 #| msgid "Places Index"
 msgid "Place entered"
-msgstr "Rejstřík míst"
+msgstr "Místo vstupu"
 
 #: Form/form_us.xml.h:2598
 msgid "Term of enlistment"
@@ -16175,6 +16099,49 @@ msgstr "Nejprve zadejte výraz"
 #, python-brace-format
 msgid "Created by the GOQL Filter gramplet on {today}"
 msgstr "Vytvořeno Grampletem Filtr GOQL dne {today}"
+
+#: GOQLFilter/goql_completion_popup.py:408
+#, fuzzy
+#| msgid "Open list"
+msgid "list"
+msgstr "Otevřený seznam"
+
+#: GOQLFilter/goql_completion_popup.py:408
+#, fuzzy
+#| msgid "Context"
+msgid "text"
+msgstr "Kontext"
+
+#: GOQLFilter/goql_completion_popup.py:410
+msgid "first item"
+msgstr ""
+
+#: GOQLFilter/goql_completion_popup.py:417
+msgid "keyword"
+msgstr ""
+
+#: GOQLFilter/goql_completion_popup.py:418
+#, fuzzy
+msgid "function"
+msgstr "Sekce"
+
+#: GOQLFilter/goql_completion_popup.py:419
+msgid "operator"
+msgstr ""
+
+#: GOQLFilter/goql_completion_popup.py:420
+msgid "constants"
+msgstr ""
+
+#: GOQLFilter/goql_completion_popup.py:421
+msgid "value"
+msgstr ""
+
+#: GOQLFilter/goql_completion_popup.py:422
+#, fuzzy
+#| msgid "*Available"
+msgid "variable"
+msgstr "*Dostupné"
 
 #: GOQLFilter/whereexprrule.gpr.py:30 GOQLFilter/whereexprrule.py:261
 msgid "People matching the <GOQL expression>"
@@ -17076,8 +17043,8 @@ msgstr ""
 "Byl vytvořen rodokmen \"%s\". Synchronizaci zahájíte jeho otevřením pomocí "
 "Rodokmeny -> Spravovat rodokmeny."
 
-#: GrampsWebSync/grampswebsync.gpr.py:29 GrampsWebSync/grampswebsync.py:230
-#: GrampsWebSync/grampswebsync.py:295
+#: GrampsWebSync/grampswebsync.gpr.py:29 GrampsWebSync/grampswebsync.py:246
+#: GrampsWebSync/grampswebsync.py:311
 msgid "Gramps Web Sync"
 msgstr "Synchronizace s Gramps Web"
 
@@ -17085,19 +17052,15 @@ msgstr "Synchronizace s Gramps Web"
 msgid "Synchronizes a local database with a Gramps Web instance."
 msgstr "Synchronizuje místní databázi s instancí Gramps Web."
 
-#: GrampsWebSync/grampswebsync.py:275
+#: GrampsWebSync/grampswebsync.py:291
 msgid "_Try again"
 msgstr "_Zkusit znovu"
 
-#: GrampsWebSync/grampswebsync.py:276
+#: GrampsWebSync/grampswebsync.py:292
 msgid "C_onnect"
 msgstr "Přip_ojit"
 
-#: GrampsWebSync/grampswebsync.py:371
-msgid "Forget this server?"
-msgstr "Zapomenout tento server?"
-
-#: GrampsWebSync/grampswebsync.py:373
+#: GrampsWebSync/grampswebsync.py:392
 msgid ""
 "The address, user name and password stored for this server will be removed, "
 "along with the record of when this family tree last synchronized with it. "
@@ -17107,11 +17070,33 @@ msgstr ""
 "záznam o tom, kdy s ním byl tento rodokmen naposledy synchronizován. Příští "
 "synchronizace porovná oba rodokmeny znovu od začátku."
 
-#: GrampsWebSync/grampswebsync.py:378
+#: GrampsWebSync/grampswebsync.py:400
+#, fuzzy
+#| msgid ""
+#| "The address, user name and password stored for this server will be "
+#| "removed, along with the record of when this family tree last synchronized "
+#| "with it. The next synchronization will compare the two trees from scratch."
+msgid ""
+"The address and user name stored for this server will be removed, along with "
+"the record of when this family tree last synchronized with it. The next "
+"synchronization will compare the two trees from scratch.\n"
+"\n"
+"This computer stays signed in to Gramps Web until you remove it there, under "
+"Settings, Access tokens, Desktop sync."
+msgstr ""
+"Odstraní se adresa, uživatelské jméno a heslo uložené pro tento server i "
+"záznam o tom, kdy s ním byl tento rodokmen naposledy synchronizován. Příští "
+"synchronizace porovná oba rodokmeny znovu od začátku."
+
+#: GrampsWebSync/grampswebsync.py:408
+msgid "Forget this server?"
+msgstr "Zapomenout tento server?"
+
+#: GrampsWebSync/grampswebsync.py:410
 msgid "Forget"
 msgstr "Zapomenout"
 
-#: GrampsWebSync/grampswebsync.py:508
+#: GrampsWebSync/grampswebsync.py:572
 msgid ""
 "These credentials were last used with a different family tree. Check the "
 "server before continuing."
@@ -17119,39 +17104,39 @@ msgstr ""
 "Tyto přihlašovací údaje byly naposledy použity s jiným rodokmenem. Než "
 "budete pokračovat, zkontrolujte server."
 
-#: GrampsWebSync/grampswebsync.py:585
+#: GrampsWebSync/grampswebsync.py:653
 msgid "Change server…"
 msgstr "Změnit server…"
 
-#: GrampsWebSync/grampswebsync.py:620
+#: GrampsWebSync/grampswebsync.py:694
 msgid "Server URL:"
 msgstr "URL serveru:"
 
-#: GrampsWebSync/grampswebsync.py:622 PhpGedView/phpgedview.glade:170
+#: GrampsWebSync/grampswebsync.py:696 PhpGedView/phpgedview.glade:170
 msgid "Username:"
 msgstr "Uživatelské jméno:"
 
-#: GrampsWebSync/grampswebsync.py:623 PhpGedView/phpgedview.glade:182
+#: GrampsWebSync/grampswebsync.py:697 PhpGedView/phpgedview.glade:182
 msgid "Password:"
 msgstr "Heslo:"
 
-#: GrampsWebSync/grampswebsync.py:627
-msgid "Remember password"
-msgstr "Zapamatovat heslo"
+#: GrampsWebSync/grampswebsync.py:701
+msgid "Stay signed in"
+msgstr ""
 
-#: GrampsWebSync/grampswebsync.py:639
+#: GrampsWebSync/grampswebsync.py:715
 msgid "Forget this server"
 msgstr "Zapomenout tento server"
 
-#: GrampsWebSync/grampswebsync.py:670
+#: GrampsWebSync/grampswebsync.py:746
 msgid "About this tool"
 msgstr "O tomto nástroji"
 
-#: GrampsWebSync/grampswebsync.py:674
+#: GrampsWebSync/grampswebsync.py:750
 msgid "Open the online manual"
 msgstr "Otevřít online příručku"
 
-#: GrampsWebSync/grampswebsync.py:687
+#: GrampsWebSync/grampswebsync.py:763
 msgid ""
 "This tool allows to synchronize the currently opened family tree with a "
 "remote family tree served by Gramps Web.\n"
@@ -17179,38 +17164,45 @@ msgstr ""
 "Pokud chcete sloučit dva výrazně odlišné rodokmeny s možností ručních úprav, "
 "použijte místo toho nástroj pro import a sloučení."
 
-#: GrampsWebSync/grampswebsync.py:758 HistContext/HistContext.py:360
+#: GrampsWebSync/grampswebsync.py:822
+#, fuzzy
+#| msgid "Will change on this computer (%s object)"
+#| msgid_plural "Will change on this computer (%s objects)"
+msgid "Saved on this computer"
+msgstr "Změny na tomto počítači (%s objekt)"
+
+#: GrampsWebSync/grampswebsync.py:842 HistContext/HistContext.py:360
 #: HistContext/HistContext.py:451 HistContext/HistContext.py:549
 msgid "Error:"
 msgstr "Chyba:"
 
-#: GrampsWebSync/grampswebsync.py:785 GrampsWebSync/grampswebsync.py:1065
+#: GrampsWebSync/grampswebsync.py:869 GrampsWebSync/grampswebsync.py:1155
 msgid "Warning:"
 msgstr "Varování:"
 
-#: GrampsWebSync/grampswebsync.py:947
+#: GrampsWebSync/grampswebsync.py:1037
 msgid "Sync mode:"
 msgstr "Režim synchronizace:"
 
-#: GrampsWebSync/grampswebsync.py:1129
+#: GrampsWebSync/grampswebsync.py:1219
 msgid "Synchronization complete"
 msgstr "Synchronizace dokončena"
 
-#: GrampsWebSync/grampswebsync.py:1136
+#: GrampsWebSync/grampswebsync.py:1226
 msgid "Synchronization failed"
 msgstr "Synchronizace selhala"
 
-#: GrampsWebSync/presentation.py:128
+#: GrampsWebSync/presentation.py:131
 #, python-format
 msgid "Gramps Web Sync %(addon)s, Web API %(api)s"
 msgstr "Synchronizace s Gramps Web %(addon)s, Web API %(api)s"
 
-#: GrampsWebSync/presentation.py:132
+#: GrampsWebSync/presentation.py:135
 #, python-format
 msgid "Gramps Web Sync %s"
 msgstr "Synchronizace s Gramps Web %s"
 
-#: GrampsWebSync/presentation.py:164
+#: GrampsWebSync/presentation.py:167
 msgid ""
 "This URL uses http, so your password will be sent in clear text. Use only "
 "for local testing."
@@ -17218,7 +17210,19 @@ msgstr ""
 "Tato URL používá http, takže se heslo odešle jako nešifrovaný text. "
 "Používejte ji jen pro místní testování."
 
-#: GrampsWebSync/presentation.py:182
+#: GrampsWebSync/presentation.py:185
+msgid ""
+"Couldn't keep you signed in: too many devices. Remove one in Gramps Web "
+"under Settings, Access tokens, Desktop sync."
+msgstr ""
+
+#: GrampsWebSync/presentation.py:189
+msgid ""
+"Couldn't keep you signed in on this computer, so the password will be asked "
+"for next time. Details are in the log."
+msgstr ""
+
+#: GrampsWebSync/presentation.py:202
 #, python-format
 msgid ""
 "The system keyring could not be used. Snap confinement blocks access until "
@@ -17227,59 +17231,71 @@ msgstr ""
 "Systémovou klíčenku nelze použít. Izolace Snap brání přístupu, dokud "
 "nespustíte: %s"
 
-#: GrampsWebSync/presentation.py:186
+#: GrampsWebSync/presentation.py:206
 msgid ""
 "The system keyring could not be used. You will need to enter your password "
 "each time."
 msgstr "Systémovou klíčenku nelze použít. Heslo budete muset zadávat pokaždé."
 
-#: GrampsWebSync/presentation.py:203
+#: GrampsWebSync/presentation.py:225
+msgid ""
+"The saved sign-in for this server is no longer valid, for example because it "
+"was revoked in Gramps Web. Please enter your password."
+msgstr ""
+
+#: GrampsWebSync/presentation.py:230
+#, fuzzy
+#| msgid "Access forbidden. Please check username and password."
+msgid "Access forbidden. The account may be disabled."
+msgstr "Přístup odepřen. Zkontrolujte uživatelské jméno a heslo."
+
+#: GrampsWebSync/presentation.py:233
 msgid "Authentication failed. Please check your username and password."
 msgstr ""
 "Ověření totožnosti se nezdařilo. Zkontrolujte uživatelské jméno a heslo."
 
-#: GrampsWebSync/presentation.py:206
+#: GrampsWebSync/presentation.py:236
 msgid "Access forbidden. Please check username and password."
 msgstr "Přístup odepřen. Zkontrolujte uživatelské jméno a heslo."
 
-#: GrampsWebSync/presentation.py:208
+#: GrampsWebSync/presentation.py:238
 msgid "GrampsWeb service not found. Please check the URL."
 msgstr "Služba Gramps Web nebyla nalezena. Zkontrolujte URL."
 
-#: GrampsWebSync/presentation.py:210
+#: GrampsWebSync/presentation.py:240
 msgid "Too many requests, please try again in a few seconds."
 msgstr "Příliš mnoho požadavků, zkuste to znovu za několik sekund."
 
-#: GrampsWebSync/presentation.py:212
+#: GrampsWebSync/presentation.py:242
 msgid "GrampsWeb tree is disabled."
 msgstr "Rodokmen v Gramps Web je zakázaný."
 
-#: GrampsWebSync/presentation.py:214
+#: GrampsWebSync/presentation.py:244
 msgid "Connection failed. Please check the URL and your internet connection."
 msgstr "Připojení se nezdařilo. Zkontrolujte URL a připojení k internetu."
 
-#: GrampsWebSync/presentation.py:217
+#: GrampsWebSync/presentation.py:247
 msgid "Invalid server response. Please check the URL."
 msgstr "Neplatná odpověď serveru. Zkontrolujte URL."
 
-#: GrampsWebSync/presentation.py:220
+#: GrampsWebSync/presentation.py:250
 msgid "Your user does not have sufficient server permissions to use sync."
 msgstr ""
 "Váš uživatelský účet nemá na serveru dostatečná oprávnění k synchronizaci."
 
-#: GrampsWebSync/presentation.py:222
+#: GrampsWebSync/presentation.py:252
 msgid "Failed importing downloaded XML file."
 msgstr "Import staženého souboru XML se nezdařil."
 
-#: GrampsWebSync/presentation.py:224
+#: GrampsWebSync/presentation.py:254
 msgid "Unable to synchronize changes to server: objects have been modified."
 msgstr "Změny nelze synchronizovat na server: objekty byly změněny."
 
-#: GrampsWebSync/presentation.py:226
+#: GrampsWebSync/presentation.py:256
 msgid "Unexpected error while applying changes."
 msgstr "Neočekávaná chyba při provádění změn."
 
-#: GrampsWebSync/presentation.py:228
+#: GrampsWebSync/presentation.py:258
 msgid ""
 "The family tree was modified while the changes were being reviewed. Nothing "
 "has been applied. Please compare again."
@@ -17287,7 +17303,7 @@ msgstr ""
 "Rodokmen byl během kontroly změn upraven. Žádné změny nebyly provedeny. "
 "Porovnejte rodokmeny znovu."
 
-#: GrampsWebSync/presentation.py:235
+#: GrampsWebSync/presentation.py:265
 #, python-format
 msgid ""
 "This server runs Gramps Web API %(found)s, but synchronization needs "
@@ -17296,7 +17312,7 @@ msgstr ""
 "Na tomto serveru běží Gramps Web API %(found)s, ale synchronizace vyžaduje "
 "verzi %(needed)s nebo novější. Aktualizujte server."
 
-#: GrampsWebSync/presentation.py:239
+#: GrampsWebSync/presentation.py:269
 #, python-format
 msgid ""
 "This server did not report a Gramps Web API version, so it is too old to "
@@ -17305,7 +17321,7 @@ msgstr ""
 "Tento server neoznámil verzi Gramps Web API, a je tedy pro synchronizaci "
 "příliš starý. Je potřeba verze %s nebo novější."
 
-#: GrampsWebSync/presentation.py:244
+#: GrampsWebSync/presentation.py:274
 #, python-format
 msgid ""
 "This server runs Gramps Web API %(found)s. This version of Gramps works with "
@@ -17316,7 +17332,7 @@ msgstr ""
 "Gramps Web API %(major)s, takže synchronizace s tímto serverem vyžaduje "
 "novější verzi Gramps."
 
-#: GrampsWebSync/presentation.py:250
+#: GrampsWebSync/presentation.py:280
 msgid ""
 "This server is not configured to use a background task queue. "
 "Synchronization needs one: without it, applying changes times out before the "
@@ -17326,85 +17342,91 @@ msgstr ""
 "potřebuje: bez ní při provádění změn vyprší časový limit dříve, než server "
 "skončí. Povolte ji na serveru."
 
-#: GrampsWebSync/presentation.py:256
+#: GrampsWebSync/presentation.py:286
 #, python-format
 msgid "The server could not apply the changes: %s"
 msgstr "Server nemohl provést změny: %s"
 
-#: GrampsWebSync/presentation.py:258
+#: GrampsWebSync/presentation.py:288
+#, fuzzy, python-format
+#| msgid "The server could not apply the changes: %s"
+msgid "The server could not export the family tree: %s"
+msgstr "Server nemohl provést změny: %s"
+
+#: GrampsWebSync/presentation.py:290
 #, python-format
 msgid "Server error %s. Please check your connection."
 msgstr "Chyba serveru %s. Zkontrolujte připojení."
 
-#: GrampsWebSync/presentation.py:260 GrampsWebSync/presentation.py:261
+#: GrampsWebSync/presentation.py:292 GrampsWebSync/presentation.py:293
 #, python-format
 msgid "Unexpected error: %s"
 msgstr "Neočekávaná chyba: %s"
 
-#: GrampsWebSync/presentation.py:267
+#: GrampsWebSync/presentation.py:299
 msgid "Signing in…"
 msgstr "Přihlašování…"
 
-#: GrampsWebSync/presentation.py:268
+#: GrampsWebSync/presentation.py:300
 msgid "Downloading the remote family tree…"
 msgstr "Stahování vzdáleného rodokmenu…"
 
-#: GrampsWebSync/presentation.py:269
+#: GrampsWebSync/presentation.py:301
 msgid "Comparing the two family trees…"
 msgstr "Porovnávání obou rodokmenů…"
 
-#: GrampsWebSync/presentation.py:270
+#: GrampsWebSync/presentation.py:302
 msgid "Checking which media files are missing…"
 msgstr "Kontrola chybějících mediálních souborů…"
 
-#: GrampsWebSync/presentation.py:271
+#: GrampsWebSync/presentation.py:303
 msgid "Applied the changes to this computer."
 msgstr "Změny byly provedeny na tomto počítači."
 
-#: GrampsWebSync/presentation.py:272
+#: GrampsWebSync/presentation.py:304
 msgid "Sending the changes to the server…"
 msgstr "Odesílání změn na server…"
 
-#: GrampsWebSync/presentation.py:284
+#: GrampsWebSync/presentation.py:316
 msgid "Downloading media files…"
 msgstr "Stahování mediálních souborů…"
 
-#: GrampsWebSync/presentation.py:285
+#: GrampsWebSync/presentation.py:317
 msgid "Uploading media files…"
 msgstr "Nahrávání mediálních souborů…"
 
-#: GrampsWebSync/presentation.py:293
+#: GrampsWebSync/presentation.py:325
 msgid "Connect"
 msgstr "Připojení"
 
-#: GrampsWebSync/presentation.py:295
+#: GrampsWebSync/presentation.py:327
 msgid "Apply changes"
 msgstr "Provést změny"
 
-#: GrampsWebSync/presentation.py:296
+#: GrampsWebSync/presentation.py:328
 msgid "Transfer media files"
 msgstr "Přenést mediální soubory"
 
-#: GrampsWebSync/presentation.py:304
+#: GrampsWebSync/presentation.py:336
 msgid "Bidirectional synchronization"
 msgstr "Obousměrná synchronizace"
 
-#: GrampsWebSync/presentation.py:305
+#: GrampsWebSync/presentation.py:337
 msgid "Reset the server to match this computer"
 msgstr "Uvést server do stavu tohoto počítače"
 
-#: GrampsWebSync/presentation.py:306
+#: GrampsWebSync/presentation.py:338
 msgid "Reset this computer to match the server"
 msgstr "Uvést tento počítač do stavu serveru"
 
-#: GrampsWebSync/presentation.py:319
+#: GrampsWebSync/presentation.py:351
 msgid ""
 "Changes from both sides are combined. Objects edited in both places are "
 "merged."
 msgstr ""
 "Změny z obou stran se spojí. Objekty upravené na obou místech se sloučí."
 
-#: GrampsWebSync/presentation.py:323
+#: GrampsWebSync/presentation.py:355
 msgid ""
 "The server is made to match this computer. Anything changed only on the "
 "server is discarded."
@@ -17412,7 +17434,7 @@ msgstr ""
 "Server se upraví tak, aby odpovídal tomuto počítači. Změny provedené pouze "
 "na serveru se zahodí."
 
-#: GrampsWebSync/presentation.py:327
+#: GrampsWebSync/presentation.py:359
 msgid ""
 "This computer is made to match the server. Anything changed only here is "
 "discarded."
@@ -17420,7 +17442,7 @@ msgstr ""
 "Tento počítač se upraví tak, aby odpovídal serveru. Změny provedené pouze "
 "zde se zahodí."
 
-#: GrampsWebSync/presentation.py:574
+#: GrampsWebSync/presentation.py:606
 #, python-format
 msgid "Will change on this computer (%s object)"
 msgid_plural "Will change on this computer (%s objects)"
@@ -17428,7 +17450,7 @@ msgstr[0] "Změny na tomto počítači (%s objekt)"
 msgstr[1] "Změny na tomto počítači (%s objekty)"
 msgstr[2] "Změny na tomto počítači (%s objektů)"
 
-#: GrampsWebSync/presentation.py:582
+#: GrampsWebSync/presentation.py:614
 #, python-format
 msgid "Will change on the server (%s object)"
 msgid_plural "Will change on the server (%s objects)"
@@ -17436,7 +17458,7 @@ msgstr[0] "Změny na serveru (%s objekt)"
 msgstr[1] "Změny na serveru (%s objekty)"
 msgstr[2] "Změny na serveru (%s objektů)"
 
-#: GrampsWebSync/presentation.py:593
+#: GrampsWebSync/presentation.py:625
 #, python-format
 msgid "Add %s object"
 msgid_plural "Add %s objects"
@@ -17444,7 +17466,7 @@ msgstr[0] "Přidat %s objekt"
 msgstr[1] "Přidat %s objekty"
 msgstr[2] "Přidat %s objektů"
 
-#: GrampsWebSync/presentation.py:594
+#: GrampsWebSync/presentation.py:626
 #, python-format
 msgid "Update %s object"
 msgid_plural "Update %s objects"
@@ -17452,7 +17474,7 @@ msgstr[0] "Aktualizovat %s objekt"
 msgstr[1] "Aktualizovat %s objekty"
 msgstr[2] "Aktualizovat %s objektů"
 
-#: GrampsWebSync/presentation.py:595
+#: GrampsWebSync/presentation.py:627
 #, python-format
 msgid "Merge %s object"
 msgid_plural "Merge %s objects"
@@ -17460,7 +17482,7 @@ msgstr[0] "Sloučit %s objekt"
 msgstr[1] "Sloučit %s objekty"
 msgstr[2] "Sloučit %s objektů"
 
-#: GrampsWebSync/presentation.py:596
+#: GrampsWebSync/presentation.py:628
 #, python-format
 msgid "Delete %s object"
 msgid_plural "Delete %s objects"
@@ -17468,7 +17490,7 @@ msgstr[0] "Odstranit %s objekt"
 msgstr[1] "Odstranit %s objekty"
 msgstr[2] "Odstranit %s objektů"
 
-#: GrampsWebSync/presentation.py:615
+#: GrampsWebSync/presentation.py:647
 #, python-format
 msgid "%s object will be deleted on this computer."
 msgid_plural "%s objects will be deleted on this computer."
@@ -17476,7 +17498,7 @@ msgstr[0] "Na tomto počítači bude odstraněn %s objekt."
 msgstr[1] "Na tomto počítači budou odstraněny %s objekty."
 msgstr[2] "Na tomto počítači bude odstraněno %s objektů."
 
-#: GrampsWebSync/presentation.py:624
+#: GrampsWebSync/presentation.py:656
 #, python-format
 msgid "%s object will be deleted on the server."
 msgid_plural "%s objects will be deleted on the server."
@@ -17484,12 +17506,12 @@ msgstr[0] "Na serveru bude odstraněn %s objekt."
 msgstr[1] "Na serveru budou odstraněny %s objekty."
 msgstr[2] "Na serveru bude odstraněno %s objektů."
 
-#: GrampsWebSync/presentation.py:636
+#: GrampsWebSync/presentation.py:668
 #, python-format
 msgid "%(down)s to download, %(up)s to upload"
 msgstr "%(down)s ke stažení, %(up)s k nahrání"
 
-#: GrampsWebSync/presentation.py:642
+#: GrampsWebSync/presentation.py:674
 #, python-format
 msgid "Also transfer %(total)s media file (%(counts)s)"
 msgid_plural "Also transfer %(total)s media files (%(counts)s)"
@@ -17497,7 +17519,7 @@ msgstr[0] "Také přenést %(total)s mediální soubor (%(counts)s)"
 msgstr[1] "Také přenést %(total)s mediální soubory (%(counts)s)"
 msgstr[2] "Také přenést %(total)s mediálních souborů (%(counts)s)"
 
-#: GrampsWebSync/presentation.py:658
+#: GrampsWebSync/presentation.py:690
 #, python-format
 msgid "%s media file is missing on both sides and cannot be transferred."
 msgid_plural ""
@@ -17506,7 +17528,7 @@ msgstr[0] "%s mediální soubor chybí na obou stranách a nelze jej přenést."
 msgstr[1] "%s mediální soubory chybí na obou stranách a nelze je přenést."
 msgstr[2] "%s mediálních souborů chybí na obou stranách a nelze je přenést."
 
-#: GrampsWebSync/presentation.py:681
+#: GrampsWebSync/presentation.py:713
 #, python-format
 msgid "Applied %s change."
 msgid_plural "Applied %s changes."
@@ -17514,15 +17536,15 @@ msgstr[0] "Provedena %s změna."
 msgstr[1] "Provedeny %s změny."
 msgstr[2] "Provedeno %s změn."
 
-#: GrampsWebSync/presentation.py:684
+#: GrampsWebSync/presentation.py:716
 msgid "Both trees are already in sync."
 msgstr "Oba rodokmeny jsou již synchronizované."
 
-#: GrampsWebSync/presentation.py:689
+#: GrampsWebSync/presentation.py:721
 msgid "Media files are in sync."
 msgstr "Mediální soubory jsou synchronizované."
 
-#: GrampsWebSync/presentation.py:708
+#: GrampsWebSync/presentation.py:740
 #, python-format
 msgid "Successfully downloaded %s media file."
 msgid_plural "Successfully downloaded %s media files."
@@ -17530,7 +17552,7 @@ msgstr[0] "Úspěšně stažen %s mediální soubor."
 msgstr[1] "Úspěšně staženy %s mediální soubory."
 msgstr[2] "Úspěšně staženo %s mediálních souborů."
 
-#: GrampsWebSync/presentation.py:717
+#: GrampsWebSync/presentation.py:749
 #, python-format
 msgid "Encountered %s error during download."
 msgid_plural "Encountered %s errors during download."
@@ -17538,7 +17560,7 @@ msgstr[0] "Při stahování došlo k %s chybě."
 msgstr[1] "Při stahování došlo ke %s chybám."
 msgstr[2] "Při stahování došlo k %s chybám."
 
-#: GrampsWebSync/presentation.py:727
+#: GrampsWebSync/presentation.py:759
 #, python-format
 msgid "Successfully uploaded %s media file."
 msgid_plural "Successfully uploaded %s media files."
@@ -17546,7 +17568,7 @@ msgstr[0] "Úspěšně nahrán %s mediální soubor."
 msgstr[1] "Úspěšně nahrány %s mediální soubory."
 msgstr[2] "Úspěšně nahráno %s mediálních souborů."
 
-#: GrampsWebSync/presentation.py:736
+#: GrampsWebSync/presentation.py:768
 #, python-format
 msgid "Encountered %s error during upload."
 msgid_plural "Encountered %s errors during upload."
@@ -17554,29 +17576,29 @@ msgstr[0] "Při nahrávání došlo k %s chybě."
 msgstr[1] "Při nahrávání došlo ke %s chybám."
 msgstr[2] "Při nahrávání došlo k %s chybám."
 
-#: GrampsWebSync/presentation.py:768
+#: GrampsWebSync/presentation.py:800
 msgid "No server configured"
 msgstr "Není nastaven žádný server"
 
-#: GrampsWebSync/presentation.py:769
+#: GrampsWebSync/presentation.py:801
 #, python-format
 msgid "%(user)s on %(server)s"
 msgstr "%(user)s na %(server)s"
 
-#: GrampsWebSync/presentation.py:774
+#: GrampsWebSync/presentation.py:806
 #, python-format
 msgid "%(where)s — %(synced)s"
 msgstr "%(where)s — %(synced)s"
 
-#: GrampsWebSync/presentation.py:788
+#: GrampsWebSync/presentation.py:820
 msgid "Never synced"
 msgstr "Dosud nesynchronizováno"
 
-#: GrampsWebSync/presentation.py:792
+#: GrampsWebSync/presentation.py:824
 msgid "Last synced just now"
 msgstr "Naposledy synchronizováno právě teď"
 
-#: GrampsWebSync/presentation.py:795
+#: GrampsWebSync/presentation.py:827
 #, python-format
 msgid "Last synced %s minute ago"
 msgid_plural "Last synced %s minutes ago"
@@ -17584,7 +17606,7 @@ msgstr[0] "Naposledy synchronizováno před %s minutou"
 msgstr[1] "Naposledy synchronizováno před %s minutami"
 msgstr[2] "Naposledy synchronizováno před %s minutami"
 
-#: GrampsWebSync/presentation.py:801
+#: GrampsWebSync/presentation.py:833
 #, python-format
 msgid "Last synced %s hour ago"
 msgid_plural "Last synced %s hours ago"
@@ -17592,7 +17614,7 @@ msgstr[0] "Naposledy synchronizováno před %s hodinou"
 msgstr[1] "Naposledy synchronizováno před %s hodinami"
 msgstr[2] "Naposledy synchronizováno před %s hodinami"
 
-#: GrampsWebSync/presentation.py:806
+#: GrampsWebSync/presentation.py:838
 #, python-format
 msgid "Last synced %s day ago"
 msgid_plural "Last synced %s days ago"
@@ -17600,7 +17622,7 @@ msgstr[0] "Naposledy synchronizováno před %s dnem"
 msgstr[1] "Naposledy synchronizováno před %s dny"
 msgstr[2] "Naposledy synchronizováno před %s dny"
 
-#: GrampsWebSync/presentation.py:807
+#: GrampsWebSync/presentation.py:839
 #, python-format
 msgid "Last synced on %s"
 msgstr "Naposledy synchronizováno dne %s"
@@ -17613,55 +17635,55 @@ msgstr "Skript Gram.py"
 msgid "Run a special Gramps Python script"
 msgstr "Spustit speciální skript v Pythonu pro Gramps"
 
-#: GrampyScript/GrampyScript.py:88
+#: GrampyScript/GrampyScript.py:90
 msgid "Load query from a .script file"
 msgstr "Načíst dotaz ze souboru .script"
 
-#: GrampyScript/GrampyScript.py:149
+#: GrampyScript/GrampyScript.py:151
 msgid "Save query to a .script file"
 msgstr "Uložit dotaz do souboru .script"
 
-#: GrampyScript/GrampyScript.py:169
+#: GrampyScript/GrampyScript.py:171
 msgid "Download results as a CSV file"
 msgstr "Stáhnout výsledky jako soubor CSV"
 
-#: GrampyScript/GrampyScript.py:336
+#: GrampyScript/GrampyScript.py:341
 msgid "Open..."
 msgstr "Otevřít..."
 
-#: GrampyScript/GrampyScript.py:338
+#: GrampyScript/GrampyScript.py:343
 msgid "Save as..."
 msgstr "Uložit jako..."
 
-#: GrampyScript/GrampyScript.py:356
+#: GrampyScript/GrampyScript.py:361
 msgid "Save as CSV"
 msgstr "Uložit jako CSV"
 
-#: GrampyScript/GrampyScript.py:357
+#: GrampyScript/GrampyScript.py:362
 msgid "Copy to clipboard"
 msgstr "Kopírovat do schránky"
 
-#: GrampyScript/GrampyScript.py:424
+#: GrampyScript/GrampyScript.py:429
 msgid "Execute <Alt+Enter>"
 msgstr "Spustit <Alt+Enter>"
 
-#: GrampyScript/GrampyScript.py:426
+#: GrampyScript/GrampyScript.py:431
 msgid "Execute the script"
 msgstr "Spustit skript"
 
-#: GrampyScript/GrampyScript.py:456
+#: GrampyScript/GrampyScript.py:461
 msgid "Chart"
 msgstr "Graf"
 
-#: GrampyScript/GrampyScript.py:480 GrampyScript/GrampyScript.py:551
+#: GrampyScript/GrampyScript.py:485 GrampyScript/GrampyScript.py:556
 msgid "Ready... (Tab for completions)"
 msgstr "Připraveno... (Tab pro doplňování)"
 
-#: GrampyScript/GrampyScript.py:505
+#: GrampyScript/GrampyScript.py:510
 msgid "Untitled"
 msgstr "Bez názvu"
 
-#: GrampyScript/GrampyScript.py:534
+#: GrampyScript/GrampyScript.py:539
 msgid ""
 "If you continue without saving, the changes you have made to this script "
 "will be lost."
@@ -17669,9 +17691,19 @@ msgstr ""
 "Pokud budete pokračovat bez uložení, změny provedené v tomto skriptu budou "
 "ztraceny."
 
-#: GrampyScript/GrampyScript.py:1332
+#: GrampyScript/GrampyScript.py:823
+msgid "Make Active"
+msgstr ""
+
+#: GrampyScript/GrampyScript.py:1405
 msgid "Gram.py Script Edited Data"
 msgstr "Údaje upravené skriptem Gram.py"
+
+#: GrampyScript/goql_support.py:77
+msgid ""
+"where= and order= need the Python module gramps_object_query_language (pip "
+"install gramps-object-query-language)."
+msgstr ""
 
 #: GrampyScript/script_descriptions.py:44
 msgid "List All People"
@@ -17690,18 +17722,24 @@ msgid "Filter By Surname"
 msgstr "Filtrovat podle příjmení"
 
 #: GrampyScript/script_descriptions.py:53
+#, fuzzy
+#| msgid ""
+#| "List only the people whose surname matches a given value — a starting "
+#| "point for narrowing any report down by a condition."
 msgid ""
 "List only the people whose surname matches a given value — a starting point "
-"for narrowing any report down by a condition."
+"for narrowing any report down by a condition. The condition is a where= "
+"query, so the database finds the matches instead of the script checking "
+"every person."
 msgstr ""
 "Seznam pouze těch osob, jejichž příjmení odpovídá dané hodnotě — výchozí bod "
 "pro zúžení jakéhokoli reportu podle podmínky."
 
-#: GrampyScript/script_descriptions.py:58 Overview/Overview.gpr.py:45
+#: GrampyScript/script_descriptions.py:60 Overview/Overview.gpr.py:45
 msgid "Family Overview"
 msgstr "Přehled rodiny"
 
-#: GrampyScript/script_descriptions.py:60
+#: GrampyScript/script_descriptions.py:62
 msgid ""
 "List every family together with the father, the mother, and how many "
 "children they have — a quick way to spot families that look incomplete."
@@ -17709,11 +17747,11 @@ msgstr ""
 "Vypíše všechny rodiny společně s otcem, matkou a počtem jejich dětí — rychlý "
 "způsob, jak najít rodiny, které vypadají neúplně."
 
-#: GrampyScript/script_descriptions.py:66
+#: GrampyScript/script_descriptions.py:68
 msgid "Gender Breakdown (Pie Chart)"
 msgstr "Rozdělení podle pohlaví (výsečový graf)"
 
-#: GrampyScript/script_descriptions.py:68
+#: GrampyScript/script_descriptions.py:70
 msgid ""
 "Count how many people are male, female, or of unknown gender, then draw a "
 "pie chart of the totals. Check the Chart tab after running."
@@ -17721,11 +17759,11 @@ msgstr ""
 "Spočítá muže, ženy a osoby neznámého pohlaví a poté z těchto počtů vykreslí "
 "výsečový graf. Po spuštění se podívejte na kartu Graf."
 
-#: GrampyScript/script_descriptions.py:74
+#: GrampyScript/script_descriptions.py:76
 msgid "Age At Death Histogram"
 msgstr "Histogram věku při úmrtí"
 
-#: GrampyScript/script_descriptions.py:76
+#: GrampyScript/script_descriptions.py:78
 msgid ""
 "For everyone with both a birth and a death event recorded, compute their age "
 "in whole years and draw a histogram of the distribution. Check the Chart tab "
@@ -17735,11 +17773,11 @@ msgstr ""
 "celých letech a vykreslí histogram jeho rozdělení. Po spuštění se podívejte "
 "na kartu Graf."
 
-#: GrampyScript/script_descriptions.py:82
+#: GrampyScript/script_descriptions.py:84
 msgid "Mark Unsourced People As Private"
 msgstr "Označit osoby bez citací jako soukromé"
 
-#: GrampyScript/script_descriptions.py:84
+#: GrampyScript/script_descriptions.py:86
 msgid ""
 "Batch-edit example: find every person who has no citations attached and flag "
 "them as private, wrapped in begin_changes()/end_changes() so the edits "
@@ -17749,11 +17787,11 @@ msgstr ""
 "je jako soukromé. Úpravy jsou uzavřeny mezi begin_changes()/end_changes(), "
 "takže proběhnou v jediné transakci, kterou lze vrátit zpět."
 
-#: GrampyScript/script_descriptions.py:91
+#: GrampyScript/script_descriptions.py:93
 msgid "CSV-Ready People Report"
 msgstr "Sestava osob připravená pro CSV"
 
-#: GrampyScript/script_descriptions.py:93
+#: GrampyScript/script_descriptions.py:95
 msgid ""
 "Build a simple tabular report — ID, name, gender, birth year — for every "
 "person. Once it runs, use Data > Save as CSV or Copy to clipboard to export "
@@ -17763,11 +17801,11 @@ msgstr ""
 "pro každou osobu. Po spuštění použijte Data > Uložit jako CSV nebo Kopírovat "
 "do schránky k exportu obsahu karty Tabulka."
 
-#: GrampyScript/script_descriptions.py:99
+#: GrampyScript/script_descriptions.py:101
 msgid "Active Person Summary"
 msgstr "Souhrn aktivní osoby"
 
-#: GrampyScript/script_descriptions.py:101
+#: GrampyScript/script_descriptions.py:103
 msgid ""
 "Show a compact family summary for the currently active person: their record, "
 "parents, spouse, and children."
@@ -17775,11 +17813,11 @@ msgstr ""
 "Zobrazí stručný rodinný souhrn pro aktuálně aktivní osobu: její záznam, "
 "rodiče, manžela/manželku a děti."
 
-#: GrampyScript/script_descriptions.py:106
+#: GrampyScript/script_descriptions.py:108
 msgid "Report On Selected People"
 msgstr "Sestava vybraných osob"
 
-#: GrampyScript/script_descriptions.py:108
+#: GrampyScript/script_descriptions.py:110
 msgid ""
 "List just the people currently selected (highlighted) in the People view. "
 "Select some rows in the People view before running this script."
@@ -17787,11 +17825,11 @@ msgstr ""
 "Vypíše pouze osoby aktuálně vybrané (zvýrazněné) v pohledu Osoby. Před "
 "spuštěním tohoto skriptu vyberte v pohledu Osoby několik řádků."
 
-#: GrampyScript/script_descriptions.py:114
+#: GrampyScript/script_descriptions.py:116
 msgid "Find People Missing A Birth Date"
 msgstr "Nalezení osob s chybějícím datem narození"
 
-#: GrampyScript/script_descriptions.py:116
+#: GrampyScript/script_descriptions.py:118
 msgid ""
 "Data-quality check: list every person who has no recorded birth event, so "
 "you can prioritize research on those records."
@@ -17799,11 +17837,11 @@ msgstr ""
 "Kontrola kvality údajů: vypíše všechny osoby bez zaznamenané události "
 "narození, abyste mohli upřednostnit bádání o těchto záznamech."
 
-#: GrampyScript/script_descriptions.py:121
+#: GrampyScript/script_descriptions.py:123
 msgid "Births Per Decade (Import Example)"
 msgstr "Narození podle desetiletí (ukázka importu)"
 
-#: GrampyScript/script_descriptions.py:123
+#: GrampyScript/script_descriptions.py:125
 msgid ""
 "Counts births by decade, using a decade() function imported from "
 "script_helpers.py in this same folder — a template for sharing helper code "
@@ -17813,11 +17851,11 @@ msgstr ""
 "souboru script_helpers.py ve stejné složce — vzor pro sdílení pomocného kódu "
 "mezi vlastními skripty pomocí běžného příkazu 'import'."
 
-#: GrampyScript/script_descriptions.py:130
+#: GrampyScript/script_descriptions.py:132
 msgid "Custom Filter Example"
 msgstr "Příklad vlastního filtru"
 
-#: GrampyScript/script_descriptions.py:132
+#: GrampyScript/script_descriptions.py:134
 msgid ""
 "Runs one of your own custom filters (from the Filters gramplet/editor) by "
 "name using custom_filter(). Change 'example filter' to the name of a filter "
@@ -17829,11 +17867,11 @@ msgstr ""
 "který jste již vytvořili; pokud se název s žádným neshoduje, zobrazí se "
 "místo toho na kartě Výstup upozornění."
 
-#: GrampyScript/script_descriptions.py:140
+#: GrampyScript/script_descriptions.py:142
 msgid "Delete Unused Repositories (Delete Example)"
 msgstr "Odstranění nepoužívaných archivů (ukázka odstranění)"
 
-#: GrampyScript/script_descriptions.py:142
+#: GrampyScript/script_descriptions.py:144
 msgid ""
 "Demonstrates delete(): removes any Repository record that nothing else in "
 "the tree refers to. Most trees have no unused repositories, so this is "
@@ -17845,6 +17883,21 @@ msgstr ""
 "archivy, takže je nepravděpodobné, že by se něco skutečně smazalo — je to "
 "určeno k ukázání vzoru, zabaleného v begin_changes()/end_changes() jako "
 "jediné vratné transakce."
+
+#: GrampyScript/script_descriptions.py:152
+#, fuzzy
+#| msgid "Edit Families"
+msgid "Immediate Families"
+msgstr "Upravit rodiny"
+
+#: GrampyScript/script_descriptions.py:154
+msgid ""
+"From the Families view: the families next to the active family -- the "
+"children's own families, the parents' other families, and the families the "
+"parents grew up in. Right-click a row and choose Make Active to move to that "
+"family. Written with db.get_raw_..._data() and get_selected(), so the same "
+"script also runs as a Gramplet in Gramps Connect."
+msgstr ""
 
 #: GraphView/avatars.py:60
 msgid "Dark (default)"
@@ -18803,7 +18856,7 @@ msgstr ""
 msgid "Object and item"
 msgstr "Objekt a položka"
 
-#: ImportMerge/importmerge.glade:293 ImportMerge/importmerge.py:116
+#: ImportMerge/importmerge.glade:293 ImportMerge/importmerge.py:117
 msgid ""
 "Use buttons below to set the 'Action' for each difference.  No changes will "
 "be made to your tree until you press 'Done' and confirm."
@@ -18811,7 +18864,7 @@ msgstr ""
 "Pomocí tlačítek níže nastavte u každého rozdílu 'Akci'. Rodokmen se nezmění, "
 "dokud nestisknete 'Hotovo' a změny nepotvrdíte."
 
-#: ImportMerge/importmerge.glade:334 ImportMerge/importmerge.py:110
+#: ImportMerge/importmerge.glade:334 ImportMerge/importmerge.py:111
 msgid "Ignore"
 msgstr "Ignorovat"
 
@@ -18886,8 +18939,8 @@ msgstr "Automaticky označovat rodiny"
 msgid "Automark Parent Families"
 msgstr "Automaticky označovat rodičovské rodiny"
 
-#: ImportMerge/importmerge.gpr.py:31 ImportMerge/importmerge.py:329
-#: ImportMerge/importmerge.py:708
+#: ImportMerge/importmerge.gpr.py:31 ImportMerge/importmerge.py:334
+#: ImportMerge/importmerge.py:713
 msgid "Import and Merge tool"
 msgstr "Nástroj pro import a sloučení"
 
@@ -18898,39 +18951,39 @@ msgid ""
 msgstr ""
 "Porovnává databázi Gramps XML s aktuální databází a umožňuje sloučit rozdíly."
 
-#: ImportMerge/importmerge.py:81
+#: ImportMerge/importmerge.py:82
 msgid "Import and merge a Gramps XML"
 msgstr "Importovat a sloučit Gramps XML"
 
-#: ImportMerge/importmerge.py:90
+#: ImportMerge/importmerge.py:91
 msgid "Missing"
 msgstr "Chybí"
 
-#: ImportMerge/importmerge.py:109
+#: ImportMerge/importmerge.py:110
 msgid "Delete original"
 msgstr "Odstranit původní záznam"
 
-#: ImportMerge/importmerge.py:111
+#: ImportMerge/importmerge.py:112
 msgid "Add Import"
 msgstr "Přidat importovaný záznam"
 
-#: ImportMerge/importmerge.py:112
+#: ImportMerge/importmerge.py:113
 msgid "Merge into original"
 msgstr "Sloučit do původního záznamu"
 
-#: ImportMerge/importmerge.py:113
+#: ImportMerge/importmerge.py:114
 msgid "Merge into import"
 msgstr "Sloučit do importovaného záznamu"
 
-#: ImportMerge/importmerge.py:114
+#: ImportMerge/importmerge.py:115
 msgid "Replace with import"
 msgstr "Nahradit importovaným záznamem"
 
-#: ImportMerge/importmerge.py:115
+#: ImportMerge/importmerge.py:116
 msgid "Keep original"
 msgstr "Ponechat původní"
 
-#: ImportMerge/importmerge.py:119
+#: ImportMerge/importmerge.py:120
 msgid ""
 "This item will be deleted from your tree.  Any referenced items were also "
 "marked for deletion."
@@ -18938,7 +18991,7 @@ msgstr ""
 "Tato položka bude z rodokmenu odstraněna. Také odkazované položky byly "
 "označeny k odstranění."
 
-#: ImportMerge/importmerge.py:121
+#: ImportMerge/importmerge.py:122
 msgid ""
 "This item will not be changed in your tree.  Any referenced items were also "
 "marked for Ignore."
@@ -18946,7 +18999,7 @@ msgstr ""
 "Tato položka se v rodokmenu nezmění. Také odkazované položky byly označeny "
 "akcí Ignorovat."
 
-#: ImportMerge/importmerge.py:123
+#: ImportMerge/importmerge.py:124
 msgid ""
 "This item will be added to your tree.  Any referenced items were also marked "
 "for adding."
@@ -18954,7 +19007,7 @@ msgstr ""
 "Tato položka bude přidána do rodokmenu. Také odkazované položky byly "
 "označeny k přidání."
 
-#: ImportMerge/importmerge.py:125
+#: ImportMerge/importmerge.py:126
 msgid ""
 "This item will be merged, saving data from your tree.  Any referenced items "
 "were also marked for merging or adding."
@@ -18962,7 +19015,7 @@ msgstr ""
 "Tato položka bude sloučena se zachováním údajů z vašeho rodokmenu. Také "
 "odkazované položky byly označeny ke sloučení nebo přidání."
 
-#: ImportMerge/importmerge.py:127
+#: ImportMerge/importmerge.py:128
 msgid ""
 "This item will be merged, using data from the import.  Any referenced items "
 "were also marked for merging or adding."
@@ -18970,7 +19023,7 @@ msgstr ""
 "Tato položka bude sloučena s použitím údajů z importu. Také odkazované "
 "položky byly označeny ke sloučení nebo přidání."
 
-#: ImportMerge/importmerge.py:129
+#: ImportMerge/importmerge.py:130
 msgid ""
 "The import data will entirely replace the data in your tree.  Any referenced "
 "items were also marked for replacement or removal."
@@ -18978,7 +19031,7 @@ msgstr ""
 "Údaje z importu zcela nahradí údaje ve vašem rodokmenu. Také odkazované "
 "položky byly označeny k nahrazení nebo odstranění."
 
-#: ImportMerge/importmerge.py:131
+#: ImportMerge/importmerge.py:132
 msgid ""
 "This item will not be changed in your tree.  Any referenced items were also "
 "marked to keep."
@@ -18986,42 +19039,102 @@ msgstr ""
 "Tato položka se v rodokmenu nezmění. Také odkazované položky byly označeny k "
 "zachování."
 
-#: ImportMerge/importmerge.py:339
+#: ImportMerge/importmerge.py:344
 msgid "Import Failure"
 msgstr "Import se nezdařil"
 
-#: ImportMerge/importmerge.py:407
+#: ImportMerge/importmerge.py:412
 msgid "Your Tree and import are the same."
 msgstr "Váš rodokmen a import jsou shodné."
 
-#: ImportMerge/importmerge.py:452 ImportMerge/importmerge.py:461
-#: ImportMerge/importmerge.py:469 ImportMerge/importmerge.py:477
+#: ImportMerge/importmerge.py:457 ImportMerge/importmerge.py:466
+#: ImportMerge/importmerge.py:474 ImportMerge/importmerge.py:482
 msgid "your tree "
 msgstr "váš rodokmen – "
 
-#: ImportMerge/importmerge.py:459 ImportMerge/importmerge.py:467
-#: ImportMerge/importmerge.py:475
+#: ImportMerge/importmerge.py:464 ImportMerge/importmerge.py:472
+#: ImportMerge/importmerge.py:480
 msgid "imported "
 msgstr "import – "
 
-#: ImportMerge/importmerge.py:482 ImportMerge/importmerge.py:962
-#: ImportMerge/importmerge.py:983
+#: ImportMerge/importmerge.py:487 ImportMerge/importmerge.py:967
+#: ImportMerge/importmerge.py:988
 msgid "Original"
 msgstr "Původní"
 
-#: ImportMerge/importmerge.py:483 ImportMerge/importmerge.py:963
-#: ImportMerge/importmerge.py:984
+#: ImportMerge/importmerge.py:488 ImportMerge/importmerge.py:968
+#: ImportMerge/importmerge.py:989
 msgid "Imported"
 msgstr "Import"
 
-#: ImportMerge/importmerge.py:485 ImportMerge/importmerge.py:965
-#: ImportMerge/importmerge.py:986
+#: ImportMerge/importmerge.py:490 ImportMerge/importmerge.py:970
+#: ImportMerge/importmerge.py:991
 msgid "Result  "
 msgstr "Výsledek  "
 
-#: ImportMerge/importmerge.py:711
+#: ImportMerge/importmerge.py:716
 msgid "Import and Merge"
 msgstr "Import a sloučení"
+
+#: IrishTownlands/IrishTownlands.gpr.py:25
+#: IrishTownlands/IrishTownlands.gpr.py:36
+msgid "Irish Townlands"
+msgstr ""
+
+#: IrishTownlands/IrishTownlands.gpr.py:27
+msgid ""
+"Find townlands matching the selected place in a local Townlands.ie file."
+msgstr ""
+
+#: IrishTownlands/IrishTownlands.py:60
+msgid "Townlands.ie downloads"
+msgstr ""
+
+#: IrishTownlands/IrishTownlands.py:64
+msgid "Choose the townlands no-geom CSV or ZIP"
+msgstr ""
+
+#: IrishTownlands/IrishTownlands.py:80
+msgid "Civil parish"
+msgstr ""
+
+#: IrishTownlands/IrishTownlands.py:82
+msgid "Electoral division"
+msgstr ""
+
+#: IrishTownlands/IrishTownlands.py:96
+msgid "© OpenStreetMap contributors"
+msgstr ""
+
+#: IrishTownlands/IrishTownlands.py:132
+msgid "Choose the Townlands no-geom CSV or its ZIP from Townlands.ie."
+msgstr ""
+
+#: IrishTownlands/IrishTownlands.py:136 IrishTownlands/IrishTownlands.py:164
+msgid "Select a place to look up its names."
+msgstr ""
+
+#: IrishTownlands/IrishTownlands.py:142
+#, python-format
+msgid "Reading townlands… %d"
+msgstr ""
+
+#: IrishTownlands/IrishTownlands.py:155
+#, python-format
+msgid ""
+"Cannot read the townlands file. Choose a no-geom CSV or ZIP.\n"
+"%s"
+msgstr ""
+
+#: IrishTownlands/IrishTownlands.py:172
+#, python-format
+msgid ""
+"Matches for the selected place: %d. Double-click a row to open Townlands.ie."
+msgstr ""
+
+#: IrishTownlands/IrishTownlands.py:178
+msgid "No townland matched the selected place or its alternative names."
+msgstr ""
 
 #: JSON/JSON.gpr.py:4
 msgid "JSON Export"
@@ -21168,12 +21281,12 @@ msgstr "Schéma vývodu z předků"
 msgid "Alternate version of the traditional pedigree chart."
 msgstr "Alternativní verze tradičního schématu vývodu z předků."
 
-#: PedigreeChart/PedigreeChart.py:391
+#: PedigreeChart/PedigreeChart.py:390
 #, python-format
 msgid "Pedigree Chart for %s"
 msgstr "Schéma vývodu z předků – %s"
 
-#: PedigreeChart/PedigreeChart.py:585
+#: PedigreeChart/PedigreeChart.py:584
 #, python-format
 msgid "Page %d"
 msgstr "Strana %d"
@@ -24882,8 +24995,8 @@ msgstr "SQLite je běžný formát místních databází"
 msgid "SQLite Export"
 msgstr "Export SQLite"
 
-#: StoryExport/StoryExport.gpr.py:24 StoryExport/StoryExport.py:170
-#: StoryExport/StoryExport.py:281
+#: StoryExport/StoryExport.gpr.py:24 StoryExport/StoryExport.py:174
+#: StoryExport/StoryExport.py:285
 msgid "Generate Story"
 msgstr "Vygenerovat příběh"
 
@@ -24896,19 +25009,19 @@ msgstr ""
 "Vygeneruje příběh osoby nebo rodiny (.story.zip): prezentaci jejich událostí "
 "s daty, místy a fotografiemi pro Gramps Connect Story Viewer"
 
-#: StoryExport/StoryExport.py:82
+#: StoryExport/StoryExport.py:86
 msgid "Select the person whose story to generate, then try again."
 msgstr "Vyberte osobu, jejíž příběh chcete vygenerovat, a zkuste to znovu."
 
-#: StoryExport/StoryExport.py:98 StoryExport/StoryExport.py:114
+#: StoryExport/StoryExport.py:102 StoryExport/StoryExport.py:118
 msgid "Couldn't generate the story"
 msgstr "Příběh se nepodařilo vygenerovat"
 
-#: StoryExport/StoryExport.py:117
+#: StoryExport/StoryExport.py:121
 msgid "Story saved"
 msgstr "Příběh byl uložen"
 
-#: StoryExport/StoryExport.py:120
+#: StoryExport/StoryExport.py:124
 #, python-format
 msgid ""
 "%(count)d slides saved to %(path)s.\n"
@@ -24921,28 +25034,28 @@ msgstr ""
 "Soubor otevřete v Gramps Connect Story Viewer: https://dsblank.github.io/"
 "gramps-connect-stories/"
 
-#: StoryExport/StoryExport.py:126
+#: StoryExport/StoryExport.py:130
 msgid "_Open in Browser"
 msgstr "_Otevřít v prohlížeči"
 
-#: StoryExport/StoryExport.py:159
+#: StoryExport/StoryExport.py:163
 msgid "Story"
 msgstr "Příběh"
 
-#: StoryExport/StoryExport.py:180
+#: StoryExport/StoryExport.py:184
 msgid "Generate the story of:"
 msgstr "Generovat příběh:"
 
-#: StoryExport/StoryExport.py:185
+#: StoryExport/StoryExport.py:189
 #, python-format
 msgid "Family: %s"
 msgstr "Rodina: %s"
 
-#: StoryExport/StoryExport.py:195
+#: StoryExport/StoryExport.py:199
 msgid "Include families"
 msgstr "Zahrnout rodiny"
 
-#: StoryExport/StoryExport.py:198
+#: StoryExport/StoryExport.py:202
 msgid ""
 "Also draw on this person's own families: a spouse's and children's births "
 "and deaths, and their parents' and siblings'."
@@ -24950,19 +25063,19 @@ msgstr ""
 "Zahrnout také vlastní rodiny této osoby: narození a úmrtí partnera či "
 "partnerky a dětí i jejích rodičů a sourozenců."
 
-#: StoryExport/StoryExport.py:223
+#: StoryExport/StoryExport.py:227
 msgid "Include each person's own birth and death in this family's story:"
 msgstr "Zahrnout vlastní narození a úmrtí každé osoby do příběhu této rodiny:"
 
-#: StoryExport/StoryExport.py:248
+#: StoryExport/StoryExport.py:252
 msgid "Include living people (and photos they appear in)"
 msgstr "Zahrnout žijící osoby (a fotografie, na kterých se vyskytují)"
 
-#: StoryExport/StoryExport.py:292
+#: StoryExport/StoryExport.py:296
 msgid "Stories (*.story.zip)"
 msgstr "Příběhy (*.story.zip)"
 
-#: StoryExport/storyexport_builder.py:427
+#: StoryExport/storyexport_builder.py:430
 msgid ""
 "This family is marked private. To generate its story, check \"Include data "
 "marked private\"."
@@ -24970,7 +25083,7 @@ msgstr ""
 "Tato rodina je označena jako soukromá. Pro vygenerování jejího příběhu "
 "zaškrtněte „Zahrnout soukromé záznamy“."
 
-#: StoryExport/storyexport_builder.py:438
+#: StoryExport/storyexport_builder.py:441
 #, python-format
 msgid ""
 "%s is marked private. To generate their story, check \"Include data marked "
@@ -24979,7 +25092,7 @@ msgstr ""
 "Osoba %s je označena jako soukromá. Pro vygenerování jejího příběhu "
 "zaškrtněte „Zahrnout soukromé záznamy“."
 
-#: StoryExport/storyexport_builder.py:446
+#: StoryExport/storyexport_builder.py:449
 #, python-format
 msgid ""
 "%s is probably living. To generate their story, check \"Include living "
@@ -24988,215 +25101,215 @@ msgstr ""
 "Osoba %s pravděpodobně žije. Pro vygenerování jejího příběhu zaškrtněte "
 "„Zahrnout žijící osoby“."
 
-#: StoryExport/storyexport_builder.py:460
+#: StoryExport/storyexport_builder.py:463
 #, python-format
 msgid "%(who)s was born"
 msgstr "%(who)s se narodil/a"
 
-#: StoryExport/storyexport_builder.py:461
+#: StoryExport/storyexport_builder.py:464
 #, python-format
 msgid "%(who)s was stillborn"
 msgstr "%(who)s se narodil/a mrtvý/á"
 
-#: StoryExport/storyexport_builder.py:462
+#: StoryExport/storyexport_builder.py:465
 #, python-format
 msgid "%(who)s was baptized"
 msgstr "%(who)s byl/a pokřtěn/a"
 
-#: StoryExport/storyexport_builder.py:463
-#: StoryExport/storyexport_builder.py:464
+#: StoryExport/storyexport_builder.py:466
+#: StoryExport/storyexport_builder.py:467
 #, python-format
 msgid "%(who)s was christened"
 msgstr "%(who)s byl/a pokřtěn/a"
 
-#: StoryExport/storyexport_builder.py:465
+#: StoryExport/storyexport_builder.py:468
 #, python-format
 msgid "%(who)s was blessed"
 msgstr "%(who)s byl/a požehnán/a"
 
-#: StoryExport/storyexport_builder.py:466
+#: StoryExport/storyexport_builder.py:469
 #, python-format
 msgid "%(who)s was confirmed"
 msgstr "%(who)s byl/a biřmován/a"
 
-#: StoryExport/storyexport_builder.py:467
+#: StoryExport/storyexport_builder.py:470
 #, python-format
 msgid "%(who)s took First Communion"
 msgstr "%(who)s přijal/a první svaté přijímání"
 
-#: StoryExport/storyexport_builder.py:468
+#: StoryExport/storyexport_builder.py:471
 #, python-format
 msgid "%(who)s celebrated their Bar Mitzvah"
 msgstr "%(who)s slavil/a svou bar micvu"
 
-#: StoryExport/storyexport_builder.py:469
+#: StoryExport/storyexport_builder.py:472
 #, python-format
 msgid "%(who)s celebrated their Bas Mitzvah"
 msgstr "%(who)s slavil/a svou bat micvu"
 
-#: StoryExport/storyexport_builder.py:470
+#: StoryExport/storyexport_builder.py:473
 #, python-format
 msgid "%(who)s was adopted"
 msgstr "%(who)s byl/a adoptován/a"
 
-#: StoryExport/storyexport_builder.py:471
+#: StoryExport/storyexport_builder.py:474
 #, python-format
 msgid "%(who)s graduated"
 msgstr "%(who)s absolvoval/a"
 
-#: StoryExport/storyexport_builder.py:472
+#: StoryExport/storyexport_builder.py:475
 #, python-format
 msgid "%(who)s was awarded a degree"
 msgstr "%(who)s získal/a titul"
 
-#: StoryExport/storyexport_builder.py:473
+#: StoryExport/storyexport_builder.py:476
 #, python-format
 msgid "%(who)s emigrated"
 msgstr "%(who)s emigroval/a"
 
-#: StoryExport/storyexport_builder.py:474
+#: StoryExport/storyexport_builder.py:477
 #, python-format
 msgid "%(who)s immigrated"
 msgstr "%(who)s imigroval/a"
 
-#: StoryExport/storyexport_builder.py:475
+#: StoryExport/storyexport_builder.py:478
 #, python-format
 msgid "%(who)s was naturalized"
 msgstr "%(who)s byl/a naturalizován/a"
 
-#: StoryExport/storyexport_builder.py:476
+#: StoryExport/storyexport_builder.py:479
 #, python-format
 msgid "%(who)s was ordained"
 msgstr "%(who)s byl/a vysvěcen/a"
 
-#: StoryExport/storyexport_builder.py:477
+#: StoryExport/storyexport_builder.py:480
 #, python-format
 msgid "%(who)s was elected"
 msgstr "%(who)s byl/a zvolen/a"
 
-#: StoryExport/storyexport_builder.py:478
+#: StoryExport/storyexport_builder.py:481
 #, python-format
 msgid "%(who)s retired"
 msgstr "%(who)s odešel/odešla do důchodu"
 
-#: StoryExport/storyexport_builder.py:479
+#: StoryExport/storyexport_builder.py:482
 #, python-format
 msgid "%(who)s died"
 msgstr "%(who)s zemřel/a"
 
-#: StoryExport/storyexport_builder.py:480
+#: StoryExport/storyexport_builder.py:483
 #, python-format
 msgid "%(who)s was buried"
 msgstr "%(who)s byl/a pohřben/a"
 
-#: StoryExport/storyexport_builder.py:481
+#: StoryExport/storyexport_builder.py:484
 #, python-format
 msgid "%(who)s was cremated"
 msgstr "%(who)s byl/a zpopelněn/a"
 
-#: StoryExport/storyexport_builder.py:482
+#: StoryExport/storyexport_builder.py:485
 #, python-format
 msgid "%(who)s had their estate probated"
 msgstr "Byla ověřena závěť (%(who)s)"
 
-#: StoryExport/storyexport_builder.py:487
-#: StoryExport/storyexport_builder.py:488
+#: StoryExport/storyexport_builder.py:490
+#: StoryExport/storyexport_builder.py:491
 #, python-format
 msgid "%(who)s were married"
 msgstr "%(who)s: sňatek"
 
-#: StoryExport/storyexport_builder.py:489
+#: StoryExport/storyexport_builder.py:492
 #, python-format
 msgid "%(who)s had their banns read"
 msgstr "%(who)s: vyhlášení ohlášek"
 
-#: StoryExport/storyexport_builder.py:490
+#: StoryExport/storyexport_builder.py:493
 #, python-format
 msgid "%(who)s signed a marriage contract"
 msgstr "%(who)s: podpis manželské smlouvy"
 
-#: StoryExport/storyexport_builder.py:491
+#: StoryExport/storyexport_builder.py:494
 #, python-format
 msgid "%(who)s took out a marriage license"
 msgstr "%(who)s: získání povolení ke sňatku"
 
-#: StoryExport/storyexport_builder.py:492
+#: StoryExport/storyexport_builder.py:495
 #, python-format
 msgid "%(who)s agreed a marriage settlement"
 msgstr "%(who)s: uzavření manželské majetkové dohody"
 
-#: StoryExport/storyexport_builder.py:493
+#: StoryExport/storyexport_builder.py:496
 #, python-format
 msgid "%(who)s were engaged"
 msgstr "%(who)s: zásnuby"
 
-#: StoryExport/storyexport_builder.py:494
+#: StoryExport/storyexport_builder.py:497
 #, python-format
 msgid "%(who)s were divorced"
 msgstr "%(who)s: rozvod"
 
-#: StoryExport/storyexport_builder.py:495
+#: StoryExport/storyexport_builder.py:498
 #, python-format
 msgid "%(who)s filed for divorce"
 msgstr "%(who)s podal/a žádost o rozvod"
 
-#: StoryExport/storyexport_builder.py:496
+#: StoryExport/storyexport_builder.py:499
 #, python-format
 msgid "%(who)s had their marriage annulled"
 msgstr "%(who)s: jejich manželství bylo anulováno"
 
-#: StoryExport/storyexport_builder.py:497
+#: StoryExport/storyexport_builder.py:500
 #, python-format
 msgid "%(who)s were recorded in the census"
 msgstr "%(who)s: záznam ve sčítání lidu"
 
-#: StoryExport/storyexport_builder.py:498
+#: StoryExport/storyexport_builder.py:501
 #, python-format
 msgid "%(who)s lived"
 msgstr "%(who)s: bydliště"
 
-#: StoryExport/storyexport_builder.py:530
+#: StoryExport/storyexport_builder.py:533
 #, python-format
 msgid "%(names)s and %(last)s"
 msgstr "%(names)s a %(last)s"
 
-#: StoryExport/storyexport_builder.py:568
+#: StoryExport/storyexport_builder.py:571
 #, python-format
 msgid "%(type)s (%(role)s)"
 msgstr "%(type)s (%(role)s)"
 
-#: StoryExport/storyexport_builder.py:570
-#: StoryExport/storyexport_builder.py:589
+#: StoryExport/storyexport_builder.py:573
+#: StoryExport/storyexport_builder.py:592
 #, python-format
 msgid "%(type)s of %(who)s"
 msgstr "%(type)s (%(who)s)"
 
-#: StoryExport/storyexport_builder.py:581
+#: StoryExport/storyexport_builder.py:584
 #, python-format
 msgid "%(who)s took part in this %(type)s as %(role)s"
 msgstr "%(who)s: účast (událost: %(type)s; role: %(role)s)"
 
-#: StoryExport/storyexport_builder.py:595
+#: StoryExport/storyexport_builder.py:598
 #, python-format
 msgid "%(moment)s on %(date)s"
 msgstr "%(moment)s dne %(date)s"
 
-#: StoryExport/storyexport_builder.py:597
+#: StoryExport/storyexport_builder.py:600
 #, python-format
 msgid "%(moment)s in %(date)s"
 msgstr "%(moment)s (%(date)s)"
 
-#: StoryExport/storyexport_builder.py:599
+#: StoryExport/storyexport_builder.py:602
 #, python-format
 msgid "%(moment)s %(date)s"
 msgstr "%(moment)s %(date)s"
 
-#: StoryExport/storyexport_builder.py:602
+#: StoryExport/storyexport_builder.py:605
 #, python-format
 msgid "%(moment)s in %(place)s"
 msgstr "%(moment)s (místo: %(place)s)"
 
-#: StoryExport/storyexport_builder.py:750
+#: StoryExport/storyexport_builder.py:753
 #, python-format
 msgid "%d moment"
 msgid_plural "%d moments"
@@ -25204,35 +25317,35 @@ msgstr[0] "%d moment"
 msgstr[1] "%d momenty"
 msgstr[2] "%d momentů"
 
-#: StoryExport/storyexport_builder.py:790
+#: StoryExport/storyexport_builder.py:793
 msgid "This person isn't included with the chosen privacy settings."
 msgstr "Tato osoba není zahrnuta podle zvolených nastavení soukromí."
 
-#: StoryExport/storyexport_builder.py:810
+#: StoryExport/storyexport_builder.py:813
 #, python-format
 msgid "%s has no events to build a story from."
 msgstr "%s nemá žádné události, ze kterých by se dal vytvořit příběh."
 
-#: StoryExport/storyexport_builder.py:813
-#: StoryExport/storyexport_builder.py:862
+#: StoryExport/storyexport_builder.py:816
+#: StoryExport/storyexport_builder.py:865
 #, python-format
 msgid "The Story of %s"
 msgstr "Příběh: %s"
 
-#: StoryExport/storyexport_builder.py:817
+#: StoryExport/storyexport_builder.py:820
 #, python-format
 msgid "%(moments)s from %(name)s's recorded life."
 msgstr "Ze zaznamenaného života: %(name)s (%(moments)s)."
 
-#: StoryExport/storyexport_builder.py:840
+#: StoryExport/storyexport_builder.py:843
 msgid "This family isn't included with the chosen privacy settings."
 msgstr "Tato rodina není zahrnuta podle zvolených nastavení soukromí."
 
-#: StoryExport/storyexport_builder.py:844
+#: StoryExport/storyexport_builder.py:847
 msgid "this family"
 msgstr "tato rodina"
 
-#: StoryExport/storyexport_builder.py:854
+#: StoryExport/storyexport_builder.py:857
 msgid ""
 "This family has no events to build a story from: not on the family itself, "
 "and no births or deaths recorded for its members."
@@ -25240,12 +25353,12 @@ msgstr ""
 "Tato rodina nemá žádné události pro vytvoření příběhu: ani v samotné rodině, "
 "ani není zaznamenáno narození či úmrtí jejích členů."
 
-#: StoryExport/storyexport_builder.py:865
+#: StoryExport/storyexport_builder.py:868
 #, python-format
 msgid "%(moments)s from the life of %(couple)s and %(children)s."
 msgstr "Ze života rodiny: %(couple)s a %(children)s (%(moments)s)."
 
-#: StoryExport/storyexport_builder.py:869
+#: StoryExport/storyexport_builder.py:872
 #, python-format
 msgid "their child"
 msgid_plural "their %(count)d children"
@@ -25253,12 +25366,12 @@ msgstr[0] "dítě"
 msgstr[1] "%(count)d děti"
 msgstr[2] "%(count)d dětí"
 
-#: StoryExport/storyexport_builder.py:874
+#: StoryExport/storyexport_builder.py:877
 #, python-format
 msgid "%(moments)s from the life of %(couple)s."
 msgstr "Ze života: %(couple)s (%(moments)s)."
 
-#: StoryExport/storyexport_builder.py:888
+#: StoryExport/storyexport_builder.py:891
 #, python-format
 msgid "Family %s"
 msgstr "Rodina %s"
@@ -26581,34 +26694,32 @@ msgstr ""
 "Pokud jej chcete změnit v odkazujících položkách, použijte 'Přejmenovat'."
 
 #: TypstDoc/TypstDoc.gpr.py:29
-#, fuzzy
-#| msgid "Export sources"
 msgid "Typst source"
-msgstr "Exportovat prameny"
+msgstr "Zdroj Typst"
 
 #: TypstDoc/TypstDoc.gpr.py:31
 msgid ""
 "Generates documents as Typst source (.typ), with images in a folder next to "
 "it. Compile them with Typst to get a PDF."
 msgstr ""
+"Generuje dokumenty jako zdroj Typst (.typ), přičemž obrázky jsou uloženy ve "
+"složce vedle nich. Zkompilujte je pomocí jazyka Typst a získáte soubor PDF."
 
 #: TypstDoc/TypstDoc.gpr.py:52
 msgid "PDF document (Typst)"
-msgstr ""
+msgstr "Dokument PDF (Typst)"
 
 #: TypstDoc/TypstDoc.gpr.py:53
 msgid "Generates documents in PDF format (.pdf), typeset by Typst."
-msgstr ""
+msgstr "Generuje dokumenty ve formátu PDF (.pdf), sazené pomocí jazyka Typst."
 
 #: TypstDoc/TypstDoc.py:848 TypstDoc/TypstDoc.py:860
 msgid "Could not compile the Typst document"
-msgstr ""
+msgstr "Nepodařilo se zkompilovat dokument Typst"
 
 #: TypstDoc/TypstDoc.py:849
-#, fuzzy
-#| msgid "The place was not found."
 msgid "The typst program was not found."
-msgstr "Místo nebylo nalezeno."
+msgstr "Program Typst nebyl nalezen."
 
 #: UAWebConnectPack/UAWebPack.gpr.py:11
 msgid "UA Web Connect Pack"
@@ -27880,6 +27991,9 @@ msgstr ""
 "Zkuste otevřít\n"
 " \"%s\"\n"
 " ve svém oblíbeném webovém prohlížeči ..."
+
+#~ msgid "Remember password"
+#~ msgstr "Zapamatovat heslo"
 
 #~ msgid "GWizard File Merge"
 #~ msgstr "GWizard – sloučení souborů"
