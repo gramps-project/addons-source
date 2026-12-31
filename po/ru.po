@@ -16,13 +16,14 @@
 # Petr Fedorov <petr.e.fedorov@yandex.ru>, 2025.
 # Mikhail Burkasov <mburkasov@gmail.com>, 2025.
 # Vadim Barsukov <vadbars@gmail.com>, 2026.
+# Stanislav <pushkk@users.noreply.hosted.weblate.org>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: gramps50\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-18 12:10-0800\n"
-"PO-Revision-Date: 2026-06-09 08:01+0000\n"
-"Last-Translator: Vadim Barsukov <vadbars@gmail.com>\n"
+"PO-Revision-Date: 2026-12-26 19:08+0000\n"
+"Last-Translator: Stanislav <pushkk@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Russian <https://hosted.weblate.org/projects/gramps-project/"
 "addons/ru/>\n"
 "Language: ru\n"
@@ -31,7 +32,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
 "n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
-"X-Generator: Weblate 2026.6\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 "X-Poedit-Language: Russian\n"
 "X-Poedit-Country: RUSSIAN FEDERATION\n"
 
@@ -78,10 +79,8 @@ msgid "Percent of Ancestors found "
 msgstr "Процент найденных предков "
 
 #: AncestorFill/AncestorFill.py:208
-#, fuzzy
-#| msgid "Number of Ancestors found "
 msgid "Number of unique Ancestors found "
-msgstr "Количество найденных предков"
+msgstr "Количество уникальных найденных предков: "
 
 #: AncestorFill/AncestorFill.py:209
 msgid "Number of theoretical Ancestors "
@@ -96,10 +95,8 @@ msgid "Total Number of Ancestors found "
 msgstr "Общее количество найденных предков "
 
 #: AncestorFill/AncestorFill.py:255
-#, fuzzy
-#| msgid "Total Number of Ancestors found "
 msgid "Total Number of unique Ancestors found "
-msgstr "Общее количество найденных предков "
+msgstr "Общее количество уникальных найденных предков "
 
 #: AncestorFill/AncestorFill.py:259
 msgid ""
@@ -147,27 +144,22 @@ msgid "The style used for the title of the page."
 msgstr "Стиль заголовка страницы."
 
 #: AncestryTableReport/AncestryTableReport.gpr.py:3
-#, fuzzy
-#| msgid "Ancestry"
 msgid "Ancestry Table"
-msgstr "Родословная"
+msgstr "Таблица предков"
 
 #: AncestryTableReport/AncestryTableReport.gpr.py:4
-#, fuzzy
-#| msgid "Produces descendants lines of a person"
 msgid "Produces a table of ancestry about a person"
-msgstr "Создаёт линии потомков для лица"
+msgstr "Создаёт таблицу предков для лица"
 
 #: AncestryTableReport/AncestryTableReport.py:133
 #, python-format
 msgid "Person %(name)s is not in the Database"
-msgstr ""
+msgstr "Лицо %(name)s не в базе данных"
 
 #: AncestryTableReport/AncestryTableReport.py:277
-#, fuzzy, python-format
-#| msgid "The style used for names"
+#, python-format
 msgid "Ancestry Table Report for %(name)s"
-msgstr "Стиль для имён"
+msgstr "Отчёт Таблицы предков для %(name)s"
 
 #: AncestryTableReport/AncestryTableReport.py:311
 #, fuzzy, python-format
@@ -294,16 +286,12 @@ msgid "A gramplet that displays the anniversaries of events"
 msgstr "Грамплет отображающий дни рождения живых людей"
 
 #: AnniversariesGramplet/AnniversariesGramplet.py:52
-#, fuzzy
-#| msgid "Double-click on a row to edit the selected participant."
 msgid "Double-click on a row to edit the event."
-msgstr "Двойной щелчок по строке для редактирования выбрнного участника."
+msgstr "Двойной щелчок по строке для редактирования события."
 
 #: AnniversariesGramplet/AnniversariesGramplet.py:59
-#, fuzzy
-#| msgid "Other participants"
 msgid "Participant"
-msgstr "Другие участники"
+msgstr "Участник"
 
 #: ArchiveAssist/ArchiveAssist.gpr.py:22
 msgid ""
@@ -336,22 +324,18 @@ msgid "Error initializing data: %s"
 msgstr "Ошибка: неверный логин"
 
 #: AssociationsTool/associationstool.py:222
-#, fuzzy, python-format
-#| msgid "Error when writing the report: %s"
+#, python-format
 msgid "Error processing person %s: %s"
-msgstr "Ошибка при записи отчёта: %s"
+msgstr "Ошибка обработки лица %s: %s"
 
 #: AssociationsTool/associationstool.py:252
-#, fuzzy
-#| msgid "Process tags..."
 msgid "Processing associations..."
-msgstr "Этикетки процесса..."
+msgstr "Обработка ассоциации..."
 
 #: AssociationsTool/associationstool.py:257
-#, fuzzy, python-format
-#| msgid "Could not create the directory: %(path)s"
+#, python-format
 msgid "Could not create progress dialog: %s"
-msgstr "Невозможно создать каталог: %(path)s"
+msgstr "Невозможно создать диалог прогресса: %s"
 
 #: AssociationsTool/associationstool.py:281
 #, fuzzy, python-format
@@ -381,16 +365,13 @@ msgstr "Проверка связи данных"
 
 #: AssociationsTool/associationstool.py:427
 #: AssociationsTool/associationstool.py:459
-#, fuzzy, python-format
-#| msgid "No source information found"
+#, python-format
 msgid "Total associations found: %d"
-msgstr "Не найдено информации об источнике"
+msgstr "Найдено всего ассоциаций: %d"
 
 #: AssociationsTool/associationstool.py:553
-#, fuzzy
-#| msgid "Edit referenced Person"
 msgid "Edit Starting Person"
-msgstr "Редактировать привязанного человека"
+msgstr "Редактировать начальное лицо"
 
 #: AssociationsTool/associationstool.py:554
 #, fuzzy
@@ -427,20 +408,18 @@ msgid "Starting Person"
 msgstr "Создание карты связей"
 
 #: AssociationsTool/associationstool.py:675
-#, fuzzy
-#| msgid "Lines type"
 msgid "Link type"
-msgstr "Тип линий"
+msgstr "Тип связей"
 
 #: AttachSourceTool/AttachSourceTool.gpr.py:26
 #: AttachSourceTool/AttachSourceTool.py:137
 #: AttachSourceTool/AttachSourceTool.py:155
 msgid "Attach Source"
-msgstr "Указание источника"
+msgstr "Присоединить источник"
 
 #: AttachSourceTool/AttachSourceTool.gpr.py:27
 msgid "Attaches a shared source to multiple objects."
-msgstr "Указание ссылок на источники для объектов."
+msgstr "Присоединить общий источник для нескольких объектов."
 
 #: AttachSourceTool/AttachSourceTool.py:70
 #: AvatarGenerator/AvatarGenerator.py:86
@@ -464,7 +443,7 @@ msgstr "Существующий источник"
 
 #: AttachSourceTool/AttachSourceTool.py:84
 msgid "Select the type of source to attach"
-msgstr "Укажите тип источника"
+msgstr "Укажите тип источника для присоединения"
 
 #: AttachSourceTool/AttachSourceTool.py:89
 msgid "New Source Title"
@@ -472,7 +451,7 @@ msgstr "Название нового источника"
 
 #: AttachSourceTool/AttachSourceTool.py:90
 msgid "Text of source to attach"
-msgstr "Текст из источника"
+msgstr "Текст из источника для присоединения"
 
 #: AttachSourceTool/AttachSourceTool.py:94
 msgid "Existing Source ID"
@@ -2077,7 +2056,7 @@ msgstr "Размер шрифта в пикселях для основного 
 
 #: DEWebConnectPack/DEWebPack.gpr.py:11
 msgid "DE Web Connect Pack"
-msgstr "Набор DE Web Connect"
+msgstr "Набор интернет-ссылок для DE"
 
 #: DEWebConnectPack/DEWebPack.gpr.py:12
 msgid "Collection of Web sites for the DE (requires libwebconnect)"
@@ -2108,17 +2087,15 @@ msgstr "Открытая библиотека"
 
 #: DEWebConnectPack/DEWebPack.py:45
 msgid "Surname map (1890-1996)"
-msgstr ""
+msgstr "Карта фамилии (1890-1996)"
 
 #: DEWebConnectPack/DEWebPack.py:46
 msgid "GenWiki"
 msgstr ""
 
 #: DEWebConnectPack/DEWebPack.py:47
-#, fuzzy
-#| msgid "Hathi Trust Digital Library"
 msgid "German digital library"
-msgstr "Hathi Trust цифровая библиотека"
+msgstr "Цифровая библиотека Германии"
 
 #: DNA/dnasegmentmap.gpr.py:26 DNA/dnasegmentmap.gpr.py:35
 msgid "DNA Segment Map"
@@ -2132,11 +2109,11 @@ msgstr "Показывает участников события"
 
 #: DNA/dnasegmentmap.py:546
 msgid "Chromosome "
-msgstr ""
+msgstr "Хромосома "
 
 #: DNA/dnasegmentmap.py:552
 msgid " Map for "
-msgstr " Карта для меня "
+msgstr " Карта для "
 
 #: DNA/dnasegmentmap.py:634
 msgid "Chr"
@@ -2144,7 +2121,7 @@ msgstr "Хр"
 
 #: DNA/dnasegmentmap.py:759
 msgid "Legend"
-msgstr ""
+msgstr "Легенда"
 
 #: DNA/dnasegmentmap.py:761
 #, fuzzy
@@ -2166,7 +2143,7 @@ msgstr ""
 
 #: DNA/dnasegmentmap.py:1061
 msgid " : Starts at "
-msgstr ""
+msgstr " Начало в "
 
 #: DNA/dnasegmentmap.py:1063
 msgid " and ends at "
@@ -2203,14 +2180,8 @@ msgid ""
 msgstr ""
 
 #: DNAMatches/dnamatches.gpr.py:27 DNAMatches/dnamatches.gpr.py:36
-#, fuzzy
-#| msgid ""
-#| "No\n"
-#| "Matches"
 msgid "DNA Matches"
-msgstr ""
-"Нет\n"
-"Совпадений"
+msgstr "Совпадение ДНК"
 
 #: DNAMatches/dnamatches.gpr.py:30
 #, fuzzy
@@ -2225,10 +2196,8 @@ msgid "L. Seg"
 msgstr "8. Пол"
 
 #: DNAMatches/dnamatches.py:153
-#, fuzzy
-#| msgid "Persons"
 msgid "Pers."
-msgstr "Лица"
+msgstr "Перс."
 
 #: DNAMatches/dnamatches.py:153
 msgid "Rel."
@@ -2236,29 +2205,27 @@ msgstr ""
 
 #: DNAMatches/dnamatches.py:153
 msgid "S. DNA"
-msgstr ""
+msgstr "Общ.ДНК"
 
 #: DNAMatches/dnamatches.py:153
-#, fuzzy
-#| msgid "8. Sex"
 msgid "S. Seg."
-msgstr "8. Пол"
+msgstr "Общ.сегменты"
 
 #: DNAMatches/dnamatches.py:153
 msgid "Src(s)"
-msgstr ""
+msgstr "Ист(и)"
 
 #: DNAMatches/dnamatches.py:156
 msgid "Shared DNA"
-msgstr ""
+msgstr "Обшая ДНК"
 
 #: DNAMatches/dnamatches.py:157
 msgid "Shared Segments"
-msgstr ""
+msgstr "Общие сегменты"
 
 #: DNAMatches/dnamatches.py:158
 msgid "Largest Segment"
-msgstr ""
+msgstr "Наибольшие сегменты"
 
 #: DNAMatches/dnamatches.py:159
 msgid "Source(s)"
@@ -2569,7 +2536,7 @@ msgstr ""
 
 #: DeepConnectionsGramplet/DeepConnectionsGramplet.gpr.py:4
 msgid "Deep Connections Gramplet"
-msgstr "Подробные связи"
+msgstr "Грамплет Подробные связи"
 
 #: DeepConnectionsGramplet/DeepConnectionsGramplet.gpr.py:6
 msgid "Gramplet showing a deep relationship between active and home people"
@@ -2619,14 +2586,8 @@ msgid "▶ Continue"
 msgstr ""
 
 #: DeepConnectionsGramplet/DeepConnectionsGramplet.py:170
-#, fuzzy
-#| msgid ""
-#| "Paused.\n"
-#| "Press Continue to search for additional relations.\n"
 msgid "Continue searching for more relations"
-msgstr ""
-"Остановлено.\n"
-"Нажмите 'Продолжить' для поиска дополнительных связей.\n"
+msgstr "Продолжить поиск дополнительных отношений"
 
 #: DeepConnectionsGramplet/DeepConnectionsGramplet.py:174
 #, fuzzy
@@ -2694,14 +2655,8 @@ msgstr ""
 "Нажмите 'Продолжить' для поиска дополнительных связей.\n"
 
 #: DeepConnectionsGramplet/DeepConnectionsGramplet.py:362
-#, fuzzy
-#| msgid ""
-#| "Paused.\n"
-#| "Press Continue to search for additional relations.\n"
 msgid "Paused - Press Continue to search for more relations"
-msgstr ""
-"Остановлено.\n"
-"Нажмите 'Продолжить' для поиска дополнительных связей.\n"
+msgstr "Остановлено - Нажмите 'Продолжить' для поиска дополнительных отношений"
 
 #: DeepConnectionsGramplet/DeepConnectionsGramplet.py:389
 #, fuzzy
@@ -2738,10 +2693,8 @@ msgid "  <b>%s</b> (Active Person)...\n"
 msgstr "  <b>%s</b> (Активное лицо)...\n"
 
 #: DeepConnectionsGramplet/DeepConnectionsGramplet.py:429
-#, fuzzy
-#| msgid "Fetching records..."
 msgid "Searching for connections..."
-msgstr "Получение записей..."
+msgstr "Поиск связей..."
 
 #: DeepConnectionsGramplet/DeepConnectionsGramplet.py:475
 #, fuzzy, python-format
@@ -2756,14 +2709,9 @@ msgstr ""
 "Поиск завершён. Найдено связей: %d."
 
 #: DeepConnectionsGramplet/DeepConnectionsGramplet.py:479
-#, fuzzy, python-brace-format
-#| msgid ""
-#| "\n"
-#| "Search completed. %d relations found."
+#, python-brace-format
 msgid "Search completed - {} relation paths found"
-msgstr ""
-"\n"
-"Поиск завершён. Найдено связей: %d."
+msgstr "Поиск завершён - {} отношений найдено"
 
 #: DeepConnectionsGramplet/DeepConnectionsGramplet.py:490
 #, python-brace-format
@@ -3718,16 +3666,13 @@ msgstr ""
 "брака:"
 
 #: DescendantSpaceTree/DescendantSpaceTree.py:773
-#, fuzzy, python-format
-#| msgid ""
-#| "Destinaton diretory %s does not exist\n"
-#| "Do you want to attempt to create it."
+#, python-format
 msgid ""
 "Destination Directory %s does not exist\n"
 "Do you want to attempt to create it."
 msgstr ""
 "Каталог назначения %s не существует\n"
-"Хотите создать его?"
+"Вы хотите создать его."
 
 #: DescendantSpaceTree/DescendantSpaceTree.py:787
 #, fuzzy, python-format
@@ -6110,7 +6055,7 @@ msgstr ""
 
 #: FRWebConnectPack/FRWebPack.gpr.py:11
 msgid "FR Web Connect Pack"
-msgstr "Набор FR Web Connect"
+msgstr "Набор интернет-ссылок для FR"
 
 #: FRWebConnectPack/FRWebPack.gpr.py:12
 msgid "Collection of Web sites for the FR (requires libwebconnect)"
@@ -6282,16 +6227,13 @@ msgid "No attribute type set for _UID, skipping this step.\n"
 msgstr ""
 
 #: FamilioPrepTool/FamilioPrepTool.py:203
-#, fuzzy, python-format
-#| msgid "Setting attributes..."
+#, python-format
 msgid "Adding attribute '%s'...\n"
-msgstr "Установка атрибутов..."
+msgstr "Добавление аттрибута '%s'...\n"
 
 #: FamilioPrepTool/FamilioPrepTool.py:204
-#, fuzzy
-#| msgid "Processing...\n"
 msgid "Processing people..."
-msgstr "Обработка...\n"
+msgstr "Обработка людей..."
 
 #: FamilioPrepTool/FamilioPrepTool.py:235
 #, python-format
@@ -6301,10 +6243,8 @@ msgid ""
 msgstr ""
 
 #: FamilioPrepTool/FamilioPrepTool.py:251
-#, fuzzy
-#| msgid "Adding events '%s'..."
 msgid "Adding 'Marriage' events...\n"
-msgstr "Добавление событий '%s'..."
+msgstr "Добавление событий 'Свадьба'...\n"
 
 #: FamilioPrepTool/FamilioPrepTool.py:252
 #, fuzzy
@@ -16952,7 +16892,7 @@ msgstr ""
 
 #: GrampsChat/GrampsChat.gpr.py:5
 msgid "AI Chatbot Gramplet (requires connecting to an LLM service)"
-msgstr ""
+msgstr "Грамплет Чатбот (требуется соединение со службой ИИ)"
 
 #: GrampsWebApiDb/grampswebapidb.gpr.py:24
 #, fuzzy
@@ -17080,10 +17020,8 @@ msgid "Please fill in the server URL, username, and password."
 msgstr ""
 
 #: GrampsWebApiDb/mintapikeytool.py:229
-#, fuzzy
-#| msgid "Generation "
 msgid "Generating API key…"
-msgstr "Поколение "
+msgstr "Создание ключа API…"
 
 #: GrampsWebApiDb/mintapikeytool.py:260
 #, python-format
@@ -17388,10 +17326,8 @@ msgid "Signing in…"
 msgstr ""
 
 #: GrampsWebSync/presentation.py:268
-#, fuzzy
-#| msgid "Downloading files"
 msgid "Downloading the remote family tree…"
-msgstr "Загрузка файлов"
+msgstr "Загрузка удалённого семейного древа…"
 
 #: GrampsWebSync/presentation.py:269
 msgid "Comparing the two family trees…"
@@ -17410,22 +17346,16 @@ msgid "Sending the changes to the server…"
 msgstr ""
 
 #: GrampsWebSync/presentation.py:284
-#, fuzzy
-#| msgid "Downloading files"
 msgid "Downloading media files…"
-msgstr "Загрузка файлов"
+msgstr "Загрузка медиафайлов…"
 
 #: GrampsWebSync/presentation.py:285
-#, fuzzy
-#| msgid "Downloading files"
 msgid "Uploading media files…"
-msgstr "Загрузка файлов"
+msgstr "Выгрузка медиафайлов…"
 
 #: GrampsWebSync/presentation.py:293
-#, fuzzy
-#| msgid "Connecting..."
 msgid "Connect"
-msgstr "Соединение..."
+msgstr "Соединение"
 
 #: GrampsWebSync/presentation.py:295
 #, fuzzy
@@ -19528,10 +19458,8 @@ msgid ""
 msgstr ""
 
 #: LifeLineChartView/_dummy_translation_string_po.py:86
-#, fuzzy
-#| msgid "Deep Connections"
 msgid "Visualize connections"
-msgstr "Подробные связи"
+msgstr "Отображение связей"
 
 #: LifeLineChartView/_dummy_translation_string_po.py:87
 msgid ""
@@ -20135,7 +20063,7 @@ msgstr "База данных MongoDB"
 
 #: NLWebConnectPack/NLWebPack.gpr.py:13
 msgid "Collection of Web sites for the Netherlands (requires libwebconnect)"
-msgstr "Колекция веб-сайтов для Нидерланд (требуется libwebconnect)"
+msgstr "Колекция веб-сайтов для Нидерландов (требуется libwebconnect)"
 
 #: NLWebConnectPack/NLWebPack.py:34
 msgid "Open Archives"
@@ -20658,7 +20586,7 @@ msgstr "Линия для семьи"
 
 #: NetworkChart/NetworkChart.py:1048
 msgid "RGB-color for family connector line."
-msgstr "RGB-цвет для семейной линии"
+msgstr "RGB-цвет для семейной линии."
 
 #: NetworkChart/NetworkChart.py:1051
 msgid "Marriage Connector Line"
@@ -21195,10 +21123,8 @@ msgid "Output file:"
 msgstr "Формат вывода"
 
 #: PDFForms/generatepdfform.py:107
-#, fuzzy
-#| msgid "Browser"
 msgid "Browse…"
-msgstr "Обозреватель"
+msgstr "Просмотр…"
 
 #: PDFForms/generatepdfform.py:116
 msgid "Open PDF after generating"
@@ -23647,7 +23573,7 @@ msgstr "Основные параметры"
 
 #: RUWebConnectPack/RUWebPack.gpr.py:11
 msgid "RU Web Connect Pack"
-msgstr "Набор RU Web Connect"
+msgstr "Набор интернет-ссылок для RU"
 
 #: RUWebConnectPack/RUWebPack.gpr.py:12
 msgid "Collection of Web sites for the RU (requires libwebconnect)"
@@ -23835,10 +23761,8 @@ msgid "Foldername need"
 msgstr "Альтернативное имя"
 
 #: RelID/relation_tab.py:643
-#, fuzzy
-#| msgid "A note to be used for the custom page content.\n"
 msgid "Foldername will be used for saving the content."
-msgstr "Заметка для использования в содержании выбранной страницы.\n"
+msgstr "Название папки будет использовано для сохранения содержания."
 
 #: RelID/relation_tab.py:655
 msgid "Cannot set a valid location."
@@ -24140,16 +24064,12 @@ msgid ""
 msgstr ""
 
 #: SVWebconnectPack/SVWebPack.gpr.py:11
-#, fuzzy
-#| msgid "US Web Connect Pack"
 msgid "SV Web Connect Pack"
-msgstr "Набор US Web Connect"
+msgstr "Набор интернет-ссылок для SV"
 
 #: SVWebconnectPack/SVWebPack.gpr.py:12
-#, fuzzy
-#| msgid "Collection of Web sites for the UK (requires libwebconnect)"
 msgid "Collection of Web sites for Sweden (requires libwebconnect)"
-msgstr "Набор веб-сайтов для UK (требуется libwebconnect)"
+msgstr "Набор веб-сайтов для Швеции (требуется libwebconnect)"
 
 #: SVWebconnectPack/SVWebPack.py:33 USWebConnectPack/USWebPack.py:33
 msgid "Find A Grave"
@@ -27090,16 +27010,12 @@ msgid "The typst program was not found."
 msgstr "Место не найдено."
 
 #: UAWebConnectPack/UAWebPack.gpr.py:11
-#, fuzzy
-#| msgid "UK Web Connect Pack"
 msgid "UA Web Connect Pack"
-msgstr "Набор UK Web Connect"
+msgstr "Набор интернет-ссылок для UA"
 
 #: UAWebConnectPack/UAWebPack.gpr.py:12
-#, fuzzy
-#| msgid "Collection of Web sites for the UK (requires libwebconnect)"
 msgid "Collection of Web sites for the UA (requires libwebconnect)"
-msgstr "Набор веб-сайтов для UK (требуется libwebconnect)"
+msgstr "Набор веб-сайтов для UA (требуется libwebconnect)"
 
 #: UAWebConnectPack/UAWebPack.py:39
 msgid "Forum: ukrgenealogy.com.ua"
@@ -27153,7 +27069,7 @@ msgstr "Результаты поиска"
 
 #: UKWebConnectPack/UKWebPack.gpr.py:11
 msgid "UK Web Connect Pack"
-msgstr "Набор UK Web Connect"
+msgstr "Набор интернет-ссылок для UK"
 
 #: UKWebConnectPack/UKWebPack.gpr.py:12
 msgid "Collection of Web sites for the UK (requires libwebconnect)"
@@ -27177,7 +27093,7 @@ msgstr "Hathi Trust цифровая библиотека"
 
 #: USWebConnectPack/USWebPack.gpr.py:11
 msgid "US Web Connect Pack"
-msgstr "Набор US Web Connect"
+msgstr "Набор интернет-ссылок для US"
 
 #: USWebConnectPack/USWebPack.gpr.py:12
 msgid "Collection of Web sites for the US (requires libwebconnect)"
@@ -28388,10 +28304,9 @@ msgstr[1] ""
 msgstr[2] ""
 
 #: lxml/lxmlGramplet.py:667
-#, fuzzy, python-brace-format
-#| msgid " entries for surname(s); no frequency yet"
+#, python-brace-format
 msgid "\t{number} surname; no frequency yet"
-msgstr " вхождение фамилии(й); нет повторов пока"
+msgstr "\t{number} фамилий; повторов нет"
 
 #: lxml/lxmlGramplet.py:668 lxml/lxmlGramplet.py:675
 #, fuzzy, python-brace-format
