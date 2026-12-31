@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: Gramps 5.2.0 – mediamerge\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-29 18:39-0800\n"
-"PO-Revision-Date: 2026-12-26 08:51+0000\n"
+"PO-Revision-Date: 2026-12-31 12:52+0000\n"
 "Last-Translator: Avi Markovitz <avma@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Hebrew <https://hosted.weblate.org/projects/gramps-project/"
 "addons/he/>\n"
@@ -24805,10 +24805,9 @@ msgid "%(who)s immigrated"
 msgstr ""
 
 #: StoryExport/storyexport_builder.py:478
-#, fuzzy, python-format
-#| msgid "Is he naturalized?"
+#, python-format
 msgid "%(who)s was naturalized"
-msgstr "האם התאזרח?"
+msgstr "האם %(who)s התאזרח?"
 
 #: StoryExport/storyexport_builder.py:479
 #, python-format
@@ -24847,10 +24846,9 @@ msgstr ""
 
 #: StoryExport/storyexport_builder.py:490
 #: StoryExport/storyexport_builder.py:491
-#, fuzzy, python-format
-#| msgid "Year married"
+#, python-format
 msgid "%(who)s were married"
-msgstr "שנה נשוי"
+msgstr "%(who)s נישאו בשנה"
 
 #: StoryExport/storyexport_builder.py:492
 #, python-format
@@ -24878,16 +24876,14 @@ msgid "%(who)s were engaged"
 msgstr ""
 
 #: StoryExport/storyexport_builder.py:497
-#, fuzzy, python-format
-#| msgid "Widowed, divorced"
+#, python-format
 msgid "%(who)s were divorced"
-msgstr "אלמן, התגרש"
+msgstr "%(who)s התגרשו"
 
 #: StoryExport/storyexport_builder.py:498
-#, fuzzy, python-format
-#| msgid "Used for source"
+#, python-format
 msgid "%(who)s filed for divorce"
-msgstr "שמשמש עבור מקור"
+msgstr "%(who)s תבעו גירושין"
 
 #: StoryExport/storyexport_builder.py:499
 #, python-format
@@ -24905,23 +24901,20 @@ msgid "%(who)s lived"
 msgstr ""
 
 #: StoryExport/storyexport_builder.py:533
-#, fuzzy, python-format
-#| msgid "%(ancestor1)s and %(ancestor2)s"
+#, python-format
 msgid "%(names)s and %(last)s"
-msgstr "%(ancestor1)s ו־ %(ancestor2)s"
+msgstr "%(names)s ו־%(last)s"
 
 #: StoryExport/storyexport_builder.py:571
-#, fuzzy, python-format
-#| msgid "%(type)s: %(value)s"
+#, python-format
 msgid "%(type)s (%(role)s)"
-msgstr "%(type)s: %(value)s"
+msgstr "%(type)s (%(role)s)"
 
 #: StoryExport/storyexport_builder.py:573
 #: StoryExport/storyexport_builder.py:592
-#, fuzzy, python-format
-#| msgid "%(type)s: %(value)s"
+#, python-format
 msgid "%(type)s of %(who)s"
-msgstr "%(type)s: %(value)s"
+msgstr "%(type)s של %(who)s"
 
 #: StoryExport/storyexport_builder.py:584
 #, python-format
@@ -24929,28 +24922,24 @@ msgid "%(who)s took part in this %(type)s as %(role)s"
 msgstr ""
 
 #: StoryExport/storyexport_builder.py:598
-#, fuzzy, python-format
-#| msgid "%(event_type)s: %(date)s"
+#, python-format
 msgid "%(moment)s on %(date)s"
-msgstr "%(event_type)s: %(date)s"
+msgstr "%(moment)s ב־%(date)s"
 
 #: StoryExport/storyexport_builder.py:600
-#, fuzzy, python-format
-#| msgid "%(event_type)s: %(date)s"
+#, python-format
 msgid "%(moment)s in %(date)s"
-msgstr "%(event_type)s: %(date)s"
+msgstr "%(moment)s ב־%(date)s"
 
 #: StoryExport/storyexport_builder.py:602
-#, fuzzy, python-format
-#| msgid "%(event_type)s: %(date)s"
+#, python-format
 msgid "%(moment)s %(date)s"
-msgstr "%(event_type)s: %(date)s"
+msgstr "%(moment)s %(date)s"
 
 #: StoryExport/storyexport_builder.py:605
-#, fuzzy, python-format
-#| msgid "%(date)s, %(place)s"
+#, python-format
 msgid "%(moment)s in %(place)s"
-msgstr "%(date)s, %(place)s"
+msgstr "%(moment)s ב־%(place)s"
 
 #: StoryExport/storyexport_builder.py:753
 #, python-format
@@ -24986,10 +24975,8 @@ msgid "This family isn't included with the chosen privacy settings."
 msgstr ""
 
 #: StoryExport/storyexport_builder.py:847
-#, fuzzy
-#| msgid "Show the previous family"
 msgid "this family"
-msgstr "הצגת המשפחה הקודמת"
+msgstr "משפחה זו"
 
 #: StoryExport/storyexport_builder.py:857
 msgid ""
@@ -25017,10 +25004,9 @@ msgid "%(moments)s from the life of %(couple)s."
 msgstr ""
 
 #: StoryExport/storyexport_builder.py:891
-#, fuzzy, python-format
-#| msgid "Family shape"
+#, python-format
 msgid "Family %s"
-msgstr "צורת משפחה"
+msgstr "משפחה %s"
 
 #: SurnameMappingGramplet/SurnameMappingGramplet.gpr.py:3
 #: SurnameMappingGramplet/SurnameMappingGramplet.gpr.py:11
@@ -26327,10 +26313,8 @@ msgstr ""
 "כדי לשנות אותו בפריטים שמפנים אליו, יש להשתמש ב־'שינוי שם'."
 
 #: TypstDoc/TypstDoc.gpr.py:29
-#, fuzzy
-#| msgid "Export sources"
 msgid "Typst source"
-msgstr "ייצוא מקורות"
+msgstr "מקור Typst"
 
 #: TypstDoc/TypstDoc.gpr.py:31
 msgid ""
@@ -26351,10 +26335,8 @@ msgid "Could not compile the Typst document"
 msgstr ""
 
 #: TypstDoc/TypstDoc.py:849
-#, fuzzy
-#| msgid "The place was not found."
 msgid "The typst program was not found."
-msgstr "המקום לא נמצא."
+msgstr "תוכנית typst לא נמצאה."
 
 #: UAWebConnectPack/UAWebPack.gpr.py:11
 msgid "UA Web Connect Pack"
