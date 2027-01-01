@@ -1,0 +1,4332 @@
+/* =====================================================================
+   Presentation tokens. The site states ten colours: three surface tiers,
+   three rule tiers, and four ink tiers. A rule keeps its light literal
+   and then reads its token, so the light palette stands in place and the
+   dark presentation reassigns the same ten tokens.
+   ===================================================================== */
+:root {
+    color-scheme: light dark;
+    --crisp-canvas: #f8fafc;
+    --crisp-surface: #ffffff;
+    --crisp-sunken: #f1f5f9;
+    --crisp-rule: #e2e8f0;
+    --crisp-rule-strong: #cbd5e1;
+    --crisp-rule-soft: #94a3b8;
+    --crisp-ink: #0f172a;
+    --crisp-ink-soft: #334155;
+    --crisp-ink-muted: #475569;
+    --crisp-ink-faint: #64748b;
+}
+
+body,
+#outerwrapper,
+#header,
+.content {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+        "Helvetica Neue", Arial, sans-serif;
+    color: #0f172a;
+    color: var(--crisp-ink);
+    background: #f8fafc;
+    background: var(--crisp-canvas);
+    background-image: none;
+}
+/* The keyboard ring. A control reached by the keyboard states a ring in
+   the ink of the site, so the reader sees the target that holds focus.
+   The pointer alone states no ring, because the pointer already states
+   the control that it rests on. */
+:focus-visible {
+    outline: 2px solid #0f172a;
+    outline: 2px solid var(--crisp-ink);
+    outline-offset: 2px;
+}
+/* The skip link. The first control of a page states one box at the top
+   left of the viewport, clipped to nothing at rest, so the header and
+   the tabs keep the canvas to themselves. The keyboard takes the control
+   out of the clip and states it above every other layer of the page, so
+   a reader reaches the content without passing the tabs on every page.
+   The box holds its padding, its type, and its boundary in every state,
+   so the control never displaces the page when it appears. */
+.crisp-skip-link {
+    position: fixed;
+    top: 8px;
+    left: 20px;
+    z-index: 100000;
+    width: 1px;
+    height: 1px;
+    margin: 0;
+    padding: 8px 12px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+    background: #ffffff;
+    background: var(--crisp-surface);
+    color: #0f172a;
+    color: var(--crisp-ink);
+    border: 2px solid #0f172a;
+    border: 2px solid var(--crisp-ink);
+    border-radius: 4px;
+    font-size: 0.9em;
+    font-weight: 600;
+    text-decoration: none;
+}
+.crisp-skip-link:focus,
+.crisp-skip-link:focus-visible {
+    width: auto;
+    height: auto;
+    overflow: visible;
+    clip-path: none;
+}
+/* The content of a page states the main landmark of the document. The
+   landmark states no ring of its own when the skip link moves focus into
+   it, so the reader lands on the content rather than on a frame. */
+#crisp-main {
+    display: block;
+}
+#crisp-main:focus:not(:focus-visible) {
+    outline: none;
+}
+
+/* =====================================================================
+   Document canvas. A page states its own canvas: the document holds no
+   outer margin, the outer wrapper is centred on the viewport, and every
+   block clears the float above it. The portrait of a record floats
+   beside its summary, and the footer closes the page on one line. No
+   stylesheet of the legacy report reaches a page, so the skeleton
+   resolves from these rules alone.
+   ===================================================================== */
+html,
+body {
+    margin: 0;
+    padding: 0;
+}
+/* The root reserves the vertical scrollbar gutter, so the wrapper of the
+   document keeps one width whether a short page states no scrollbar or a
+   long page states one, and the banner and the frame hold their place as
+   a reader moves between them. */
+html {
+    scrollbar-gutter: stable;
+    scroll-padding-top: 5rem;
+}
+body > div,
+#outerwrapper > header,
+#outerwrapper > nav,
+#outerwrapper > main,
+#outerwrapper > footer,
+#outerwrapper > div,
+.fullclear {
+    clear: both;
+}
+#outerwrapper {
+    margin: 8px auto;
+    padding: 0;
+    width: 98%;
+}
+/* The content canvas states the same left and right inset as the header
+   banner, so the title of the site, the subject heading of a page, and
+   the cards of a page share one left edge, and the reading flow opens
+   beneath the banner on the same rhythm at the top and at the bottom. */
+.content {
+    padding: 20px;
+}
+/* The description paragraph of the legacy index stays out of the
+   canvas, so a directory page opens on its controls and its roster. */
+#description {
+    display: none !important;
+}
+#footer {
+    clear: both;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 8px;
+    padding: 12px 20px;
+}
+#footer p,
+#footer #createdate,
+#footer #copyright,
+#footer #user_footer {
+    float: none;
+    margin: 0;
+    padding: 0;
+    width: auto;
+}
+.content div.snapshot {
+    float: right;
+    margin: 0 0 12px 16px;
+}
+.content div.snapshot img {
+    display: block;
+    max-width: 240px;
+    max-height: 240px;
+    height: auto;
+    width: auto;
+    object-fit: contain;
+    border: 1px solid #e2e8f0;
+    border: 1px solid var(--crisp-rule);
+    border-radius: 6px;
+}
+#IndividualDetail .crisp-summary-layout > .snapshot.crisp-portrait-frameless img,
+#PlaceDetail .crisp-summary-layout > .snapshot.crisp-portrait-frameless img,
+#EventDetail .crisp-summary-layout > .snapshot.crisp-portrait-frameless img,
+#SourceDetail .crisp-summary-layout > .snapshot.crisp-portrait-frameless img,
+#RelationshipDetail .crisp-family-card > .snapshot.crisp-portrait-frameless img,
+.content div.snapshot.crisp-portrait-frameless img {
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+    box-shadow: none;
+}
+/* A cropped portrait states the crop rectangle of its media reference as
+   a viewport over the full-resolution image, so the image keeps its
+   sharpness and the frame holds the ratio of the region. The light
+   literal stands before the rule token. */
+.content .crisp-portrait-crop {
+    display: block;
+    overflow: hidden;
+    width: min(
+        var(--crisp-crop-max-w, 240px),
+        calc(var(--crisp-crop-max-h, 240px) * var(--crisp-crop-ratio, 1)),
+        var(--crisp-crop-px-w, 240px)
+    );
+    aspect-ratio: var(--crisp-crop-ratio, 1);
+    border: 1px solid #e2e8f0;
+    border: 1px solid var(--crisp-rule);
+    border-radius: 6px;
+    box-sizing: border-box;
+}
+.content div.snapshot.crisp-portrait-frameless .crisp-portrait-crop,
+#IndividualDetail .crisp-summary-layout > .snapshot.crisp-portrait-frameless
+    .crisp-portrait-crop,
+#PlaceDetail .crisp-summary-layout > .snapshot.crisp-portrait-frameless
+    .crisp-portrait-crop,
+#EventDetail .crisp-summary-layout > .snapshot.crisp-portrait-frameless
+    .crisp-portrait-crop,
+#SourceDetail .crisp-summary-layout > .snapshot.crisp-portrait-frameless
+    .crisp-portrait-crop,
+#RelationshipDetail .crisp-family-card > .snapshot.crisp-portrait-frameless
+    .crisp-portrait-crop {
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+}
+.content div.snapshot img.crisp-portrait-crop-img,
+#IndividualDetail .crisp-summary-layout > .snapshot
+    img.crisp-portrait-crop-img,
+#PlaceDetail .crisp-summary-layout > .snapshot img.crisp-portrait-crop-img,
+#EventDetail .crisp-summary-layout > .snapshot img.crisp-portrait-crop-img,
+#SourceDetail .crisp-summary-layout > .snapshot img.crisp-portrait-crop-img,
+#RelationshipDetail .crisp-family-card > .snapshot
+    img.crisp-portrait-crop-img {
+    display: block;
+    height: auto;
+    max-width: none;
+    max-height: none;
+    border: 0;
+    border-radius: 0;
+}
+/* =====================================================================
+   Zero shift anchor affordances. A content anchor states no box of its
+   own: it reads as a hairline underline at rest and as a slate
+   underline under the pointer, so the colour of that underline is the
+   only declaration that changes between the two states. The line keeps
+   its position, its size, and its wrap.
+   ===================================================================== */
+.content a {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: #0f172a;
+    color: var(--crisp-ink);
+    text-decoration: underline;
+    text-decoration-color: #475569;
+    text-decoration-color: var(--crisp-ink-muted);
+    text-decoration-thickness: 1px;
+    text-underline-offset: 3px;
+}
+.content a:hover,
+.content a:focus {
+    color: #0f172a;
+    color: var(--crisp-ink);
+    text-decoration: underline;
+    text-decoration-color: #0f172a;
+    text-decoration-color: var(--crisp-ink);
+    text-decoration-thickness: 1px;
+    text-underline-offset: 3px;
+}
+/* A menu item presents a box that carries its own affordance, so the
+   anchor of the item states no rule of its own. */
+#nav ul li a,
+#dropmenu li a {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    text-decoration: none;
+}
+/* Anchors that present a card row, a list row, or a footer line keep a
+   flush box, so their resting geometry is never displaced. Each one
+   states the resting underline of a content anchor. */
+.content .crisp-letter-card a,
+.content .crisp-count-card a,
+.content .crisp-surname-row a,
+.content .crisp-letter-card li a,
+.content .crisp-count-card li a,
+#footer a {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    text-decoration: underline;
+    text-decoration-color: #475569;
+    text-decoration-color: var(--crisp-ink-muted);
+    text-decoration-thickness: 1px;
+    text-underline-offset: 3px;
+}
+/* A flushed anchor states its affordance with the underline alone, so the
+   pointer adds the slate rule without touching the box of the anchor. */
+.content .crisp-letter-card a:hover,
+.content .crisp-letter-card a:focus,
+.content .crisp-count-card a:hover,
+.content .crisp-count-card a:focus,
+.content .crisp-surname-row a:hover,
+.content .crisp-surname-row a:focus,
+.content .crisp-letter-card li a:hover,
+.content .crisp-letter-card li a:focus,
+.content .crisp-count-card li a:hover,
+.content .crisp-count-card li a:focus,
+#footer a:hover,
+#footer a:focus {
+    color: #0f172a;
+    color: var(--crisp-ink);
+    text-decoration: underline;
+    text-decoration-color: #0f172a;
+    text-decoration-color: var(--crisp-ink);
+}
+/* The character grid of a monospaced tree is preserved exactly: its
+   anchors take no padding, no margin, and no box at any state, and the
+   underline of an anchor never shifts the character that carries it.
+   The connector ink stays one tier quieter than the name that it leads
+   to. */
+.content .lean-tree a {
+    padding: 0;
+    margin: 0;
+    border: 0;
+    background: transparent;
+    border-radius: 0;
+    color: #0f172a;
+    color: var(--crisp-ink);
+    text-decoration: underline;
+    text-decoration-color: #475569;
+    text-decoration-color: var(--crisp-ink-muted);
+    text-decoration-thickness: 1px;
+    text-underline-offset: 2px;
+}
+.content .lean-tree a:hover,
+.content .lean-tree a:focus {
+    padding: 0;
+    margin: 0;
+    border: 0;
+    background: transparent;
+    border-radius: 0;
+    color: #0f172a;
+    color: var(--crisp-ink);
+    text-decoration: underline;
+    text-decoration-color: #0f172a;
+    text-decoration-color: var(--crisp-ink);
+    text-decoration-thickness: 1px;
+    text-underline-offset: 2px;
+}
+
+/* A bare heading opens the content of a page at the title tier of the
+   scale, so the title of every page reads at one size. */
+.content h2,
+.content h3 {
+    font-size: 1.45em;
+    font-weight: 600;
+    color: #0f172a;
+    color: var(--crisp-ink);
+    line-height: 1.25;
+    margin: 0 0 12px 0;
+    text-wrap: balance;
+}
+.content h4,
+.content h5 {
+    padding-left: 0;
+    margin-left: 0;
+    font-size: 1em;
+    font-weight: 600;
+    color: #334155;
+    color: var(--crisp-ink-soft);
+    margin-top: 0.8em;
+    margin-bottom: 0.3em;
+}
+/* A heading that opens a division of the canvas rather than a record
+   inside one states the band of that division. The banner of a section
+   card states the band through the rule of the card, so a heading inside
+   a card keeps the sub-heading tier of the scale. */
+.content .narrative h3,
+.content > h3,
+.content .narrative h4,
+.content > h4 {
+    border-left: 0;
+    border: 1px solid #e2e8f0;
+    border: 1px solid var(--crisp-rule);
+    background-color: #f8fafc;
+    background-color: var(--crisp-canvas);
+    border-radius: 6px;
+    padding: 12px 16px;
+    margin: 1.2em 0 0.6em 0;
+    font-size: 1.1em;
+    font-weight: 600;
+    color: #0f172a;
+    color: var(--crisp-ink);
+}
+/* =====================================================================
+   Divider neutralization. The accent rules that the theme sheets draw
+   above statistics and custom page headings resolve to the site
+   hairline, so every rule on the canvas reads as one hairline weight.
+   ===================================================================== */
+#EventDetail h2,
+#EventDetail h3,
+#EventDetail h4,
+.content h2,
+.content h3,
+.content h4,
+hr {
+    border-color: #e2e8f0;
+    border-color: var(--crisp-rule);
+}
+/* =====================================================================
+   Container containment. The theme sheets draw an accent rule above the
+   content canvas and above the panel of every page type. The bottom
+   hairline of the header banner is the single dividing rule between
+   navigation and content, so every container drops its top border.
+   ===================================================================== */
+.content,
+#content,
+#EventDetail,
+#EventList,
+#IndividualDetail,
+#RelationshipDetail,
+#AddressBookDetail,
+#AddressBookList,
+#Individuals,
+#Places,
+#Sources,
+#WebCal,
+#WebCalIndex,
+#YearGlance,
+#OneDay,
+div[id^="subsection"],
+#outerwrapper > main > .content,
+#outerwrapper > .content,
+body > .content {
+    border-top: 0;
+    border-top-width: 0;
+    border-top-style: none;
+}
+
+.content p,
+.content .grampsstylednote p {
+    font-size: 1em;
+    font-weight: 400;
+    color: #0f172a;
+    color: var(--crisp-ink);
+    line-height: 1.45;
+    text-wrap: pretty;
+}
+.content i.NoteType {
+    color: #64748b;
+    color: var(--crisp-ink-faint);
+    font-style: normal;
+}
+/* =====================================================================
+   Record sections. One card per section: a header band that names the
+   section and a body that holds its records. The band and the content
+   share one surface, so a section reads as one card rather than as a
+   banner with an unrelated block beneath it.
+   ===================================================================== */
+.content section.crisp-section {
+    display: block;
+    box-sizing: border-box;
+    width: 100%;
+    clear: both;
+    margin: 0 0 16px 0;
+    padding: 0;
+    scroll-margin-top: 5rem;
+    background: #ffffff;
+    background: var(--crisp-surface);
+    border: 1px solid #e2e8f0;
+    border: 1px solid var(--crisp-rule);
+    border-radius: 8px;
+}
+/* The band is the top of the card itself, not a rounded box floating
+   inside it. It sits flush against the card edges, carries the sunken
+   fill of the palette, and closes with one hairline, so the card reads
+   as one surface with a named band at its head. The text of the band
+   and the text of the body share the 16px inset of the card. */
+.content section.crisp-section > .crisp-section-head {
+    display: block;
+    margin: 0;
+    padding: 16px;
+    background: #f8fafc;
+    background: var(--crisp-canvas);
+    border: 0;
+    border-bottom: 1px solid #e2e8f0;
+    border-bottom: 1px solid var(--crisp-rule);
+    border-radius: 7px 7px 0 0;
+}
+/* A card whose content is one destination states that destination as
+   its band, so the whole band is the control and the card states no
+   body beneath it. */
+.content section.crisp-section > .crisp-section-head > a {
+    display: block;
+    cursor: pointer;
+    color: inherit;
+    text-decoration: none;
+}
+.content section.crisp-section > .crisp-section-head > a:hover,
+.content section.crisp-section > .crisp-section-head > a:focus {
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 3px;
+}
+.content section.crisp-section > .crisp-section-head:last-child {
+    border-bottom: 0;
+    border-radius: 7px;
+}
+/* The map card is one control: the band states the map alone, so the
+   card and the band share one edge and the whole band opens the map. */
+.content section.crisp-section#familymap {
+    background: transparent;
+    border: 0;
+}
+.content section.crisp-section#familymap > .crisp-section-head {
+    padding: 0;
+    background: transparent;
+    border: 0;
+}
+.content section.crisp-section#familymap > .crisp-section-head > a {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 8px;
+    padding: 16px;
+    background: #f8fafc;
+    background: var(--crisp-canvas);
+    border: 1px solid #e2e8f0;
+    border: 1px solid var(--crisp-rule);
+    border-radius: 8px;
+    color: inherit;
+    text-decoration: none;
+}
+/* The marker states that the band leads somewhere, so the band reads as
+   a destination at rest rather than as a heading of the section. It is
+   drawn from two hairlines rather than stated as a character, so no
+   font and no generated content decides whether it appears. */
+.content
+    section.crisp-section#familymap
+    > .crisp-section-head
+    > a
+    > .crisp-map-marker {
+    flex: 0 0 auto;
+    width: 9px;
+    height: 9px;
+    border-right: 2px solid #94a3b8;
+    border-right: 2px solid var(--crisp-rule-soft);
+    border-bottom: 2px solid #94a3b8;
+    border-bottom: 2px solid var(--crisp-rule-soft);
+    transform: rotate(-45deg);
+}
+.content
+    section.crisp-section#familymap
+    > .crisp-section-head
+    > a:hover
+    > .crisp-map-marker,
+.content
+    section.crisp-section#familymap
+    > .crisp-section-head
+    > a:focus
+    > .crisp-map-marker {
+    border-right-color: #0f172a;
+    border-right-color: var(--crisp-ink);
+    border-bottom-color: #0f172a;
+    border-bottom-color: var(--crisp-ink);
+}
+/* The band of the map is the control, so the heading inside the link is
+   its label alone: it states no border, fill, radius, or margin of its
+   own, and the band stays the one box of the card. */
+.content section.crisp-section#familymap > .crisp-section-head > a > h2,
+.content section.crisp-section#familymap > .crisp-section-head > a > h3 {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+    font-size: 1.1em;
+    font-weight: 600;
+    color: #0f172a;
+    color: var(--crisp-ink);
+    text-wrap: balance;
+}
+.content section.crisp-section > .crisp-section-head > h2,
+.content section.crisp-section > .crisp-section-head > h3 {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+    font-size: 1.1em;
+    font-weight: 600;
+    color: #0f172a;
+    color: var(--crisp-ink);
+    text-wrap: balance;
+}
+/* The line that a caller states as the subtitle of a band reads as
+   the note of the card, beneath the name and above the records. */
+.content section.crisp-section > .crisp-section-head > .crisp-section-subtitle {
+    margin-top: 4px;
+    color: #475569;
+    color: var(--crisp-ink-muted);
+    font-size: 0.9em;
+    font-weight: 400;
+}
+.content section.crisp-section > .crisp-section-body {
+    display: block;
+    padding: 16px;
+}
+/* A card that the reader opens states its band as the control of the
+   card: the band that names the section opens it, so one label serves
+   the card and no bar inside the card repeats that name. The band is
+   the summary of the disclosure and keeps the marker of the browser as
+   the only decoration that it adds. */
+.content section.crisp-section > details.crisp-card-disclosure {
+    display: block;
+}
+.content section.crisp-section > details.crisp-card-disclosure > summary.crisp-section-head {
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+    list-style: none;
+    padding: 16px;
+    background: #f8fafc;
+    background: var(--crisp-canvas);
+    border-bottom: 1px solid #e2e8f0;
+    border-bottom: 1px solid var(--crisp-rule);
+    border-radius: 7px 7px 0 0;
+    cursor: pointer;
+}
+.content section.crisp-section > details.crisp-card-disclosure > summary.crisp-section-head::-webkit-details-marker {
+    display: none;
+}
+.content section.crisp-section > details.crisp-card-disclosure > summary.crisp-section-head::before {
+    content: "\25B8";
+    color: var(--crisp-ink-soft);
+    font-size: 1.3em;
+    line-height: 1;
+}
+.content section.crisp-section > details[open] > summary.crisp-section-head::before {
+    content: "\25BE";
+}
+.content section.crisp-section > details.crisp-card-disclosure
+    > summary.crisp-section-head
+    > h2,
+.content section.crisp-section > details.crisp-card-disclosure
+    > summary.crisp-section-head
+    > h3 {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+    font-size: 1.1em;
+    font-weight: 600;
+    color: #0f172a;
+    color: var(--crisp-ink);
+    text-wrap: balance;
+}
+.content section.crisp-section > details.crisp-card-disclosure > .crisp-section-body {
+    display: block;
+    padding: 16px;
+}
+/* A record rests on the card rather than on a surface of its own, so a
+   nested box never repeats the border of the card that holds it. The
+   rows of a roster keep one hairline between them. */
+.content
+    .crisp-section-body
+    > .crisp-event-roster
+    > .crisp-event-card {
+    background: transparent;
+    border: 0;
+    border-radius: 0;
+    padding: 8px 0;
+    margin: 0;
+}
+.content
+    .crisp-section-body
+    > .crisp-event-roster
+    > .crisp-event-card
+    + .crisp-event-card {
+    border-top: 1px solid #f1f5f9;
+    border-top: 1px solid var(--crisp-sunken);
+}
+.content
+    .crisp-section-body
+    > .crisp-event-roster
+    > .crisp-event-card:first-child {
+    padding-top: 0;
+}
+.content
+    .crisp-section-body
+    > .crisp-event-roster
+    > .crisp-event-card:last-child {
+    padding-bottom: 0;
+}
+.content .crisp-section-body > .crisp-family-card {
+    background: transparent;
+    border: 0;
+    border-radius: 0;
+    padding: 0;
+    margin: 0;
+}
+.content
+    .crisp-section-body
+    > .crisp-family-card
+    + .crisp-family-card {
+    border-top: 1px solid #f1f5f9;
+    border-top: 1px solid var(--crisp-sunken);
+    margin-top: 16px;
+    padding-top: 16px;
+}
+.content
+    .crisp-section-body
+    > .crisp-source-list
+    > .crisp-source-card {
+    padding: 12px 0;
+    transition: none;
+}
+.content
+    .crisp-section-body
+    > .crisp-source-list
+    > .crisp-source-card:first-child {
+    padding-top: 0;
+}
+.content
+    .crisp-section-body
+    > .crisp-source-list
+    > .crisp-source-card:last-child {
+    padding-bottom: 0;
+}
+/* The tree of a pedigree is the one documented second family, because
+   the box drawing characters need a fixed advance width. Its connectors
+   read in the muted tier and its names in the ink tier. */
+.content pre.lean-tree {
+    margin: 8px 0 0 0;
+    padding: 12px;
+    font-family: ui-monospace, "Cascadia Mono", Consolas, monospace;
+    font-size: 0.95em;
+    font-weight: 400;
+    line-height: 1.25;
+    white-space: pre;
+    overflow-x: auto;
+    color: #475569;
+    color: var(--crisp-ink-muted);
+    background: #f8fafc;
+    background: var(--crisp-canvas);
+    border: 1px solid #e2e8f0;
+    border: 1px solid var(--crisp-rule);
+    border-radius: 4px;
+    max-width: 100%;
+    box-sizing: border-box;
+}
+.content .crisp-section-body > pre.lean-tree {
+    margin-top: 0;
+}
+.content pre:not(.lean-tree) {
+    max-width: 100%;
+    box-sizing: border-box;
+    overflow-x: auto;
+}
+.content .grampsstylednote img {
+    max-width: 100%;
+    height: auto;
+}
+.content table {
+    max-width: 100%;
+    border-collapse: collapse;
+}
+.content th,
+.content td {
+    overflow-wrap: anywhere;
+    white-space: normal;
+    vertical-align: top;
+}
+/* A column heading of a table holds the top of the reading viewport. The
+   heading keeps the sunken fill of the card beneath it and closes on one
+   hairline, so a row that passes under it states no overlap. */
+.content thead th,
+.content th[scope="col"] {
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    background: #f8fafc;
+    background: var(--crisp-canvas);
+    color: #0f172a;
+    color: var(--crisp-ink);
+    border-bottom: 1px solid #e2e8f0;
+    border-bottom: 1px solid var(--crisp-rule);
+}
+.content .crisp-section-body .crisp-event-roster,
+.content .crisp-section-body .crisp-person-roster {
+    margin: 0;
+}
+/* The card body states the single inset of the section, so a record that
+   is a direct child of the body carries no horizontal padding of its
+   own. The vertical rhythm of a roster row is kept. */
+.content .crisp-section-body > .crisp-person-roster > li,
+.content
+    .crisp-section-body
+    > .crisp-event-roster
+    > .crisp-event-card,
+.content .crisp-section-body > .crisp-family-card {
+    padding-left: 0;
+    padding-right: 0;
+}
+.content .crisp-section-body > .crisp-web-links {
+    padding-left: 0;
+    padding-right: 0;
+}
+.content .crisp-section-body .crisp-note .grampsstylednote,
+.content .crisp-section-body .crisp-note p {
+    padding-left: 0;
+    padding-right: 0;
+}
+/* Nothing is indented to express nesting. A record and a note begin on
+   the inset of the card at any depth, so depth reads from weight and
+   position alone. */
+.content .crisp-section-body .crisp-person-roster > li,
+.content .crisp-section-body .crisp-family-card,
+.content .crisp-section-body .grampsstylednote,
+.content .crisp-name-notes {
+    padding-left: 0;
+    padding-right: 0;
+}
+.content .crisp-web-links {
+    padding-left: 0;
+    padding-right: 0;
+}
+/* =====================================================================
+   Record summaries. Every page that states a summary states it as the
+   fields of the record, one labelled line per field, with the label at
+   a settled column and the value beside it, so the summaries of the
+   site read down one edge.
+   ===================================================================== */
+.content dl.crisp-summary {
+    display: block;
+    margin: 0;
+    padding: 0;
+}
+.content .crisp-summary-row {
+    display: block;
+    padding: 4px 0;
+    border-bottom: 1px solid #f1f5f9;
+    border-bottom: 1px solid var(--crisp-sunken);
+}
+.content .crisp-summary-row:last-child {
+    border-bottom: 0;
+}
+/* The label and the value of a row share one line of inline boxes, so
+   the row reads as one line and a copied row stays one line of text.
+   The label holds the column of the labels, and the value fills the
+   space beside it without ever passing the right inset of the row, so
+   the pair never breaks onto a second line. */
+.content .crisp-summary-row > dt {
+    display: inline-block;
+    box-sizing: border-box;
+    width: 12rem;
+    padding-right: 16px;
+    vertical-align: top;
+    color: #475569;
+    color: var(--crisp-ink-muted);
+    font-size: 0.9em;
+    font-weight: 600;
+}
+.content .crisp-summary-row > dd {
+    display: inline-block;
+    box-sizing: border-box;
+    max-width: calc(100% - 12rem - 8px);
+    margin: 0;
+    vertical-align: top;
+    color: #0f172a;
+    color: var(--crisp-ink);
+    overflow-wrap: anywhere;
+}
+/* The summary states the identity, the vital dates, and the tags of the
+   record as a definition list beside the portrait of the record. */
+#IndividualDetail .crisp-summary-layout,
+#PlaceDetail .crisp-summary-layout,
+#EventDetail .crisp-summary-layout,
+#SourceDetail .crisp-summary-layout {
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: flex-start;
+    gap: 16px;
+}
+/* crisp-portrait-desktop-begin */
+#IndividualDetail .crisp-summary-layout > .snapshot {
+    float: none;
+    margin: 0;
+    flex: 0 0 auto;
+    min-height: 240px;
+    order: 2;
+}
+/* A short place, event, or source summary holds two or three rows, so its
+   snapshot keeps the natural height of the image rather than a tall
+   minimum that would stretch the card. */
+#PlaceDetail .crisp-summary-layout > .snapshot,
+#EventDetail .crisp-summary-layout > .snapshot,
+#SourceDetail .crisp-summary-layout > .snapshot {
+    float: none;
+    margin: 0;
+    flex: 0 0 auto;
+    min-height: 0;
+    order: 2;
+}
+#IndividualDetail .crisp-summary-layout > .snapshot img {
+    display: block;
+    height: auto;
+    width: auto;
+    max-width: 240px;
+    max-height: 320px;
+    object-fit: contain;
+    border: 1px solid #e2e8f0;
+    border: 1px solid var(--crisp-rule);
+    border-radius: 6px;
+}
+#PlaceDetail .crisp-summary-layout > .snapshot img,
+#EventDetail .crisp-summary-layout > .snapshot img,
+#SourceDetail .crisp-summary-layout > .snapshot img {
+    display: block;
+    height: auto;
+    width: auto;
+    max-width: 240px;
+    max-height: 200px;
+    object-fit: contain;
+    border: 1px solid #e2e8f0;
+    border: 1px solid var(--crisp-rule);
+    border-radius: 6px;
+}
+/* The portrait of a family page sits inside the union card at the right
+   inset, so the card holds the union and its image as one piece rather
+   than splitting the summary into two columns. */
+#RelationshipDetail .crisp-family-card::after {
+    content: "";
+    display: block;
+    clear: both;
+}
+#RelationshipDetail .crisp-family-card > .snapshot {
+    float: right;
+    margin: 0 0 12px 16px;
+}
+#RelationshipDetail .crisp-family-card > .snapshot img {
+    display: block;
+    height: auto;
+    width: auto;
+    max-width: 240px;
+    max-height: 240px;
+    object-fit: contain;
+    border: 1px solid #e2e8f0;
+    border: 1px solid var(--crisp-rule);
+    border-radius: 6px;
+}
+#IndividualDetail .crisp-summary-layout > .snapshot .crisp-portrait-crop {
+    --crisp-crop-max-w: 240px;
+    --crisp-crop-max-h: 320px;
+}
+#PlaceDetail .crisp-summary-layout > .snapshot .crisp-portrait-crop,
+#EventDetail .crisp-summary-layout > .snapshot .crisp-portrait-crop,
+#SourceDetail .crisp-summary-layout > .snapshot .crisp-portrait-crop {
+    --crisp-crop-max-w: 240px;
+    --crisp-crop-max-h: 200px;
+}
+#RelationshipDetail .crisp-family-card > .snapshot .crisp-portrait-crop {
+    --crisp-crop-max-w: 240px;
+    --crisp-crop-max-h: 240px;
+}
+/* crisp-portrait-desktop-end */
+/* The blocks of a union card read beside the portrait rather than below
+   it. Each block holds a formatting context of its own, so the float of
+   the portrait shortens the line of the block and never runs beneath
+   the text of it, while the card closes the float once for all. */
+#RelationshipDetail .crisp-family-card > .crisp-family-header,
+#RelationshipDetail .crisp-family-card > .crisp-family-events,
+#RelationshipDetail .crisp-family-card > .crisp-family-children,
+#RelationshipDetail .crisp-family-card > h3,
+#RelationshipDetail .crisp-family-card > h4,
+#RelationshipDetail .crisp-family-card .crisp-event-roster,
+#RelationshipDetail .crisp-family-card .crisp-person-roster,
+#RelationshipDetail .crisp-family-card .crisp-family-extras {
+    clear: none;
+    width: auto;
+    display: flow-root;
+}
+/* crisp-portrait-narrow-begin */
+@media only screen and (max-width: 720px) {
+    .crisp-site-banner-wrap {
+        padding-bottom: 16px;
+    }
+    .crisp-site-banner {
+        height: 88px;
+    }
+    .crisp-site-badge {
+        width: 64px;
+        height: 64px;
+    }
+    .crisp-site-brand-row {
+        gap: 12px;
+    }
+    #IndividualDetail .crisp-summary-layout,
+    #PlaceDetail .crisp-summary-layout,
+    #EventDetail .crisp-summary-layout,
+    #SourceDetail .crisp-summary-layout {
+        flex-direction: column;
+        flex-wrap: wrap;
+    }
+    #IndividualDetail dl.crisp-summary,
+    #PlaceDetail dl.crisp-summary,
+    #EventDetail dl.crisp-summary,
+    #SourceDetail dl.crisp-summary {
+        width: 100%;
+        order: 1;
+    }
+    #IndividualDetail .crisp-summary-layout > .snapshot,
+    #PlaceDetail .crisp-summary-layout > .snapshot,
+    #EventDetail .crisp-summary-layout > .snapshot,
+    #SourceDetail .crisp-summary-layout > .snapshot {
+        max-width: 100%;
+        min-height: 0;
+        order: 0;
+    }
+    #IndividualDetail .crisp-summary-layout > .snapshot img,
+    #PlaceDetail .crisp-summary-layout > .snapshot img,
+    #EventDetail .crisp-summary-layout > .snapshot img,
+    #SourceDetail .crisp-summary-layout > .snapshot img {
+        max-width: 180px;
+        max-height: 200px;
+        box-sizing: border-box;
+    }
+    #RelationshipDetail .crisp-family-card > .snapshot {
+        float: none;
+        margin: 0 0 12px 0;
+        max-width: 100%;
+    }
+    #RelationshipDetail .crisp-family-card > .snapshot img {
+        max-width: 180px;
+        max-height: 200px;
+        box-sizing: border-box;
+    }
+    #IndividualDetail .crisp-summary-layout > .snapshot .crisp-portrait-crop,
+    #PlaceDetail .crisp-summary-layout > .snapshot .crisp-portrait-crop,
+    #EventDetail .crisp-summary-layout > .snapshot .crisp-portrait-crop,
+    #SourceDetail .crisp-summary-layout > .snapshot .crisp-portrait-crop,
+    #RelationshipDetail .crisp-family-card > .snapshot .crisp-portrait-crop {
+        --crisp-crop-max-w: 180px;
+        --crisp-crop-max-h: 200px;
+    }
+}
+/* crisp-portrait-narrow-end */
+#IndividualDetail dl.crisp-summary,
+#PlaceDetail dl.crisp-summary,
+#EventDetail dl.crisp-summary,
+#SourceDetail dl.crisp-summary {
+    flex: 1 1 auto;
+    min-width: 0;
+    margin: 0;
+    padding: 0;
+    order: 1;
+}
+/* A media detail page states the preview above the summary of the
+   record, so the description, the file type, the date, and the tags read
+   as one block beneath the image: the preview hugs its own image and the
+   summary takes the full width of the column. */
+#GalleryDetail .crisp-summary-layout {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    align-items: flex-start;
+    gap: 16px;
+}
+#GalleryDetail .crisp-summary-layout > .snapshot {
+    float: none;
+    margin: 0;
+    flex: 0 1 auto;
+    width: auto;
+    max-width: 100%;
+}
+#GalleryDetail .crisp-summary-layout > .snapshot img {
+    display: block;
+    height: auto;
+    width: auto;
+    max-width: 100%;
+    max-height: none;
+    border: 1px solid #e2e8f0;
+    border: 1px solid var(--crisp-rule);
+    border-radius: 6px;
+}
+/* An image that states transparency omits its frame by default on every
+   record surface, because a transparent artwork reads as a cut-out
+   rather than as a photograph in a mount. An explicit border attribute
+   restores the frame. */
+.content img.crisp-media-frameless,
+.content .crisp-media-thumb.crisp-media-frameless,
+.content .crisp-media-row-thumb.crisp-media-frameless,
+.content #GalleryDisplay img.crisp-media-frameless {
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+    box-shadow: none;
+}
+/* The preview of a media record is the anchor of its tagged regions, so
+   the display box hugs the rendered image and the overlay spans exactly
+   that box. The region boxes stay hidden at rest, appear as a hairline
+   face box when the reader hovers the photo or tabs into it, and reveal
+   the name of every region together at that same moment. */
+#GalleryDisplay {
+    position: relative;
+    display: inline-block;
+    max-width: 100%;
+    box-sizing: border-box;
+}
+#GalleryDisplay > a {
+    display: block;
+    max-width: 100%;
+}
+#GalleryDisplay img {
+    max-width: 100%;
+    height: auto;
+}
+ol.RegionBox {
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    pointer-events: none;
+}
+ol.RegionBox li {
+    position: absolute;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    pointer-events: auto;
+    border: 1px solid transparent;
+    box-shadow: none;
+    border-radius: 2px;
+}
+#GalleryDisplay:hover ol.RegionBox li,
+#GalleryDisplay:focus-within ol.RegionBox li {
+    border-color: rgba(248, 250, 252, 0.75);
+    border-style: dashed;
+    box-shadow: 0 0 0 1px rgba(15, 23, 42, 0.45);
+}
+ol.RegionBox li a {
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    background-color: transparent;
+}
+ol.RegionBox li a span {
+    display: inline-block;
+    max-width: 100%;
+    padding: 4px 8px;
+    border-radius: 2px;
+    font-size: 0.8em;
+    font-weight: 600;
+    line-height: 1.2;
+    text-align: center;
+    white-space: nowrap;
+    color: #f8fafc;
+    background-color: rgba(15, 23, 42, 0.85);
+    opacity: 0;
+}
+#GalleryDisplay:hover ol.RegionBox li a span,
+#GalleryDisplay:focus-within ol.RegionBox li a span {
+    opacity: 1;
+}
+ol.RegionBox li:hover,
+ol.RegionBox li:focus-within {
+    z-index: 10;
+    border-color: #f8fafc;
+    border-style: solid;
+    box-shadow: 0 0 0 1px #0f172a;
+}
+#GalleryDetail dl.crisp-summary {
+    flex: 0 0 auto;
+    width: 100%;
+    min-width: 0;
+    margin: 0;
+    padding: 0;
+}
+/* The summary of a media record states short values in a side column, so
+   its label column stays tighter than the label column of a profile. */
+#GalleryDetail .crisp-summary-row > dt {
+    width: 7rem;
+}
+#GalleryDetail .crisp-summary-row > dd {
+    max-width: calc(100% - 7rem - 8px);
+}
+@media only screen and (max-width: 720px) {
+    #GalleryDetail dl.crisp-summary {
+        flex: 1 1 auto;
+        width: 100%;
+    }
+}
+#IndividualDetail .crisp-summary-row {
+    display: block;
+    padding: 4px 0;
+    border-bottom: 1px solid #f1f5f9;
+    border-bottom: 1px solid var(--crisp-sunken);
+}
+#IndividualDetail .crisp-summary-row:last-child {
+    border-bottom: 0;
+}
+#IndividualDetail .crisp-summary-row > dt {
+    display: inline-block;
+    box-sizing: border-box;
+    width: 12rem;
+    padding-right: 16px;
+    vertical-align: top;
+    color: #475569;
+    color: var(--crisp-ink-muted);
+    font-size: 0.9em;
+    font-weight: 600;
+}
+#IndividualDetail .crisp-summary-row > dd {
+    display: inline-block;
+    box-sizing: border-box;
+    max-width: calc(100% - 12rem - 8px);
+    margin: 0;
+    vertical-align: top;
+    color: #0f172a;
+    color: var(--crisp-ink);
+    overflow-wrap: anywhere;
+}
+/* A narrow viewport states each field of a summary as one column, so the
+   label sits above its value, and a portrait stays inside the width of
+   the card that holds it. */
+@media only screen and (max-width: 640px) {
+    .content .crisp-summary-row > dt,
+    #IndividualDetail .crisp-summary-row > dt,
+    #GalleryDetail .crisp-summary-row > dt {
+        width: 100%;
+        padding-right: 0;
+    }
+    .content .crisp-summary-row > dd,
+    #IndividualDetail .crisp-summary-row > dd,
+    #GalleryDetail .crisp-summary-row > dd {
+        width: 100%;
+        max-width: none;
+        margin-top: 4px;
+    }
+    .content div.snapshot {
+        float: none;
+        margin: 0 0 12px 0;
+        max-width: 100%;
+    }
+    .content div.snapshot img {
+        max-width: 100%;
+        box-sizing: border-box;
+    }
+}
+#IndividualDetail .crisp-name-notes {
+    margin: 4px 0 0 0;
+    padding-left: 0;
+    list-style: none;
+}
+#IndividualDetail .crisp-name-notes > li {
+    color: #475569;
+    color: var(--crisp-ink-muted);
+    font-size: 0.9em;
+}
+#IndividualDetail .crisp-name-notes .grampsstylednote {
+    padding-left: 0;
+    padding-right: 0;
+}
+/* The value of a name is inline text, so the name of a summary row reads
+   on the line of its label and a copied row stays one line of text. */
+#IndividualDetail .crisp-name-value {
+    display: inline;
+    min-width: 0;
+}
+.content .crisp-web-links {
+    margin: 0;
+    padding-left: 0;
+    list-style: none;
+}
+.content .crisp-web-links > li {
+    margin: 0 0 8px 0;
+    overflow-wrap: anywhere;
+}
+.content .crisp-web-links > li:last-child {
+    margin-bottom: 0;
+}
+.content h2,
+.content h3,
+.content h4,
+.content h5,
+.content h6,
+.content p,
+.content .crisp-letter-card li a,
+.content .crisp-count-card li a,
+.content .crisp-source-header,
+.content .crisp-source-meta,
+.content .crisp-citation-text,
+.content .crisp-note,
+.content .grampsstylednote,
+.content .crisp-breadcrumb,
+.content .crisp-section-subtitle,
+.content .crisp-meta-note,
+.content .crisp-summary-row > dt,
+#IndividualDetail .crisp-summary-row > dt {
+    overflow-wrap: anywhere;
+}
+/* =====================================================================
+   The type system of a record page. One family, five sizes, two weights,
+   three colour tiers, sentence case throughout. Nothing inside the detail
+   of a record states a size, a weight, or a case outside this set. The
+   tree of a pedigree is the one documented second family, because the
+   box drawing characters need a fixed advance width.
+   ===================================================================== */
+#IndividualDetail .crisp-section-body p,
+#IndividualDetail .crisp-section-body dd,
+#IndividualDetail .crisp-section-body .grampsstylednote p {
+    font-size: 1em;
+    line-height: 1.5;
+}
+#IndividualDetail .crisp-section-body p {
+    margin: 0 0 8px 0;
+}
+#IndividualDetail .crisp-section-body p:last-child {
+    margin-bottom: 0;
+}
+/* One label tier and one marker tier. A label is a word that names a
+   value, so it states the key tier; a marker is a number that points at
+   the bibliography, so it states the smaller tier. Sentence case
+   throughout, so the record reads as one document rather than as four
+   systems of capitals. */
+#IndividualDetail .crisp-parents .crisp-relation,
+#IndividualDetail .crisp-attributes .crisp-relation,
+#IndividualDetail .crisp-event-role,
+#IndividualDetail .crisp-participant-role {
+    font-size: 0.9em;
+    font-weight: 600;
+    color: #475569;
+    color: var(--crisp-ink-muted);
+    text-transform: none;
+}
+/* A field key is a word that names the value beside it. It is a value
+   rather than a category, so it states no plinth: it reads as plain text
+   in the key tier and closes with a colon. */
+.content .crisp-attribute-label {
+    font-size: 0.9em;
+    font-weight: 600;
+    color: #475569;
+    color: var(--crisp-ink-muted);
+    text-transform: none;
+}
+#IndividualDetail .crisp-source-number,
+#IndividualDetail .crisp-citation-number,
+.content .crisp-marker-label {
+    font-size: 0.8em;
+    font-weight: 600;
+    color: #64748b;
+    color: var(--crisp-ink-faint);
+    text-transform: none;
+}
+/* A citation marker trails the statement that it supports as one group
+   of references in square brackets, raised as a stable superscript in
+   the quiet tier of the page. The rule holds on every page of the site,
+   because a union states its citations beside the label of their count
+   in the same capsule that a person states them in. The marker keeps
+   its size, its weight, and its offset when it takes the pointer, so
+   the line that it closes does not shift. */
+.content .crisp-cite {
+    font-size: 0.8em;
+    font-weight: 400;
+    vertical-align: super;
+    line-height: 1;
+    margin-left: 4px;
+    text-transform: none;
+    color: #64748b;
+    color: var(--crisp-ink-faint);
+}
+.content .crisp-cite a {
+    color: #64748b;
+    color: var(--crisp-ink-faint);
+    text-decoration: underline;
+    text-decoration-color: #475569;
+    text-decoration-color: var(--crisp-ink-muted);
+    text-decoration-thickness: 1px;
+    text-underline-offset: 2px;
+}
+.content .crisp-cite a:hover,
+.content .crisp-cite a:focus {
+    color: #0f172a;
+    color: var(--crisp-ink);
+    text-decoration: underline;
+    text-decoration-color: #0f172a;
+    text-decoration-color: var(--crisp-ink);
+}
+/* A record line of a union or a section states its label, a colon, and
+   its detail on one line. The prefix of the section body keeps the
+   rhythm of the line above the paragraph type of the body, so the
+   participants of an event read as one block rather than as spaced
+   paragraphs, and the last participant closes the block. */
+#IndividualDetail .crisp-section-body .crisp-union-spouse,
+#IndividualDetail .crisp-section-body .crisp-event-participant {
+    margin: 0 0 4px 0;
+}
+#IndividualDetail .crisp-section-body .crisp-event-participant:last-child {
+    margin-bottom: 0;
+}
+#IndividualDetail .crisp-family-notes > h4,
+#IndividualDetail .crisp-family-notes > h5,
+#IndividualDetail .crisp-family-notes > h6,
+#RelationshipDetail .crisp-family-notes > h3,
+#RelationshipDetail .crisp-family-notes > h4 {
+    margin: 16px 0 8px 0;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: #334155;
+    color: var(--crisp-ink-soft);
+    font-size: 1em;
+    font-weight: 600;
+}
+/* The secondary tier. The prefix of the body keeps these rules above the
+   type of a paragraph, so a date, a place, and a description stay quiet
+   while the body copy of a card reads at its own size. */
+#IndividualDetail .crisp-section-body .crisp-lifespan,
+#IndividualDetail .crisp-section-body .crisp-relation-note,
+#IndividualDetail .crisp-section-body .crisp-event-detail,
+#IndividualDetail .crisp-section-body .crisp-event-age,
+#IndividualDetail .crisp-section-body .crisp-event-place,
+#IndividualDetail .crisp-section-body .crisp-event-description,
+#IndividualDetail .crisp-section-body .crisp-citation-text,
+#IndividualDetail .crisp-section-body .crisp-citation-date,
+#IndividualDetail .crisp-section-body .crisp-family-years {
+    font-size: 0.9em;
+    font-weight: 400;
+    color: #475569;
+    color: var(--crisp-ink-muted);
+}
+/* A record heading of a section or a union states the type of the record
+   in the weight of the record, one size beneath the heading of its
+   block. */
+#IndividualDetail .crisp-event-type,
+#IndividualDetail .crisp-event-type a {
+    font-weight: 600;
+    color: #0f172a;
+    color: var(--crisp-ink);
+}
+#IndividualDetail .crisp-section-body .crisp-citation-date {
+    margin: 4px 0 0 0;
+}
+#IndividualDetail .crisp-section-body .crisp-meta-chip {
+    font-size: 0.8em;
+    font-weight: 400;
+    color: #475569;
+    color: var(--crisp-ink-muted);
+}
+/* =====================================================================
+   Crisp family cards. Each family union renders as one card holding a
+   partnership header, a roster of partnership events, a roster of
+   children, and the family notes and citations.
+   ===================================================================== */
+.crisp-family-card {
+    display: block;
+    width: 100%;
+    clear: both;
+    box-sizing: border-box;
+    margin: 1.2em 0 1.4em 0;
+    background: #ffffff;
+    background: var(--crisp-surface);
+    border: 1px solid #e2e8f0;
+    border: 1px solid var(--crisp-rule);
+    border-radius: 6px;
+    padding: 16px;
+}
+.crisp-family-header {
+    display: block;
+    border-bottom: 1px solid #e2e8f0;
+    border-bottom: 1px solid var(--crisp-rule);
+    padding-bottom: 12px;
+    margin-bottom: 12px;
+}
+.crisp-family-header > * {
+    margin-right: 12px;
+}
+.crisp-family-header > *:last-child {
+    margin-right: 0;
+}
+.crisp-family-title {
+    display: inline;
+    font-size: 1em;
+    font-weight: 600;
+    color: #0f172a;
+    color: var(--crisp-ink);
+}
+.crisp-family-title a {
+    color: #0f172a;
+    color: var(--crisp-ink);
+    font-weight: 600;
+}
+.crisp-family-years {
+    color: #64748b;
+    color: var(--crisp-ink-faint);
+    font-size: 0.9em;
+    font-weight: 400;
+    white-space: nowrap;
+}
+.crisp-family-events,
+.crisp-family-children,
+.crisp-family-extras {
+    display: block;
+    width: 100%;
+    clear: both;
+    margin-top: 12px;
+}
+/* The events and the children of a union read beneath the banner of
+   their own section as rosters of entries, so no column header and no
+   spreadsheet grid reaches the card. */
+.crisp-family-events > h3,
+.crisp-family-events > h4,
+.crisp-family-events > h5,
+.crisp-family-children > h3,
+.crisp-family-children > h4,
+.crisp-family-children > h5 {
+    margin: 0 0 8px 0;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: #334155;
+    color: var(--crisp-ink-soft);
+    font-size: 1em;
+    font-weight: 600;
+}
+.content .crisp-family-card .crisp-person-roster,
+.content .crisp-family-card .crisp-event-roster {
+    margin: 0;
+}
+/* The event entries of a card read as flat rows of the card surface
+   rather than as cards of their own, so the partnership record opens one
+   hairline per event beneath the heading of the block. */
+.content .crisp-family-events .crisp-event-roster > .crisp-event-card {
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+    padding: 0 0 8px 0;
+    margin: 0 0 8px 0;
+    border-bottom: 1px solid #f1f5f9;
+    border-bottom: 1px solid var(--crisp-sunken);
+}
+.content .crisp-family-events .crisp-event-roster > .crisp-event-card:last-child {
+    border-bottom: 0;
+    margin-bottom: 0;
+}
+.content .crisp-family-citations {
+    margin: 8px 0 0 0;
+    font-size: 0.9em;
+    color: #475569;
+    color: var(--crisp-ink-muted);
+}
+/* A category or a status states one micro plinth on every page of the
+   site: one hairline border, a sunken fill, and a two pixel corner. The
+   plinth hugs the word that it carries, so it states no width of its own
+   and never widens into a column, and it takes no pointer, so it never
+   reads as a control. The calendar, the updates view, the tag directory,
+   the union banners, and the record pages all draw the label of such a
+   row from this one definition. A field key and a figure are values
+   rather than categories, so neither of them states a plinth. */
+.crisp-meta-label,
+.crisp-union-tag,
+.crisp-status-tag,
+.crisp-provider-tag,
+.crisp-cal-kind,
+.crisp-update-record-type,
+.crisp-tag-record-type {
+    display: inline-block;
+    width: auto;
+    padding: 0 4px;
+    border: 1px solid #e2e8f0;
+    border: 1px solid var(--crisp-rule);
+    border-radius: 2px;
+    background-color: #f1f5f9;
+    background-color: var(--crisp-sunken);
+    color: #475569;
+    color: var(--crisp-ink-muted);
+    font-size: 0.8em;
+    font-weight: 600;
+    line-height: 1.25;
+    vertical-align: baseline;
+    cursor: default;
+    white-space: nowrap;
+}
+/* A label inside a source card states the label tier of the card, so a
+   citation states its confidence and an untitled source its own name as
+   words of the card rather than as a pill. The card states the space
+   around the label, so the label itself states no margin. */
+.content .crisp-source-card .crisp-meta-label,
+#IndividualDetail .crisp-source-card .crisp-meta-label {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: #475569;
+    color: var(--crisp-ink-muted);
+    font-size: 0.8em;
+    font-weight: 600;
+}
+/* =====================================================================
+   Event roster. The events of an individual render as one hairline card
+   per record: the date and the type open the card, the place and the
+   description follow on lines of their own, and the attributes, the
+   participants, the notes, and the sources close it. A place and a
+   description wrap at any character, so a long record never widens the
+   page.
+   ===================================================================== */
+.content .crisp-event-roster {
+    display: block;
+    width: 100%;
+    clear: both;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+.content .crisp-event-roster > .crisp-event-card {
+    display: block;
+    box-sizing: border-box;
+    width: 100%;
+    list-style: none;
+    background: #ffffff;
+    background: var(--crisp-surface);
+    border: 1px solid #e2e8f0;
+    border: 1px solid var(--crisp-rule);
+    border-radius: 6px;
+    margin: 0 0 8px 0;
+    padding: 12px 16px;
+}
+/* A note subheading states the sub-heading tier of the scale, one step
+   beneath the band of its section and one step quieter than the ink of
+   the record that it opens. Without this rule the browser applies its
+   own h5 and h6, which are smaller fractions of the text and read as
+   another type system entirely. */
+#IndividualDetail h5,
+#IndividualDetail h6 {
+    margin: 4px 0;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    font-size: 1em;
+    font-weight: 600;
+    color: #334155;
+    color: var(--crisp-ink-soft);
+    line-height: 1.4;
+}
+/* The title of an event leads the line that its date and its place
+   follow, so it holds the body size at the heavier weight and the
+   primary ink. The detail of the record then states the secondary tier
+   beneath it. */
+#IndividualDetail h4.crisp-event-heading,
+#IndividualDetail h5.crisp-event-heading,
+#IndividualDetail h6.crisp-event-heading,
+.content .crisp-event-heading {
+    display: block;
+    margin: 0 0 4px 0;
+    padding: 0;
+    font-size: 1em;
+    font-weight: 600;
+    color: #0f172a;
+    color: var(--crisp-ink);
+    line-height: 1.4;
+    border: 0;
+    background: transparent;
+}
+.content .crisp-event-type {
+    color: #0f172a;
+    color: var(--crisp-ink);
+    font-size: 1em;
+    font-weight: 600;
+    overflow-wrap: anywhere;
+}
+/* A record states its type and its role on the heading line, and its date
+   and its place on the line beneath that heading, together with the
+   citations that support them. The detail therefore opens a line of its
+   own, and the date within it carries the quiet tier of the text that
+   supports the record. The rule reaches the detail of a heading alone, so
+   the detail of an address keeps the line that it states on its own. */
+.content .crisp-event-card > .crisp-event-heading + .crisp-event-detail {
+    display: block;
+    margin: 0;
+    padding: 0;
+    max-width: 100%;
+    overflow-wrap: anywhere;
+    line-height: 1.35;
+    color: #475569;
+    color: var(--crisp-ink-muted);
+    font-size: 0.9em;
+    font-weight: 400;
+}
+.content .crisp-event-date {
+    font-variant-numeric: tabular-nums;
+}
+.content .crisp-event-role {
+    color: #64748b;
+    color: var(--crisp-ink-faint);
+    font-size: 0.8em;
+    font-weight: 600;
+    white-space: nowrap;
+}
+.content .crisp-event-place,
+.content .crisp-event-description {
+    margin: 4px 0 0 0;
+    padding: 0;
+    max-width: 100%;
+    overflow-wrap: anywhere;
+    line-height: 1.35;
+}
+.content .crisp-event-place {
+    color: #475569;
+    color: var(--crisp-ink-muted);
+    font-size: 0.9em;
+}
+.content .crisp-event-description {
+    color: #0f172a;
+    color: var(--crisp-ink);
+    font-size: 1em;
+}
+/* The quiet line beneath a roster row of a directory: the description of
+   an event, the participants of an event, the partners of a person, and
+   the records of an address book entry. */
+.content .crisp-event-meta {
+    flex: 1 0 100%;
+    min-width: 0;
+    font-size: 0.9em;
+    color: #475569;
+    color: var(--crisp-ink-muted);
+    margin-top: 4px;
+}
+.content .crisp-event-attributes {
+    margin: 8px 0 0 0;
+}
+.content .crisp-event-attribute {
+    margin: 4px 0 0 0;
+    padding: 0;
+    color: #0f172a;
+    color: var(--crisp-ink);
+    font-size: 0.9em;
+    overflow-wrap: anywhere;
+}
+.content .crisp-event-notes {
+    margin: 8px 0 0 0;
+}
+.content .crisp-event-participants {
+    list-style: none;
+    margin: 8px 0 0 0;
+    padding: 0;
+    color: #475569;
+    color: var(--crisp-ink-muted);
+    font-size: 0.9em;
+}
+.content .crisp-event-participants > li {
+    margin: 4px 0 0 0;
+    padding: 0;
+    overflow-wrap: anywhere;
+}
+/* =====================================================================
+   Chronological calendar. A month page states one card per day that
+   carries an event, a year page states one roster row per month, and a
+   day page states the card of its own events. The heading bar of a page
+   opens on the left edge of the content canvas and holds the control of
+   the period before its label and the control of the period after it.
+   ===================================================================== */
+.content .crisp-cal-header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    margin: 0 0 16px 0;
+}
+.content .crisp-cal-header h2 {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    font-size: 1.45em;
+    font-weight: 600;
+    color: #0f172a;
+    color: var(--crisp-ink);
+    line-height: 1.2;
+}
+.content a.crisp-cal-nav,
+.content span.crisp-cal-nav-disabled {
+    display: inline-block;
+    flex: 0 0 auto;
+    margin: 0;
+    padding: 4px 12px;
+    border: 1px solid #e2e8f0;
+    border: 1px solid var(--crisp-rule);
+    border-radius: 999px;
+    background-color: #f8fafc;
+    background-color: var(--crisp-canvas);
+    color: #0f172a;
+    color: var(--crisp-ink);
+    font-size: 1em;
+    font-weight: 600;
+    line-height: 1.2;
+    text-decoration: none;
+}
+.content a.crisp-cal-nav:hover,
+.content a.crisp-cal-nav:focus {
+    display: inline-block;
+    flex: 0 0 auto;
+    margin: 0;
+    padding: 4px 12px;
+    border: 1px solid #cbd5e1;
+    border: 1px solid var(--crisp-rule-strong);
+    border-radius: 999px;
+    background-color: #e2e8f0;
+    background-color: var(--crisp-rule);
+    color: #0f172a;
+    color: var(--crisp-ink);
+    font-size: 1em;
+    font-weight: 600;
+    line-height: 1.2;
+    text-decoration: none;
+}
+/* The boundary of the calendar states an inert control in place of a
+   link. The control keeps the box of its moving neighbour and states the
+   quiet tier of the ink, so the pair reads as one continuous row. */
+.content span.crisp-cal-nav-disabled {
+    border: 1px solid #e2e8f0;
+    border: 1px solid var(--crisp-rule);
+    background-color: transparent;
+    color: #64748b;
+    color: var(--crisp-ink-faint);
+    font-weight: 400;
+}
+/* A row of the calendar states the kind of the event in the micro plinth
+   of the site, the subject, and the detail as one line of text, so the
+   plinth hugs its word, no column states a width of its own, and a
+   wrapped row keeps its words apart. */
+.content ul.crisp-person-roster.crisp-cal-roster {
+    margin: 0;
+}
+.content .crisp-cal-roster .crisp-cal-row {
+    display: block;
+}
+.content .crisp-cal-roster .crisp-cal-row .crisp-cal-kind {
+    display: inline-block;
+    width: auto;
+    margin-right: 8px;
+    vertical-align: baseline;
+}
+.content .crisp-cal-roster .crisp-cal-row .crisp-cal-subject {
+    display: inline;
+    vertical-align: baseline;
+    overflow-wrap: anywhere;
+    color: #0f172a;
+    color: var(--crisp-ink);
+    font-size: 1em;
+    font-weight: 400;
+    line-height: 1.3;
+}
+.content .crisp-cal-roster .crisp-cal-row .crisp-lifespan {
+    display: inline;
+    vertical-align: baseline;
+    overflow-wrap: anywhere;
+    color: #64748b;
+    color: var(--crisp-ink-faint);
+    font-size: 0.9em;
+    font-variant-numeric: tabular-nums;
+    line-height: 1.3;
+}
+/* The index of a year states one row per month: the name of the month
+   and a control to each active day of the month, wrapping the controls
+   onto further lines at any width. The name of the month holds the
+   column of the months. */
+.content .crisp-cal-year-list .crisp-cal-row > a {
+    display: inline-block;
+    min-width: 8rem;
+    font-weight: 600;
+}
+.content .crisp-cal-days {
+    display: flex;
+    flex: 1 1 16rem;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 4px;
+}
+/* The day controls of the index of a year state one capsule in every
+   state: the resting rule, the hover rule, and the focus rule declare
+   the same box, and the pointer only repaints the hairline and the fill,
+   so a hovered day never resizes the line that carries the days of its
+   month. The resting rule keeps the one pixel boundary and the fill of
+   the capsule transparent, so a date reads as bare text on the card and
+   the boundary appears under the pointer alone. The control sits on the
+   middle of that line rather than on its baseline, so the box of the
+   capsule stays inside the row. */
+.content .crisp-person-roster a.crisp-cal-day-pill {
+    display: inline-block;
+    flex: 0 0 auto;
+    box-sizing: border-box;
+    min-width: 28px;
+    margin: 0;
+    padding: 4px 8px;
+    border: 1px solid transparent;
+    border-radius: 999px;
+    background: transparent;
+    color: #0f172a;
+    color: var(--crisp-ink);
+    font-size: 0.8em;
+    font-weight: 400;
+    font-variant-numeric: tabular-nums;
+    line-height: 1.3;
+    text-align: center;
+    text-decoration: none;
+    vertical-align: middle;
+}
+.content .crisp-person-roster a.crisp-cal-day-pill:hover,
+.content .crisp-person-roster a.crisp-cal-day-pill:focus {
+    display: inline-block;
+    flex: 0 0 auto;
+    box-sizing: border-box;
+    min-width: 28px;
+    margin: 0;
+    padding: 4px 8px;
+    border: 1px solid #cbd5e1;
+    border: 1px solid var(--crisp-rule-strong);
+    border-radius: 999px;
+    background-color: #e2e8f0;
+    background-color: var(--crisp-rule);
+    color: #0f172a;
+    color: var(--crisp-ink);
+    font-size: 0.8em;
+    font-weight: 400;
+    font-variant-numeric: tabular-nums;
+    line-height: 1.3;
+    text-align: center;
+    text-decoration: none;
+    vertical-align: middle;
+}
+/* =====================================================================
+   Letter pagination. Every letter of an index reads as one slate pill of
+   fixed geometry, and the active letter carries the same box with a
+   deeper hairline and a heavier label, so the pointer and the current
+   page position never displace the bar. The bar states a block of full
+   width and clears the floats of the upstream sheet, so the records
+   that follow always start on a line of their own. The bar holds the top
+   of the reading viewport, so a letter of a long index stays at hand
+   however far the reader scrolls.
+   ===================================================================== */
+#ltr,
+#rtl {
+    display: block;
+    float: none;
+    clear: both;
+    width: 100%;
+    position: sticky;
+    top: 0;
+    z-index: 40;
+    margin: 0 0 12px 0;
+    background: #ffffff;
+    background: var(--crisp-surface);
+    border-bottom: 1px solid #e2e8f0;
+    border-bottom: 1px solid var(--crisp-rule);
+}
+#ltr ul,
+#rtl ul {
+    display: flex;
+    float: none;
+    clear: both;
+    width: 100%;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 4px;
+    padding: 8px 0;
+    margin: 0;
+    list-style: none;
+}
+#ltr ul li,
+#rtl ul li {
+    display: inline-block;
+    float: none;
+    margin: 0;
+    padding: 0;
+    background: transparent;
+    border: 0;
+    font-style: normal;
+}
+#ltr ul li a,
+#rtl ul li a {
+    display: inline-block;
+    padding: 4px 12px;
+    margin: 0;
+    border: 1px solid #e2e8f0;
+    border: 1px solid var(--crisp-rule);
+    border-radius: 999px;
+    background-color: #f8fafc;
+    background-color: var(--crisp-canvas);
+    color: #0f172a;
+    color: var(--crisp-ink);
+    font-size: 0.8em;
+    font-weight: 400;
+    text-decoration: none;
+    font-style: normal;
+    line-height: 1.2;
+}
+#ltr ul li a:hover,
+#rtl ul li a:hover,
+#ltr ul li a:focus,
+#rtl ul li a:focus {
+    padding: 4px 12px;
+    margin: 0;
+    border: 1px solid #cbd5e1;
+    border: 1px solid var(--crisp-rule-strong);
+    border-radius: 999px;
+    background-color: #e2e8f0;
+    background-color: var(--crisp-rule);
+    color: #0f172a;
+    color: var(--crisp-ink);
+    text-decoration: none;
+}
+#ltr ul.ltr li.CurrentSection,
+#rtl ul.rtl li.CurrentSection {
+    background: transparent;
+    border: 0;
+    font-style: normal;
+    font-weight: 400;
+}
+#ltr ul.ltr li.CurrentSection a,
+#rtl ul.rtl li.CurrentSection a {
+    padding: 4px 12px;
+    margin: 0;
+    border: 1px solid #cbd5e1;
+    border: 1px solid var(--crisp-rule-strong);
+    border-radius: 999px;
+    background-color: #e2e8f0;
+    background-color: var(--crisp-rule);
+    color: #0f172a;
+    color: var(--crisp-ink);
+    font-style: normal;
+    font-weight: 600;
+    text-decoration: none;
+}
+/* =====================================================================
+   Individual roster. The individual directory resolves into one letter
+   page per initial, and each page presents its records as a vertical
+   roster of name and lifespan pairs in place of a spreadsheet grid. The
+   roster spans the full content width and clears the alphabet bar above
+   it, and the pointer repaints the fill of the row alone, so a row never
+   displaces the line it reads. A row states its name and its lifespan
+   on one line, separated by the space that the record carries between
+   them, and it carries no padding of its own, because the inset of the
+   card that holds it already places its text.
+   ===================================================================== */
+.content .crisp-person-roster {
+    display: block;
+    clear: both;
+    width: 100%;
+    list-style: none;
+    margin: 0 0 16px 0;
+    padding: 0;
+}
+.content .crisp-person-roster li {
+    display: block;
+    padding: 8px 0;
+    border-bottom: 1px solid #f1f5f9;
+    border-bottom: 1px solid var(--crisp-sunken);
+    border-radius: 0;
+}
+.content .crisp-person-roster li:last-child {
+    border-bottom: 0;
+}
+.content .crisp-person-roster li:hover {
+    background-color: #f1f5f9;
+    background-color: var(--crisp-sunken);
+}
+/* A link of a roster states no box of its own, so a row reads as one line
+   of text. A pill of a roster is a control rather than a word of the
+   line, so the reset excludes the chip and the calendar day control
+   alike, and the pill rules below state the box of each of them. */
+.content
+    .crisp-person-roster
+    li
+    a:not(.crisp-meta-chip):not(.crisp-cal-day-pill) {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: #0f172a;
+    color: var(--crisp-ink);
+    font-weight: 400;
+    overflow-wrap: anywhere;
+    text-decoration: underline;
+    text-decoration-color: #475569;
+    text-decoration-color: var(--crisp-ink-muted);
+    text-decoration-thickness: 1px;
+    text-underline-offset: 3px;
+}
+.content
+    .crisp-person-roster
+    li
+    a:not(.crisp-meta-chip):not(.crisp-cal-day-pill):hover,
+.content
+    .crisp-person-roster
+    li
+    a:not(.crisp-meta-chip):not(.crisp-cal-day-pill):focus {
+    text-decoration-color: #0f172a;
+    text-decoration-color: var(--crisp-ink);
+}
+/* The parts of a row are inline boxes spaced by the whitespace of the
+   markup alone, so the pointer states no box of its own and a hovered
+   anchor never narrows the line that carries it. The calendar roster
+   states its own columns, so it spaces its parts itself. */
+.content .crisp-person-roster:not(.crisp-cal-roster) li > * {
+    vertical-align: baseline;
+}
+/* The profile subject is marked by the weight of the row alone, so the
+   name of the subject reads at the heavy tier of the two weight system
+   while every other name reads at the regular tier. */
+.content .crisp-person-roster .crisp-self-row {
+    font-weight: 600;
+}
+.content .crisp-person-roster .crisp-lifespan {
+    color: #64748b;
+    color: var(--crisp-ink-faint);
+    font-size: 0.9em;
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+    font-style: normal;
+}
+/* =====================================================================
+   Family roster. The family directory resolves into one letter page per
+   initial, and a union files beneath the initial of the surname of each
+   of its partners, so one partnership reads on the page of either
+   partner. Each page presents its unions as a vertical roster of the
+   partnership beside the badge of its union type in place of a
+   spreadsheet grid. The roster spans the full content width and clears
+   the alphabet bar above it, and the pointer repaints the fill of the
+   row alone, so a row never displaces the line it reads.
+   ===================================================================== */
+.content .crisp-family-roster {
+    display: block;
+    clear: both;
+    width: 100%;
+    list-style: none;
+    margin: 0 0 1.5rem 0;
+    padding: 0;
+}
+.content .crisp-family-roster li {
+    display: block;
+    padding: 8px 12px;
+    border-bottom: 1px solid #f1f5f9;
+    border-bottom: 1px solid var(--crisp-sunken);
+    border-radius: 4px;
+}
+.content .crisp-family-roster li:hover {
+    background-color: #f1f5f9;
+    background-color: var(--crisp-sunken);
+}
+.content .crisp-family-roster li a {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: #0f172a;
+    color: var(--crisp-ink);
+    font-weight: 400;
+    overflow-wrap: anywhere;
+    text-decoration: underline;
+    text-decoration-color: #475569;
+    text-decoration-color: var(--crisp-ink-muted);
+    text-decoration-thickness: 1px;
+    text-underline-offset: 3px;
+}
+.content .crisp-family-roster li a:hover,
+.content .crisp-family-roster li a:focus {
+    text-decoration-color: #0f172a;
+    text-decoration-color: var(--crisp-ink);
+}
+/* The parts of a row stand in one line of inline boxes, so the row reads
+   as one line and a copied row stays one line of text. The name of the
+   union is inline text that wraps with the row, and the badge of its
+   type stands one space and 8px beyond it, so the copied row keeps the
+   badge beside the name that it qualifies. */
+.content .crisp-family-roster li > * {
+    vertical-align: baseline;
+}
+.content .crisp-family-roster li > .crisp-union-tag {
+    margin-left: 8px;
+}
+/* =====================================================================
+   Universal left edge. Every card surface and every roster of a page
+   keeps a zero left margin, and the text of each surface begins on one
+   inset, so the page reads down an unbroken edge from the first banner
+   to the last row.
+   ===================================================================== */
+.content .crisp-note,
+.content .crisp-event-card,
+.content .crisp-family-card,
+.content .crisp-person-roster,
+.content .crisp-family-roster {
+    margin-left: 0;
+    margin-right: 0;
+}
+/* A note states the inset of its own surface, so the group below states
+   the inset of the two card surfaces alone. */
+.content .crisp-event-card,
+.content .crisp-family-card {
+    padding-left: 16px;
+    padding-right: 16px;
+}
+.content .crisp-family-roster > li {
+    padding-left: 16px;
+}
+/* =====================================================================
+   Updates roster. The updates page states one roster per object type on
+   the card of its section. A row leads with the date and the hour of the
+   change in a fixed column of tabular figures, then states the record
+   that the change touched. A notes row states the opening of the note
+   beside the date, and names the records that hold the note on the quiet
+   line beneath it.
+   ===================================================================== */
+.content .crisp-update-date {
+    display: inline-block;
+    min-width: 150px;
+    color: #64748b;
+    color: var(--crisp-ink-faint);
+    font-size: 0.9em;
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+}
+/* The type of a record sits between the change time and the record that
+   changed as the micro plinth of the view, hugging the word that it
+   carries, so the type reads as metadata rather than as a control and
+   the row never states a hollow column. */
+.content .crisp-update-record-type {
+    display: inline-block;
+    width: auto;
+    margin: 0 8px 0 0;
+    vertical-align: baseline;
+}
+.content .crisp-update-snippet {
+    color: #0f172a;
+    color: var(--crisp-ink);
+    font-size: 1em;
+}
+.content .grampsstylednote {
+    padding-left: 0;
+    padding-right: 0;
+}
+#footer,
+.fullclear {
+    border: 0;
+    background: transparent;
+    background-image: none;
+}
+/* =====================================================================
+   Footer neutralization. The closing banner of every theme resolves to
+   a quiet slate line, so the footer reads the same on all pages.
+   ===================================================================== */
+#footer,
+#footer > *,
+#footer p,
+#footer #createdate,
+#footer #copyright,
+#footer #user_footer {
+    color: #64748b;
+    color: var(--crisp-ink-faint);
+    background: transparent;
+    background-color: transparent;
+    background-image: none;
+}
+#footer,
+#footer p,
+#footer #createdate,
+#footer #copyright {
+    border: 0;
+    font-size: 0.8em;
+}
+#footer a {
+    color: #475569;
+    color: var(--crisp-ink-muted);
+    background: transparent;
+    border: 0;
+}
+#header {
+    background: #f8fafc;
+    background: var(--crisp-canvas);
+    background-image: none;
+    border-bottom: 0;
+    padding: 20px;
+}
+#SiteTitle {
+    font-size: 1.45em;
+    font-weight: 600;
+    color: #0f172a;
+    color: var(--crisp-ink);
+    font-family: inherit;
+    line-height: 1.2;
+    margin: 0;
+    padding: 0;
+    text-align: left;
+    vertical-align: middle;
+    white-space: normal;
+    min-width: 0;
+    display: inline-block;
+    overflow-wrap: anywhere;
+}
+.crisp-site-banner-wrap {
+    position: relative;
+    width: 100%;
+    box-sizing: border-box;
+    margin: 0 0 12px 0;
+    padding-bottom: 24px;
+}
+.crisp-site-banner {
+    display: block;
+    width: 100%;
+    height: 120px;
+    box-sizing: border-box;
+    margin: 0 0 12px 0;
+    padding: 0;
+    overflow: hidden;
+    background: #ffffff;
+    background: var(--crisp-surface);
+    border: 1px solid #e2e8f0;
+    border: 1px solid var(--crisp-rule);
+    border-radius: 8px;
+}
+.crisp-site-banner-wrap > .crisp-site-banner {
+    margin-bottom: 0;
+}
+.crisp-site-banner-img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border: 0;
+}
+.crisp-site-badge {
+    flex: 0 0 auto;
+    width: 96px;
+    height: 96px;
+    margin: 0;
+    padding: 0;
+    background: transparent;
+    border: 0;
+    box-shadow: none;
+}
+.crisp-site-badge.crisp-site-badge-framed {
+    border: 1px solid #e2e8f0;
+    border: 1px solid var(--crisp-rule);
+    border-radius: 6px;
+    overflow: hidden;
+    box-sizing: border-box;
+}
+.crisp-site-badge-straddle {
+    position: absolute;
+    left: 20px;
+    bottom: 0;
+}
+.crisp-site-badge-img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    background: transparent;
+    border: 0;
+    box-shadow: none;
+}
+.crisp-site-brand-row {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin: 0;
+    padding: 0;
+}
+.crisp-site-title-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin: 0;
+    padding: 0;
+}
+.crisp-site-title-row > #SiteTitle,
+.crisp-site-title-row > .crisp-site-brand-row {
+    flex: 1 1 auto;
+    min-width: 0;
+}
+.crisp-lang-switcher {
+    flex: 0 0 auto;
+    max-width: 100%;
+    min-width: 0;
+}
+.crisp-lang-select {
+    font-family: inherit;
+    font-size: 0.75em;
+    font-weight: 400;
+    line-height: 1.2;
+    color: #475569;
+    color: var(--crisp-ink-muted);
+    background: #f8fafc;
+    background: var(--crisp-canvas);
+    border: 1px solid transparent;
+    border-radius: 4px;
+    padding: 4px;
+    margin: 0;
+    max-width: 100%;
+    box-sizing: border-box;
+    text-overflow: ellipsis;
+    cursor: pointer;
+}
+.crisp-lang-select:hover {
+    color: #0f172a;
+    color: var(--crisp-ink);
+    background: #f1f5f9;
+    background: var(--crisp-sunken);
+    border: 1px solid #cbd5e1;
+    border: 1px solid var(--crisp-rule-strong);
+}
+.crisp-lang-select:focus {
+    color: #0f172a;
+    color: var(--crisp-ink);
+    background: #f1f5f9;
+    background: var(--crisp-sunken);
+    border: 1px solid #cbd5e1;
+    border: 1px solid var(--crisp-rule-strong);
+    outline: none;
+}
+/* The select states no ring for the pointer alone, so its focus rule
+   suppresses the ring. A keyboard focus states the ring of the site, so
+   the reader sees the control that holds focus. */
+.crisp-lang-select:focus-visible {
+    outline: 2px solid #0f172a;
+    outline: 2px solid var(--crisp-ink);
+    outline-offset: 2px;
+}
+#nav,
+.wrappernav,
+#dropmenu {
+    font-size: 0.9em;
+    font-weight: 400;
+    color: #0f172a;
+    color: var(--crisp-ink);
+    background: transparent;
+    border: 0;
+    box-shadow: none;
+}
+#nav ul,
+.wrappernav ul,
+#dropmenu {
+    background: transparent;
+    border: 0;
+}
+#nav ul li,
+.wrappernav ul li,
+#dropmenu li {
+    background: transparent;
+    border: 0;
+}
+/* =====================================================================
+   The tab row. A tab is a control of the site, so it states a surface:
+   the tabs at rest carry the sunken fill of the palette with a hairline
+   edge and rounded top corners, and the tab of the current section lifts
+   to the canvas and joins the page beneath the row. The row keeps one
+   hairline as its floor, and the lifted tab covers it with its own bottom
+   edge, so the row reads as one strip rather than as a bar with a rule
+   under it. The floor is drawn by the row itself, never by the frame of
+   the header.
+   ===================================================================== */
+#nav ul li a,
+.wrappernav ul li a,
+#dropmenu li a {
+    display: inline-block;
+    color: #475569;
+    color: var(--crisp-ink-muted);
+    font-size: 0.9em;
+    font-weight: 400;
+    background: #f1f5f9;
+    background: var(--crisp-sunken);
+    border: 1px solid #e2e8f0;
+    border: 1px solid var(--crisp-rule);
+    border-bottom: 0;
+    border-radius: 6px 6px 0 0;
+    box-shadow: none;
+    text-decoration: none;
+    padding: 8px 12px;
+}
+#nav ul li a:hover,
+#nav ul li a:focus,
+.wrappernav ul li a:hover,
+.wrappernav ul li a:focus,
+#dropmenu li a:hover,
+#dropmenu li a:focus {
+    color: #0f172a;
+    color: var(--crisp-ink);
+    background: #e2e8f0;
+    background: var(--crisp-rule);
+}
+#nav ul li.CurrentSection a,
+.wrappernav ul li.CurrentSection a,
+#dropmenu li.CurrentSection a {
+    position: relative;
+    top: 1px;
+    color: #0f172a;
+    color: var(--crisp-ink);
+    background: #f8fafc;
+    background: var(--crisp-canvas);
+    border: 1px solid #e2e8f0;
+    border: 1px solid var(--crisp-rule);
+    border-bottom: 1px solid #f8fafc;
+    border-bottom: 1px solid var(--crisp-canvas);
+    font-weight: 600;
+}
+#nav ul li.CurrentSection a:hover,
+.wrappernav ul li.CurrentSection a:hover,
+#dropmenu li.CurrentSection a:hover {
+    color: #0f172a;
+    color: var(--crisp-ink);
+    background: #f8fafc;
+    background: var(--crisp-canvas);
+    border-bottom: 1px solid #f8fafc;
+    border-bottom: 1px solid var(--crisp-canvas);
+}
+/* =====================================================================
+   Menu layout. The menu reads as one wrapping row of links, and the
+   control that opens the menu card appears on a narrow viewport, where
+   the row resolves to the card. Each item keeps its box at every width,
+   so the row never displaces the line that it rests on. The frame of the
+   row states the 20px inset of the header banner and of the content
+   canvas, the list states no inset of its own, and the first tab of the
+   row states no leading padding, so the first tab and the title of the
+   site open on one vertical line.
+   ===================================================================== */
+#nav,
+.wrappernav {
+    display: block;
+    position: relative;
+    margin: 0;
+    padding: 0 20px;
+}
+#nav .container,
+.wrappernav .container {
+    display: block;
+    margin: 0;
+    padding: 0;
+}
+#nav ul,
+.wrappernav ul,
+ul#dropmenu {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    gap: 4px;
+    border-bottom: 1px solid #e2e8f0;
+    border-bottom: 1px solid var(--crisp-rule);
+}
+#nav ul li,
+.wrappernav ul li,
+#dropmenu li {
+    display: inline-block;
+    float: none;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+/* The first tab of the row opens on the inset of the page, so its label
+   meets the title of the site on one vertical line. The state rules of
+   a menu item do not touch the padding, so the box of the first tab
+   keeps that geometry at rest and under the pointer alike. */
+#nav ul li:first-child a,
+.wrappernav ul li:first-child a,
+#dropmenu li:first-child a {
+    padding-left: 12px;
+}
+/* =====================================================================
+   Navigation frame neutralization. The navigation wrappers of the theme
+   sheets drop their accent rules, their shadows, and their fills, so the
+   menu meets the page canvas without a divider between them. The outer
+   wrapper selectors defeat the high specificity theme rules that draw an
+   accent line under the navigation bar.
+   ===================================================================== */
+#outerwrapper #nav,
+#outerwrapper .wrappernav,
+.wrappernav,
+nav.wrappernav,
+.wrappernav .container,
+nav.wrappernav div.container,
+#nav,
+nav#nav,
+ul#dropmenu {
+    border: 0;
+    border-bottom: 0;
+    box-shadow: none;
+    background: transparent;
+}
+#gototop {
+    display: none !important;
+    position: fixed;
+    bottom: 24px;
+    right: 24px;
+    z-index: 99999;
+    width: 44px;
+    height: 44px;
+    margin: 0;
+    padding: 0;
+    border-radius: 50%;
+    background: #ffffff;
+    background: var(--crisp-surface);
+    border: 1px solid #e2e8f0;
+    border: 1px solid var(--crisp-rule);
+    box-shadow: 0 4px 12px rgba(15, 23, 42, 0.15);
+    cursor: pointer;
+    align-items: center;
+    justify-content: center;
+}
+#gototop.crisp-visible {
+    display: flex !important;
+}
+#gototop svg.triangle,
+#gototop svg.triangle polygon {
+    fill: #475569;
+    fill: var(--crisp-ink-muted);
+    width: 14px;
+    height: 14px;
+}
+.content .subsection {
+    margin-bottom: 0.5em;
+    padding-bottom: 0;
+}
+/* =====================================================================
+   Surname directory. The surname index resolves into a sticky alphabet
+   jump bar above a responsive multi-column grid of letter cards, and
+   the person count index resolves into a grid of count cards. Each card
+   is kept whole within its column, so a letter scans down a single
+   straight left margin.
+   ===================================================================== */
+.content .crisp-directory-tools {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 0 0 12px 0;
+}
+/* The calendar states its period controls above a long run of day cards,
+   so the row of controls holds the top of the reading viewport and stays
+   at hand however far the reader scrolls. */
+#WebCal .crisp-directory-tools,
+#YearGlance .crisp-directory-tools,
+#OneDay .crisp-directory-tools,
+#WebCalIndex .crisp-directory-tools {
+    position: sticky;
+    top: 0;
+    z-index: 40;
+    padding: 8px 0;
+    background: #ffffff;
+    background: var(--crisp-surface);
+    border-bottom: 1px solid #e2e8f0;
+    border-bottom: 1px solid var(--crisp-rule);
+}
+.content .crisp-alpha-nav {
+    position: sticky;
+    top: 0;
+    z-index: 40;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 4px;
+    margin: 0 0 1.2rem 0;
+    padding: 8px 0;
+    background: #ffffff;
+    background: var(--crisp-surface);
+    border-bottom: 1px solid #e2e8f0;
+    border-bottom: 1px solid var(--crisp-rule);
+}
+/* A tag jump bar may wrap across multiple rows, so it stays in document
+   flow on mobile and compact viewports, and sticks on desktop viewports
+   with ample height where it cannot squeeze the reading viewport. */
+.content .crisp-alpha-nav.crisp-tag-nav {
+    position: static;
+}
+@media (min-width: 960px) and (min-height: 700px) {
+    .content .crisp-alpha-nav.crisp-tag-nav {
+        position: sticky;
+        top: 0;
+        z-index: 40;
+    }
+}
+/* A chip control keeps one box in every state: one pixel of hairline on
+   every side, one padding, one margin, and one radius. The pointer
+   repaints the fill and the hairline of that box without resizing it. */
+.content .crisp-alpha-nav a,
+.content .crisp-directory-tools a {
+    display: inline-block;
+    flex: 0 0 auto;
+    margin: 0;
+    padding: 4px 12px;
+    border: 1px solid #e2e8f0;
+    border: 1px solid var(--crisp-rule);
+    border-radius: 999px;
+    background-color: #f8fafc;
+    background-color: var(--crisp-canvas);
+    color: #0f172a;
+    color: var(--crisp-ink);
+    font-size: 0.8em;
+    font-weight: 600;
+    line-height: 1.3;
+    text-decoration: none;
+}
+.content .crisp-alpha-nav a:hover,
+.content .crisp-alpha-nav a:focus,
+.content .crisp-directory-tools a:hover,
+.content .crisp-directory-tools a:focus {
+    display: inline-block;
+    margin: 0;
+    padding: 4px 12px;
+    border: 1px solid #cbd5e1;
+    border: 1px solid var(--crisp-rule-strong);
+    border-radius: 999px;
+    background-color: #e2e8f0;
+    background-color: var(--crisp-rule);
+    color: #0f172a;
+    color: var(--crisp-ink);
+    text-decoration: none;
+}
+/* The current ordering of the directory reads as the active state of one
+   pill: the same box as its neighbours, filled one step deeper in the
+   slate scale, so the control that states the current ordering stays
+   legible without painting a solid block. */
+.content .crisp-alpha-nav a.crisp-tool-current,
+.content .crisp-directory-tools a.crisp-tool-current {
+    display: inline-block;
+    padding: 4px 12px;
+    margin: 0;
+    border: 1px solid #cbd5e1;
+    border: 1px solid var(--crisp-rule-strong);
+    border-radius: 999px;
+    background-color: #e2e8f0;
+    background-color: var(--crisp-rule);
+    color: #0f172a;
+    color: var(--crisp-ink);
+    font-weight: 600;
+    text-decoration: none;
+}
+.content .crisp-directory-grid {
+    columns: 16rem;
+    column-gap: 1.2rem;
+}
+.content a,
+.content button,
+.content summary,
+.content [id] {
+    scroll-margin-top: 5rem;
+}
+.content .crisp-letter-card,
+.content .crisp-count-card {
+    break-inside: avoid;
+    background: #ffffff;
+    background: var(--crisp-surface);
+    border: 1px solid #e2e8f0;
+    border: 1px solid var(--crisp-rule);
+    border-radius: 6px;
+    padding: 12px 16px;
+    margin: 0 0 1.2rem 0;
+    scroll-margin-top: 6rem;
+}
+.content .crisp-letter-card h2,
+.content .crisp-letter-card h3,
+.content .crisp-letter-card h4,
+.content .crisp-count-card h2,
+.content .crisp-count-card h3 {
+    margin: 0 0 8px 0;
+    padding: 0 0 8px 0;
+    border-bottom: 1px solid #e2e8f0;
+    border-bottom: 1px solid var(--crisp-rule);
+    font-size: 1em;
+    font-weight: 600;
+    color: #0f172a;
+    color: var(--crisp-ink);
+    line-height: 1.25;
+}
+.content .crisp-letter-card ul,
+.content .crisp-count-card ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+.content .crisp-letter-card li,
+.content .crisp-count-card li {
+    margin: 0;
+    padding: 4px 0;
+    border-radius: 4px;
+    font-size: 1em;
+    font-weight: 400;
+    line-height: 1.3;
+}
+.content .crisp-letter-card li:hover,
+.content .crisp-count-card li:hover {
+    background: #f1f5f9;
+    background: var(--crisp-sunken);
+}
+.content .crisp-letter-card li a,
+.content .crisp-count-card li a {
+    color: #0f172a;
+    color: var(--crisp-ink);
+    font-weight: 400;
+    text-decoration: underline;
+    text-decoration-color: #475569;
+    text-decoration-color: var(--crisp-ink-muted);
+    text-decoration-thickness: 1px;
+    text-underline-offset: 3px;
+}
+.content .crisp-letter-card li a:hover,
+.content .crisp-letter-card li a:focus,
+.content .crisp-count-card li a:hover,
+.content .crisp-count-card li a:focus {
+    color: #0f172a;
+    color: var(--crisp-ink);
+    text-decoration: underline;
+    text-decoration-color: #0f172a;
+    text-decoration-color: var(--crisp-ink);
+}
+.content .crisp-letter-card li .crisp-surname-count,
+.content .crisp-count-card li .crisp-surname-count {
+    margin-left: 0.35em;
+    color: #64748b;
+    color: var(--crisp-ink-faint);
+    font-size: 1em;
+    font-weight: 400;
+}
+.content .crisp-singletons-card {
+    break-inside: avoid;
+    column-span: all;
+    margin-top: 16px;
+}
+.content .crisp-singletons-card summary {
+    cursor: pointer;
+    font-weight: 600;
+    color: #0f172a;
+    color: var(--crisp-ink);
+    padding: 8px 0;
+    font-size: 1em;
+    line-height: 1.25;
+}
+.content .crisp-singletons-card[open] summary {
+    margin-bottom: 8px;
+    border-bottom: 1px solid #e2e8f0;
+    border-bottom: 1px solid var(--crisp-rule);
+}
+.content .crisp-singletons-card[open] ul {
+    columns: 16rem;
+    column-gap: 1.2rem;
+}
+@media (max-width: 640px) {
+    .content .crisp-directory-grid {
+        columns: 1;
+    }
+    /* A narrow column states a full lifespan, the span of a union, and
+       the shared centimorgans of a DNA match across the lines that it
+       offers, so no one of them is clipped at the edge of the phone. */
+    .content .crisp-person-roster .crisp-lifespan,
+    .content .crisp-place-region .crisp-lifespan,
+    .crisp-family-years,
+    .content .crisp-cm-label {
+        white-space: normal;
+    }
+    /* A jump bar that leaves the scroll of the page states every letter
+       of its row, so a row of several lines never covers the cards that
+       it targets. */
+    .content .crisp-alpha-nav,
+    #ltr,
+    #rtl,
+    #WebCal .crisp-directory-tools,
+    #YearGlance .crisp-directory-tools,
+    #OneDay .crisp-directory-tools,
+    #WebCalIndex .crisp-directory-tools {
+        position: static;
+    }
+    /* A tab row wraps onto further lines on a narrow screen, so each tab
+       states a box of its own: a hairline on every side with one radius
+       around the whole box. The tab of the current section rests on the
+       same baseline as its neighbours rather than lifting across the row
+       beneath it. */
+    #nav ul,
+    .wrappernav ul,
+    ul#dropmenu {
+        border-bottom: 0;
+    }
+    #nav ul li a,
+    .wrappernav ul li a,
+    #dropmenu li a {
+        border-bottom: 1px solid #e2e8f0;
+        border-bottom: 1px solid var(--crisp-rule);
+        border-radius: 6px;
+    }
+    #nav ul li.CurrentSection a,
+    .wrappernav ul li.CurrentSection a,
+    #dropmenu li.CurrentSection a {
+        top: 0;
+        border-bottom: 1px solid #cbd5e1;
+        border-bottom: 1px solid var(--crisp-rule-strong);
+    }
+    #nav ul li.CurrentSection a:hover,
+    .wrappernav ul li.CurrentSection a:hover,
+    #dropmenu li.CurrentSection a:hover {
+        border-bottom: 1px solid #cbd5e1;
+        border-bottom: 1px solid var(--crisp-rule-strong);
+    }
+    /* The caption of the image viewer reads across the width of the
+       phone rather than clipping its words at the edge of the panel. */
+    #CrispMediaModal .crisp-media-caption {
+        max-width: 100%;
+        white-space: normal;
+    }
+    .content .crisp-singletons-card[open] ul {
+        columns: 1;
+    }
+    .content .crisp-update-date {
+        min-width: 0;
+        white-space: normal;
+    }
+    .content .crisp-place-event-date {
+        display: inline;
+        min-width: 0;
+        white-space: normal;
+    }
+    .content .crisp-place-tag,
+    .content .crisp-event-role {
+        white-space: normal;
+        overflow-wrap: anywhere;
+    }
+    .crisp-meta-label,
+    .crisp-union-tag,
+    .crisp-status-tag,
+    .crisp-provider-tag,
+    .crisp-cal-kind,
+    .crisp-update-record-type,
+    .crisp-tag-record-type {
+        max-width: 100%;
+        box-sizing: border-box;
+        white-space: normal;
+        overflow-wrap: anywhere;
+    }
+    .content .crisp-meta-chip,
+    .content a.crisp-meta-chip,
+    .content .crisp-person-roster a.crisp-meta-chip,
+    #IndividualDetail .crisp-section-body a.crisp-meta-chip,
+    .content a.crisp-meta-chip:hover,
+    .content a.crisp-meta-chip:focus,
+    .content .crisp-person-roster a.crisp-meta-chip:hover,
+    .content .crisp-person-roster a.crisp-meta-chip:focus,
+    #IndividualDetail .crisp-section-body a.crisp-meta-chip:hover,
+    #IndividualDetail .crisp-section-body a.crisp-meta-chip:focus {
+        max-width: 100%;
+        box-sizing: border-box;
+        white-space: normal;
+        overflow-wrap: anywhere;
+    }
+    #nav ul li a,
+    .wrappernav ul li a,
+    #dropmenu li a,
+    .content .crisp-alpha-nav a,
+    .content .crisp-directory-tools a,
+    .content a.crisp-cal-nav,
+    .content span.crisp-cal-nav-disabled {
+        max-width: 100%;
+        box-sizing: border-box;
+        overflow-wrap: anywhere;
+    }
+}
+/* =====================================================================
+   Navigation containment. The header banner and the navigation frame
+   carry no border and no fill of their own, so the menu sits on the
+   page canvas beneath a single hairline divider.
+   ===================================================================== */
+#header,
+#nav,
+#nav ul,
+#nav li,
+.navitem {
+    border: none;
+    background: transparent;
+    box-shadow: none;
+}
+#header {
+    border-bottom: 0;
+}
+/* =====================================================================
+   The menu button of the legacy report never appears. The tab row of
+   the site wraps onto further lines at every width, so a reader finds
+   every section without opening a control, and the button that would
+   collapse the row stays out of the page at every width.
+   ===================================================================== */
+.navIcon,
+button.navIcon {
+    display: none;
+}
+
+/* =====================================================================
+   Note surfaces. Every note resolves into a hairline card carrying its
+   own sub-note heading, so the notes of a record read as one vertical
+   flow of independent surfaces.
+   ===================================================================== */
+.content .crisp-note-list {
+    display: block;
+}
+.content .crisp-note {
+    background: #ffffff;
+    background: var(--crisp-surface);
+    border: 1px solid #e2e8f0;
+    border: 1px solid var(--crisp-rule);
+    border-radius: 6px;
+    padding: 12px 16px;
+    margin: 0 0 12px 0;
+}
+.content .crisp-note:last-child {
+    margin-bottom: 0;
+}
+.content .crisp-note h3,
+.content .crisp-note h4,
+.content .crisp-note h5 {
+    margin: 0 0 8px 0;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    font-size: 1em;
+    font-weight: 600;
+    color: #0f172a;
+    color: var(--crisp-ink);
+}
+.content .crisp-note .grampsstylednote,
+.content .crisp-note p {
+    padding-left: 0;
+    padding-right: 0;
+    margin: 0 0 8px 0;
+}
+/* A note is read as prose, so its measure stops at seventy characters.
+   The line holds the left edge of its card and the rest of the width
+   stays air, which keeps a long note on one comfortable line length at
+   every viewport. */
+.content .crisp-note .grampsstylednote {
+    max-width: 70ch;
+}
+.content .crisp-note p:last-child {
+    margin-bottom: 0;
+}
+/* =====================================================================
+   Source reference surfaces. The bibliography of a record resolves into
+   a disclosure beneath the banner of its section, and the bar of the
+   disclosure states the count of the entries that it holds. The
+   disclosure rests closed, so the technical metadata of a record joins
+   the reading flow when a reader asks for it. The bar of the disclosure
+   states the bar of every other collapsible section of the site, so the
+   bibliography meets the reader on the same affordance as the media
+   gallery and the trees of the page. Every entry is a hairline card
+   that states the master source first: the sequence number, the title,
+   the author, and the repository of the source lead at the top of the
+   card (crisp-source-header), and the specific citations of the source
+   nest directly beneath them (crisp-citation-list). Every citation
+   states the identifier of its own place beside its page and its
+   metadata chips, so a link such as 4a arrives at the citation that it
+   names.
+   ===================================================================== */
+.content .crisp-source-section {
+    margin-top: 1.2em;
+}
+.content .crisp-source-list {
+    display: flex;
+    flex-direction: column;
+    background: transparent;
+    border: 0;
+    border-radius: 0;
+}
+.content .crisp-source-card {
+    padding: 12px 16px;
+    border-bottom: 1px solid #e2e8f0;
+    border-bottom: 1px solid var(--crisp-rule);
+}
+.content .crisp-source-card:last-child {
+    border-bottom: 0;
+}
+.content .crisp-source-card:target,
+.content .crisp-citation:target {
+    background-color: #f1f5f9;
+    background-color: var(--crisp-sunken);
+    border-color: #cbd5e1;
+    border-color: var(--crisp-rule-strong);
+    outline: 2px solid #cbd5e1;
+    outline: 2px solid var(--crisp-rule-strong);
+}
+.content .crisp-source-header {
+    display: block;
+}
+.content .crisp-source-number {
+    margin-right: 4px;
+    color: #64748b;
+    color: var(--crisp-ink-faint);
+    font-size: 0.8em;
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+}
+.content .crisp-source-header > a {
+    color: #0f172a;
+    color: var(--crisp-ink);
+    font-weight: 600;
+}
+.content .crisp-source-meta {
+    display: block;
+    margin-top: 4px;
+    font-size: 0.9em;
+    font-weight: 400;
+    color: #475569;
+    color: var(--crisp-ink-muted);
+}
+.content .crisp-source-meta a {
+    color: #0f172a;
+    color: var(--crisp-ink);
+    font-weight: 400;
+}
+.content .crisp-citation-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+.content .crisp-source-header + .crisp-citation-list {
+    margin-top: 8px;
+}
+.content .crisp-citation {
+    padding: 8px 0;
+    border-top: 1px solid #f1f5f9;
+    border-top: 1px solid var(--crisp-sunken);
+}
+.content .crisp-citation:first-child {
+    border-top: 0;
+    padding-top: 0;
+}
+.content .crisp-citation:last-child {
+    padding-bottom: 0;
+}
+.content .crisp-citation-head {
+    display: inline;
+}
+.content .crisp-citation-number {
+    color: #64748b;
+    color: var(--crisp-ink-faint);
+    font-size: 0.8em;
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+}
+.content .crisp-citation-text {
+    margin: 0;
+    font-size: 0.9em;
+    color: #475569;
+    color: var(--crisp-ink-muted);
+}
+.content .crisp-citation-date {
+    margin: 0;
+    font-size: 0.9em;
+    font-weight: 400;
+    color: #475569;
+    color: var(--crisp-ink-muted);
+}
+.content .crisp-meta-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-items: center;
+    margin-top: 4px;
+}
+.content .crisp-meta-chip {
+    display: inline-block;
+    padding: 4px 8px;
+    border: 1px solid #e2e8f0;
+    border: 1px solid var(--crisp-rule);
+    border-radius: 999px;
+    background: #f8fafc;
+    background: var(--crisp-canvas);
+    color: #475569;
+    color: var(--crisp-ink-muted);
+    font-size: 0.8em;
+    white-space: nowrap;
+}
+/* A tag pill states the tag of a record and opens the card of that tag
+   in the tag directory, so the pill is a control of the page rather than
+   a word of a line. It keeps one box in every state: the pointer
+   repaints its fill, its hairline, and its ink without resizing the line
+   that it rests on. The same box holds wherever a tag pill stands. */
+.content a.crisp-meta-chip,
+.content .crisp-person-roster a.crisp-meta-chip,
+#IndividualDetail .crisp-section-body a.crisp-meta-chip {
+    display: inline-block;
+    margin: 0;
+    padding: 4px 8px;
+    border: 1px solid #e2e8f0;
+    border: 1px solid var(--crisp-rule);
+    border-radius: 999px;
+    background-color: #f8fafc;
+    background-color: var(--crisp-canvas);
+    color: #475569;
+    color: var(--crisp-ink-muted);
+    font-size: 0.8em;
+    font-weight: 400;
+    line-height: 1.3;
+    text-decoration: none;
+    white-space: nowrap;
+}
+.content a.crisp-meta-chip:hover,
+.content a.crisp-meta-chip:focus,
+.content .crisp-person-roster a.crisp-meta-chip:hover,
+.content .crisp-person-roster a.crisp-meta-chip:focus,
+#IndividualDetail .crisp-section-body a.crisp-meta-chip:hover,
+#IndividualDetail .crisp-section-body a.crisp-meta-chip:focus {
+    display: inline-block;
+    margin: 0;
+    padding: 4px 8px;
+    border: 1px solid #cbd5e1;
+    border: 1px solid var(--crisp-rule-strong);
+    border-radius: 999px;
+    background-color: #e2e8f0;
+    background-color: var(--crisp-rule);
+    color: #0f172a;
+    color: var(--crisp-ink);
+    font-size: 0.8em;
+    font-weight: 400;
+    line-height: 1.3;
+    text-decoration: none;
+    white-space: nowrap;
+}
+/* The chips of a summary row are words of the line that the label of the
+   row opens, so a row states no flexible container: a chip never opens a
+   line of the row, and a copied row keeps the tags on the line of their
+   label. The gap of two chips is the space of the markup plus 4px of
+   word spacing, so no chip states a margin that a state rule would have
+   to repeat. */
+.content .crisp-summary-row .crisp-meta-chips {
+    display: inline-block;
+    word-spacing: 4px;
+}
+.content .crisp-summary-row .crisp-meta-chip {
+    word-spacing: normal;
+}
+.content .crisp-meta-note {
+    display: block;
+    margin-top: 4px;
+    color: #475569;
+    color: var(--crisp-ink-muted);
+    font-size: 0.9em;
+}
+/* The line of a record that DNA confirms as a relative stands between the
+   name of the record and its summary card, so it carries the air beneath
+   it that the card would otherwise take. */
+.content .crisp-dna-link-note {
+    margin: 4px 0 20px 0;
+}
+/* A note whose figures the row already states keeps the lines of its own
+   text, so every break that the record states reads as a break. */
+.content .crisp-note-plain {
+    white-space: pre-line;
+}
+/* =====================================================================
+   Tag directory. The directory states its tags as one jump bar above one
+   card per tag, and each card holds the records that carry the tag as
+   one roster. A row opens with the type of its record as the micro plinth
+   of the site, so the type reads as a word of the row rather than as a
+   pill that a reader could mistake for a control.
+   ===================================================================== */
+.content .crisp-family-tags {
+    margin: 0 0 16px 0;
+}
+#RelationshipDetail > .crisp-meta-chips {
+    margin: 0 0 16px 0;
+}
+.content .crisp-tag-record-type {
+    display: inline-block;
+    width: auto;
+    margin: 0 8px 0 0;
+}
+/* =====================================================================
+   DNA directory. The directory states one tested kit on each of its
+   pages, with the chips of the page row opening the other pages in the
+   alphabetical order of the kits. A row states the shared centimorgans
+   and the segment metric as plain figures in the secondary tier of the
+   type scale, so a number reads as a number and the plinths of the site
+   stay reserved for categories. The testing provider alone states the
+   micro plinth of a category. The tags of a match rest inline on the
+   baseline of its line, so a pill reads beside the provider of the match
+   and adds no row of its own. A note of a match opens beneath the row
+   that carries it, clear of the figures above.
+   ===================================================================== */
+.content .crisp-dna-roster {
+    margin: 12px 0 0 0;
+}
+.content .crisp-cm-label {
+    color: #475569;
+    color: var(--crisp-ink-muted);
+    font-size: 0.9em;
+    font-weight: 400;
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+}
+.content .crisp-dna-metric {
+    color: #475569;
+    color: var(--crisp-ink-muted);
+    font-size: 0.9em;
+    font-weight: 400;
+    font-variant-numeric: tabular-nums;
+}
+.content .crisp-dna-roster .crisp-meta-chips {
+    display: inline-flex;
+    flex-wrap: wrap;
+    gap: 4px;
+    align-items: baseline;
+    margin-top: 0;
+    margin-left: 8px;
+    vertical-align: baseline;
+}
+.content .crisp-dna-roster .crisp-note {
+    margin-top: 8px;
+}
+.content .crisp-dna-roster .crisp-note + .crisp-note {
+    margin-top: 0;
+}
+/* =====================================================================
+   Parents, siblings, and attribute rosters. Every entry states its
+   relation, its name, and its lifespan capsule on one row, and every row
+   starts on the same left margin. A further parental family opens beneath
+   a hairline, and the profile subject is marked by the weight of its text
+   alone. An attribute entry states its type in the label tier of the
+   roster, and a note of the attribute reads across the row that holds it.
+   ===================================================================== */
+.content .crisp-person-roster.crisp-parents {
+    margin-top: 0.6rem;
+}
+.content .crisp-parents .crisp-relation,
+.content .crisp-attributes .crisp-relation {
+    display: inline-block;
+    min-width: 88px;
+    vertical-align: baseline;
+    color: #475569;
+    color: var(--crisp-ink-muted);
+    font-size: 0.8em;
+    font-weight: 600;
+    text-transform: none;
+    letter-spacing: 0;
+}
+.content .crisp-parents .crisp-relation-note,
+.content .crisp-attributes .crisp-relation-note {
+    color: #64748b;
+    color: var(--crisp-ink-faint);
+    font-size: 0.8em;
+    font-style: normal;
+}
+.content .crisp-attributes .crisp-note {
+    flex: 1 0 100%;
+    margin: 4px 0 0 0;
+}
+.content .crisp-parents .crisp-self-row .crisp-relation,
+.content .crisp-parents .crisp-self-row strong {
+    color: #0f172a;
+    color: var(--crisp-ink);
+    font-weight: 600;
+}
+.content .crisp-parents li.crisp-family-start:not(:first-child) {
+    border-top: 1px solid #e2e8f0;
+    border-top: 1px solid var(--crisp-rule);
+}
+/* =====================================================================
+   Place directory. The place index groups its records by the country
+   that holds them, each country as one section card, and the region of a
+   record as the shelf that holds it. A shelf opens on a hairline and
+   states its name in the quiet tier of the ink, so the region reads as a
+   structural division of the card and never as another row of the
+   roster. One roster holds the places of the shelf, and a row states the
+   local name of its record beside the timescale of its events, the count
+   of them, and the tags that it carries.
+   ===================================================================== */
+.content .crisp-place-roster li a {
+    overflow-wrap: anywhere;
+}
+.content .crisp-place-region {
+    margin-top: 16px;
+    margin-bottom: 8px;
+    padding: 8px 0 0 0;
+    border-top: 1px solid #e2e8f0;
+    border-top: 1px solid var(--crisp-rule);
+    font-size: 0.85em;
+    font-weight: 600;
+    font-variant: normal;
+    text-transform: none;
+    letter-spacing: 0;
+    color: #64748b;
+    color: var(--crisp-ink-faint);
+    line-height: 1.3;
+}
+/* The span and the count of a shelf read at the muted tier of the ink
+   alone, so the name of the region leads the line and the figures beside
+   it stay quiet. */
+.content .crisp-place-region .crisp-lifespan {
+    color: #64748b;
+    color: var(--crisp-ink-faint);
+    font-size: 1em;
+    font-weight: 400;
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+    font-style: normal;
+}
+/* A tag of a place states its name in the quiet tier and carries no hue
+   of its own, so the tags of a row read as metadata and no tag competes
+   with the name of the record. */
+.content .crisp-place-tag {
+    color: #64748b;
+    color: var(--crisp-ink-faint);
+    font-size: 0.8em;
+    font-weight: 400;
+    font-style: normal;
+    font-variant: normal;
+    white-space: nowrap;
+}
+/* The ledger of a place groups its events by type. A group heading opens
+   on a hairline and states the plural of the type with the count of the
+   group, and every event of the group states its date in one fixed
+   column and its participants on the same line. The parts of the row are
+   inline boxes rather than flexible ones, so a copied event states one
+   line of text and never a column of fragments. */
+.content .crisp-place-event-group {
+    margin-top: 16px;
+    margin-bottom: 8px;
+    padding: 8px 0 0 0;
+    border-top: 1px solid #e2e8f0;
+    border-top: 1px solid var(--crisp-rule);
+    font-size: 1em;
+    font-weight: 600;
+    font-variant: normal;
+    text-transform: none;
+    letter-spacing: 0;
+    color: #334155;
+    color: var(--crisp-ink-soft);
+    line-height: 1.3;
+}
+.content .crisp-place-event-group:first-child {
+    margin-top: 0;
+    padding-top: 0;
+    border-top: 0;
+}
+.content ul.crisp-place-event-list {
+    display: block;
+    width: 100%;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+.content .crisp-place-event-row {
+    display: block;
+    padding: 4px 0;
+    border-bottom: 1px solid #f1f5f9;
+    border-bottom: 1px solid var(--crisp-sunken);
+}
+.content .crisp-place-event-row:last-child {
+    border-bottom: 0;
+}
+.content .crisp-place-event-date {
+    display: inline-block;
+    min-width: 9em;
+    color: #64748b;
+    color: var(--crisp-ink-faint);
+    font-size: 0.9em;
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+}
+/* =====================================================================
+   Breadcrumb trail. The trail of a place page states the hierarchy that
+   holds the record on one quiet line beneath the title of the place:
+   every enclosing place is a link that states the name of its own record
+   rather than the path above it, and the record itself closes the trail
+   in the primary ink. The delimiter is a muted slash that carries no
+   interaction of its own. The trail is navigation rather than a record,
+   and the address line above it already states the hierarchy, so the
+   trail states itself as unselectable and a copy of the page carries the
+   record alone.
+   ===================================================================== */
+.content .crisp-breadcrumb {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 4px;
+    margin: 0 0 12px 0;
+    user-select: none;
+    color: #64748b;
+    color: var(--crisp-ink-faint);
+    font-size: 0.9em;
+    line-height: 1.35;
+}
+.content .crisp-breadcrumb a {
+    color: #475569;
+    color: var(--crisp-ink-muted);
+}
+.content .crisp-breadcrumb a:hover,
+.content .crisp-breadcrumb a:focus {
+    color: #0f172a;
+    color: var(--crisp-ink);
+}
+.content .crisp-breadcrumb .crisp-breadcrumb-part {
+    color: #475569;
+    color: var(--crisp-ink-muted);
+}
+.content .crisp-breadcrumb .crisp-breadcrumb-current {
+    color: #0f172a;
+    color: var(--crisp-ink);
+}
+.content .crisp-breadcrumb .crisp-breadcrumb-sep {
+    color: #64748b;
+    color: var(--crisp-ink-faint);
+}
+/* =====================================================================
+   Family pages. The card of a family page begins on the content edge,
+   so the page title and the union header share one left margin.
+   ===================================================================== */
+.content #RelationshipDetail > h2,
+.content #RelationshipDetail > h3 {
+    text-align: left;
+    margin-left: 0;
+    padding-left: 0;
+}
+.content #RelationshipDetail .crisp-family-card {
+    margin-left: 0;
+    width: 100%;
+}
+/* =====================================================================
+   Statistical surfaces. Every statistical domain renders as one section
+   card holding a section banner above a summary list of key value
+   metrics, so a figure reads against its own label on the same surface
+   that every other section of the site states.
+   ===================================================================== */
+.content dl.crisp-stat-summary .crisp-summary-row > dd {
+    font-variant-numeric: tabular-nums;
+}
+/* =====================================================================
+   Life date presentation. A date that a fallback event supplies is set
+   in upright roman text beneath a compact muted abbreviation, so the
+   date reads as one line of its record.
+   ===================================================================== */
+.content .crisp-fallback-label {
+    display: inline-block;
+    margin-right: 4px;
+    color: #64748b;
+    color: var(--crisp-ink-faint);
+    font-size: 0.8em;
+    font-weight: 600;
+    font-style: normal;
+}
+/* =====================================================================
+   Media gallery and image viewer. The gallery of a record states a strip
+   of thumbnails beneath the bar of its disclosure, and the viewer opens
+   full screen when the reader asks for an image. Both surfaces state
+   their presentation through classes, so the markup of a page carries
+   no style of its own. The viewer rests hidden, and it opens by the
+   class that the script adds to it, so its appearance resolves from the
+   stylesheet alone.
+   ===================================================================== */
+.content .crisp-media-strip {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 12px 0;
+    overflow-x: auto;
+}
+.content .crisp-section-body > .crisp-media-strip {
+    padding: 0;
+}
+.content .crisp-media-card {
+    margin: 4px;
+    cursor: pointer;
+    text-align: center;
+}
+/* The thumbnail of a gallery card is a control, so the card states it as
+   a button rather than as a bare image. The button states no chrome of
+   its own, it takes the pointer, and it states a high-contrast ring when
+   the keyboard reaches it, so the reader sees the target that holds
+   focus. */
+.content .crisp-media-thumb-btn {
+    display: inline-block;
+    padding: 0;
+    margin: 0;
+    border: 0;
+    background: transparent;
+    line-height: 0;
+    cursor: pointer;
+    border-radius: 4px;
+}
+.content .crisp-media-thumb-btn:focus-visible {
+    outline: 2px solid #0f172a;
+    outline: 2px solid var(--crisp-ink);
+    outline-offset: 2px;
+}
+.content .crisp-media-thumb {
+    width: 64px;
+    height: 64px;
+    object-fit: cover;
+    border: 1px solid #cbd5e1;
+    border: 1px solid var(--crisp-rule-strong);
+    border-radius: 4px;
+    cursor: pointer;
+}
+/* The row of a media directory states the preview of its record at the
+   head of the row, so the directory reads as a gallery of small previews
+   and the record beside each preview states its name. The preview keeps
+   one square box in every state of the row. */
+.content .crisp-media-row-link {
+    display: inline-block;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    line-height: 0;
+    vertical-align: middle;
+}
+.content .crisp-media-row-thumb {
+    width: 64px;
+    height: 64px;
+    margin: 0;
+    object-fit: cover;
+    border: 1px solid #e2e8f0;
+    border: 1px solid var(--crisp-rule);
+    border-radius: 4px;
+    vertical-align: middle;
+}
+/* The gallery navigation of a media page states the previous control,
+   the counter of the page, and the next control as one bar of pill
+   controls above the record, on the inset of the content column. */
+#GalleryNav.crisp-media-nav {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    margin: 0 0 16px 0;
+}
+#GalleryNav .crisp-media-nav-link,
+#GalleryNav .crisp-media-nav-count {
+    display: inline-block;
+    padding: 4px 12px;
+    border: 1px solid #cbd5e1;
+    border: 1px solid var(--crisp-rule-strong);
+    border-radius: 4px;
+    background-color: #ffffff;
+    background-color: var(--crisp-surface);
+    color: #0f172a;
+    color: var(--crisp-ink);
+    font-size: 0.8em;
+    font-weight: 600;
+    line-height: 1.3;
+    text-decoration: none;
+    font-variant-numeric: tabular-nums;
+}
+#GalleryNav a.crisp-media-nav-link:hover,
+#GalleryNav a.crisp-media-nav-link:focus {
+    background-color: #e2e8f0;
+    background-color: var(--crisp-rule);
+}
+#CrispMediaModal {
+    display: none;
+    position: fixed;
+    z-index: 99999;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    width: 100%;
+    height: 100vh;
+    /* A viewer states the height of the visual viewport of a phone, so
+       the bar of the browser never covers the controls of the viewer. */
+    height: 100dvh;
+    background-color: rgba(15, 23, 42, 0.88);
+    backdrop-filter: blur(4px);
+    -webkit-backdrop-filter: blur(4px);
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    box-sizing: border-box;
+    padding: 12px;
+}
+#CrispMediaModal.crisp-media-open {
+    display: flex;
+}
+#CrispMediaModal .crisp-media-bar {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    justify-content: space-between;
+    align-items: center;
+    color: #ffffff;
+    background-color: rgba(15, 23, 42, 0.88);
+    font-family: inherit;
+    padding: 4px 12px;
+    box-sizing: border-box;
+}
+#CrispMediaModal .crisp-media-pager {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+#CrispMediaModal .crisp-media-count {
+    font-size: 0.9em;
+    background-color: #334155;
+    padding: 4px 12px;
+    border-radius: 4px;
+}
+#CrispMediaModal .crisp-media-controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-items: center;
+    margin-left: auto;
+}
+#CrispMediaModal .crisp-media-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    min-height: 28px;
+    cursor: pointer;
+    background-color: #334155;
+    border: 1px solid #64748b;
+    color: #ffffff;
+    font-family: inherit;
+    font-size: 1em;
+    font-weight: 600;
+    border-radius: 4px;
+    padding: 4px 12px;
+    line-height: 1;
+    text-decoration: none;
+}
+#CrispMediaModal .crisp-media-button:hover,
+#CrispMediaModal .crisp-media-button:focus {
+    background-color: #475569;
+}
+/* The viewer rests on a dark overlay, so the ring of the site reads no
+   contrast there. A control of the viewer states a light ring instead,
+   and the ring keeps the offset that every control of the site states. */
+#CrispMediaModal :focus-visible {
+    outline: 2px solid #f8fafc;
+    outline-offset: 2px;
+}
+#CrispMediaModal .crisp-media-close {
+    font-size: 1.45em;
+}
+#CrispMediaModal .crisp-media-viewport {
+    position: relative;
+    width: 100%;
+    flex: 1 1 auto;
+    min-height: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+#CrispMediaModal .crisp-media-image-wrap {
+    cursor: grab;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+    touch-action: pan-y pinch-zoom;
+}
+#CrispMediaModal .crisp-media-image {
+    max-height: 80vh;
+    max-width: 85vw;
+    object-fit: contain;
+    box-shadow: 0 4px 18px #0f172a;
+    border-radius: 2px;
+}
+#CrispMediaModal .crisp-media-caption {
+    color: #e2e8f0;
+    font-family: inherit;
+    font-size: 0.9em;
+    text-align: center;
+    padding: 8px 12px;
+    background-color: #1e293b;
+    border-radius: 4px;
+    max-width: 80vw;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+#CrispMediaModal .crisp-media-panel {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    width: 100%;
+    max-width: 100%;
+    max-height: 80vh;
+}
+#CrispMediaModal .crisp-media-video {
+    max-width: 85vw;
+    max-height: 75vh;
+    background-color: #0f172a;
+    border: 1px solid #475569;
+    border-radius: 4px;
+}
+#CrispMediaModal .crisp-media-audio {
+    width: min(480px, 80vw);
+}
+#CrispMediaModal .crisp-media-text {
+    width: min(640px, 85vw);
+    box-sizing: border-box;
+    max-height: 60vh;
+    overflow: auto;
+    padding: 16px 20px;
+    margin: 0;
+    background-color: #0f172a;
+    border: 1px solid #475569;
+    border-radius: 6px;
+    color: #f8fafc;
+    font-family: ui-monospace, "Cascadia Mono", Consolas, monospace;
+    font-size: 0.9em;
+    line-height: 1.4;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    text-align: left;
+}
+#CrispMediaModal .crisp-media-pdf {
+    width: min(800px, 85vw);
+    height: 70vh;
+    box-sizing: border-box;
+    border: 1px solid #475569;
+    border-radius: 4px;
+    background-color: #ffffff;
+}
+#CrispMediaModal .crisp-media-notice {
+    background-color: #1e293b;
+    border: 1px solid #475569;
+    border-radius: 6px;
+    padding: 20px 24px;
+    max-width: min(480px, 80vw);
+    box-sizing: border-box;
+    text-align: left;
+    color: #f8fafc;
+}
+#CrispMediaModal .crisp-media-notice-title {
+    margin: 0 0 8px 0;
+    font-size: 1em;
+    font-weight: 600;
+    background-color: #1e293b;
+    color: #f8fafc;
+    overflow-wrap: anywhere;
+}
+#CrispMediaModal .crisp-media-notice-text {
+    margin: 0;
+    font-size: 0.9em;
+    background-color: #1e293b;
+    color: #e2e8f0;
+    overflow-wrap: anywhere;
+}
+.content .crisp-media-detail-video {
+    max-width: 100%;
+    max-height: 480px;
+    border: 1px solid #cbd5e1;
+    border: 1px solid var(--crisp-rule-strong);
+    border-radius: 4px;
+}
+.content .crisp-media-detail-audio {
+    width: 420px;
+    max-width: 100%;
+}
+.content .crisp-media-detail-link {
+    margin: 8px 0 0 0;
+}
+#CrispMediaModal .crisp-media-hidden {
+    display: none;
+}
+#CrispMediaModal .crisp-media-live {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: 0;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+    border: 0;
+}
+
+/* =====================================================================
+   Heatmap surfaces. The directory of a heatmap resolves into one section
+   card per filter kind, each holding its alphabet bar and its column of
+   letter cards, so the page reads as the directories beside it. The
+   detail page states one canvas beneath its heading, and the popup that
+   the map opens takes the surface, the rule, and the type of a card.
+   ===================================================================== */
+#HeatmapMap {
+    position: relative;
+}
+#map_canvas {
+    clear: both;
+    width: 100%;
+    max-width: 960px;
+    height: 480px;
+    border: 1px solid #e2e8f0;
+    border: 1px solid var(--crisp-rule);
+    border-radius: 4px;
+    background-color: #f8fafc;
+    background-color: var(--crisp-canvas);
+}
+/* An alphabet jump of a heatmap directory targets the first row of its
+   bucket. The anchor states no box of its own, so the first row of a
+   bucket keeps the left edge of every other row of the roster. */
+.content .crisp-person-roster li.crisp-roster-row {
+    position: relative;
+}
+.content .crisp-roster-anchor {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 0;
+    scroll-margin-top: 5rem;
+}
+/* The description of a filter states itself one tier quieter than the
+   link that it describes, in the type of the metadata of a record. */
+.content .crisp-roster-meta {
+    margin-left: 8px;
+    color: #64748b;
+    color: var(--crisp-ink-faint);
+    font-size: 0.9em;
+}
+/* The popup of a map rests hidden until the map states its position, so an
+   uninitialized overlay states no stray box over the canvas and no tooltip
+   of it renders ahead of the pin that it describes. */
+.ol-popup {
+    position: relative;
+    display: none;
+    width: max-content;
+    max-width: min(360px, 80vw);
+    box-sizing: border-box;
+    padding: 8px 12px;
+    background-color: #ffffff;
+    background-color: var(--crisp-surface);
+    border: 1px solid #e2e8f0;
+    border: 1px solid var(--crisp-rule);
+    border-radius: 4px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+        "Helvetica Neue", Arial, sans-serif;
+    font-size: 0.9em;
+    line-height: 1.35;
+    color: #0f172a;
+    color: var(--crisp-ink);
+}
+/* The tooltip of a hover states a padding tighter than the padding of a
+   popup, and it never intercepts a pointer event, so the tip of a pin
+   never flickers under the cursor that it follows. */
+#tooltip.ol-popup {
+    padding: 4px 8px;
+    pointer-events: none;
+}
+.ol-popup-title {
+    padding: 0 20px 4px 0;
+    color: #0f172a;
+    color: var(--crisp-ink);
+    font-size: 0.95em;
+    font-weight: 600;
+}
+.ol-popup-content {
+    max-height: 200px;
+    overflow-y: auto;
+    color: #475569;
+    color: var(--crisp-ink-muted);
+    font-size: 0.9em;
+}
+/* The heading and the paragraphs of a popup state the compact tier of the
+   popup rather than the tier of a heading or a paragraph of the canvas. */
+.content .ol-popup-title h2,
+.ol-popup-title h2 {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    font-size: 1em;
+    font-weight: 600;
+    line-height: 1.35;
+    color: inherit;
+}
+.content .ol-popup-content p,
+.ol-popup-content p {
+    margin: 0;
+}
+.ol-popup-content a {
+    color: #0f172a;
+    color: var(--crisp-ink);
+}
+.ol-popup-closer {
+    position: absolute;
+    top: 4px;
+    right: 8px;
+    color: #64748b;
+    color: var(--crisp-ink-faint);
+    font-size: 1em;
+    line-height: 1;
+    text-decoration: none;
+}
+.ol-popup-closer::after {
+    content: "\00d7";
+}
+
+/* The switch bar of a map states the modern and the historical layer of
+   the record above the canvas. A button states one hairline in every
+   state, the label tier at rest, and the high-contrast fill of the
+   active layer, so the two layers read apart without a transition or an
+   animation. */
+.crisp-map-switcher {
+    display: flex;
+    gap: 8px;
+    margin: 0 0 8px 0;
+}
+.crisp-map-switch-btn {
+    padding: 4px 12px;
+    border: 1px solid #e2e8f0;
+    border: 1px solid var(--crisp-rule);
+    border-radius: 4px;
+    background-color: #ffffff;
+    background-color: var(--crisp-surface);
+    color: #475569;
+    color: var(--crisp-ink-muted);
+    font: inherit;
+    font-size: 0.9em;
+    font-weight: 400;
+    cursor: pointer;
+    transition: none;
+    animation: none;
+}
+.crisp-map-switch-btn:hover,
+.crisp-map-switch-btn:focus {
+    border-color: #cbd5e1;
+    border-color: var(--crisp-rule-strong);
+}
+.crisp-map-switch-btn[aria-pressed="true"] {
+    background-color: #0f172a;
+    background-color: var(--crisp-ink);
+    border-color: #0f172a;
+    border-color: var(--crisp-ink);
+    color: #ffffff;
+    color: var(--crisp-surface);
+    font-weight: 600;
+}
+.crisp-map-switch-btn:focus-visible {
+    outline: 2px solid #0f172a;
+    outline: 2px solid var(--crisp-ink);
+    outline-offset: 2px;
+}
+/* A coordinate that the map states from an enclosing place reads one
+   tier quieter than the coordinate of the record itself. */
+.crisp-summary-row .crisp-map-approx {
+    color: #64748b;
+    color: var(--crisp-ink-faint);
+}
+
+/* =====================================================================
+   References section. Back-references render on a single flat roster
+   with zero indentation; citation context wraps cleanly inline.
+   ===================================================================== */
+#references .crisp-person-roster > li > .crisp-lifespan {
+    white-space: normal;
+}
+
+/* =====================================================================
+   Dark presentation. A reader who states a dark preference receives the
+   deep slate ramp: the canvas falls to the darkest tier, a card rises one
+   tier above it, and the rules and the ink tiers invert with it. The
+   block reassigns the ten tokens alone, so no rule of the page restates a
+   colour of its own. The canvas of a heatmap and the popup that it opens
+   state the token of their role rather than a colour, because both sit
+   over a surface that OpenLayers paints.
+   ===================================================================== */
+@media (prefers-color-scheme: dark) {
+    :root {
+        --crisp-canvas: #0f172a;
+        --crisp-surface: #1e293b;
+        --crisp-sunken: #334155;
+        --crisp-rule: #334155;
+        --crisp-rule-strong: #475569;
+        --crisp-rule-soft: #64748b;
+        --crisp-ink: #f8fafc;
+        --crisp-ink-soft: #e2e8f0;
+        --crisp-ink-muted: #cbd5e1;
+        --crisp-ink-faint: #94a3b8;
+    }
+    #map_canvas {
+        border-color: var(--crisp-rule-strong);
+        background-color: var(--crisp-canvas);
+    }
+    .ol-popup {
+        background-color: var(--crisp-surface);
+        border-color: var(--crisp-rule);
+    }
+    .ol-popup-title,
+    .ol-popup-content a {
+        color: var(--crisp-ink);
+    }
+    .ol-popup-content,
+    .ol-popup-closer {
+        color: var(--crisp-ink-muted);
+    }
+}
+
+/* A reader on a touch screen meets the controls of the image viewer with a
+   finger rather than a pointer, so each control states the target of a
+   finger at every size of the type scale. */
+@media (pointer: coarse) {
+    #CrispMediaModal .crisp-media-button {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-width: 44px;
+        min-height: 44px;
+    }
+}
+
+/* =====================================================================
+   Print presentation. A printed page returns to the light palette, drops
+   the navigation row, the scroll control, the image viewer, and the trail
+   of a place, which the address line above it already states, and states
+   the record alone on the sheet. Ink on paper carries no pointer, so the
+   underline that marks a link on screen is suppressed and the link reads
+   as the words that it points at.
+   ===================================================================== */
+@media print {
+    :root {
+        color-scheme: light;
+        --crisp-canvas: #f8fafc;
+        --crisp-surface: #ffffff;
+        --crisp-sunken: #f1f5f9;
+        --crisp-rule: #e2e8f0;
+        --crisp-rule-strong: #cbd5e1;
+        --crisp-rule-soft: #94a3b8;
+        --crisp-ink: #0f172a;
+        --crisp-ink-soft: #334155;
+        --crisp-ink-muted: #475569;
+        --crisp-ink-faint: #64748b;
+    }
+    html {
+        scrollbar-gutter: auto;
+        scroll-padding-top: 0;
+    }
+    .content thead th,
+    .content th[scope="col"] {
+        position: static;
+    }
+    .crisp-site-banner-wrap {
+        padding-bottom: 16px;
+    }
+    .crisp-site-banner {
+        height: 80px;
+    }
+    .crisp-site-badge {
+        width: 64px;
+        height: 64px;
+    }
+    #nav,
+    .wrappernav,
+    #dropmenu,
+    .navIcon,
+    button.navIcon,
+    .crisp-lang-switcher,
+    .crisp-lang-select,
+    #gototop,
+    #gototop.crisp-visible,
+    .crisp-map-switcher,
+    .content .crisp-breadcrumb,
+    .content .crisp-alpha-nav,
+    .content .crisp-directory-tools,
+    .crisp-skip-link,
+    #ltr,
+    #rtl,
+    #GalleryNav,
+    #CrispMediaModal {
+        display: none !important;
+    }
+    /* A card that the reader leaves closed prints nothing at all, band
+       included, so a hard copy never carries a heading without the
+       records beneath it. A card that the reader opens prints in full
+       with no marker of the control. */
+    .content section.crisp-section:has(> details.crisp-card-disclosure:not([open])),
+    .content section.crisp-section > details.crisp-card-disclosure:not([open]) {
+        display: none !important;
+    }
+    .content details.crisp-card-disclosure > summary.crisp-section-head {
+        list-style: none;
+    }
+    .content details.crisp-card-disclosure > summary::-webkit-details-marker {
+        display: none;
+    }
+    /* The band of an open card states its label alone on the sheet, with
+       no marker of the control that opens it. */
+    .content
+        section.crisp-section
+        > details.crisp-card-disclosure
+        > summary.crisp-section-head::before {
+        display: none;
+    }
+    /* The sheet states the full width of the page rather than the inset
+       of the frame that the screen draws around it. */
+    #outerwrapper {
+        width: 100%;
+        margin: 0;
+    }
+    /* A map states its tile layer in the browser and has no sheet of its
+       own, so the card that holds the map link states nothing on paper. */
+    .content section#familymap {
+        display: none !important;
+    }
+    a,
+    a:hover,
+    a:focus,
+    #footer a,
+    #footer a:hover,
+    #footer a:focus,
+    .content a,
+    .content a:hover,
+    .content a:focus,
+    .content a.crisp-meta-chip,
+    .content a.crisp-meta-chip:hover,
+    .content a.crisp-meta-chip:focus,
+    .content .lean-tree a,
+    .content .lean-tree a:hover,
+    .content .lean-tree a:focus,
+    .content .crisp-person-roster li a,
+    .content .crisp-person-roster li a:hover,
+    .content .crisp-person-roster li a:focus,
+    .content .crisp-family-roster li a,
+    .content .crisp-family-roster li a:hover,
+    .content .crisp-family-roster li a:focus,
+    .content .crisp-letter-card a:hover,
+    .content .crisp-letter-card a:focus,
+    .content .crisp-count-card a:hover,
+    .content .crisp-count-card a:focus,
+    .content .crisp-surname-row a:hover,
+    .content .crisp-surname-row a:focus,
+    .content .crisp-letter-card li a:hover,
+    .content .crisp-letter-card li a:focus,
+    .content .crisp-count-card li a:hover,
+    .content .crisp-count-card li a:focus {
+        text-decoration: none;
+    }
+    /* A printed calendar keeps the heading bar and the navigation
+       controls on the light palette, so the sheet carries the calendar
+       that the screen states. A day control rests as bare text on the
+       screen and states the same bare text on paper. */
+    .content a.crisp-cal-nav,
+    .content span.crisp-cal-nav-disabled {
+        background-color: #ffffff;
+        background-color: var(--crisp-surface);
+        color: #0f172a;
+        color: var(--crisp-ink);
+        text-decoration: none;
+    }
+    /* A record page states its portrait as a float at the right inset of
+       the sheet, so the summary fills the width of the column beside the
+       image rather than stopping short of it. The portrait holds together
+       as one piece of the sheet and the card that carries it stays whole
+       on the page. */
+    #IndividualDetail .crisp-summary-layout,
+    #PlaceDetail .crisp-summary-layout,
+    #EventDetail .crisp-summary-layout,
+    #SourceDetail .crisp-summary-layout {
+        display: block;
+    }
+    #IndividualDetail .crisp-summary-layout::after,
+    #PlaceDetail .crisp-summary-layout::after,
+    #EventDetail .crisp-summary-layout::after,
+    #SourceDetail .crisp-summary-layout::after {
+        content: "";
+        display: block;
+        clear: both;
+    }
+    #IndividualDetail .crisp-summary-layout > .snapshot,
+    #PlaceDetail .crisp-summary-layout > .snapshot,
+    #EventDetail .crisp-summary-layout > .snapshot,
+    #SourceDetail .crisp-summary-layout > .snapshot {
+        float: right;
+        margin: 0 0 12px 16px;
+        min-height: 0;
+        break-inside: avoid;
+    }
+    #IndividualDetail .crisp-summary-layout > .snapshot img,
+    #PlaceDetail .crisp-summary-layout > .snapshot img,
+    #EventDetail .crisp-summary-layout > .snapshot img,
+    #SourceDetail .crisp-summary-layout > .snapshot img {
+        max-width: 180px;
+        max-height: 240px;
+    }
+    #RelationshipDetail .crisp-family-card > .snapshot img {
+        max-width: 180px;
+        max-height: 240px;
+    }
+    #IndividualDetail .crisp-summary-layout > .snapshot .crisp-portrait-crop,
+    #PlaceDetail .crisp-summary-layout > .snapshot .crisp-portrait-crop,
+    #EventDetail .crisp-summary-layout > .snapshot .crisp-portrait-crop,
+    #SourceDetail .crisp-summary-layout > .snapshot .crisp-portrait-crop,
+    #RelationshipDetail .crisp-family-card > .snapshot .crisp-portrait-crop {
+        --crisp-crop-max-w: 180px;
+        --crisp-crop-max-h: 240px;
+    }
+    ol.RegionBox {
+        display: none;
+    }
+    #IndividualDetail .crisp-summary-row > dt,
+    .content .crisp-summary-row > dt {
+        width: 9rem;
+    }
+    #IndividualDetail .crisp-summary-row > dd,
+    .content .crisp-summary-row > dd {
+        max-width: calc(100% - 9rem - 8px);
+    }
+    /* A heading stays with the records that it introduces, and a compact
+       record stays whole, so no band closes a sheet alone and no card is
+       split across two of them. */
+    .content h2,
+    .content h3,
+    .content h4,
+    .content h5,
+    .content section.crisp-section > .crisp-section-head,
+    .content details.crisp-card-disclosure > summary.crisp-section-head {
+        break-after: avoid;
+    }
+    .content .crisp-event-card,
+    .content .crisp-source-card,
+    .content .crisp-note,
+    .content .crisp-letter-card,
+    .content .crisp-count-card,
+    .content .crisp-summary-row {
+        break-inside: avoid;
+    }
+    .content div.snapshot {
+        break-inside: avoid;
+    }
+}
