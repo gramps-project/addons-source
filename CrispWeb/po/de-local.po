@@ -140,15 +140,23 @@ msgstr "Eine Person für den Bericht auswählen"
 msgid "Place Map Options"
 msgstr "Ortskarten-Optionen"
 
-#: addon/CrispWeb.py:1272 addon/CrispWeb.py:2900
-msgid "Crisp Options"
-msgstr "Crisp-Optionen"
+#: addon/CrispWeb.py:1512 addon/CrispWeb.py:3142
+msgid "Crisp Appearance"
+msgstr "Crisp-Darstellung"
 
-#: addon/CrispWeb.py:1273 addon/CrispWeb.py:1274 addon/CrispWeb.py:2901
+#: addon/CrispWeb.py:1514 addon/CrispWeb.py:3143
+msgid "Crisp Trees and Records"
+msgstr "Crisp-Stammbäume und Datensätze"
+
+#: addon/CrispWeb.py:1516 addon/CrispWeb.py:3144
+msgid "Crisp DNA and Tags"
+msgstr "Crisp-DNA und Tags"
+
+#: addon/CrispWeb.py:1517 addon/CrispWeb.py:3145
 msgid "Site Identity"
 msgstr "Erscheinungsbild der Website"
 
-#: addon/CrispWeb.py:1275 addon/CrispWeb.py:2902 addon/crisp_base.py:6891
+#: addon/CrispWeb.py:1518 addon/CrispWeb.py:3146 addon/crisp_base.py:6891
 #: addon/crisp_pages.py:3368 addon/crisp_pages.py:3370
 #: addon/crisp_pages.py:3381
 msgid "Contact"
@@ -250,17 +258,17 @@ msgstr ""
 "zu wählen; das Auswahlfenster listet alle Personen im Baum auf, und die "
 "Eingabe eines Namens im Suchfeld grenzt die Liste ein."
 
-#: addon/CrispWeb.py:1523
+#: addon/CrispWeb.py:1767
 msgid ""
 "Select the filter that restricts the people who appear on the site. Every "
 "built-in choice is built around the Filter Person. The tree depth on the "
-"Crisp Options tab shapes only the text tree on person pages, not the people "
-"included by the filter."
+"Crisp Trees and Records tab shapes only the text tree on person pages, not the "
+"people included by the filter."
 msgstr ""
 "Wählt den Filter, der die Personen einschränkt, die auf der Website "
 "erscheinen. Jede eingebaute Auswahl bezieht sich auf die Filterperson. Die "
-"Baumtiefe im Reiter Crisp-Optionen formt nur die Texttafel auf "
-"Personenseiten, nicht die durch den Filter einbezogenen Personen."
+"Baumtiefe im Reiter Crisp-Stammbäume und Datensätze formt nur die Texttafel "
+"auf Personenseiten, nicht die durch den Filter einbezogenen Personen."
 
 #: addon/CrispWeb.py:1531 addon/crisp_base.py:3334
 msgid "Shows the entire database"

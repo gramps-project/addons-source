@@ -43,7 +43,7 @@ Depending on your data and report options, CrispWeb generates up to sixteen dire
    - Linux: `~/.local/share/gramps/gramps60/plugins/`
    - macOS: `~/Library/Application Support/gramps/gramps60/plugins/`
 3. Start Gramps, open the family tree that you want to publish, and choose **Reports > Web Pages > Crisp Web Site**.
-4. Set the destination folder, then choose the pages and the details that you want under **Crisp Options**.
+4. Set the destination folder, then choose the pages and the details that you want on the **Crisp Appearance**, **Crisp Trees and Records**, and **Crisp DNA and Tags** tabs.
 5. Generate the site, then open `index.html` in the destination folder.
 
 To publish the site, upload the whole destination folder to your web host. The site needs no server of its own.
@@ -56,7 +56,7 @@ To publish the site, upload the whole destination folder to your web host. The s
 - **Filter Person**: The centre person that the built-in filters are built around. The picker lists everyone in the tree, and a search box narrows the list.
 - **Add a footer line stating the site's scope** (default: off): Adds one line at the end of every page footer. **Footer line wording** on the **Site Identity** tab selects **Shows ...** (restates the Filter choice, built-in person filters link the Filter Person's name, custom filters state their own name), **Created for ...** (the entire database filter links the Filter Person, built-in person filters link the filter name to the Filter Person's page, custom filters state their own name without a link), or **Custom text** (the words in **Custom footer text**, falling back to **Shows ...** when empty). The line is left off when a person filter's Filter Person is not part of the site.
 
-### Crisp Options
+### Crisp Appearance
 
 - **Color theme** (default: **Slate**): Selects one of the 22 Tailwind colour palettes for light, dark, and print views (displayed as **Colour theme** in British English).
 - **Portrait size** (default: **Standard (240px)**): Caps desktop portrait width at **240px**, **Medium (300px)**, or **Large (360px)** without enlarging smaller images.
@@ -64,17 +64,23 @@ To publish the site, upload the whole destination folder to your web host. The s
 - **Use first gallery image when no portrait is marked** (default: off): Falls back to the first public image in a record's gallery when no portrait marker is present.
 - **Show media gallery open** (default: off): Opens the media gallery card by default on record pages instead of leaving it collapsed.
 - **Base media path override** (default: empty): An optional folder used instead of **Edit > Preferences > Family Tree > Base media path** for a single report run. Relative media paths resolve against this folder without changing database preferences; leave it empty to use the Family Tree preference.
+- **Ask search engines not to index this site** (default: off): Adds a `robots` meta tag asking search engines to exclude the site.
+- **Open external links in new tab** (default: off): Opens `http://` and `https://` links in a new browser tab.
+
+### Crisp Trees and Records
+
 - **Ancestor tree on person pages** (default: on), **Ancestor tree generations** (default: **4**, range **2** to **12**), and **Show ancestor tree open** (default: off): Controls the collapsible text ancestor tree on person pages.
 - **Descendant tree on person pages** (default: on), **Descendant tree generations (0 for all)** (default: **0**, range **0** to **99**), and **Show descendant tree open** (default: off): Controls the collapsible text descendant tree on person pages.
 - **Group sources by tag** (default: on): Groups the Sources directory by Gramps tag with a companion **By title** directory.
 - **Show source references open** (default: off): Opens the bibliography card on record pages instead of leaving it collapsed.
+
+### Crisp DNA and Tags
+
 - **Include tag directory** (default: on): Generates the Tags directory and links record tags to it when **Tags** is enabled on the **Display** tab; untick to show tags as plain text.
 - **Hide tags**: Comma-separated tag names to omit from record pages and the Tags directory.
 - **Remap event types**: Comma-separated `old=new` replacements for displayed event labels (for example `LVG=Living, CENS=Census`).
 - **Hide event types**: Comma-separated event types to omit from event rosters and directories.
 - **Include DNA directory** (default: off), **Show DNA matches open** (default: off), **Minimum DNA match cM threshold** (default: **40**), **Minimum DNA longest segment (cM)** (default: **15**), **Show every DNA comparison** (default: off), and **Hide DNA match tags** (default: off): Controls the DNA directory and match cards (see **DNA** below).
-- **Ask search engines not to index this site** (default: off): Adds a `robots` meta tag asking search engines to exclude the site.
-- **Open external links in new tab** (default: off): Opens `http://` and `https://` links in a new browser tab.
 
 ### Site Identity
 
@@ -108,8 +114,8 @@ To publish the site, upload the whole destination folder to your web host. The s
    - **Given names replaced, and data removed**: shows `Living <Surname>` (translated in other languages, such as `Lebend <Surname>` in German) and hides all details.
    - **Complete names replaced, and data removed**: shows plain `Living` (translated, such as `Lebend` in German) and hides all details; recommended for most public sites that keep family connections intact.
    - **Not included**: removes living people completely.
-5. On the **Crisp Options** tab, tick **Ask search engines not to index this site** if you want to keep the site out of search results, and optionally use **Hide tags** or **Hide event types** to omit working labels or housekeeping events.
-6. On the same **Crisp Options** tab, tick **Include DNA directory** if you want the dedicated DNA directory tab for your deceased relatives (living and private relatives remain protected by steps 2 and 4).
+5. On the **Crisp Appearance** tab, tick **Ask search engines not to index this site** if you want to keep the site out of search results, and on the **Crisp DNA and Tags** tab optionally use **Hide tags** or **Hide event types** to omit working labels or housekeeping events.
+6. On the **Crisp DNA and Tags** tab, tick **Include DNA directory** if you want the dedicated DNA directory tab for your deceased relatives (living and private relatives remain protected by steps 2 and 4).
 7. Generate the site and upload the folder.
 
 CrispWeb overrides Gramps's own *Edit > Preferences > Text* placeholder, so a site never shows `[Living] [Living]`, and every connected living relative stays visible in descendant trees without branches collapsing.
@@ -153,7 +159,7 @@ The pages show the records exactly as you enter them, so a little care in Gramps
 
 ### Sources
 
-CrispWeb groups the Sources directory by Gramps tag when **Group sources by tag** is checked under **Crisp Options** (it is on by default). Untagged sources gather under **Untagged**, and a tree with no source tags gets an alphabetical directory instead.
+CrispWeb groups the Sources directory by Gramps tag when **Group sources by tag** is checked under **Crisp Trees and Records** (it is on by default). Untagged sources gather under **Untagged**, and a tree with no source tags gets an alphabetical directory instead.
 
 #### Tagging rules
 
@@ -252,9 +258,9 @@ A person whose records point to a family but do not prove the link is a differen
 ### Images
 
 - CrispWeb never resizes an image. Save it at the size that you want the page to show.
-- Portraits display at up to 240 pixels wide by default. The **Portrait size** setting under Crisp Options increases this to `Medium (300px)` or `Large (360px)` without stretching smaller files.
+- Portraits display at up to 240 pixels wide by default. The **Portrait size** setting under Crisp Appearance increases this to `Medium (300px)` or `Large (360px)` without stretching smaller files.
 - Save portrait files at 480 to 720 pixels wide so they stay sharp on high-resolution screens. On phones and printed pages, portraits stay compact at 180 pixels wide.
-- Gramps prefers a relative media path, so state the folder that holds your photographs under **Edit > Preferences > Family Tree**, in the **Base media path** field, and keep the media paths of your records relative to that folder. A relative path survives a move to another folder, another computer, or a restored backup, and CrispWeb resolves every file through that setting. The **Base media path override** under Crisp Options overrides that preference for a single report run without changing database preferences.
+- Gramps prefers a relative media path, so state the folder that holds your photographs under **Edit > Preferences > Family Tree**, in the **Base media path** field, and keep the media paths of your records relative to that folder. A relative path survives a move to another folder, another computer, or a restored backup, and CrispWeb resolves every file through that setting. The **Base media path override** under Crisp Appearance overrides that preference for a single report run without changing database preferences.
 - Large files online waste storage space and slow the browser, so crop and compress a scan before you import it into Gramps.
 - The **Site banner image** and **Site badge image** settings under Site Identity place a header banner and a header badge on every page.
 - Every page loads the header images, so smaller file sizes are better. A wide horizontal banner works best around 1600 pixels wide by 140 to 160 pixels tall (an aspect ratio of roughly 10:1 or 11:1). Because computer screens vary in width, the browser crops the top and bottom edges to fit: leave about 15% to 20% breathing space above and below your main subject so nothing important is cut off.
@@ -272,7 +278,7 @@ To choose the portrait of a person, family, place, event, or source:
 3. Open Reference Information, then Attributes.
 4. Add an attribute with the Type `Portrait` and the Value `yes` or left blank.
 
-The marker chooses the image, so the order of the gallery never decides it. To use another attribute name, change **Portrait attribute** under Crisp Options. An existing tree whose records carry no marker can tick **Use first gallery image when no portrait is marked** under Crisp Options to fall back to the first public image in each gallery. To mark many records at once, run `tools/mark_portraits.py` on an exported `.gramps` file.
+The marker chooses the image, so the order of the gallery never decides it. To use another attribute name, change **Portrait attribute** under Crisp Appearance. An existing tree whose records carry no marker can tick **Use first gallery image when no portrait is marked** under Crisp Appearance to fall back to the first public image in each gallery. To mark many records at once, run `tools/mark_portraits.py` on an exported `.gramps` file.
 
 - An oval or transparent portrait omits its 1px rectangular border by default, so the artwork stays unframed. A companion Border: yes (or Portrait border: yes) attribute restores the frame, and setting the Portrait attribute value to no-border (or frameless), or adding a Border: no (or Portrait border: no) attribute, states the frameless form explicitly.
 - When a portrait is one face in a group photo, set a selection rectangle on that media reference in Gramps and the record portrait crops to that region, at the region's own proportions and without a separate image file being created. On the Media page of the full group photo, hovering or tabbing onto the picture reveals the tagged face boxes and clickable links to each person.

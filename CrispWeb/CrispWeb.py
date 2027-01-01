@@ -809,7 +809,7 @@ def _crisp_suppress_wheel_mutation(dialog):
 # Minimum height of one page of the report dialog, so the reader can
 # shrink the dialog below the height of its settings and scroll the
 # tab.
-_CRISP_DIALOG_PAGE_MIN_HEIGHT = 200
+_CRISP_DIALOG_PAGE_MIN_HEIGHT = 120
 
 
 def _crisp_find_notebook(dialog):
@@ -839,6 +839,33 @@ def _crisp_find_notebook(dialog):
     return None
 
 
+def _crisp_dialog_workarea(toplevel):
+    """
+    Returns the workarea of the monitor of the report dialog, or None
+    when no monitor states one. The lookup starts at the window of the
+    dialog, falls back to the window of its transient parent, and ends
+    at the primary monitor.
+    """
+    display = toplevel.get_display()
+    if display is None:
+        return None
+    monitor = None
+    window = toplevel.get_window()
+    if window is not None:
+        monitor = display.get_monitor_at_window(window)
+    if monitor is None:
+        parent = toplevel.get_transient_for()
+        if parent is not None:
+            parent_window = parent.get_window()
+            if parent_window is not None:
+                monitor = display.get_monitor_at_window(parent_window)
+    if monitor is None:
+        monitor = display.get_primary_monitor()
+    if monitor is None:
+        return None
+    return monitor.get_workarea()
+
+
 def _crisp_dialog_page_height(toplevel):
     """
     Returns the maximum height of one notebook page that fits the
@@ -846,23 +873,53 @@ def _crisp_dialog_page_height(toplevel):
     title bar, its tab strip, and the buttons of its action area.
     """
     height = 0
-    display = toplevel.get_display()
-    if display is not None:
-        monitor = None
-        window = toplevel.get_window()
-        if window is not None:
-            monitor = display.get_monitor_at_window(window)
-        if monitor is None:
-            monitor = display.get_primary_monitor()
-        if monitor is not None:
-            height = monitor.get_workarea().height
+    workarea = _crisp_dialog_workarea(toplevel)
+    if workarea is not None:
+        height = workarea.height
     if height <= 0:
         screen = toplevel.get_screen()
         if screen is not None:
             height = screen.get_height()
     if height <= 0:
         height = 900
-    return max(280, min(520, height - 200))
+    return max(160, min(420, height - 260))
+
+
+def _crisp_clamp_dialog_to_workarea(toplevel):
+    """
+    Clamps the report dialog to the workarea of its monitor, so the
+    title bar, the tabs, and the buttons of its action area stay on
+    the screen.
+    """
+    toplevel.set_resizable(True)
+    workarea = _crisp_dialog_workarea(toplevel)
+    if workarea is None:
+        return
+    natural = toplevel.get_preferred_height()[1]
+    max_height = max(240, workarea.height - 24)
+    width, current = toplevel.get_size()
+    target_height = min(natural, max_height)
+    if width > 1 and current > target_height:
+        toplevel.resize(width, target_height)
+    x, y = toplevel.get_position()
+    w, h = toplevel.get_size()
+    new_x = max(
+        workarea.x, min(x, workarea.x + max(0, workarea.width - w))
+    )
+    new_y = max(
+        workarea.y, min(y, workarea.y + max(0, workarea.height - h))
+    )
+    if (new_x, new_y) != (x, y):
+        toplevel.move(new_x, new_y)
+
+
+def _crisp_post_map_clamp(toplevel):
+    """
+    Clamps the report dialog to the workarea of its monitor once the
+    window has mapped and the window manager states its final size.
+    """
+    _crisp_clamp_dialog_to_workarea(toplevel)
+    return False
 
 
 def _crisp_wrap_notebook_page(notebook, index, page, height):
@@ -891,6 +948,20 @@ def _crisp_wrap_notebook_page(notebook, index, page, height):
     scrolled.set_vexpand(True)
     scrolled.add(page)
     tab = Gtk.Label(label=text)
+    if markup:
+        try:
+            Pango.parse_markup(text, -1, "\x00")
+        except GLib.Error:
+            if text.startswith("<b>") and text.endswith("</b>"):
+                escaped = GLib.markup_escape_text(text[3:-4], -1)
+                text = "<b>%s</b>" % escaped
+                try:
+                    Pango.parse_markup(text, -1, "\x00")
+                except GLib.Error:
+                    markup = False
+            else:
+                markup = False
+        tab.set_label(text)
     tab.set_use_markup(markup)
     tab.show()
     notebook.insert_page(scrolled, tab, index)
@@ -931,10 +1002,12 @@ def _crisp_fit_report_dialog(widget):
         index += 1
     if current_page >= 0:
         notebook.set_current_page(current_page)
-    natural = toplevel.get_preferred_height()[1]
-    width, current = toplevel.get_size()
-    if width > 1 and current > natural:
-        toplevel.resize(width, natural)
+    toplevel.set_resizable(True)
+    if toplevel.get_realized():
+        _crisp_clamp_dialog_to_workarea(toplevel)
+    if not getattr(toplevel, "_crisp_dialog_clamp_queued", False):
+        toplevel._crisp_dialog_clamp_queued = True
+        GLib.idle_add(_crisp_post_map_clamp, toplevel)
     return False
 
 
@@ -953,6 +1026,29 @@ class _CrispScrollQuiet:
             "scroll-event", _crisp_let_wheel_scroll_page
         )
         self.connect("map", self._crisp_guard_dialog)
+        self.connect(
+            "hierarchy-changed", self._crisp_on_hierarchy_changed
+        )
+
+    def _crisp_on_hierarchy_changed(self, *args):
+        """
+        Hooks the show signal of the dialog that holds this widget, so
+        the pages wrap and the dialog clamps before the window maps.
+        """
+        toplevel = self.get_toplevel()
+        if isinstance(toplevel, Gtk.Window) and not getattr(
+            toplevel, "_crisp_show_hooked", False
+        ):
+            toplevel._crisp_show_hooked = True
+            toplevel.connect("show", self._crisp_on_toplevel_show)
+
+    def _crisp_on_toplevel_show(self, toplevel):
+        """
+        Suppresses wheel mutation and fits the report dialog when the
+        window is about to show.
+        """
+        _crisp_suppress_wheel_mutation(toplevel)
+        _crisp_fit_report_dialog(self)
 
     def _crisp_guard_dialog(self, *args):
         """
@@ -1403,8 +1499,8 @@ class CrispWebOptions(NavWebOptions):
         States the option tab of the report. The controls that state no
         setting of this report leave the dialog, the birthday surname
         states its two further styles, the target and CMS names default
-        to the site of this report, and the tab states the Crisp Options
-        of the site.
+        to the site of this report, and the tabs state the appearance,
+        tree and record, and DNA and tag options of the site.
         """
         # The Place Map tab collects its own entries, so that the report
         # states them in a reading order of its own once the base report
@@ -1421,13 +1517,17 @@ class CrispWebOptions(NavWebOptions):
         # The NarrativeWeb-only controls state no setting of this report.
         # The site states its own stylesheet, its own navigation row, and
         # its own citation referents, the trees take their depth from the
-        # Crisp Options tab, and that tab states the disclosure of every
-        # section, so those controls leave the dialog.
+        # Crisp Trees and Records tab, and the tabs state the disclosure of
+        # every section, so those controls leave the dialog.
         _crisp_prune_menu_options(menu, _CRISP_PRUNED_OPTIONS)
 
         self._crisp_register_option_widgets()
         heatmaps_opt = self._crisp_configure_inherited_options(menu)
-        self._crisp_add_crisp_tab_options(menu, _("Crisp Options"))
+        self._crisp_add_appearance_options(menu, _("Crisp Appearance"))
+        self._crisp_add_tree_record_options(
+            menu, _("Crisp Trees and Records")
+        )
+        self._crisp_add_dna_tag_options(menu, _("Crisp DNA and Tags"))
         self._crisp_add_identity_options(menu, _("Site Identity"))
         _crisp_relocate_menu_option(menu, "title", _("Site Identity"))
         self._crisp_add_contact_options(menu, _("Contact"), map_proxy)
@@ -1680,9 +1780,9 @@ class CrispWebOptions(NavWebOptions):
             _(
                 "Select the filter that restricts the people who appear "
                 "on the site. Every built-in choice is built around the "
-                "Filter Person. The tree depth on the Crisp Options tab "
-                "shapes only the text tree on person pages, not the "
-                "people included by the filter."
+                "Filter Person. The tree depth on the Crisp Trees and "
+                "Records tab shapes only the text tree on person pages, "
+                "not the people included by the filter."
             )
         )
         targets = (
@@ -1781,28 +1881,11 @@ class CrispWebOptions(NavWebOptions):
             ),
         )
 
-    def _crisp_add_crisp_tab_options(self, menu, category):
+    def _crisp_add_appearance_options(self, menu, category):
         """
-        States the Crisp Options tab of the dialog: the presentation
+        States the Crisp Appearance tab of the dialog: the presentation
         palette, the portrait settings, the media gallery disclosure,
-        the text trees, the sources, the tags and events, the DNA
-        thresholds, and the search indexing of the site.
-        """
-        self._crisp_add_presentation_options(menu, category)
-
-        # Trees
-        #
-        # The tree inclusion toggles state whether the collapsible text
-        # trees appear on individual pages. The depth and disclosure
-        # options of a tree follow the inclusion of that tree.
-        self._crisp_add_ancestor_options(menu, category)
-        self._crisp_add_descendant_options(menu, category)
-        self._crisp_add_directory_options(menu, category)
-
-    def _crisp_add_presentation_options(self, menu, category):
-        """
-        States the colour theme, the portrait, and the media gallery
-        options of the site.
+        the search indexing, and the handling of external links.
         """
         # Presentation
         #
@@ -1893,6 +1976,32 @@ class CrispWebOptions(NavWebOptions):
             )
         )
         menu.add_option(category, "media_base_path", media_base_path)
+
+        # Search indexing
+        #
+        # The no-index toggle keeps a private site out of search results.
+        no_index = BooleanOption(
+            _("Ask search engines not to index this site"), False
+        )
+        no_index.set_help(
+            _(
+                "State a robots meta tag on every page that asks search "
+                "engines to leave the site out of their results. A public "
+                "site that should be found leaves this unticked."
+            )
+        )
+        menu.add_option(category, "no_index", no_index)
+
+        ext_links_new_tab = BooleanOption(
+            _("Open external links in new tab"), False
+        )
+        ext_links_new_tab.set_help(
+            _(
+                "Open external http:// and https:// links in a new browser "
+                "tab instead of the current tab. Off by default."
+            )
+        )
+        menu.add_option(category, "ext_links_new_tab", ext_links_new_tab)
 
     def _crisp_add_ancestor_options(self, menu, category):
         """
@@ -2048,11 +2157,20 @@ class CrispWebOptions(NavWebOptions):
         inc_descendants.connect("value-changed", sync_descendant_options)
         sync_descendant_options()
 
-    def _crisp_add_directory_options(self, menu, category):
+    def _crisp_add_tree_record_options(self, menu, category):
         """
-        States the source, tag, event, DNA, and search indexing options
-        of the site.
+        States the Crisp Trees and Records tab of the dialog: the text
+        trees of person pages, the sources directory grouping, and the
+        disclosure of source references.
         """
+        # Trees
+        #
+        # The tree inclusion toggles state whether the collapsible text
+        # trees appear on individual pages. The depth and disclosure
+        # options of a tree follow the inclusion of that tree.
+        self._crisp_add_ancestor_options(menu, category)
+        self._crisp_add_descendant_options(menu, category)
+
         # Sources
         #
         # The sources directory groups by tag by default, and its
@@ -2076,6 +2194,11 @@ class CrispWebOptions(NavWebOptions):
         )
         menu.add_option(category, "open_sources", open_sources)
 
+    def _crisp_add_dna_tag_options(self, menu, category):
+        """
+        States the Crisp DNA and Tags tab of the dialog: the tag directory
+        and tag and event lists, and the DNA directory and thresholds.
+        """
         # Tags and events
         #
         # The tag directory and the tag and event lists state which
@@ -2206,32 +2329,6 @@ class CrispWebOptions(NavWebOptions):
             )
         )
         menu.add_option(category, "dna_hide_tags", dna_hide_tags)
-
-        # Search indexing
-        #
-        # The no-index toggle keeps a private site out of search results.
-        no_index = BooleanOption(
-            _("Ask search engines not to index this site"), False
-        )
-        no_index.set_help(
-            _(
-                "State a robots meta tag on every page that asks search "
-                "engines to leave the site out of their results. A public "
-                "site that should be found leaves this unticked."
-            )
-        )
-        menu.add_option(category, "no_index", no_index)
-
-        ext_links_new_tab = BooleanOption(
-            _("Open external links in new tab"), False
-        )
-        ext_links_new_tab.set_help(
-            _(
-                "Open external http:// and https:// links in a new browser "
-                "tab instead of the current tab. Off by default."
-            )
-        )
-        menu.add_option(category, "ext_links_new_tab", ext_links_new_tab)
 
     def _crisp_add_identity_options(self, menu, category):
         """
@@ -3046,16 +3143,19 @@ class CrispWebOptions(NavWebOptions):
 
     def _crisp_promote_tabs(self, menu):
         """
-        Places the Crisp Options, Site Identity, and Contact tabs after
-        the Report Options tab, so the dialog opens on the settings of
-        the report before the further tabs of the base report.
+        Places the Crisp Appearance, Crisp Trees and Records, Crisp DNA
+        and Tags, Site Identity, and Contact tabs after the Report
+        Options tab, so the dialog opens on the settings of the report
+        before the further tabs of the base report.
         """
         categories = menu.get_categories()
         report_label = _("Report Options")
         promoted = [
             name
             for name in (
-                _("Crisp Options"),
+                _("Crisp Appearance"),
+                _("Crisp Trees and Records"),
+                _("Crisp DNA and Tags"),
                 _("Site Identity"),
                 _("Contact"),
             )
