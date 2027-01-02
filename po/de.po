@@ -24,7 +24,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: de\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-18 12:10-0800\n"
+"POT-Creation-Date: 2026-12-29 18:39-0800\n"
 "PO-Revision-Date: 2026-12-19 11:18+0000\n"
 "Last-Translator: Mirko Leonhäuser "
 "<leonhaeuser@users.noreply.hosted.weblate.org>\n"
@@ -1298,6 +1298,7 @@ msgid "Attach a tag on selected places."
 msgstr "Bringt ein Etikett an ausgewählten Orten an."
 
 #: CheckPlaceTitles/checkplacetitles.glade:177
+#: GOQLFilter/goql_completion_popup.py:416
 msgid "column"
 msgstr "Spalte"
 
@@ -1545,7 +1546,7 @@ msgstr "Klicke, um diesen Link zu besuchen"
 msgid ": "
 msgstr ": "
 
-#: ContextView/ContextView.gpr.py:29 ContextView/ContextView.py:502
+#: ContextView/ContextView.gpr.py:29 ContextView/ContextView.py:508
 msgid "Context"
 msgstr "Kontext"
 
@@ -1564,58 +1565,58 @@ msgstr ""
 "beliebiges Feld, um das Diagramm auf diese Person zu zentrieren; der "
 "fettgedruckte Name markiert den Weg zurück zur Ausgangsperson."
 
-#: ContextView/ContextView.py:572
+#: ContextView/ContextView.py:578
 msgid "Show the previous family"
 msgstr "Die vorherige Familie anzeigen"
 
-#: ContextView/ContextView.py:575
+#: ContextView/ContextView.py:581
 msgid "Show the next family"
 msgstr "Die nächste Familie anzeigen"
 
-#: ContextView/ContextView.py:899
+#: ContextView/ContextView.py:905
 msgid "No person is active."
 msgstr "Es ist keine Person aktiv."
 
-#: ContextView/ContextView.py:915
+#: ContextView/ContextView.py:921
 #, python-format
 msgid "Family %(current)d of %(total)d"
 msgstr "Familie %(current)d von %(total)d"
 
-#: ContextView/ContextView.py:922
+#: ContextView/ContextView.py:928
 #, python-format
 msgid "family %d lies toward the home person"
 msgstr "Familie %d liegt in Richtung der Hauptperson"
 
-#: ContextView/ContextView.py:980
+#: ContextView/ContextView.py:986
 msgid "<b>Bold</b> marks the way to the home person"
 msgstr "<b>Fettdruck</b> weist den Weg zur Hauptperson"
 
-#: ContextView/ContextView.py:1389 ContextView/ContextView.py:1599
+#: ContextView/ContextView.py:1395 ContextView/ContextView.py:1605
 #: LifeLineChartView/lifelinechart.py:2622
 msgid "Show siblings"
 msgstr "Geschwister zeigen"
 
-#: ContextView/ContextView.py:1402
+#: ContextView/ContextView.py:1408
 msgid "About Context View"
 msgstr "Über Kontextansicht"
 
-#: ContextView/ContextView.py:1592
+#: ContextView/ContextView.py:1598
 msgid "Show tag colour"
 msgstr "Etikettenfarbe anzeigen"
 
-#: ContextView/ContextView.py:1613
+#: ContextView/ContextView.py:1619
 msgid "Details in each box"
 msgstr "Details in jedem Kasten"
 
-#: ContextView/ContextView.py:1617
+#: ContextView/ContextView.py:1623
 msgid "Name only"
 msgstr "Nur Name"
 
-#: ContextView/ContextView.py:1618
+#: ContextView/ContextView.py:1624
 msgid "Name and dates"
 msgstr "Name und Daten"
 
-#: ContextView/ContextView.py:1619
+#: ContextView/ContextView.py:1625
 msgid "Name, dates and places"
 msgstr "Name, Daten und Orte"
 
@@ -2275,8 +2276,8 @@ msgstr "Quellen?"
 msgid "Surname, Given"
 msgstr "Nachname, Vorname"
 
-#: DataEntryGramplet/DataEntryGramplet.py:89 GrampyScript/GrampyScript.py:155
-#: GrampyScript/GrampyScript.py:175 GrampyScript/GrampyScript.py:337
+#: DataEntryGramplet/DataEntryGramplet.py:89 GrampyScript/GrampyScript.py:157
+#: GrampyScript/GrampyScript.py:177 GrampyScript/GrampyScript.py:342
 #: NoteGramplet/NoteGramplet.py:111 PDFForms/generatepdfform.py:258
 #: RelID/relation_tab.py:363
 msgid "Save"
@@ -2485,7 +2486,7 @@ msgstr "Berechnen"
 
 #: DateCalculator/DateCalculator.py:107
 #: EditExifMetadata/editexifmetadata.py:219
-#: GrampsWebApiDb/mintapikeytool.py:176 GrampsWebSync/grampswebsync.py:1114
+#: GrampsWebApiDb/mintapikeytool.py:176 GrampsWebSync/grampswebsync.py:1204
 #: GraphView/graphview.py:3866
 msgid "Copy"
 msgstr "Kopieren"
@@ -4067,7 +4068,7 @@ msgstr ""
 
 #: DescendantsLines/DescendantsLines.py:1710
 #: EventDescriptionEditor/EventDescriptionEditor.py:142
-#: ImportMerge/importmerge.glade:407 ImportMerge/importmerge.py:912
+#: ImportMerge/importmerge.glade:407 ImportMerge/importmerge.py:917
 msgid "Replace"
 msgstr "Ersetzen"
 
@@ -5206,7 +5207,7 @@ msgstr "Ob die Gramps ID versteckt werden soll"
 msgid "List"
 msgstr "Liste"
 
-#: DynamicWeb/dynamicweb.py:4997 GrampyScript/GrampyScript.py:443
+#: DynamicWeb/dynamicweb.py:4997 GrampyScript/GrampyScript.py:448
 msgid "Table"
 msgstr "Tabelle"
 
@@ -10592,6 +10593,7 @@ msgid "District Electoral Division"
 msgstr "Wahlkreisbezirk"
 
 #: Form/form_gb.xml.h:576 Form/form_gb.xml.h:599 Form/form_ie.xml.h:10
+#: IrishTownlands/IrishTownlands.py:78
 msgid "Townland"
 msgstr "Gemeindegebiet"
 
@@ -10626,7 +10628,7 @@ msgstr ""
 msgid "Poor Law Union"
 msgstr "Armenfürsorgeverband"
 
-#: Form/form_gb.xml.h:597
+#: Form/form_gb.xml.h:597 IrishTownlands/IrishTownlands.py:81
 msgid "Barony"
 msgstr "Herrschaft"
 
@@ -16317,6 +16319,52 @@ msgstr "Gib zunächst einen Ausdruck ein"
 msgid "Created by the GOQL Filter gramplet on {today}"
 msgstr "Erstellt vom GOQL-Filter-Gramplet am {today}"
 
+#: GOQLFilter/goql_completion_popup.py:408
+#, fuzzy
+#| msgid "Open list"
+msgid "list"
+msgstr "Open list"
+
+#: GOQLFilter/goql_completion_popup.py:408
+#, fuzzy
+#| msgid "Context"
+msgid "text"
+msgstr "Kontext"
+
+#: GOQLFilter/goql_completion_popup.py:410
+msgid "first item"
+msgstr ""
+
+#: GOQLFilter/goql_completion_popup.py:417
+msgid "keyword"
+msgstr ""
+
+#: GOQLFilter/goql_completion_popup.py:418
+#, fuzzy
+#| msgid "Section"
+msgid "function"
+msgstr "Abschnitt"
+
+#: GOQLFilter/goql_completion_popup.py:419
+#, fuzzy
+#| msgid "Enumerator"
+msgid "operator"
+msgstr "Erheber"
+
+#: GOQLFilter/goql_completion_popup.py:420
+msgid "constants"
+msgstr ""
+
+#: GOQLFilter/goql_completion_popup.py:421
+msgid "value"
+msgstr ""
+
+#: GOQLFilter/goql_completion_popup.py:422
+#, fuzzy
+#| msgid "*Available"
+msgid "variable"
+msgstr "*Verfügbar"
+
 #: GOQLFilter/whereexprrule.gpr.py:30 GOQLFilter/whereexprrule.py:261
 msgid "People matching the <GOQL expression>"
 msgstr "Personen, die dem <GOQL-Ausdruck> entsprechen"
@@ -17232,8 +17280,8 @@ msgstr ""
 "Der Stammbaum „%s“ wurde erstellt. Öffne ihn unter „Stammbäume“ -> "
 "„Stammbäume verwalten“, um die Synchronisierung zu starten."
 
-#: GrampsWebSync/grampswebsync.gpr.py:29 GrampsWebSync/grampswebsync.py:230
-#: GrampsWebSync/grampswebsync.py:295
+#: GrampsWebSync/grampswebsync.gpr.py:29 GrampsWebSync/grampswebsync.py:246
+#: GrampsWebSync/grampswebsync.py:311
 msgid "Gramps Web Sync"
 msgstr "Gramps-Web-Synchronisierung"
 
@@ -17241,19 +17289,15 @@ msgstr "Gramps-Web-Synchronisierung"
 msgid "Synchronizes a local database with a Gramps Web instance."
 msgstr "Synchronisiert eine lokale Datenbank mit einer Gramps-Webinstanz."
 
-#: GrampsWebSync/grampswebsync.py:275
+#: GrampsWebSync/grampswebsync.py:291
 msgid "_Try again"
 msgstr "_Versuche es noch einmal"
 
-#: GrampsWebSync/grampswebsync.py:276
+#: GrampsWebSync/grampswebsync.py:292
 msgid "C_onnect"
 msgstr "Ver_binden"
 
-#: GrampsWebSync/grampswebsync.py:371
-msgid "Forget this server?"
-msgstr "Diesen Server vergessen?"
-
-#: GrampsWebSync/grampswebsync.py:373
+#: GrampsWebSync/grampswebsync.py:392
 msgid ""
 "The address, user name and password stored for this server will be removed, "
 "along with the record of when this family tree last synchronized with it. "
@@ -17264,11 +17308,34 @@ msgstr ""
 "Stammbaum zuletzt mit dem Server synchronisiert wurde. Bei der nächsten "
 "Synchronisierung werden die beiden Stammbäume von Grund auf neu verglichen."
 
-#: GrampsWebSync/grampswebsync.py:378
+#: GrampsWebSync/grampswebsync.py:400
+#, fuzzy
+#| msgid ""
+#| "The address, user name and password stored for this server will be "
+#| "removed, along with the record of when this family tree last synchronized "
+#| "with it. The next synchronization will compare the two trees from scratch."
+msgid ""
+"The address and user name stored for this server will be removed, along with "
+"the record of when this family tree last synchronized with it. The next "
+"synchronization will compare the two trees from scratch.\n"
+"\n"
+"This computer stays signed in to Gramps Web until you remove it there, under "
+"Settings, Access tokens, Desktop sync."
+msgstr ""
+"Die für diesen Server gespeicherte Adresse, der Benutzername und das "
+"Passwort werden gelöscht, ebenso wie der Eintrag darüber, wann dieser "
+"Stammbaum zuletzt mit dem Server synchronisiert wurde. Bei der nächsten "
+"Synchronisierung werden die beiden Stammbäume von Grund auf neu verglichen."
+
+#: GrampsWebSync/grampswebsync.py:408
+msgid "Forget this server?"
+msgstr "Diesen Server vergessen?"
+
+#: GrampsWebSync/grampswebsync.py:410
 msgid "Forget"
 msgstr "Vergessen"
 
-#: GrampsWebSync/grampswebsync.py:508
+#: GrampsWebSync/grampswebsync.py:572
 msgid ""
 "These credentials were last used with a different family tree. Check the "
 "server before continuing."
@@ -17276,39 +17343,41 @@ msgstr ""
 "Diese Anmeldedaten wurden zuletzt für einen anderen Stammbaum verwendet. "
 "Überprüfe den Server, bevor du fortfährst."
 
-#: GrampsWebSync/grampswebsync.py:585
+#: GrampsWebSync/grampswebsync.py:653
 msgid "Change server…"
 msgstr "Server wechseln…"
 
-#: GrampsWebSync/grampswebsync.py:620
+#: GrampsWebSync/grampswebsync.py:694
 msgid "Server URL:"
 msgstr "Server-URL:"
 
-#: GrampsWebSync/grampswebsync.py:622 PhpGedView/phpgedview.glade:170
+#: GrampsWebSync/grampswebsync.py:696 PhpGedView/phpgedview.glade:170
 msgid "Username:"
 msgstr "Benutzername:"
 
-#: GrampsWebSync/grampswebsync.py:623 PhpGedView/phpgedview.glade:182
+#: GrampsWebSync/grampswebsync.py:697 PhpGedView/phpgedview.glade:182
 msgid "Password:"
 msgstr "Kennwort:"
 
-#: GrampsWebSync/grampswebsync.py:627
-msgid "Remember password"
-msgstr "Passwort speichern"
+#: GrampsWebSync/grampswebsync.py:701
+#, fuzzy
+#| msgid "Signed"
+msgid "Stay signed in"
+msgstr "Unterzeichnet"
 
-#: GrampsWebSync/grampswebsync.py:639
+#: GrampsWebSync/grampswebsync.py:715
 msgid "Forget this server"
 msgstr "Diesen Server vergessen"
 
-#: GrampsWebSync/grampswebsync.py:670
+#: GrampsWebSync/grampswebsync.py:746
 msgid "About this tool"
 msgstr "Über dieses Werkzeug"
 
-#: GrampsWebSync/grampswebsync.py:674
+#: GrampsWebSync/grampswebsync.py:750
 msgid "Open the online manual"
 msgstr "Das Online-Handbuch öffnen"
 
-#: GrampsWebSync/grampswebsync.py:687
+#: GrampsWebSync/grampswebsync.py:763
 msgid ""
 "This tool allows to synchronize the currently opened family tree with a "
 "remote family tree served by Gramps Web.\n"
@@ -17340,38 +17409,45 @@ msgstr ""
 "manueller Änderungen zusammenführen möchtest, verwende das Import- und "
 "Zusammenführungs-Werkzeug."
 
-#: GrampsWebSync/grampswebsync.py:758 HistContext/HistContext.py:360
+#: GrampsWebSync/grampswebsync.py:822
+#, fuzzy
+#| msgid "Will change on this computer (%s object)"
+#| msgid_plural "Will change on this computer (%s objects)"
+msgid "Saved on this computer"
+msgstr "Wird auf diesem Computer geändert (%s Objekt)"
+
+#: GrampsWebSync/grampswebsync.py:842 HistContext/HistContext.py:360
 #: HistContext/HistContext.py:451 HistContext/HistContext.py:549
 msgid "Error:"
 msgstr "Fehler:"
 
-#: GrampsWebSync/grampswebsync.py:785 GrampsWebSync/grampswebsync.py:1065
+#: GrampsWebSync/grampswebsync.py:869 GrampsWebSync/grampswebsync.py:1155
 msgid "Warning:"
 msgstr "Warnung:"
 
-#: GrampsWebSync/grampswebsync.py:947
+#: GrampsWebSync/grampswebsync.py:1037
 msgid "Sync mode:"
 msgstr "Synchronisierungsmodus:"
 
-#: GrampsWebSync/grampswebsync.py:1129
+#: GrampsWebSync/grampswebsync.py:1219
 msgid "Synchronization complete"
 msgstr "Synchronisierung abgeschlossen"
 
-#: GrampsWebSync/grampswebsync.py:1136
+#: GrampsWebSync/grampswebsync.py:1226
 msgid "Synchronization failed"
 msgstr "Die Synchronisierung ist fehlgeschlagen"
 
-#: GrampsWebSync/presentation.py:128
+#: GrampsWebSync/presentation.py:131
 #, python-format
 msgid "Gramps Web Sync %(addon)s, Web API %(api)s"
 msgstr "Gramps Web Sync %(addon)s, Web API %(api)s"
 
-#: GrampsWebSync/presentation.py:132
+#: GrampsWebSync/presentation.py:135
 #, python-format
 msgid "Gramps Web Sync %s"
 msgstr "Gramps Web Sync %s"
 
-#: GrampsWebSync/presentation.py:164
+#: GrampsWebSync/presentation.py:167
 msgid ""
 "This URL uses http, so your password will be sent in clear text. Use only "
 "for local testing."
@@ -17379,7 +17455,19 @@ msgstr ""
 "Diese URL verwendet HTTP, daher wird dein Passwort im Klartext übertragen. "
 "Verwende sie nur für lokale Testzwecke."
 
-#: GrampsWebSync/presentation.py:182
+#: GrampsWebSync/presentation.py:185
+msgid ""
+"Couldn't keep you signed in: too many devices. Remove one in Gramps Web "
+"under Settings, Access tokens, Desktop sync."
+msgstr ""
+
+#: GrampsWebSync/presentation.py:189
+msgid ""
+"Couldn't keep you signed in on this computer, so the password will be asked "
+"for next time. Details are in the log."
+msgstr ""
+
+#: GrampsWebSync/presentation.py:202
 #, python-format
 msgid ""
 "The system keyring could not be used. Snap confinement blocks access until "
@@ -17388,7 +17476,7 @@ msgstr ""
 "Der System-Schlüsselbund konnte nicht verwendet werden. Die Snap-"
 "Einschränkung blockiert den Zugriff, bis du folgenden Befehl ausführst: %s"
 
-#: GrampsWebSync/presentation.py:186
+#: GrampsWebSync/presentation.py:206
 msgid ""
 "The system keyring could not be used. You will need to enter your password "
 "each time."
@@ -17396,60 +17484,73 @@ msgstr ""
 "Der System-Schlüsselbund konnte nicht verwendet werden. Du musst dein "
 "Passwort jedes Mal eingeben."
 
-#: GrampsWebSync/presentation.py:203
+#: GrampsWebSync/presentation.py:225
+msgid ""
+"The saved sign-in for this server is no longer valid, for example because it "
+"was revoked in Gramps Web. Please enter your password."
+msgstr ""
+
+#: GrampsWebSync/presentation.py:230
+#, fuzzy
+#| msgid "Access forbidden. Please check username and password."
+msgid "Access forbidden. The account may be disabled."
+msgstr ""
+"Zugriff verboten. Bitte prüfe mal deinen Benutzernamen und dein Kennwort."
+
+#: GrampsWebSync/presentation.py:233
 msgid "Authentication failed. Please check your username and password."
 msgstr ""
 "Die Authentifizierung ist fehlgeschlagen. Bitte überprüfe deinen "
 "Benutzernamen und dein Kennwort."
 
-#: GrampsWebSync/presentation.py:206
+#: GrampsWebSync/presentation.py:236
 msgid "Access forbidden. Please check username and password."
 msgstr ""
 "Zugriff verboten. Bitte prüfe mal deinen Benutzernamen und dein Kennwort."
 
-#: GrampsWebSync/presentation.py:208
+#: GrampsWebSync/presentation.py:238
 msgid "GrampsWeb service not found. Please check the URL."
 msgstr "GrampsWeb-Dienst nicht gefunden. Bitte überprüfe die URL."
 
-#: GrampsWebSync/presentation.py:210
+#: GrampsWebSync/presentation.py:240
 msgid "Too many requests, please try again in a few seconds."
 msgstr "Zu viele Anfragen, bitte versuche es in wenigen Sekunden erneut."
 
-#: GrampsWebSync/presentation.py:212
+#: GrampsWebSync/presentation.py:242
 msgid "GrampsWeb tree is disabled."
 msgstr "Der GrampsWeb-Baum ist deaktiviert."
 
-#: GrampsWebSync/presentation.py:214
+#: GrampsWebSync/presentation.py:244
 msgid "Connection failed. Please check the URL and your internet connection."
 msgstr ""
 "Verbindung fehlgeschlagen. Bitte überprüfe die URL und deine "
 "Internetverbindung."
 
-#: GrampsWebSync/presentation.py:217
+#: GrampsWebSync/presentation.py:247
 msgid "Invalid server response. Please check the URL."
 msgstr "Ungültige Serverantwort. Bitte überprüfe die URL."
 
-#: GrampsWebSync/presentation.py:220
+#: GrampsWebSync/presentation.py:250
 msgid "Your user does not have sufficient server permissions to use sync."
 msgstr ""
 "Dein Benutzer hat nicht die nötigen Server-Rechte, um die Synchronisierung "
 "zu nutzen."
 
-#: GrampsWebSync/presentation.py:222
+#: GrampsWebSync/presentation.py:252
 msgid "Failed importing downloaded XML file."
 msgstr "Das Importieren der heruntergeladenen XML-Datei ist fehlgeschlagen."
 
-#: GrampsWebSync/presentation.py:224
+#: GrampsWebSync/presentation.py:254
 msgid "Unable to synchronize changes to server: objects have been modified."
 msgstr ""
 "Änderungen können nicht mit dem Server synchronisiert werden: Objekte wurden "
 "geändert."
 
-#: GrampsWebSync/presentation.py:226
+#: GrampsWebSync/presentation.py:256
 msgid "Unexpected error while applying changes."
 msgstr "Unerwarteter Fehler beim Anwenden der Änderungen."
 
-#: GrampsWebSync/presentation.py:228
+#: GrampsWebSync/presentation.py:258
 msgid ""
 "The family tree was modified while the changes were being reviewed. Nothing "
 "has been applied. Please compare again."
@@ -17457,7 +17558,7 @@ msgstr ""
 "Der Stammbaum wurde während der Überprüfung der Änderungen modifiziert. Es "
 "wurden noch keine Änderungen übernommen. Bitte vergleiche die Daten erneut."
 
-#: GrampsWebSync/presentation.py:235
+#: GrampsWebSync/presentation.py:265
 #, python-format
 msgid ""
 "This server runs Gramps Web API %(found)s, but synchronization needs "
@@ -17467,7 +17568,7 @@ msgstr ""
 "Synchronisierung ist jedoch %(needed)s oder eine neuere Version "
 "erforderlich. Bitte aktualisiere den Server."
 
-#: GrampsWebSync/presentation.py:239
+#: GrampsWebSync/presentation.py:269
 #, python-format
 msgid ""
 "This server did not report a Gramps Web API version, so it is too old to "
@@ -17477,7 +17578,7 @@ msgstr ""
 "alt, um eine Synchronisierung durchzuführen. Es wird Version %s oder eine "
 "neuere Version benötigt."
 
-#: GrampsWebSync/presentation.py:244
+#: GrampsWebSync/presentation.py:274
 #, python-format
 msgid ""
 "This server runs Gramps Web API %(found)s. This version of Gramps works with "
@@ -17489,7 +17590,7 @@ msgstr ""
 "Synchronisierung mit diesem Server eine neuere Version von Gramps "
 "erforderlich."
 
-#: GrampsWebSync/presentation.py:250
+#: GrampsWebSync/presentation.py:280
 msgid ""
 "This server is not configured to use a background task queue. "
 "Synchronization needs one: without it, applying changes times out before the "
@@ -17501,78 +17602,84 @@ msgstr ""
 "Übernehmen der Änderungen ab, bevor der Server den Vorgang abgeschlossen "
 "hat. Bitte aktiviere diese Funktion auf dem Server."
 
-#: GrampsWebSync/presentation.py:256
+#: GrampsWebSync/presentation.py:286
 #, python-format
 msgid "The server could not apply the changes: %s"
 msgstr "Der Server konnte die Änderungen nicht übernehmen: %s"
 
-#: GrampsWebSync/presentation.py:258
+#: GrampsWebSync/presentation.py:288
+#, fuzzy, python-format
+#| msgid "The server could not apply the changes: %s"
+msgid "The server could not export the family tree: %s"
+msgstr "Der Server konnte die Änderungen nicht übernehmen: %s"
+
+#: GrampsWebSync/presentation.py:290
 #, python-format
 msgid "Server error %s. Please check your connection."
 msgstr "Serverfehler %s. Bitte überprüfe deine Verbindung."
 
-#: GrampsWebSync/presentation.py:260 GrampsWebSync/presentation.py:261
+#: GrampsWebSync/presentation.py:292 GrampsWebSync/presentation.py:293
 #, python-format
 msgid "Unexpected error: %s"
 msgstr "Unerwarteter Fehler: %s"
 
-#: GrampsWebSync/presentation.py:267
+#: GrampsWebSync/presentation.py:299
 msgid "Signing in…"
 msgstr "Anmeldung…"
 
-#: GrampsWebSync/presentation.py:268
+#: GrampsWebSync/presentation.py:300
 msgid "Downloading the remote family tree…"
 msgstr "Der entfernte Stammbaum wird heruntergeladen…"
 
-#: GrampsWebSync/presentation.py:269
+#: GrampsWebSync/presentation.py:301
 msgid "Comparing the two family trees…"
 msgstr "Vergleich der beiden Stammbäume…"
 
-#: GrampsWebSync/presentation.py:270
+#: GrampsWebSync/presentation.py:302
 msgid "Checking which media files are missing…"
 msgstr "Prüfung, welche Mediendateien fehlen…"
 
-#: GrampsWebSync/presentation.py:271
+#: GrampsWebSync/presentation.py:303
 msgid "Applied the changes to this computer."
 msgstr "Die Änderungen wurden auf diesem Computer übernommen."
 
-#: GrampsWebSync/presentation.py:272
+#: GrampsWebSync/presentation.py:304
 msgid "Sending the changes to the server…"
 msgstr "Die Änderungen werden an den Server gesendet…"
 
-#: GrampsWebSync/presentation.py:284
+#: GrampsWebSync/presentation.py:316
 msgid "Downloading media files…"
 msgstr "Mediendateien werden heruntergeladen…"
 
-#: GrampsWebSync/presentation.py:285
+#: GrampsWebSync/presentation.py:317
 msgid "Uploading media files…"
 msgstr "Mediendateien werden hochgeladen…"
 
-#: GrampsWebSync/presentation.py:293
+#: GrampsWebSync/presentation.py:325
 msgid "Connect"
 msgstr "Verbinden"
 
-#: GrampsWebSync/presentation.py:295
+#: GrampsWebSync/presentation.py:327
 msgid "Apply changes"
 msgstr "Änderungen übernehmen"
 
-#: GrampsWebSync/presentation.py:296
+#: GrampsWebSync/presentation.py:328
 msgid "Transfer media files"
 msgstr "Mediendateien übertragen"
 
-#: GrampsWebSync/presentation.py:304
+#: GrampsWebSync/presentation.py:336
 msgid "Bidirectional synchronization"
 msgstr "Bidirektionale Synchronisation"
 
-#: GrampsWebSync/presentation.py:305
+#: GrampsWebSync/presentation.py:337
 msgid "Reset the server to match this computer"
 msgstr "Den Server so zurücksetzen, dass er mit diesem Computer übereinstimmt"
 
-#: GrampsWebSync/presentation.py:306
+#: GrampsWebSync/presentation.py:338
 msgid "Reset this computer to match the server"
 msgstr "Diesen Computer so zurücksetzen, dass er mit dem Server übereinstimmt"
 
-#: GrampsWebSync/presentation.py:319
+#: GrampsWebSync/presentation.py:351
 msgid ""
 "Changes from both sides are combined. Objects edited in both places are "
 "merged."
@@ -17580,7 +17687,7 @@ msgstr ""
 "Änderungen von beiden Seiten werden zusammengeführt. Objekte, die an beiden "
 "Orten bearbeitet wurden, werden zusammengeführt."
 
-#: GrampsWebSync/presentation.py:323
+#: GrampsWebSync/presentation.py:355
 msgid ""
 "The server is made to match this computer. Anything changed only on the "
 "server is discarded."
@@ -17588,7 +17695,7 @@ msgstr ""
 "Der Server ist auf diesen Computer abgestimmt. Alle Änderungen, die "
 "ausschließlich auf dem Server vorgenommen wurden, werden verworfen."
 
-#: GrampsWebSync/presentation.py:327
+#: GrampsWebSync/presentation.py:359
 msgid ""
 "This computer is made to match the server. Anything changed only here is "
 "discarded."
@@ -17596,75 +17703,75 @@ msgstr ""
 "Dieser Computer ist auf den Server abgestimmt. Alle Änderungen, die "
 "ausschließlich hier vorgenommen wurden, werden verworfen."
 
-#: GrampsWebSync/presentation.py:574
+#: GrampsWebSync/presentation.py:606
 #, python-format
 msgid "Will change on this computer (%s object)"
 msgid_plural "Will change on this computer (%s objects)"
 msgstr[0] "Wird auf diesem Computer geändert (%s Objekt)"
 msgstr[1] "Wird auf diesem Computer geändert (%s Objekte)"
 
-#: GrampsWebSync/presentation.py:582
+#: GrampsWebSync/presentation.py:614
 #, python-format
 msgid "Will change on the server (%s object)"
 msgid_plural "Will change on the server (%s objects)"
 msgstr[0] "Wird auf dem Server geändert (%s Objekt)"
 msgstr[1] "Wird auf dem Server geändert (%s Objekte)"
 
-#: GrampsWebSync/presentation.py:593
+#: GrampsWebSync/presentation.py:625
 #, python-format
 msgid "Add %s object"
 msgid_plural "Add %s objects"
 msgstr[0] "%s Objekt hinzufügen"
 msgstr[1] "%s Objekte hinzufügen"
 
-#: GrampsWebSync/presentation.py:594
+#: GrampsWebSync/presentation.py:626
 #, python-format
 msgid "Update %s object"
 msgid_plural "Update %s objects"
 msgstr[0] "%s Objekt aktualisieren"
 msgstr[1] "%s Objekte aktualisieren"
 
-#: GrampsWebSync/presentation.py:595
+#: GrampsWebSync/presentation.py:627
 #, python-format
 msgid "Merge %s object"
 msgid_plural "Merge %s objects"
 msgstr[0] "%s Objekt zusammenführen"
 msgstr[1] "%s Objekte zusammenführen"
 
-#: GrampsWebSync/presentation.py:596
+#: GrampsWebSync/presentation.py:628
 #, python-format
 msgid "Delete %s object"
 msgid_plural "Delete %s objects"
 msgstr[0] "%s Objekt löschen"
 msgstr[1] "%s Objekte löschen"
 
-#: GrampsWebSync/presentation.py:615
+#: GrampsWebSync/presentation.py:647
 #, python-format
 msgid "%s object will be deleted on this computer."
 msgid_plural "%s objects will be deleted on this computer."
 msgstr[0] "%s Objekt wird auf diesem Computer gelöscht."
 msgstr[1] "%s Objekte werden auf diesem Computer gelöscht."
 
-#: GrampsWebSync/presentation.py:624
+#: GrampsWebSync/presentation.py:656
 #, python-format
 msgid "%s object will be deleted on the server."
 msgid_plural "%s objects will be deleted on the server."
 msgstr[0] "%s Objekt wird auf dem Server gelöscht."
 msgstr[1] "%s Objekte werden auf dem Server gelöscht."
 
-#: GrampsWebSync/presentation.py:636
+#: GrampsWebSync/presentation.py:668
 #, python-format
 msgid "%(down)s to download, %(up)s to upload"
 msgstr "%(down)s zum Herunterladen, %(up)s zum Hochladen"
 
-#: GrampsWebSync/presentation.py:642
+#: GrampsWebSync/presentation.py:674
 #, python-format
 msgid "Also transfer %(total)s media file (%(counts)s)"
 msgid_plural "Also transfer %(total)s media files (%(counts)s)"
 msgstr[0] "Außerdem %(total)s Mediendatei (%(counts)s) übertragen"
 msgstr[1] "Außerdem %(total)s Mediendateien (%(counts)s) übertragen"
 
-#: GrampsWebSync/presentation.py:658
+#: GrampsWebSync/presentation.py:690
 #, python-format
 msgid "%s media file is missing on both sides and cannot be transferred."
 msgid_plural ""
@@ -17675,93 +17782,93 @@ msgstr[0] ""
 msgstr[1] ""
 "%s Mediendateien fehlen auf beiden Seiten und können nicht übertragen werden."
 
-#: GrampsWebSync/presentation.py:681
+#: GrampsWebSync/presentation.py:713
 #, python-format
 msgid "Applied %s change."
 msgid_plural "Applied %s changes."
 msgstr[0] "%s Änderung wurde übernommen."
 msgstr[1] "%s Änderungen wurden übernommen."
 
-#: GrampsWebSync/presentation.py:684
+#: GrampsWebSync/presentation.py:716
 msgid "Both trees are already in sync."
 msgstr "Beide Bäume sind bereits synchronisiert."
 
-#: GrampsWebSync/presentation.py:689
+#: GrampsWebSync/presentation.py:721
 msgid "Media files are in sync."
 msgstr "Die Mediendateien sind synchronisiert."
 
-#: GrampsWebSync/presentation.py:708
+#: GrampsWebSync/presentation.py:740
 #, python-format
 msgid "Successfully downloaded %s media file."
 msgid_plural "Successfully downloaded %s media files."
 msgstr[0] "%s Mediendatei wurde erfolgreich heruntergeladen."
 msgstr[1] "%s Mediendateien wurden erfolgreich heruntergeladen."
 
-#: GrampsWebSync/presentation.py:717
+#: GrampsWebSync/presentation.py:749
 #, python-format
 msgid "Encountered %s error during download."
 msgid_plural "Encountered %s errors during download."
 msgstr[0] "Beim Herunterladen ist %s Fehler aufgetreten."
 msgstr[1] "Beim Herunterladen sind %s Fehler aufgetreten."
 
-#: GrampsWebSync/presentation.py:727
+#: GrampsWebSync/presentation.py:759
 #, python-format
 msgid "Successfully uploaded %s media file."
 msgid_plural "Successfully uploaded %s media files."
 msgstr[0] "%s Mediendatei wurde erfolgreich hochgeladen."
 msgstr[1] "%s Mediendateien wurden erfolgreich hochgeladen."
 
-#: GrampsWebSync/presentation.py:736
+#: GrampsWebSync/presentation.py:768
 #, python-format
 msgid "Encountered %s error during upload."
 msgid_plural "Encountered %s errors during upload."
 msgstr[0] "Beim Hochladen ist %s Fehler aufgetreten."
 msgstr[1] "Beim Hochladen sind %s Fehler aufgetreten."
 
-#: GrampsWebSync/presentation.py:768
+#: GrampsWebSync/presentation.py:800
 msgid "No server configured"
 msgstr "Kein Server konfiguriert"
 
-#: GrampsWebSync/presentation.py:769
+#: GrampsWebSync/presentation.py:801
 #, python-format
 msgid "%(user)s on %(server)s"
 msgstr "%(user)s auf %(server)s"
 
-#: GrampsWebSync/presentation.py:774
+#: GrampsWebSync/presentation.py:806
 #, python-format
 msgid "%(where)s — %(synced)s"
 msgstr "%(where)s — %(synced)s"
 
-#: GrampsWebSync/presentation.py:788
+#: GrampsWebSync/presentation.py:820
 msgid "Never synced"
 msgstr "Noch nie synchronisiert"
 
-#: GrampsWebSync/presentation.py:792
+#: GrampsWebSync/presentation.py:824
 msgid "Last synced just now"
 msgstr "Zuletzt synchronisiert: gerade eben"
 
-#: GrampsWebSync/presentation.py:795
+#: GrampsWebSync/presentation.py:827
 #, python-format
 msgid "Last synced %s minute ago"
 msgid_plural "Last synced %s minutes ago"
 msgstr[0] "Zuletzt synchronisiert vor %s Minute"
 msgstr[1] "Zuletzt synchronisiert vor %s Minuten"
 
-#: GrampsWebSync/presentation.py:801
+#: GrampsWebSync/presentation.py:833
 #, python-format
 msgid "Last synced %s hour ago"
 msgid_plural "Last synced %s hours ago"
 msgstr[0] "Zuletzt synchronisiert vor %s Stunde"
 msgstr[1] "Zuletzt synchronisiert vor %s Stunden"
 
-#: GrampsWebSync/presentation.py:806
+#: GrampsWebSync/presentation.py:838
 #, python-format
 msgid "Last synced %s day ago"
 msgid_plural "Last synced %s days ago"
 msgstr[0] "Zuletzt synchronisiert vor %s Tag"
 msgstr[1] "Zuletzt synchronisiert vor %s Tagen"
 
-#: GrampsWebSync/presentation.py:807
+#: GrampsWebSync/presentation.py:839
 #, python-format
 msgid "Last synced on %s"
 msgstr "Zuletzt synchronisiert am %s"
@@ -17774,55 +17881,55 @@ msgstr "Gram.py-Skript"
 msgid "Run a special Gramps Python script"
 msgstr "Ein spezielles Gramps-Python-Skript ausführen"
 
-#: GrampyScript/GrampyScript.py:88
+#: GrampyScript/GrampyScript.py:90
 msgid "Load query from a .script file"
 msgstr "Abfrage aus einer .script-Datei laden"
 
-#: GrampyScript/GrampyScript.py:149
+#: GrampyScript/GrampyScript.py:151
 msgid "Save query to a .script file"
 msgstr "Abfrage in einer .script-Datei speichern"
 
-#: GrampyScript/GrampyScript.py:169
+#: GrampyScript/GrampyScript.py:171
 msgid "Download results as a CSV file"
 msgstr "Ergebnisse als CSV-Datei herunterladen"
 
-#: GrampyScript/GrampyScript.py:336
+#: GrampyScript/GrampyScript.py:341
 msgid "Open..."
 msgstr "Öffnen..."
 
-#: GrampyScript/GrampyScript.py:338
+#: GrampyScript/GrampyScript.py:343
 msgid "Save as..."
 msgstr "Speichern unter..."
 
-#: GrampyScript/GrampyScript.py:356
+#: GrampyScript/GrampyScript.py:361
 msgid "Save as CSV"
 msgstr "Als CSV speichern"
 
-#: GrampyScript/GrampyScript.py:357
+#: GrampyScript/GrampyScript.py:362
 msgid "Copy to clipboard"
 msgstr "In die Zwischenablage kopieren"
 
-#: GrampyScript/GrampyScript.py:424
+#: GrampyScript/GrampyScript.py:429
 msgid "Execute <Alt+Enter>"
 msgstr "Ausführen <Alt+Enter>"
 
-#: GrampyScript/GrampyScript.py:426
+#: GrampyScript/GrampyScript.py:431
 msgid "Execute the script"
 msgstr "Das Skript ausführen"
 
-#: GrampyScript/GrampyScript.py:456
+#: GrampyScript/GrampyScript.py:461
 msgid "Chart"
 msgstr "Diagramm"
 
-#: GrampyScript/GrampyScript.py:480 GrampyScript/GrampyScript.py:551
+#: GrampyScript/GrampyScript.py:485 GrampyScript/GrampyScript.py:556
 msgid "Ready... (Tab for completions)"
 msgstr "Fertig... (Tab für Vervollständigungen)"
 
-#: GrampyScript/GrampyScript.py:505
+#: GrampyScript/GrampyScript.py:510
 msgid "Untitled"
 msgstr "Unbetitelt"
 
-#: GrampyScript/GrampyScript.py:534
+#: GrampyScript/GrampyScript.py:539
 msgid ""
 "If you continue without saving, the changes you have made to this script "
 "will be lost."
@@ -17830,9 +17937,19 @@ msgstr ""
 "Wenn du ohne zu speichern fortfährst, gehen die Änderungen, die du an diesem "
 "Skript vorgenommen hast, verloren."
 
-#: GrampyScript/GrampyScript.py:1332
+#: GrampyScript/GrampyScript.py:823
+msgid "Make Active"
+msgstr ""
+
+#: GrampyScript/GrampyScript.py:1405
 msgid "Gram.py Script Edited Data"
 msgstr "Mit Gram.py bearbeitete Daten"
+
+#: GrampyScript/goql_support.py:77
+msgid ""
+"where= and order= need the Python module gramps_object_query_language (pip "
+"install gramps-object-query-language)."
+msgstr ""
 
 #: GrampyScript/script_descriptions.py:44
 msgid "List All People"
@@ -17851,19 +17968,25 @@ msgid "Filter By Surname"
 msgstr "Nach Nachnamen filtern"
 
 #: GrampyScript/script_descriptions.py:53
+#, fuzzy
+#| msgid ""
+#| "List only the people whose surname matches a given value — a starting "
+#| "point for narrowing any report down by a condition."
 msgid ""
 "List only the people whose surname matches a given value — a starting point "
-"for narrowing any report down by a condition."
+"for narrowing any report down by a condition. The condition is a where= "
+"query, so the database finds the matches instead of the script checking "
+"every person."
 msgstr ""
 "Nur die Personen auflisten, deren Nachname mit einem bestimmten Wert "
 "übereinstimmt – ein Ausgangspunkt, um einen Bericht anhand einer Bedingung "
 "einzugrenzen."
 
-#: GrampyScript/script_descriptions.py:58 Overview/Overview.gpr.py:45
+#: GrampyScript/script_descriptions.py:60 Overview/Overview.gpr.py:45
 msgid "Family Overview"
 msgstr "Familienübersicht"
 
-#: GrampyScript/script_descriptions.py:60
+#: GrampyScript/script_descriptions.py:62
 msgid ""
 "List every family together with the father, the mother, and how many "
 "children they have — a quick way to spot families that look incomplete."
@@ -17872,11 +17995,11 @@ msgstr ""
 "auflisten – so lassen sich Familien, die unvollständig erscheinen, schnell "
 "erkennen."
 
-#: GrampyScript/script_descriptions.py:66
+#: GrampyScript/script_descriptions.py:68
 msgid "Gender Breakdown (Pie Chart)"
 msgstr "Aufschlüsselung nach Geschlecht (Kreisdiagramm)"
 
-#: GrampyScript/script_descriptions.py:68
+#: GrampyScript/script_descriptions.py:70
 msgid ""
 "Count how many people are male, female, or of unknown gender, then draw a "
 "pie chart of the totals. Check the Chart tab after running."
@@ -17885,11 +18008,11 @@ msgstr ""
 "sind, und erstellt dann ein Kreisdiagramm mit den Gesamtzahlen. Sieh dir "
 "nach der Ausführung die Registerkarte Diagramm an."
 
-#: GrampyScript/script_descriptions.py:74
+#: GrampyScript/script_descriptions.py:76
 msgid "Age At Death Histogram"
 msgstr "Histogramm zum Sterbealter"
 
-#: GrampyScript/script_descriptions.py:76
+#: GrampyScript/script_descriptions.py:78
 msgid ""
 "For everyone with both a birth and a death event recorded, compute their age "
 "in whole years and draw a histogram of the distribution. Check the Chart tab "
@@ -17900,11 +18023,11 @@ msgstr ""
 "der Verteilung erstellt. Sieh dir nach der Ausführung die Registerkarte "
 "Diagramm an."
 
-#: GrampyScript/script_descriptions.py:82
+#: GrampyScript/script_descriptions.py:84
 msgid "Mark Unsourced People As Private"
 msgstr "Personen ohne Quellenangabe als vertraulich kennzeichnen"
 
-#: GrampyScript/script_descriptions.py:84
+#: GrampyScript/script_descriptions.py:86
 msgid ""
 "Batch-edit example: find every person who has no citations attached and flag "
 "them as private, wrapped in begin_changes()/end_changes() so the edits "
@@ -17916,11 +18039,11 @@ msgstr ""
 "Änderungen innerhalb einer einzigen, rückgängig machbaren Transaktion "
 "erfolgen."
 
-#: GrampyScript/script_descriptions.py:91
+#: GrampyScript/script_descriptions.py:93
 msgid "CSV-Ready People Report"
 msgstr "CSV-fähiger Personenbericht"
 
-#: GrampyScript/script_descriptions.py:93
+#: GrampyScript/script_descriptions.py:95
 msgid ""
 "Build a simple tabular report — ID, name, gender, birth year — for every "
 "person. Once it runs, use Data > Save as CSV or Copy to clipboard to export "
@@ -17931,11 +18054,11 @@ msgstr ""
 "Registerkarte Tabelle über Daten > Als CSV speichern oder In die "
 "Zwischenablage kopieren exportieren."
 
-#: GrampyScript/script_descriptions.py:99
+#: GrampyScript/script_descriptions.py:101
 msgid "Active Person Summary"
 msgstr "Zusammenfassung Aktive Person"
 
-#: GrampyScript/script_descriptions.py:101
+#: GrampyScript/script_descriptions.py:103
 msgid ""
 "Show a compact family summary for the currently active person: their record, "
 "parents, spouse, and children."
@@ -17943,11 +18066,11 @@ msgstr ""
 "Zeige eine kompakte Familienübersicht für die derzeit aktive Person an: "
 "ihren Datensatz, ihre Eltern, ihren Ehepartner und ihre Kinder."
 
-#: GrampyScript/script_descriptions.py:106
+#: GrampyScript/script_descriptions.py:108
 msgid "Report On Selected People"
 msgstr "Bericht über ausgewählte Personen"
 
-#: GrampyScript/script_descriptions.py:108
+#: GrampyScript/script_descriptions.py:110
 msgid ""
 "List just the people currently selected (highlighted) in the People view. "
 "Select some rows in the People view before running this script."
@@ -17956,11 +18079,11 @@ msgstr ""
 "(markiert) sind. Wähle einige Zeilen in der Ansicht Personen aus, bevor du "
 "dieses Skript ausführst."
 
-#: GrampyScript/script_descriptions.py:114
+#: GrampyScript/script_descriptions.py:116
 msgid "Find People Missing A Birth Date"
 msgstr "Personen suchen, bei denen das Geburtsdatum fehlt"
 
-#: GrampyScript/script_descriptions.py:116
+#: GrampyScript/script_descriptions.py:118
 msgid ""
 "Data-quality check: list every person who has no recorded birth event, so "
 "you can prioritize research on those records."
@@ -17969,11 +18092,11 @@ msgstr ""
 "Geburtsereignis erfasst ist, damit du die Recherche zu diesen Datensätzen "
 "vorrangig behandeln kannst."
 
-#: GrampyScript/script_descriptions.py:121
+#: GrampyScript/script_descriptions.py:123
 msgid "Births Per Decade (Import Example)"
 msgstr "Geburten pro Jahrzehnt (Importbeispiel)"
 
-#: GrampyScript/script_descriptions.py:123
+#: GrampyScript/script_descriptions.py:125
 msgid ""
 "Counts births by decade, using a decade() function imported from "
 "script_helpers.py in this same folder — a template for sharing helper code "
@@ -17984,11 +18107,11 @@ msgstr ""
 "Vorlage, um Hilfscode zwischen deinen eigenen Skripten mithilfe einer "
 "einfachen „import“-Anweisung gemeinsam zu nutzen."
 
-#: GrampyScript/script_descriptions.py:130
+#: GrampyScript/script_descriptions.py:132
 msgid "Custom Filter Example"
 msgstr "Beispiel für einen benutzerdefinierten Filter"
 
-#: GrampyScript/script_descriptions.py:132
+#: GrampyScript/script_descriptions.py:134
 msgid ""
 "Runs one of your own custom filters (from the Filters gramplet/editor) by "
 "name using custom_filter(). Change 'example filter' to the name of a filter "
@@ -18001,11 +18124,11 @@ msgstr ""
 "erstellt hast; wenn der Name mit keinem Filter übereinstimmt, wird "
 "stattdessen auf der Registerkarte Ausgabe eine Warnung angezeigt."
 
-#: GrampyScript/script_descriptions.py:140
+#: GrampyScript/script_descriptions.py:142
 msgid "Delete Unused Repositories (Delete Example)"
 msgstr "Nicht verwendete Aufbewahrungsorte löschen (Beispiel zum Löschen)"
 
-#: GrampyScript/script_descriptions.py:142
+#: GrampyScript/script_descriptions.py:144
 msgid ""
 "Demonstrates delete(): removes any Repository record that nothing else in "
 "the tree refers to. Most trees have no unused repositories, so this is "
@@ -18019,6 +18142,21 @@ msgstr ""
 "Funktion dient lediglich dazu, das Muster zu veranschaulichen, und ist mit "
 "begin_changes()/end_changes() als einzelne rückgängig machbare Transaktion "
 "umschlossen."
+
+#: GrampyScript/script_descriptions.py:152
+#, fuzzy
+#| msgid "Edit Families"
+msgid "Immediate Families"
+msgstr "Familien Bearbeiten"
+
+#: GrampyScript/script_descriptions.py:154
+msgid ""
+"From the Families view: the families next to the active family -- the "
+"children's own families, the parents' other families, and the families the "
+"parents grew up in. Right-click a row and choose Make Active to move to that "
+"family. Written with db.get_raw_..._data() and get_selected(), so the same "
+"script also runs as a Gramplet in Gramps Connect."
+msgstr ""
 
 #: GraphView/avatars.py:60
 msgid "Dark (default)"
@@ -19008,7 +19146,7 @@ msgstr ""
 msgid "Object and item"
 msgstr "Objekt und Element"
 
-#: ImportMerge/importmerge.glade:293 ImportMerge/importmerge.py:116
+#: ImportMerge/importmerge.glade:293 ImportMerge/importmerge.py:117
 msgid ""
 "Use buttons below to set the 'Action' for each difference.  No changes will "
 "be made to your tree until you press 'Done' and confirm."
@@ -19017,7 +19155,7 @@ msgstr ""
 "festzulegen.  Es werden keine Änderungen an deinem Stammbaum vorgenommen, "
 "bis du auf „Fertig“ klickst und bestätigst."
 
-#: ImportMerge/importmerge.glade:334 ImportMerge/importmerge.py:110
+#: ImportMerge/importmerge.glade:334 ImportMerge/importmerge.py:111
 msgid "Ignore"
 msgstr "Ignorieren"
 
@@ -19098,8 +19236,8 @@ msgstr "Familien automatisch markieren"
 msgid "Automark Parent Families"
 msgstr "Auto markieren Elternfamilien"
 
-#: ImportMerge/importmerge.gpr.py:31 ImportMerge/importmerge.py:329
-#: ImportMerge/importmerge.py:708
+#: ImportMerge/importmerge.gpr.py:31 ImportMerge/importmerge.py:334
+#: ImportMerge/importmerge.py:713
 msgid "Import and Merge tool"
 msgstr "Import und Zusammenführungswerkzeug"
 
@@ -19111,39 +19249,39 @@ msgstr ""
 "Vergleicht eine Gramps-XML-Datenbank mit der aktuellen und ermöglicht das "
 "Zusammenführen der Unterschiede."
 
-#: ImportMerge/importmerge.py:81
+#: ImportMerge/importmerge.py:82
 msgid "Import and merge a Gramps XML"
 msgstr "Gramps XML importieren und zusammenführen"
 
-#: ImportMerge/importmerge.py:90
+#: ImportMerge/importmerge.py:91
 msgid "Missing"
 msgstr "Fehlt"
 
-#: ImportMerge/importmerge.py:109
+#: ImportMerge/importmerge.py:110
 msgid "Delete original"
 msgstr "Original löschen"
 
-#: ImportMerge/importmerge.py:111
+#: ImportMerge/importmerge.py:112
 msgid "Add Import"
 msgstr "Import hinzufügen"
 
-#: ImportMerge/importmerge.py:112
+#: ImportMerge/importmerge.py:113
 msgid "Merge into original"
 msgstr "Mit Original zusammenführen"
 
-#: ImportMerge/importmerge.py:113
+#: ImportMerge/importmerge.py:114
 msgid "Merge into import"
 msgstr "In Import zusammenführen"
 
-#: ImportMerge/importmerge.py:114
+#: ImportMerge/importmerge.py:115
 msgid "Replace with import"
 msgstr "Durch Import ersetzen"
 
-#: ImportMerge/importmerge.py:115
+#: ImportMerge/importmerge.py:116
 msgid "Keep original"
 msgstr "Original beibehalten"
 
-#: ImportMerge/importmerge.py:119
+#: ImportMerge/importmerge.py:120
 msgid ""
 "This item will be deleted from your tree.  Any referenced items were also "
 "marked for deletion."
@@ -19151,7 +19289,7 @@ msgstr ""
 "Dieser Eintrag wird aus deinem Stammbaum gelöscht.  Alle referenzierten "
 "Einträge wurden ebenfalls zum Löschen markiert."
 
-#: ImportMerge/importmerge.py:121
+#: ImportMerge/importmerge.py:122
 msgid ""
 "This item will not be changed in your tree.  Any referenced items were also "
 "marked for Ignore."
@@ -19159,7 +19297,7 @@ msgstr ""
 "Dieser Eintrag wird in deinem Stammbaum nicht geändert. Alle referenzierten "
 "Einträge wurden ebenfalls als „Ignorieren“ markiert."
 
-#: ImportMerge/importmerge.py:123
+#: ImportMerge/importmerge.py:124
 msgid ""
 "This item will be added to your tree.  Any referenced items were also marked "
 "for adding."
@@ -19167,7 +19305,7 @@ msgstr ""
 "Dieses Element wird deinem Baum hinzugefügt. Alle referenzierten Elemente "
 "wurden ebenfalls zum Hinzufügen markiert."
 
-#: ImportMerge/importmerge.py:125
+#: ImportMerge/importmerge.py:126
 msgid ""
 "This item will be merged, saving data from your tree.  Any referenced items "
 "were also marked for merging or adding."
@@ -19176,7 +19314,7 @@ msgstr ""
 "gespeichert werden. Alle referenzierten Elemente wurden ebenfalls zum "
 "Zusammenführen oder Hinzufügen markiert."
 
-#: ImportMerge/importmerge.py:127
+#: ImportMerge/importmerge.py:128
 msgid ""
 "This item will be merged, using data from the import.  Any referenced items "
 "were also marked for merging or adding."
@@ -19185,7 +19323,7 @@ msgstr ""
 "referenzierten Elemente wurden ebenfalls zum Zusammenführen oder Hinzufügen "
 "markiert."
 
-#: ImportMerge/importmerge.py:129
+#: ImportMerge/importmerge.py:130
 msgid ""
 "The import data will entirely replace the data in your tree.  Any referenced "
 "items were also marked for replacement or removal."
@@ -19194,7 +19332,7 @@ msgstr ""
 "referenzierten Elemente wurden ebenfalls zum Ersetzen oder Entfernen "
 "markiert."
 
-#: ImportMerge/importmerge.py:131
+#: ImportMerge/importmerge.py:132
 msgid ""
 "This item will not be changed in your tree.  Any referenced items were also "
 "marked to keep."
@@ -19202,42 +19340,108 @@ msgstr ""
 "Dieser Eintrag wird in deinem Stammbaum nicht geändert. Alle referenzierten "
 "Einträge wurden ebenfalls zum Beibehalten markiert."
 
-#: ImportMerge/importmerge.py:339
+#: ImportMerge/importmerge.py:344
 msgid "Import Failure"
 msgstr "Importfehler"
 
-#: ImportMerge/importmerge.py:407
+#: ImportMerge/importmerge.py:412
 msgid "Your Tree and import are the same."
 msgstr "Dein Baum und dein Import sind identisch."
 
-#: ImportMerge/importmerge.py:452 ImportMerge/importmerge.py:461
-#: ImportMerge/importmerge.py:469 ImportMerge/importmerge.py:477
+#: ImportMerge/importmerge.py:457 ImportMerge/importmerge.py:466
+#: ImportMerge/importmerge.py:474 ImportMerge/importmerge.py:482
 msgid "your tree "
 msgstr "dein Baum "
 
-#: ImportMerge/importmerge.py:459 ImportMerge/importmerge.py:467
-#: ImportMerge/importmerge.py:475
+#: ImportMerge/importmerge.py:464 ImportMerge/importmerge.py:472
+#: ImportMerge/importmerge.py:480
 msgid "imported "
 msgstr "importiert "
 
-#: ImportMerge/importmerge.py:482 ImportMerge/importmerge.py:962
-#: ImportMerge/importmerge.py:983
+#: ImportMerge/importmerge.py:487 ImportMerge/importmerge.py:967
+#: ImportMerge/importmerge.py:988
 msgid "Original"
 msgstr "Original"
 
-#: ImportMerge/importmerge.py:483 ImportMerge/importmerge.py:963
-#: ImportMerge/importmerge.py:984
+#: ImportMerge/importmerge.py:488 ImportMerge/importmerge.py:968
+#: ImportMerge/importmerge.py:989
 msgid "Imported"
 msgstr "Importiert"
 
-#: ImportMerge/importmerge.py:485 ImportMerge/importmerge.py:965
-#: ImportMerge/importmerge.py:986
+#: ImportMerge/importmerge.py:490 ImportMerge/importmerge.py:970
+#: ImportMerge/importmerge.py:991
 msgid "Result  "
 msgstr "Ergebnis  "
 
-#: ImportMerge/importmerge.py:711
+#: ImportMerge/importmerge.py:716
 msgid "Import and Merge"
 msgstr "Importieren und Zusammenführen"
+
+#: IrishTownlands/IrishTownlands.gpr.py:25
+#: IrishTownlands/IrishTownlands.gpr.py:36
+#, fuzzy
+#| msgid "Townland"
+msgid "Irish Townlands"
+msgstr "Gemeindegebiet"
+
+#: IrishTownlands/IrishTownlands.gpr.py:27
+msgid ""
+"Find townlands matching the selected place in a local Townlands.ie file."
+msgstr ""
+
+#: IrishTownlands/IrishTownlands.py:60
+msgid "Townlands.ie downloads"
+msgstr ""
+
+#: IrishTownlands/IrishTownlands.py:64
+msgid "Choose the townlands no-geom CSV or ZIP"
+msgstr ""
+
+#: IrishTownlands/IrishTownlands.py:80
+#, fuzzy
+#| msgid "Civil Parish"
+msgid "Civil parish"
+msgstr "Zivilgemeinde"
+
+#: IrishTownlands/IrishTownlands.py:82
+#, fuzzy
+#| msgid "District Electoral Division"
+msgid "Electoral division"
+msgstr "Wahlkreisbezirk"
+
+#: IrishTownlands/IrishTownlands.py:96
+msgid "© OpenStreetMap contributors"
+msgstr ""
+
+#: IrishTownlands/IrishTownlands.py:132
+msgid "Choose the Townlands no-geom CSV or its ZIP from Townlands.ie."
+msgstr ""
+
+#: IrishTownlands/IrishTownlands.py:136 IrishTownlands/IrishTownlands.py:164
+msgid "Select a place to look up its names."
+msgstr ""
+
+#: IrishTownlands/IrishTownlands.py:142
+#, python-format
+msgid "Reading townlands… %d"
+msgstr ""
+
+#: IrishTownlands/IrishTownlands.py:155
+#, python-format
+msgid ""
+"Cannot read the townlands file. Choose a no-geom CSV or ZIP.\n"
+"%s"
+msgstr ""
+
+#: IrishTownlands/IrishTownlands.py:172
+#, python-format
+msgid ""
+"Matches for the selected place: %d. Double-click a row to open Townlands.ie."
+msgstr ""
+
+#: IrishTownlands/IrishTownlands.py:178
+msgid "No townland matched the selected place or its alternative names."
+msgstr ""
 
 #: JSON/JSON.gpr.py:4
 msgid "JSON Export"
@@ -21418,12 +21622,12 @@ msgstr "Ahnentafeldiagramm"
 msgid "Alternate version of the traditional pedigree chart."
 msgstr "Alternative Version der traditionellen Ahnentafel."
 
-#: PedigreeChart/PedigreeChart.py:391
+#: PedigreeChart/PedigreeChart.py:390
 #, python-format
 msgid "Pedigree Chart for %s"
 msgstr "Ahnentafeldiagramm für %s"
 
-#: PedigreeChart/PedigreeChart.py:585
+#: PedigreeChart/PedigreeChart.py:584
 #, python-format
 msgid "Page %d"
 msgstr "Seite %d"
@@ -25167,8 +25371,8 @@ msgstr "SQLite ist ein gängiges lokales Datenbankformat"
 msgid "SQLite Export"
 msgstr "SQLite Export"
 
-#: StoryExport/StoryExport.gpr.py:24 StoryExport/StoryExport.py:170
-#: StoryExport/StoryExport.py:281
+#: StoryExport/StoryExport.gpr.py:24 StoryExport/StoryExport.py:174
+#: StoryExport/StoryExport.py:285
 msgid "Generate Story"
 msgstr "Geschichte Erstellen"
 
@@ -25182,21 +25386,21 @@ msgstr ""
 "Diashow ihrer Ereignisse mit Daten, Orten und Fotos für den Gramps Connect "
 "Story Viewer"
 
-#: StoryExport/StoryExport.py:82
+#: StoryExport/StoryExport.py:86
 msgid "Select the person whose story to generate, then try again."
 msgstr ""
 "Wähle die Person aus, deren Geschichte generiert werden soll, und versuche "
 "es dann erneut."
 
-#: StoryExport/StoryExport.py:98 StoryExport/StoryExport.py:114
+#: StoryExport/StoryExport.py:102 StoryExport/StoryExport.py:118
 msgid "Couldn't generate the story"
 msgstr "Konnte die Geschichte nicht erstellen"
 
-#: StoryExport/StoryExport.py:117
+#: StoryExport/StoryExport.py:121
 msgid "Story saved"
 msgstr "Geschichte gespeichert"
 
-#: StoryExport/StoryExport.py:120
+#: StoryExport/StoryExport.py:124
 #, python-format
 msgid ""
 "%(count)d slides saved to %(path)s.\n"
@@ -25209,28 +25413,28 @@ msgstr ""
 "Öffne sie im Gramps Connect Story Viewer: https://dsblank.github.io/gramps-"
 "connect-stories/"
 
-#: StoryExport/StoryExport.py:126
+#: StoryExport/StoryExport.py:130
 msgid "_Open in Browser"
 msgstr "_Im Browser öffnen"
 
-#: StoryExport/StoryExport.py:159
+#: StoryExport/StoryExport.py:163
 msgid "Story"
 msgstr "Geschichte"
 
-#: StoryExport/StoryExport.py:180
+#: StoryExport/StoryExport.py:184
 msgid "Generate the story of:"
 msgstr "Erstelle die Geschichte von:"
 
-#: StoryExport/StoryExport.py:185
+#: StoryExport/StoryExport.py:189
 #, python-format
 msgid "Family: %s"
 msgstr "Familie: %s"
 
-#: StoryExport/StoryExport.py:195
+#: StoryExport/StoryExport.py:199
 msgid "Include families"
 msgstr "Familien einbeziehen"
 
-#: StoryExport/StoryExport.py:198
+#: StoryExport/StoryExport.py:202
 msgid ""
 "Also draw on this person's own families: a spouse's and children's births "
 "and deaths, and their parents' and siblings'."
@@ -25238,21 +25442,21 @@ msgstr ""
 "Beziehe auch die Familienangehörigen dieser Person mit ein: Geburten und "
 "Todesfälle des Ehepartners und der Kinder sowie der Eltern und Geschwister."
 
-#: StoryExport/StoryExport.py:223
+#: StoryExport/StoryExport.py:227
 msgid "Include each person's own birth and death in this family's story:"
 msgstr ""
 "Füge die Geburts- und Sterbedaten jeder Person in die Geschichte dieser "
 "Familie ein:"
 
-#: StoryExport/StoryExport.py:248
+#: StoryExport/StoryExport.py:252
 msgid "Include living people (and photos they appear in)"
 msgstr "Lebende Personen (und Fotos, auf denen sie zu sehen sind) einbeziehen"
 
-#: StoryExport/StoryExport.py:292
+#: StoryExport/StoryExport.py:296
 msgid "Stories (*.story.zip)"
 msgstr "Geschichten (*.story.zip)"
 
-#: StoryExport/storyexport_builder.py:427
+#: StoryExport/storyexport_builder.py:430
 msgid ""
 "This family is marked private. To generate its story, check \"Include data "
 "marked private\"."
@@ -25261,7 +25465,7 @@ msgstr ""
 "erstellen, aktiviere das Kontrollkästchen „Als vertraulich gekennzeichnete "
 "Daten einbeziehen“."
 
-#: StoryExport/storyexport_builder.py:438
+#: StoryExport/storyexport_builder.py:441
 #, python-format
 msgid ""
 "%s is marked private. To generate their story, check \"Include data marked "
@@ -25271,7 +25475,7 @@ msgstr ""
 "erstellen, aktiviere die Option „Als vertraulich gekennzeichnete Daten "
 "einbeziehen“."
 
-#: StoryExport/storyexport_builder.py:446
+#: StoryExport/storyexport_builder.py:449
 #, python-format
 msgid ""
 "%s is probably living. To generate their story, check \"Include living "
@@ -25280,256 +25484,256 @@ msgstr ""
 "%s lebt wahrscheinlich noch. Um dessen Geschichte zu erstellen, aktiviere "
 "die Option „Lebende Personen einbeziehen“."
 
-#: StoryExport/storyexport_builder.py:460
+#: StoryExport/storyexport_builder.py:463
 #, python-format
 msgid "%(who)s was born"
 msgstr "%(who)s wurde geboren"
 
-#: StoryExport/storyexport_builder.py:461
+#: StoryExport/storyexport_builder.py:464
 #, python-format
 msgid "%(who)s was stillborn"
 msgstr "%(who)s wurde tot geboren"
 
-#: StoryExport/storyexport_builder.py:462
+#: StoryExport/storyexport_builder.py:465
 #, python-format
 msgid "%(who)s was baptized"
 msgstr "%(who)s wurde getauft"
 
-#: StoryExport/storyexport_builder.py:463
-#: StoryExport/storyexport_builder.py:464
+#: StoryExport/storyexport_builder.py:466
+#: StoryExport/storyexport_builder.py:467
 #, python-format
 msgid "%(who)s was christened"
 msgstr "%(who)s wurde getauft"
 
-#: StoryExport/storyexport_builder.py:465
+#: StoryExport/storyexport_builder.py:468
 #, python-format
 msgid "%(who)s was blessed"
 msgstr "%(who)s wurde gesegnet"
 
-#: StoryExport/storyexport_builder.py:466
+#: StoryExport/storyexport_builder.py:469
 #, python-format
 msgid "%(who)s was confirmed"
 msgstr "%(who)s wurde konfirmiert"
 
-#: StoryExport/storyexport_builder.py:467
+#: StoryExport/storyexport_builder.py:470
 #, python-format
 msgid "%(who)s took First Communion"
 msgstr "%(who)s hat die Erstkommunion empfangen"
 
-#: StoryExport/storyexport_builder.py:468
+#: StoryExport/storyexport_builder.py:471
 #, python-format
 msgid "%(who)s celebrated their Bar Mitzvah"
 msgstr "%(who)s feierte seine Bar Mitzwa"
 
-#: StoryExport/storyexport_builder.py:469
+#: StoryExport/storyexport_builder.py:472
 #, python-format
 msgid "%(who)s celebrated their Bas Mitzvah"
 msgstr "%(who)s feierten ihre Bat Mitzwa"
 
-#: StoryExport/storyexport_builder.py:470
+#: StoryExport/storyexport_builder.py:473
 #, python-format
 msgid "%(who)s was adopted"
 msgstr "%(who)s wurde adoptiert"
 
-#: StoryExport/storyexport_builder.py:471
+#: StoryExport/storyexport_builder.py:474
 #, python-format
 msgid "%(who)s graduated"
 msgstr "%(who)s machte den Abschluss"
 
-#: StoryExport/storyexport_builder.py:472
+#: StoryExport/storyexport_builder.py:475
 #, python-format
 msgid "%(who)s was awarded a degree"
 msgstr "%(who)s erhielt einen akademischen Grad"
 
-#: StoryExport/storyexport_builder.py:473
+#: StoryExport/storyexport_builder.py:476
 #, python-format
 msgid "%(who)s emigrated"
 msgstr "%(who)s wanderte aus"
 
-#: StoryExport/storyexport_builder.py:474
+#: StoryExport/storyexport_builder.py:477
 #, python-format
 msgid "%(who)s immigrated"
 msgstr "%(who)s wanderte ein"
 
-#: StoryExport/storyexport_builder.py:475
+#: StoryExport/storyexport_builder.py:478
 #, python-format
 msgid "%(who)s was naturalized"
 msgstr "%(who)s wurde eingebürgert"
 
-#: StoryExport/storyexport_builder.py:476
+#: StoryExport/storyexport_builder.py:479
 #, python-format
 msgid "%(who)s was ordained"
 msgstr "%(who)s wurde ordiniert"
 
-#: StoryExport/storyexport_builder.py:477
+#: StoryExport/storyexport_builder.py:480
 #, python-format
 msgid "%(who)s was elected"
 msgstr "%(who)s wurde gewählt"
 
-#: StoryExport/storyexport_builder.py:478
+#: StoryExport/storyexport_builder.py:481
 #, python-format
 msgid "%(who)s retired"
 msgstr "%(who)s ist im Ruhestand"
 
-#: StoryExport/storyexport_builder.py:479
+#: StoryExport/storyexport_builder.py:482
 #, python-format
 msgid "%(who)s died"
 msgstr "%(who)s starb"
 
-#: StoryExport/storyexport_builder.py:480
+#: StoryExport/storyexport_builder.py:483
 #, python-format
 msgid "%(who)s was buried"
 msgstr "%(who)s wurde begraben"
 
-#: StoryExport/storyexport_builder.py:481
+#: StoryExport/storyexport_builder.py:484
 #, python-format
 msgid "%(who)s was cremated"
 msgstr "%(who)s wurde eingeäschert"
 
-#: StoryExport/storyexport_builder.py:482
+#: StoryExport/storyexport_builder.py:485
 #, python-format
 msgid "%(who)s had their estate probated"
 msgstr "%(who)s ließen ihr Nachlassverfahren abwickeln"
 
-#: StoryExport/storyexport_builder.py:487
-#: StoryExport/storyexport_builder.py:488
+#: StoryExport/storyexport_builder.py:490
+#: StoryExport/storyexport_builder.py:491
 #, python-format
 msgid "%(who)s were married"
 msgstr "%(who)s waren verheiratet"
 
-#: StoryExport/storyexport_builder.py:489
+#: StoryExport/storyexport_builder.py:492
 #, python-format
 msgid "%(who)s had their banns read"
 msgstr "%(who)s hatten ihre Aufgebote verlesen lassen"
 
-#: StoryExport/storyexport_builder.py:490
+#: StoryExport/storyexport_builder.py:493
 #, python-format
 msgid "%(who)s signed a marriage contract"
 msgstr "%(who)s unterzeichneten einen Ehevertrag"
 
-#: StoryExport/storyexport_builder.py:491
+#: StoryExport/storyexport_builder.py:494
 #, python-format
 msgid "%(who)s took out a marriage license"
 msgstr "%(who)s haben eine Heiratsurkunde beantragt"
 
-#: StoryExport/storyexport_builder.py:492
+#: StoryExport/storyexport_builder.py:495
 #, python-format
 msgid "%(who)s agreed a marriage settlement"
 msgstr "%(who)s haben einen Ehevertrag geschlossen"
 
-#: StoryExport/storyexport_builder.py:493
+#: StoryExport/storyexport_builder.py:496
 #, python-format
 msgid "%(who)s were engaged"
 msgstr "%(who)s waren verlobt"
 
-#: StoryExport/storyexport_builder.py:494
+#: StoryExport/storyexport_builder.py:497
 #, python-format
 msgid "%(who)s were divorced"
 msgstr "%(who)s waren geschieden"
 
-#: StoryExport/storyexport_builder.py:495
+#: StoryExport/storyexport_builder.py:498
 #, python-format
 msgid "%(who)s filed for divorce"
 msgstr "%(who)s reichte die Scheidung ein"
 
-#: StoryExport/storyexport_builder.py:496
+#: StoryExport/storyexport_builder.py:499
 #, python-format
 msgid "%(who)s had their marriage annulled"
 msgstr "%(who)s ließen ihre Ehe für nichtig erklären"
 
-#: StoryExport/storyexport_builder.py:497
+#: StoryExport/storyexport_builder.py:500
 #, python-format
 msgid "%(who)s were recorded in the census"
 msgstr "%(who)s wurden in der Volkszählung erfasst"
 
-#: StoryExport/storyexport_builder.py:498
+#: StoryExport/storyexport_builder.py:501
 #, python-format
 msgid "%(who)s lived"
 msgstr "%(who)s lebte"
 
-#: StoryExport/storyexport_builder.py:530
+#: StoryExport/storyexport_builder.py:533
 #, python-format
 msgid "%(names)s and %(last)s"
 msgstr "%(names)s und %(last)s"
 
-#: StoryExport/storyexport_builder.py:568
+#: StoryExport/storyexport_builder.py:571
 #, python-format
 msgid "%(type)s (%(role)s)"
 msgstr "%(type)s (%(role)s)"
 
-#: StoryExport/storyexport_builder.py:570
-#: StoryExport/storyexport_builder.py:589
+#: StoryExport/storyexport_builder.py:573
+#: StoryExport/storyexport_builder.py:592
 #, python-format
 msgid "%(type)s of %(who)s"
 msgstr "%(type)s von %(who)s"
 
-#: StoryExport/storyexport_builder.py:581
+#: StoryExport/storyexport_builder.py:584
 #, python-format
 msgid "%(who)s took part in this %(type)s as %(role)s"
 msgstr "%(who)s haben an dieser %(type)s als %(role)s teilgenommen"
 
-#: StoryExport/storyexport_builder.py:595
+#: StoryExport/storyexport_builder.py:598
 #, python-format
 msgid "%(moment)s on %(date)s"
 msgstr "%(moment)s am %(date)s"
 
-#: StoryExport/storyexport_builder.py:597
+#: StoryExport/storyexport_builder.py:600
 #, python-format
 msgid "%(moment)s in %(date)s"
 msgstr "%(moment)s in %(date)s"
 
-#: StoryExport/storyexport_builder.py:599
+#: StoryExport/storyexport_builder.py:602
 #, python-format
 msgid "%(moment)s %(date)s"
 msgstr "%(moment)s %(date)s"
 
-#: StoryExport/storyexport_builder.py:602
+#: StoryExport/storyexport_builder.py:605
 #, python-format
 msgid "%(moment)s in %(place)s"
 msgstr "%(moment)s in %(place)s"
 
-#: StoryExport/storyexport_builder.py:750
+#: StoryExport/storyexport_builder.py:753
 #, python-format
 msgid "%d moment"
 msgid_plural "%d moments"
 msgstr[0] "%d Moment"
 msgstr[1] "%d Momente"
 
-#: StoryExport/storyexport_builder.py:790
+#: StoryExport/storyexport_builder.py:793
 msgid "This person isn't included with the chosen privacy settings."
 msgstr ""
 "Diese Person ist aufgrund der gewählten Datenschutzeinstellungen nicht "
 "enthalten."
 
-#: StoryExport/storyexport_builder.py:810
+#: StoryExport/storyexport_builder.py:813
 #, python-format
 msgid "%s has no events to build a story from."
 msgstr ""
 "%s hat keine Ereignisse, aus denen sich eine Geschichte zusammenstellen "
 "ließe."
 
-#: StoryExport/storyexport_builder.py:813
-#: StoryExport/storyexport_builder.py:862
+#: StoryExport/storyexport_builder.py:816
+#: StoryExport/storyexport_builder.py:865
 #, python-format
 msgid "The Story of %s"
 msgstr "Die Geschichte von %s"
 
-#: StoryExport/storyexport_builder.py:817
+#: StoryExport/storyexport_builder.py:820
 #, python-format
 msgid "%(moments)s from %(name)s's recorded life."
 msgstr "%(moments)s aus dem dokumentierten Leben von %(name)s."
 
-#: StoryExport/storyexport_builder.py:840
+#: StoryExport/storyexport_builder.py:843
 msgid "This family isn't included with the chosen privacy settings."
 msgstr ""
 "Diese Familie ist aufgrund der gewählten Datenschutzeinstellungen nicht "
 "enthalten."
 
-#: StoryExport/storyexport_builder.py:844
+#: StoryExport/storyexport_builder.py:847
 msgid "this family"
 msgstr "diese Familie"
 
-#: StoryExport/storyexport_builder.py:854
+#: StoryExport/storyexport_builder.py:857
 msgid ""
 "This family has no events to build a story from: not on the family itself, "
 "and no births or deaths recorded for its members."
@@ -25538,24 +25742,24 @@ msgstr ""
 "zusammenstellen ließe: weder über die Familie selbst, noch sind Geburten "
 "oder Todesfälle ihrer Mitglieder verzeichnet."
 
-#: StoryExport/storyexport_builder.py:865
+#: StoryExport/storyexport_builder.py:868
 #, python-format
 msgid "%(moments)s from the life of %(couple)s and %(children)s."
 msgstr "%(moments)s aus dem Leben von %(couple)s und %(children)s."
 
-#: StoryExport/storyexport_builder.py:869
+#: StoryExport/storyexport_builder.py:872
 #, python-format
 msgid "their child"
 msgid_plural "their %(count)d children"
 msgstr[0] "ihr Kind"
 msgstr[1] "ihre %(count)d Kinder"
 
-#: StoryExport/storyexport_builder.py:874
+#: StoryExport/storyexport_builder.py:877
 #, python-format
 msgid "%(moments)s from the life of %(couple)s."
 msgstr "%(moments)s aus dem Leben von %(couple)s."
 
-#: StoryExport/storyexport_builder.py:888
+#: StoryExport/storyexport_builder.py:891
 #, python-format
 msgid "Family %s"
 msgstr "Familie %s"
@@ -28209,6 +28413,9 @@ msgstr ""
 "Versuche \n"
 " „%s“\n"
 " in deinem bevorzugten Web- Browser zu öffnen ..."
+
+#~ msgid "Remember password"
+#~ msgstr "Passwort speichern"
 
 #~ msgid "GWizard File Merge"
 #~ msgstr "GWizard – Dateien zusammenführen"
