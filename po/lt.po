@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: lt\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-18 12:10-0800\n"
-"PO-Revision-Date: 2026-12-17 11:51+0000\n"
+"PO-Revision-Date: 2026-12-28 17:18+0000\n"
 "Last-Translator: Tadas Masiulionis "
 "<tadasmasiulionis@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Lithuanian <https://hosted.weblate.org/projects/gramps-"
@@ -1020,7 +1020,7 @@ msgstr "Liudijimas"
 
 #: CalculateEstimatedDates/CalculateEstimatedDates.py:240
 msgid "Relative"
-msgstr ""
+msgstr "Giminystė"
 
 #: CalculateEstimatedDates/CalculateEstimatedDates.py:261
 msgid "Removing old estimations... "
@@ -1039,7 +1039,7 @@ msgstr "padaryta!\n"
 #: CalculateEstimatedDates/CalculateEstimatedDates.py:432
 #, python-format
 msgid "Skipped %d people due to errors (see log).\n"
-msgstr ""
+msgstr "Dėl klaidų praleista %d asmenų (žr. žurnalą).\n"
 
 #: CalculateEstimatedDates/CalculateEstimatedDates.py:347
 msgid ""
@@ -1091,7 +1091,7 @@ msgstr "Numatoma gimimo data"
 #: CalculateEstimatedDates/CalculateEstimatedDates.py:531
 #, python-format
 msgid "Added death event based on %(evidence)s, from %(person)s"
-msgstr "Pridėtas mirties įvykis remiantis  %(evidence)s, iš %(person)s"
+msgstr "Pridėtas mirties įvykis remiantis %(evidence)s, iš %(person)s"
 
 #: CalculateEstimatedDates/CalculateEstimatedDates.py:534
 #, python-format
@@ -1154,6 +1154,9 @@ msgid ""
 "Gramps can convert to correct capitalization. \n"
 "Select the names you wish Gramps to convert. "
 msgstr ""
+"Toliau pateikiamas vardų sąrašas, kurių rašymą didžiosiomis ir \n"
+"mažosiomis raidėmis Gramps gali pataisyti.\n"
+"Pažymėkite vardus, kuriuos Gramps turėtų pataisyti. "
 
 #: ChangeGivenNames/changenames.glade:107
 msgid "Edit selection"
