@@ -12,6 +12,7 @@
 # Libre <6n0n1m0s@proton.me>, 2026.
 # fserrador <fserrador@users.noreply.hosted.weblate.org>, 2026.
 # "Fco. Javier F. Serrador" <fserrador@users.noreply.hosted.weblate.org>, 2026.
+# Mario Ruiz <marioneta@users.noreply.hosted.weblate.org>, 2026.
 #
 # $Id: es.po 14573 2010-03-02 11:07:18Z romjerome $
 #
@@ -20,9 +21,8 @@ msgstr ""
 "Project-Id-Version: GRAMPS 3.1\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-18 12:10-0800\n"
-"PO-Revision-Date: 2026-12-18 12:51+0000\n"
-"Last-Translator: \"Fco. Javier F. Serrador\" "
-"<fserrador@users.noreply.hosted.weblate.org>\n"
+"PO-Revision-Date: 2026-12-21 21:53+0000\n"
+"Last-Translator: Mario Ruiz <marioneta@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Spanish <https://hosted.weblate.org/projects/gramps-project/"
 "addons/es/>\n"
 "Language: es\n"
@@ -1323,20 +1323,20 @@ msgid "Place titles"
 msgstr "Títulos de lugar"
 
 #: CircleTreeView/CircleTreeView.gpr.py:30
-#, fuzzy
-#| msgid "Family Tree file"
 msgid "Circle Tree View"
-msgstr "Archivo del Árbol Familiar"
+msgstr "Vista de árbol circular"
 
 #: CircleTreeView/CircleTreeView.gpr.py:33
 msgid ""
 "Descendant tree with circular nodes, spouse infinity mark, auto generation "
 "depth (max 6), SVG/PNG export"
 msgstr ""
+"Árbol descendente con nodos circulares, marca de infinidad del cónyuge, "
+"profundidad de generación automática (max 6), exportación SVG/PNG"
 
 #: CircleTreeView/circletreeview.py:780 CircleTreeView/circletreeview.py:1161
 msgid "Circle Tree"
-msgstr ""
+msgstr "Árbol Circular"
 
 #: CircleTreeView/circletreeview.py:821 PDFForms/generatepdfform.py:200
 msgid "Generations:"
@@ -1344,23 +1344,19 @@ msgstr "Generaciones:"
 
 #: CircleTreeView/circletreeview.py:824
 msgid "Auto (<=6)"
-msgstr ""
+msgstr "Auto (<=6)"
 
 #: CircleTreeView/circletreeview.py:830
 msgid "Unlimited"
-msgstr ""
+msgstr "Ilimitados"
 
 #: CircleTreeView/circletreeview.py:839
-#, fuzzy
-#| msgid "Export"
 msgid "Export PNG"
-msgstr "Exportar"
+msgstr "Exportar PNG"
 
 #: CircleTreeView/circletreeview.py:842
-#, fuzzy
-#| msgid "Export"
 msgid "Export SVG"
-msgstr "Exportar"
+msgstr "Exportar SVG"
 
 #: CircleTreeView/circletreeview.py:848
 #: LifeLineChartView/_dummy_translation_string_po.py:45
@@ -1370,19 +1366,15 @@ msgstr "Centro"
 
 #: CircleTreeView/circletreeview.py:849
 msgid "Move the chart back to the middle"
-msgstr ""
+msgstr "Mueva el gráfico de vuelta al centro"
 
 #: CircleTreeView/circletreeview.py:869
-#, fuzzy
-#| msgid "MongoDB Database"
 msgid "No database"
-msgstr "Base de datos de MongoDB"
+msgstr "No hay base de datos"
 
 #: CircleTreeView/circletreeview.py:886
-#, fuzzy
-#| msgid "Select tags for person"
 msgid "Select a person"
-msgstr "Seleccione etiquetas para persona"
+msgstr "Seleccione una persona"
 
 #: CircleTreeView/circletreeview.py:899 DynamicWeb/dynamicweb.py:3167
 msgid "all"
@@ -1391,13 +1383,12 @@ msgstr "todo"
 #: CircleTreeView/circletreeview.py:912
 #, python-format
 msgid "People: %(s)d / %(t)d · gen: %(g)s · %(w)d×%(h)d"
-msgstr ""
+msgstr "Personas: %(s)d / %(t)d · gen: %(g)s · %(w)d×%(h)d"
 
 #: CircleTreeView/circletreeview.py:1047
-#, fuzzy, python-format
-#| msgid "Export"
+#, python-format
 msgid "Export %s"
-msgstr "Exportar"
+msgstr "Exportar %s"
 
 #: CircleTreeView/circletreeview.py:1071
 #: GedcomExtensions/GedcomExtensions.py:261
@@ -1405,22 +1396,16 @@ msgid "Export failed"
 msgstr "Exportación incorrecta"
 
 #: CircleTreeView/circletreeview.py:1145
-#, fuzzy
-#| msgid "Show death label"
 msgid "Show dates in labels"
-msgstr "Muestra etiqueta de defunción"
+msgstr "Mostrar fechas en etiquetas"
 
 #: CircleTreeView/circletreeview.py:1151
-#, fuzzy
-#| msgid "Patronymic names:"
 msgid "Strip patronymics in labels"
-msgstr "Nombres patronímicos:"
+msgstr "Eliminar patronímicos en las etiquetas"
 
 #: CircleTreeView/circletreeview.py:1157
-#, fuzzy
-#| msgid "Show places"
 msgid "Show spouses"
-msgstr "Mostrar lugares"
+msgstr "Mostrar cónyuges"
 
 #: CiteEnhanced/citeenhanced.gpr.py:33
 msgid "Enhanced"
@@ -7068,7 +7053,7 @@ msgstr ""
 
 #: Form/CensusCheckQuickview.gpr.py:23
 msgid "CensusCheckUp"
-msgstr "CensusCheckUp"
+msgstr "Revisión del censo"
 
 #: Form/CensusCheckQuickview.gpr.py:24
 msgid ""
@@ -12403,11 +12388,11 @@ msgstr ""
 
 #: Form/form_us.xml.h:595
 msgid "Grapes sold in 1879"
-msgstr ""
+msgstr "Uvas vendidas en 1879"
 
 #: Form/form_us.xml.h:596
 msgid "Wine made in 1879"
-msgstr ""
+msgstr "Vino hecho en 1879"
 
 #: Form/form_us.xml.h:597
 msgid "Value of Market Garden Produce Sold in 1879"
@@ -12630,23 +12615,23 @@ msgstr ""
 
 #: Form/form_us.xml.h:726 Form/form_us.xml.h:765 Form/form_us.xml.h:814
 msgid "Naturalized or alien"
-msgstr ""
+msgstr "Naturalizados o extranjeros"
 
 #: Form/form_us.xml.h:727
 msgid "Able to speak English; if not, language spoken"
-msgstr ""
+msgstr "Capaz de hablar inglés; si no, idioma hablado"
 
 #: Form/form_us.xml.h:729
 msgid "Nature of industry"
-msgstr ""
+msgstr "Naturaleza de la industria"
 
 #: Form/form_us.xml.h:730
 msgid "Employer, employee or working on own account"
-msgstr ""
+msgstr "Empleador, empleado o trabajando por cuenta propia"
 
 #: Form/form_us.xml.h:731
 msgid "Out of work"
-msgstr ""
+msgstr "Fuera de trabajo"
 
 #: Form/form_us.xml.h:732
 msgid "Weeks out of work in 1909"
@@ -13469,7 +13454,7 @@ msgstr ""
 
 #: Form/form_us.xml.h:1082 Form/form_us.xml.h:1213
 msgid "Deaf and Dumb"
-msgstr ""
+msgstr "Sordo y Mudo"
 
 #: Form/form_us.xml.h:1085
 msgid "Maimed, Crippled, Bedridden, or otherwise disabled."
@@ -13885,15 +13870,15 @@ msgstr ""
 
 #: Form/form_us.xml.h:1291
 msgid "Religious belief"
-msgstr ""
+msgstr "Creencia religiosa"
 
 #: Form/form_us.xml.h:1294
 msgid "Can read but not write, over 10 years old"
-msgstr ""
+msgstr "Puede leer pero no escribir, más de 10 años"
 
 #: Form/form_us.xml.h:1295
 msgid "Cannot read or write, over 10 years old"
-msgstr ""
+msgstr "No puede leer ni escribir, mayor de 10 años"
 
 #: Form/form_us.xml.h:1296
 msgid "Children over 6 and under 17 not attending school in 1894"
@@ -15162,7 +15147,7 @@ msgstr ""
 
 #: Form/form_us.xml.h:2011
 msgid "Where and When Naturalized"
-msgstr ""
+msgstr "Dónde y cuándo naturalizados"
 
 #: Form/form_us.xml.h:2017
 msgid "WM 21-60"
@@ -15186,59 +15171,59 @@ msgstr ""
 
 #: Form/form_us.xml.h:2023
 msgid "Native White Males"
-msgstr ""
+msgstr "Hombres blancos nativos"
 
 #: Form/form_us.xml.h:2024
 msgid "Native White Females"
-msgstr ""
+msgstr "Mujeres blancas nativas"
 
 #: Form/form_us.xml.h:2025
 msgid "Native Colored Males"
-msgstr ""
+msgstr "Hombres de color nativos"
 
 #: Form/form_us.xml.h:2026
 msgid "Native Colored Females"
-msgstr ""
+msgstr "Mujeres de color nativas"
 
 #: Form/form_us.xml.h:2027
 msgid "Foreign Males"
-msgstr ""
+msgstr "Hombres extranjeros"
 
 #: Form/form_us.xml.h:2028
 msgid "Foreign Females"
-msgstr ""
+msgstr "Mujeres extranjeras"
 
 #: Form/form_us.xml.h:2029
 msgid "Male Children 5 and Under"
-msgstr ""
+msgstr "Niños varones 5 y menores"
 
 #: Form/form_us.xml.h:2030
 msgid "Female Children 5 and Under"
-msgstr ""
+msgstr "Mujeres 5 y menores"
 
 #: Form/form_us.xml.h:2031
 msgid "Males 5 to 20 Years of Age"
-msgstr ""
+msgstr "Hombres de 5 a 20 años de edad"
 
 #: Form/form_us.xml.h:2032
 msgid "Females 5 to 20 Years of Age"
-msgstr ""
+msgstr "Mujeres de 5 a 20 años de edad"
 
 #: Form/form_us.xml.h:2033
 msgid "Males 20 to 60 Years of Age"
-msgstr ""
+msgstr "Hombres de 20 a 60 años de edad"
 
 #: Form/form_us.xml.h:2034
 msgid "Females 20 to 60 Years of Age"
-msgstr ""
+msgstr "Mujeres de 20 a 60 años de edad"
 
 #: Form/form_us.xml.h:2035
 msgid "Males Over 60 Years of Age"
-msgstr ""
+msgstr "Mas de 60 años de edad"
 
 #: Form/form_us.xml.h:2036
 msgid "Females Over 60 Years of Age"
-msgstr ""
+msgstr "Mujeres mayores de 60 años de edad"
 
 #: Form/form_us.xml.h:2040 Form/form_us.xml.h:2079 Form/form_us.xml.h:2116
 #: Form/form_us.xml.h:2154 Form/form_us.xml.h:2192
@@ -15336,7 +15321,7 @@ msgstr ""
 #: Form/form_us.xml.h:2087 Form/form_us.xml.h:2124 Form/form_us.xml.h:2162
 #: Form/form_us.xml.h:2200
 msgid "Mother's birthplace"
-msgstr ""
+msgstr "Lugar de nacimiento de la madre"
 
 #: Form/form_us.xml.h:2088 Form/form_us.xml.h:2125 Form/form_us.xml.h:2163
 #: Form/form_us.xml.h:2201
@@ -23631,7 +23616,7 @@ msgstr "Oficiales RIA"
 
 #: RUWebConnectPack/RUWebPack.py:50
 msgid "FamilySpace"
-msgstr "FamilySpace"
+msgstr "Espacio Familiar"
 
 #: RelID/relation_tab.gpr.py:36
 msgid "Display relations and distances with the home person"
@@ -26776,20 +26761,20 @@ msgstr ""
 "Si quieres cambiarlo tras elementos referenciados, utilice 'Renombrar''."
 
 #: TypstDoc/TypstDoc.gpr.py:29
-#, fuzzy
-#| msgid "Export sources"
 msgid "Typst source"
-msgstr "Fuentes de exportación"
+msgstr "Fuente Typst"
 
 #: TypstDoc/TypstDoc.gpr.py:31
 msgid ""
 "Generates documents as Typst source (.typ), with images in a folder next to "
 "it. Compile them with Typst to get a PDF."
 msgstr ""
+"Genera documentos como fuente Typst (.typ), con imágenes en una carpeta "
+"junto a ella. Compilarlos con Typst para obtener un PDF."
 
 #: TypstDoc/TypstDoc.gpr.py:52
 msgid "PDF document (Typst)"
-msgstr ""
+msgstr "Documento PDF (Typst)"
 
 #: TypstDoc/TypstDoc.gpr.py:53
 msgid "Generates documents in PDF format (.pdf), typeset by Typst."
@@ -26800,10 +26785,8 @@ msgid "Could not compile the Typst document"
 msgstr ""
 
 #: TypstDoc/TypstDoc.py:849
-#, fuzzy
-#| msgid "The place was not found."
 msgid "The typst program was not found."
-msgstr "No se encontró el lugar."
+msgstr "El programa Typst no fue encontrado."
 
 #: UAWebConnectPack/UAWebPack.gpr.py:11
 msgid "UA Web Connect Pack"
