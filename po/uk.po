@@ -5,7 +5,7 @@
 # Fedir Zinchuk <fedikw@gmail.com>, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2025.
 # Oleh Petriv, 2013.
 # Максим Горпиніч <maksimgorpinic2005a@gmail.com>, 2025.
-# Illia Maier <Illia-M@users.noreply.hosted.weblate.org>, 2025.
+# Illia Maier <Illia-M@users.noreply.hosted.weblate.org>, 2025, 2026.
 # Yurii Liubymyi <jurchello@gmail.com>, 2025.
 # Максим Горпиніч <maksimgorpinic4@gmail.com>, 2025.
 # Максим Горпиніч <gorpinicmaksim5@gmail.com>, 2025.
@@ -15,8 +15,8 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-18 12:10-0800\n"
-"PO-Revision-Date: 2025-11-17 06:51+0000\n"
-"Last-Translator: Fedir Zinchuk <fedikw@gmail.com>\n"
+"PO-Revision-Date: 2026-12-28 17:18+0000\n"
+"Last-Translator: Illia Maier <Illia-M@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Ukrainian <https://hosted.weblate.org/projects/gramps-project/"
 "addons/uk/>\n"
 "Language: uk\n"
@@ -25,7 +25,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
 "n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
-"X-Generator: Weblate 5.15-dev\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 #: AllNamesQuickview/AllNames.gpr.py:4 AllNamesQuickview/AllNames.py:51
 msgid "All Names of All People"
@@ -141,40 +141,32 @@ msgid "The style used for the title of the page."
 msgstr "Стиль, що використовується для заголовка сторінки."
 
 #: AncestryTableReport/AncestryTableReport.gpr.py:3
-#, fuzzy
-#| msgid "Ancestry"
 msgid "Ancestry Table"
-msgstr "Походження"
+msgstr "Таблиця предків"
 
 #: AncestryTableReport/AncestryTableReport.gpr.py:4
-#, fuzzy
-#| msgid "Produces descendants lines of a person"
 msgid "Produces a table of ancestry about a person"
-msgstr "Створює лінії нащадків для особи"
+msgstr "Створює таблицю предків особи"
 
 #: AncestryTableReport/AncestryTableReport.py:133
-#, fuzzy, python-format
-#| msgid "Years resident in the state"
+#, python-format
 msgid "Person %(name)s is not in the Database"
-msgstr "Кількість років проживання в штаті"
+msgstr "Особи %(name)s немає в базі даних"
 
 #: AncestryTableReport/AncestryTableReport.py:277
-#, fuzzy, python-format
-#| msgid "The style used for names"
+#, python-format
 msgid "Ancestry Table Report for %(name)s"
-msgstr "Стиль, що використовується для імен"
+msgstr "Звіт «Таблиця предків» для %(name)s"
 
 #: AncestryTableReport/AncestryTableReport.py:311
-#, fuzzy, python-format
-#| msgid "Enumeration number"
+#, python-format
 msgid "Generation %(gen_number)d"
-msgstr "Номер перепису"
+msgstr "Покоління %(gen_number)d"
 
 #: AncestryTableReport/AncestryTableReport.py:360
-#, fuzzy, python-format
-#| msgid "Number of Ancestors found "
+#, python-format
 msgid "Number of Ancestors for %(name)s"
-msgstr "Кількість знайдених предків "
+msgstr "Кількість предків для %(name)s"
 
 #: AncestryTableReport/AncestryTableReport.py:370
 #: NumberOfAncestorsQuickview/NumberOfAncestorsQuickview.py:54
@@ -185,31 +177,25 @@ msgstr "Покоління"
 
 #: AncestryTableReport/AncestryTableReport.py:472
 msgid "To start a new page after each generation."
-msgstr ""
+msgstr "Починати нову сторінку після кожного покоління."
 
 #: AncestryTableReport/AncestryTableReport.py:475
-#, fuzzy
-#| msgid "Number of ancestors"
 msgid "Number of ancestors per generation"
-msgstr "Кількість предків"
+msgstr "Кількість предків за поколіннями"
 
 #: AncestryTableReport/AncestryTableReport.py:476
-#, fuzzy
-#| msgid "Whether to display the theoretical number of ancestor by generation"
 msgid "Add a page with tne number of ancestors per generation."
-msgstr "Чи відображати теоретичну кількість предків за поколіннями"
+msgstr "Додати сторінку з кількістю предків за поколіннями."
 
 #: AncestryTableReport/AncestryTableReport.py:495
-#, fuzzy
-#| msgid "Color the name to indicate a person's gender in the chart."
 msgid "Mask the name of the calendar in the dates"
-msgstr "Забарвлювати ім'я, щоб позначати стать особи в діаграмі."
+msgstr "Приховати назву календаря в датах"
 
 #: AncestryTableReport/AncestryTableReport.py:496
 msgid ""
 "By default, except for gregorian dates, Gramps shows the name of the "
 "calendar in the dates."
-msgstr ""
+msgstr "Типово Gramps показує в датах назву календаря, крім григоріанського."
 
 #: AncestryTableReport/AncestryTableReport.py:519
 #: RepositoriesReport/RepositoriesReport.py:175
@@ -219,98 +205,76 @@ msgid "The style used for the title of the report."
 msgstr "Стиль, що використовується для заголовка звіту."
 
 #: AncestryTableReport/AncestryTableReport.py:541
-#, fuzzy
-#| msgid "The style used for the subtitle of the report."
 msgid "The style used for the Sosa number of the paternal branch."
-msgstr "Стиль, що використовується для підзаголовка звіту."
+msgstr "Стиль номера Соси для батьківської гілки."
 
 #: AncestryTableReport/AncestryTableReport.py:552
-#, fuzzy
-#| msgid "The style used for the subtitle of the report."
 msgid "The style used for the Sosa number of the maternal branch."
-msgstr "Стиль, що використовується для підзаголовка звіту."
+msgstr "Стиль номера Соси для материнської гілки."
 
 #: AncestryTableReport/AncestryTableReport.py:562
-#, fuzzy
-#| msgid "The style used for the title of the page."
 msgid "The style used for the data of the males."
-msgstr "Стиль, що використовується для заголовка сторінки."
+msgstr "Стиль даних про чоловіків."
 
 #: AncestryTableReport/AncestryTableReport.py:572
-#, fuzzy
-#| msgid "The style used for the title of the page."
 msgid "The style used for the data of the females."
-msgstr "Стиль, що використовується для заголовка сторінки."
+msgstr "Стиль даних про жінок."
 
 #: AncestryTableReport/AncestryTableReport.py:583
-#, fuzzy
-#| msgid "The style used for names."
 msgid "The style used for the marriage."
-msgstr "Стиль, що використовується для імен."
+msgstr "Стиль даних про шлюб."
 
 #: AncestryTableReport/AncestryTableReport.py:593
 msgid ""
 "The style used for an empty row.\n"
 "To enlarge the height of the empty row, just increse the size of the police."
 msgstr ""
+"Стиль порожнього рядка.\n"
+"Щоб збільшити висоту порожнього рядка, збільште розмір шрифту."
 
 #: AncestryTableReport/AncestryTableReport.py:632
-#, fuzzy
-#| msgid "The style used for the header in the Index of Places."
 msgid ""
 "The style used for the header table of the number of ancestors per "
 "generation."
-msgstr "Стиль, що використовується для заголовка в індексі місць."
+msgstr "Стиль заголовка таблиці з кількістю предків за поколіннями."
 
 #: AncestryTableReport/AncestryTableReport.py:643
-#, fuzzy
-#| msgid "The style used for the table of contents header."
 msgid "The style used for the number of ancestors per generation."
-msgstr "Стиль, що використовується для заголовка змісту."
+msgstr "Стиль кількості предків за поколіннями."
 
 #: AncestryTableReport/AncestryTableReport.py:654
-#, fuzzy
-#| msgid "The style used for the title of the report."
 msgid ""
 "The style used for the total line of the number of ancestors per generation."
-msgstr "Стиль, що використовується для заголовка звіту."
+msgstr "Стиль підсумкового рядка кількості предків за поколіннями."
 
 #: AnniversariesGramplet/AnniversariesGramplet.gpr.py:24
 #: AnniversariesGramplet/AnniversariesGramplet.gpr.py:32
-#, fuzzy
-#| msgid "Inverse"
 msgid "Anniversaries"
-msgstr "Обернене"
+msgstr "Річниці"
 
 #: AnniversariesGramplet/AnniversariesGramplet.gpr.py:25
-#, fuzzy
-#| msgid "a gramplet that displays the birthdays of the living people"
 msgid "A gramplet that displays the anniversaries of events"
-msgstr "грамплет, що відображає дні народження живих людей"
+msgstr "Грамплет, що показує річниці подій"
 
 #: AnniversariesGramplet/AnniversariesGramplet.py:52
-#, fuzzy
-#| msgid "Double-click on a row to edit the selected participant."
 msgid "Double-click on a row to edit the event."
-msgstr "Двічі клацніть на рядок, щоб редагувати вибраного учасника."
+msgstr "Двічі клацніть рядок, щоб редагувати подію."
 
 #: AnniversariesGramplet/AnniversariesGramplet.py:59
-#, fuzzy
-#| msgid "Other participants"
 msgid "Participant"
-msgstr "Інші учасники"
+msgstr "Учасник"
 
 #: ArchiveAssist/ArchiveAssist.gpr.py:22
 msgid ""
 "Parses strings from Riksarkivet and ArkivDigital to create sources and "
 "citations."
 msgstr ""
+"Розбирає рядки з Riksarkivet і ArkivDigital та створює з них джерела й "
+"цитати."
 
 #: ArchiveAssist/ArchiveAssist.gpr.py:26
-#, fuzzy
-#| msgid "Archive file"
 msgid "Archive Assist"
-msgstr "Архівний файл"
+msgstr "Архівний помічник"
 
 #: AssociationsTool/associationstool.gpr.py:43
 msgid "Check Associations data"
@@ -318,116 +282,88 @@ msgstr "Перевірити дані про зв'язки"
 
 #: AssociationsTool/associationstool.gpr.py:44
 msgid "Display all person Associations in a sortable, hotlinked table"
-msgstr ""
+msgstr "Показує всі зв'язки осіб у таблиці з сортуванням і посиланнями"
 
 #: AssociationsTool/associationstool.py:130
 msgid "Associations state tool"
 msgstr "Інструмент стану зв'язків"
 
 #: AssociationsTool/associationstool.py:181
-#, fuzzy, python-format
-#| msgid "Error: login failed"
+#, python-format
 msgid "Error initializing data: %s"
-msgstr "Помилка: невдалий вхід"
+msgstr "Помилка ініціалізації даних: %s"
 
 #: AssociationsTool/associationstool.py:222
-#, fuzzy, python-format
-#| msgid "Error creating note"
+#, python-format
 msgid "Error processing person %s: %s"
-msgstr "Помилка створення нотатки"
+msgstr "Помилка обробки особи %s: %s"
 
 #: AssociationsTool/associationstool.py:252
-#, fuzzy
-#| msgid "Process relationships..."
 msgid "Processing associations..."
-msgstr "Обробка відносин..."
+msgstr "Обробка зв'язків..."
 
 #: AssociationsTool/associationstool.py:257
-#, fuzzy, python-format
-#| msgid "Could not create the directory: %(path)s"
+#, python-format
 msgid "Could not create progress dialog: %s"
-msgstr "Не вдалося створити каталог: %(path)s"
+msgstr "Не вдалося створити вікно перебігу: %s"
 
 #: AssociationsTool/associationstool.py:281
-#, fuzzy, python-format
-#| msgid "Produces descendants lines of a person"
+#, python-format
 msgid "Processing %d of %d persons"
-msgstr "Створює лінії нащадків для особи"
+msgstr "Обробка осіб: %d із %d"
 
 #: AssociationsTool/associationstool.py:347
-#, fuzzy, python-format
-#| msgid "Error: login failed"
+#, python-format
 msgid "Error displaying associations: %s"
-msgstr "Помилка: невдалий вхід"
+msgstr "Помилка показу зв'язків: %s"
 
 #: AssociationsTool/associationstool.py:365
 #: AssociationsTool/associationstool.py:448
-#, fuzzy
-#| msgid "Street Name"
 msgid "Starting Name"
-msgstr "Назва вулиці"
+msgstr "Ім'я початкової особи"
 
 #: AssociationsTool/associationstool.py:368
 #: AssociationsTool/associationstool.py:451
-#, fuzzy
-#| msgid "Sync Associations"
 msgid "Associate"
-msgstr "Синхронізація асоціацій"
+msgstr "Пов'язана особа"
 
 #: AssociationsTool/associationstool.py:427
 #: AssociationsTool/associationstool.py:459
-#, fuzzy, python-format
-#| msgid "No source information found"
+#, python-format
 msgid "Total associations found: %d"
-msgstr "Інформація про джерело не знайдена"
+msgstr "Усього знайдено зв'язків: %d"
 
 #: AssociationsTool/associationstool.py:553
-#, fuzzy
-#| msgid "Edit referenced Person"
 msgid "Edit Starting Person"
-msgstr "Редагувати посилання на Особу"
+msgstr "Редагувати початкову особу"
 
 #: AssociationsTool/associationstool.py:554
-#, fuzzy
-#| msgid "Edit referenced Person"
 msgid "Edit Associate Person"
-msgstr "Редагувати посилання на Особу"
+msgstr "Редагувати пов'язану особу"
 
 #: AssociationsTool/associationstool.py:555
-#, fuzzy
-#| msgid "Edit selection"
 msgid "Edit Association"
-msgstr "Редагувати вибір"
+msgstr "Редагувати зв'язок"
 
 #: AssociationsTool/associationstool.py:557
-#, fuzzy
-#| msgid "Copy link to clipboard"
 msgid "Copy row to clipboard"
-msgstr "Скопіювати посилання у буфер обміну"
+msgstr "Скопіювати рядок до буфера обміну"
 
 #: AssociationsTool/associationstool.py:558
-#, fuzzy
-#| msgid "Enumerated date from"
 msgid "Create Note from row"
-msgstr "Дата перепису від"
+msgstr "Створити примітку з рядка"
 
 #: AssociationsTool/associationstool.py:672
-#, fuzzy
-#| msgid "Sync Associations"
 msgid "Association:"
-msgstr "Синхронізація асоціацій"
+msgstr "Зв'язок:"
 
 #: AssociationsTool/associationstool.py:673
-#, fuzzy
-#| msgid "Starting migration..."
 msgid "Starting Person"
-msgstr "Розпочато міграцію..."
+msgstr "Початкова особа"
 
 #: AssociationsTool/associationstool.py:675
-#, fuzzy
-#| msgid "Lines type"
 msgid "Link type"
-msgstr "Тип ліній"
+msgstr "Тип зв'язку"
 
 #: AttachSourceTool/AttachSourceTool.gpr.py:26
 #: AttachSourceTool/AttachSourceTool.py:137
@@ -919,20 +855,18 @@ msgid "a gramplet that displays the birthdays of the living people"
 msgstr "грамплет, що відображає дні народження живих людей"
 
 #: BirthdaysGramplet/BirthdaysGramplet.py:47
-#, fuzzy
-#| msgid "Sort by "
 msgid "Sort birthdays by"
-msgstr "Сортувати за "
+msgstr "Упорядкувати дні народження за"
 
 #: BirthdaysGramplet/BirthdaysGramplet.py:49
 #: DateOfDeathGramplet/DateOfDeathGramplet.py:42
 msgid "Proximity to current date"
-msgstr ""
+msgstr "Близькість до поточної дати"
 
 #: BirthdaysGramplet/BirthdaysGramplet.py:50
 #: DateOfDeathGramplet/DateOfDeathGramplet.py:43
 msgid "Month and day"
-msgstr ""
+msgstr "Місяць і день"
 
 #: BirthdaysGramplet/BirthdaysGramplet.py:53
 msgid "Ignore birthdays with tag"
@@ -1137,7 +1071,7 @@ msgstr "готово!\n"
 #: CalculateEstimatedDates/CalculateEstimatedDates.py:432
 #, python-format
 msgid "Skipped %d people due to errors (see log).\n"
-msgstr ""
+msgstr "Пропущено осіб через помилки: %d (див. журнал).\n"
 
 #: CalculateEstimatedDates/CalculateEstimatedDates.py:347
 msgid ""
@@ -1212,7 +1146,7 @@ msgstr "Додано %d подій."
 #: CalculateEstimatedDates/CalculateEstimatedDates.py:562
 #, python-format
 msgid " (Skipped %d rows due to errors; see log.)"
-msgstr ""
+msgstr " (Пропущено рядків через помилки: %d; див. журнал.)"
 
 #: CalculateEstimatedDates/CalculateEstimatedDates.py:589
 msgid "Estimated date"
@@ -1283,30 +1217,25 @@ msgid "Send"
 msgstr "Надіслати"
 
 #: ChatWithTree/ChatWithTree.py:163
-#, fuzzy
-#| msgid "Chat with Tree initialized. Type /help for help."
 msgid "Chat with Tree initialized.                 Type /help for help."
-msgstr "Чат з деревом ініціалізовано. Введіть /help для отримання довідки."
+msgstr ""
+"Чат із деревом ініціалізовано.                 Введіть /help для довідки."
 
 #: ChatWithTree/ChatWithTree.py:463
-#, fuzzy
-#| msgid ""
-#| "The ChatWithTree addon is not yet initialized. Please reload Gramps or "
-#| "select a database."
 msgid ""
 "The ChatWithTree addon is not yet initialized.                     Please "
 "reload Gramps or select a database."
 msgstr ""
-"Додаток ChatWithTree ще не ініціалізовано. Будь ласка, перезавантажте Gramps "
-"або виберіть базу даних."
+"Додаток ChatWithTree ще не ініціалізовано.                     "
+"Перезавантажте Gramps або виберіть базу даних."
 
 #: ChatWithTree/ChatWithTree.py:472
 msgid "The chatbot is currently processing a query. Please wait."
-msgstr ""
+msgstr "Чатбот зараз обробляє запит. Зачекайте, будь ласка."
 
 #: ChatWithTree/ChatWithTree.py:499
 msgid "An error occurred while processing your query."
-msgstr ""
+msgstr "Під час обробки запиту сталася помилка."
 
 #: ChatWithTree/chatwithllm.py:119
 #, python-brace-format
@@ -1374,46 +1303,40 @@ msgid "Place titles"
 msgstr "Назви місць"
 
 #: CircleTreeView/CircleTreeView.gpr.py:30
-#, fuzzy
-#| msgid "Family Tree file"
 msgid "Circle Tree View"
-msgstr "Файл генеалогічного дерева"
+msgstr "Кругове дерево"
 
 #: CircleTreeView/CircleTreeView.gpr.py:33
 msgid ""
 "Descendant tree with circular nodes, spouse infinity mark, auto generation "
 "depth (max 6), SVG/PNG export"
 msgstr ""
+"Дерево нащадків із круглими вузлами, знаком нескінченності між подружжям, "
+"автоматичною глибиною поколінь (не більше 6) та експортом у SVG/PNG"
 
 #: CircleTreeView/circletreeview.py:780 CircleTreeView/circletreeview.py:1161
 msgid "Circle Tree"
-msgstr ""
+msgstr "Кругове дерево"
 
 #: CircleTreeView/circletreeview.py:821 PDFForms/generatepdfform.py:200
-#, fuzzy
-#| msgid "Generation"
 msgid "Generations:"
-msgstr "Покоління"
+msgstr "Поколінь:"
 
 #: CircleTreeView/circletreeview.py:824
 msgid "Auto (<=6)"
-msgstr ""
+msgstr "Авто (<=6)"
 
 #: CircleTreeView/circletreeview.py:830
 msgid "Unlimited"
-msgstr ""
+msgstr "Без обмежень"
 
 #: CircleTreeView/circletreeview.py:839
-#, fuzzy
-#| msgid "Export"
 msgid "Export PNG"
-msgstr "Експорт"
+msgstr "Експорт у PNG"
 
 #: CircleTreeView/circletreeview.py:842
-#, fuzzy
-#| msgid "Export"
 msgid "Export SVG"
-msgstr "Експорт"
+msgstr "Експорт у SVG"
 
 #: CircleTreeView/circletreeview.py:848
 #: LifeLineChartView/_dummy_translation_string_po.py:45
@@ -1423,19 +1346,15 @@ msgstr "Середина"
 
 #: CircleTreeView/circletreeview.py:849
 msgid "Move the chart back to the middle"
-msgstr ""
+msgstr "Повернути діаграму на середину"
 
 #: CircleTreeView/circletreeview.py:869
-#, fuzzy
-#| msgid "MongoDB Database"
 msgid "No database"
-msgstr "База даних MongoDB"
+msgstr "Немає бази даних"
 
 #: CircleTreeView/circletreeview.py:886
-#, fuzzy
-#| msgid "Select tags for person"
 msgid "Select a person"
-msgstr "Вибрати теги для особи"
+msgstr "Виберіть особу"
 
 #: CircleTreeView/circletreeview.py:899 DynamicWeb/dynamicweb.py:3167
 msgid "all"
@@ -1444,13 +1363,12 @@ msgstr "все"
 #: CircleTreeView/circletreeview.py:912
 #, python-format
 msgid "People: %(s)d / %(t)d · gen: %(g)s · %(w)d×%(h)d"
-msgstr ""
+msgstr "Осіб: %(s)d / %(t)d · пок.: %(g)s · %(w)d×%(h)d"
 
 #: CircleTreeView/circletreeview.py:1047
-#, fuzzy, python-format
-#| msgid "Export"
+#, python-format
 msgid "Export %s"
-msgstr "Експорт"
+msgstr "Експорт у %s"
 
 #: CircleTreeView/circletreeview.py:1071
 #: GedcomExtensions/GedcomExtensions.py:261
@@ -1458,22 +1376,16 @@ msgid "Export failed"
 msgstr "Помилка експорту"
 
 #: CircleTreeView/circletreeview.py:1145
-#, fuzzy
-#| msgid "Show death label"
 msgid "Show dates in labels"
-msgstr "Показати мітку смерті"
+msgstr "Показувати дати в підписах"
 
 #: CircleTreeView/circletreeview.py:1151
-#, fuzzy
-#| msgid "Patronymic names:"
 msgid "Strip patronymics in labels"
-msgstr "Патронімічні імена:"
+msgstr "Не показувати по батькові в підписах"
 
 #: CircleTreeView/circletreeview.py:1157
-#, fuzzy
-#| msgid "Show places"
 msgid "Show spouses"
-msgstr "Показати місця"
+msgstr "Показувати чоловіків і дружин"
 
 #: CiteEnhanced/citeenhanced.gpr.py:33
 msgid "Enhanced"
@@ -1558,10 +1470,8 @@ msgstr ""
 "вибір через меню Редагування -> Встановити Головну особу."
 
 #: CombinedView/personpage.py:306 CombinedView/personpage.py:368
-#, fuzzy
-#| msgid "Adding Tags to family (%s)"
 msgid "Add existing child to family"
-msgstr "Додавання тегів до сім'ї (%s)"
+msgstr "Додати наявну дитину до сім'ї"
 
 #: CombinedView/personpage.py:597
 #, python-format
@@ -1592,7 +1502,7 @@ msgstr ": "
 
 #: ContextView/ContextView.gpr.py:29 ContextView/ContextView.py:502
 msgid "Context"
-msgstr ""
+msgstr "Оточення"
 
 #: ContextView/ContextView.gpr.py:31
 msgid ""
@@ -1602,37 +1512,37 @@ msgid ""
 "the top. Click any box to re-centre the chart on that person; the name in "
 "bold marks the way back to the home person."
 msgstr ""
+"Діаграма, що показує особу серед найближчих родичів: подружжя в центрі, "
+"батьки кожного з партнерів над ними, діти внизу, а брати й сестри кожного з "
+"партнерів — стовпчиком з його боку, від найстаршого вгорі. Клацніть будь-яку "
+"рамку, щоб поставити цю особу в центр діаграми; ім'я жирним шрифтом позначає "
+"шлях назад до типової особи."
 
 #: ContextView/ContextView.py:572
 msgid "Show the previous family"
-msgstr ""
+msgstr "Показати попередню сім'ю"
 
 #: ContextView/ContextView.py:575
-#, fuzzy
-#| msgid "Show more details"
 msgid "Show the next family"
-msgstr "Показати більше деталей"
+msgstr "Показати наступну сім'ю"
 
 #: ContextView/ContextView.py:899
-#, fuzzy
-#| msgid "No place is active"
 msgid "No person is active."
-msgstr "Немає активного місця"
+msgstr "Немає активної особи."
 
 #: ContextView/ContextView.py:915
 #, python-format
 msgid "Family %(current)d of %(total)d"
-msgstr ""
+msgstr "Сім'я %(current)d із %(total)d"
 
 #: ContextView/ContextView.py:922
-#, fuzzy, python-format
-#| msgid "Highlight the home person"
+#, python-format
 msgid "family %d lies toward the home person"
-msgstr "Виділити головну особу"
+msgstr "до типової особи веде сім'я %d"
 
 #: ContextView/ContextView.py:980
 msgid "<b>Bold</b> marks the way to the home person"
-msgstr ""
+msgstr "<b>Жирним</b> позначено шлях до типової особи"
 
 #: ContextView/ContextView.py:1389 ContextView/ContextView.py:1599
 #: LifeLineChartView/lifelinechart.py:2622
@@ -1640,38 +1550,28 @@ msgid "Show siblings"
 msgstr "Показати братів/сестер"
 
 #: ContextView/ContextView.py:1402
-#, fuzzy
-#| msgid "About Quilt View"
 msgid "About Context View"
-msgstr "Про Quilt View"
+msgstr "Про подання «Оточення»"
 
 #: ContextView/ContextView.py:1592
-#, fuzzy
-#| msgid "Show Flag Icons"
 msgid "Show tag colour"
-msgstr "Показувати прапори"
+msgstr "Показувати колір мітки"
 
 #: ContextView/ContextView.py:1613
 msgid "Details in each box"
-msgstr ""
+msgstr "Відомості в кожній рамці"
 
 #: ContextView/ContextView.py:1617
-#, fuzzy
-#| msgid "Name of City"
 msgid "Name only"
-msgstr "Назва міста"
+msgstr "Лише ім'я"
 
 #: ContextView/ContextView.py:1618
-#, fuzzy
-#| msgid "Maiden Surname"
 msgid "Name and dates"
-msgstr "Дівоче прізвище"
+msgstr "Ім'я та дати"
 
 #: ContextView/ContextView.py:1619
-#, fuzzy
-#| msgid "Full date and place"
 msgid "Name, dates and places"
-msgstr "Повна дата і місце"
+msgstr "Ім'я, дати та місця"
 
 #: D3Charts/AncestralCollapsibleTree.gpr.py:23
 msgid "Ancestral Collapsible Tree"
@@ -1763,7 +1663,7 @@ msgstr "Шлях призначення для згенерованих файл
 #: D3Charts/DescendantIndentedTree.py:1835
 #: TimePedigreeHTML/TimePedigreeHtml.py:876
 msgid "The destination file name for html content."
-msgstr "Імʼя файлу для HTML вмісту."
+msgstr "Назва цільового файлу для вмісту HTML."
 
 #: D3Charts/AncestralFanChart.gpr.py:23
 msgid "Ancestral Fan Chart"
@@ -1812,8 +1712,7 @@ msgstr ""
 "вигляді складного дерева з бібліотеки D3.js JavaScript."
 
 #: D3Charts/DescendantIndentedTree.py:678
-#, fuzzy, python-format
-#| msgid "See %(reference)s : %(spouse)s"
+#, python-format
 msgctxt "spouse"
 msgid "See %(reference)s : %(spouse)s"
 msgstr "Див. %(reference)s : %(spouse)s"
@@ -2387,14 +2286,12 @@ msgstr "в"
 
 #: DataEntryGramplet/DataEntryGramplet.py:428
 #: DataEntryGramplet/DataEntryGramplet.py:507
-#, fuzzy
-#| msgid "Family Tree file"
 msgid "No Family Tree is open."
-msgstr "Файл генеалогічного дерева"
+msgstr "Жодного сімейного дерева не відкрито."
 
 #: DataEntryGramplet/DataEntryGramplet.py:429
 msgid "Please open a Family Tree to edit data."
-msgstr ""
+msgstr "Відкрийте сімейне дерево, щоб редагувати дані."
 
 #: DataEntryGramplet/DataEntryGramplet.py:446
 #: DataEntryGramplet/DataEntryGramplet.py:578
@@ -2404,7 +2301,7 @@ msgstr "Редагування даних грамплета: %s"
 
 #: DataEntryGramplet/DataEntryGramplet.py:508
 msgid "Please open a Family Tree before adding a person."
-msgstr ""
+msgstr "Відкрийте сімейне дерево, перш ніж додавати особу."
 
 #: DataEntryGramplet/DataEntryGramplet.py:524
 msgid "Can't add new person."
@@ -2559,16 +2456,12 @@ msgid "Date of Death"
 msgstr "Дата смерті"
 
 #: DateOfDeathGramplet/DateOfDeathGramplet.gpr.py:25
-#, fuzzy
-#| msgid "a gramplet that displays the birthdays of the living people"
 msgid "a gramplet that displays death dates in sorted order"
-msgstr "грамплет, що відображає дні народження живих людей"
+msgstr "грамплет, що показує впорядковані дати смерті"
 
 #: DateOfDeathGramplet/DateOfDeathGramplet.py:40
-#, fuzzy
-#| msgid "Birth date of deceased"
 msgid "Sort dates of death by"
-msgstr "Дата народження покійного"
+msgstr "Упорядкувати дати смерті за"
 
 #: DeepConnectionsGramplet/DeepConnectionsGramplet.gpr.py:4
 msgid "Deep Connections Gramplet"
@@ -2587,16 +2480,12 @@ msgid "sibling"
 msgstr "брат/сестра"
 
 #: DeepConnectionsGramplet/DeepConnectionsGramplet.py:74
-#, fuzzy
-#| msgid "Add parents"
 msgid "parent"
-msgstr "Додати батьків"
+msgstr "батько або мати"
 
 #: DeepConnectionsGramplet/DeepConnectionsGramplet.py:75
-#, fuzzy
-#| msgid "House"
 msgid "spouse"
-msgstr "Будинок"
+msgstr "чоловік або дружина"
 
 #: DeepConnectionsGramplet/DeepConnectionsGramplet.py:76
 msgid "mentioned in note"
@@ -2608,56 +2497,40 @@ msgid "%s (association)"
 msgstr "%s (асоціація)"
 
 #: DeepConnectionsGramplet/DeepConnectionsGramplet.py:162
-#, fuzzy
-#| msgid "Pause"
 msgid "⏸ Pause"
-msgstr "Призупинити"
+msgstr "⏸ Призупинити"
 
 #: DeepConnectionsGramplet/DeepConnectionsGramplet.py:164
-#, fuzzy
-#| msgid "Years at current residence"
 msgid "Pause the current search"
-msgstr "Роки проживання за поточною адресою"
+msgstr "Призупинити поточний пошук"
 
 #: DeepConnectionsGramplet/DeepConnectionsGramplet.py:167
 msgid "▶ Continue"
-msgstr ""
+msgstr "▶ Продовжити"
 
 #: DeepConnectionsGramplet/DeepConnectionsGramplet.py:170
-#, fuzzy
-#| msgid ""
-#| "Paused.\n"
-#| "Press Continue to search for additional relations.\n"
 msgid "Continue searching for more relations"
-msgstr ""
-"Призупинено.\n"
-"Натисніть «Продовжити» для пошуку додаткових звʼязків.\n"
+msgstr "Продовжити пошук інших зв'язків"
 
 #: DeepConnectionsGramplet/DeepConnectionsGramplet.py:174
-#, fuzzy
-#| msgid "Copy"
 msgid "📋 Copy"
-msgstr "Копіювати"
+msgstr "📋 Копіювати"
 
 #: DeepConnectionsGramplet/DeepConnectionsGramplet.py:176
-#, fuzzy
-#| msgid "Copy link to clipboard"
 msgid "Copy selected people to clipboard"
-msgstr "Скопіювати посилання у буфер обміну"
+msgstr "Скопіювати вибраних осіб до буфера обміну"
 
 #: DeepConnectionsGramplet/DeepConnectionsGramplet.py:184
 msgid "🗑 Clear"
-msgstr ""
+msgstr "🗑 Очистити"
 
 #: DeepConnectionsGramplet/DeepConnectionsGramplet.py:185
 msgid "Clear all results and reset"
-msgstr ""
+msgstr "Очистити всі результати та почати спочатку"
 
 #: DeepConnectionsGramplet/DeepConnectionsGramplet.py:214
-#, fuzzy
-#| msgid "Start type to search"
 msgid "Ready to search"
-msgstr "Почати вводити тип для пошуку"
+msgstr "Готово до пошуку"
 
 #: DeepConnectionsGramplet/DeepConnectionsGramplet.py:241
 #, python-brace-format
@@ -2665,12 +2538,12 @@ msgid ""
 "Search Depth: {depth} | People Processed: {processed} | Queue Size: "
 "{queue_size}"
 msgstr ""
+"Глибина пошуку: {depth} | Оброблено осіб: {processed} | Розмір черги: "
+"{queue_size}"
 
 #: DeepConnectionsGramplet/DeepConnectionsGramplet.py:273
-#, fuzzy
-#| msgid "Reading file list..."
 msgid "Loading family links..."
-msgstr "Читання списку файлів..."
+msgstr "Завантаження родинних зв'язків..."
 
 #: DeepConnectionsGramplet/DeepConnectionsGramplet.py:330
 #, python-format
@@ -2699,34 +2572,24 @@ msgstr ""
 "Натисніть «Продовжити» для пошуку додаткових звʼязків.\n"
 
 #: DeepConnectionsGramplet/DeepConnectionsGramplet.py:362
-#, fuzzy
-#| msgid ""
-#| "Paused.\n"
-#| "Press Continue to search for additional relations.\n"
 msgid "Paused - Press Continue to search for more relations"
-msgstr ""
-"Призупинено.\n"
-"Натисніть «Продовжити» для пошуку додаткових звʼязків.\n"
+msgstr "Призупинено — натисніть «Продовжити», щоб шукати інші зв'язки"
 
 #: DeepConnectionsGramplet/DeepConnectionsGramplet.py:389
-#, fuzzy
-#| msgid "No Active Person set."
 msgid "Error: No Home Person set"
-msgstr "Не вибрано активну Особу."
+msgstr "Помилка: не вказано типову особу"
 
 #: DeepConnectionsGramplet/DeepConnectionsGramplet.py:394
 msgid "No Active Person set."
 msgstr "Не вибрано активну Особу."
 
 #: DeepConnectionsGramplet/DeepConnectionsGramplet.py:395
-#, fuzzy
-#| msgid "No Active Person set."
 msgid "Error: No Active Person set"
-msgstr "Не вибрано активну Особу."
+msgstr "Помилка: не вибрано активну особу"
 
 #: DeepConnectionsGramplet/DeepConnectionsGramplet.py:400
 msgid "Initializing search..."
-msgstr ""
+msgstr "Підготовка до пошуку..."
 
 #: DeepConnectionsGramplet/DeepConnectionsGramplet.py:415
 msgid "Looking for relationship between\n"
@@ -2743,47 +2606,35 @@ msgid "  <b>%s</b> (Active Person)...\n"
 msgstr "  <b>%s</b> (Активна Особа)...\n"
 
 #: DeepConnectionsGramplet/DeepConnectionsGramplet.py:429
-#, fuzzy
-#| msgid "Fetching records..."
 msgid "Searching for connections..."
-msgstr "Отримання записів..."
+msgstr "Пошук зв'язків..."
 
 #: DeepConnectionsGramplet/DeepConnectionsGramplet.py:475
-#, fuzzy, python-format
-#| msgid ""
-#| "\n"
-#| "Search completed. %d relations found."
+#, python-format
 msgid ""
 "\n"
 "Search completed. %d relation paths found."
 msgstr ""
 "\n"
-"Пошук завершено. Знайдено %d звʼязків."
+"Пошук завершено. Знайдено шляхів спорідненості: %d."
 
 #: DeepConnectionsGramplet/DeepConnectionsGramplet.py:479
-#, fuzzy, python-brace-format
-#| msgid ""
-#| "\n"
-#| "Search completed. %d relations found."
+#, python-brace-format
 msgid "Search completed - {} relation paths found"
-msgstr ""
-"\n"
-"Пошук завершено. Знайдено %d звʼязків."
+msgstr "Пошук завершено. Знайдено шляхів спорідненості: {}"
 
 #: DeepConnectionsGramplet/DeepConnectionsGramplet.py:490
 #, python-brace-format
 msgid "Error during search: {}"
-msgstr ""
+msgstr "Помилка під час пошуку: {}"
 
 #: DeepConnectionsGramplet/DeepConnectionsGramplet.py:500
-#, fuzzy
-#| msgid "Removing '%s'..."
 msgid "Resuming search..."
-msgstr "Видалення '%s'..."
+msgstr "Відновлення пошуку..."
 
 #: DeepConnectionsGramplet/DeepConnectionsGramplet.py:508
 msgid "Search interrupted by user"
-msgstr ""
+msgstr "Пошук перервано користувачем"
 
 #: DenominoViso/DenominoViso.gpr.py:9
 msgid "DenominoViso"
@@ -4018,8 +3869,6 @@ msgstr ""
 " 0 = без обмежень "
 
 #: DescendantsLines/DescendantsLines.py:1623
-#, fuzzy
-#| msgid "Font name"
 msgid "Font Name"
 msgstr "Назва шрифту"
 
@@ -4027,13 +3876,11 @@ msgstr "Назва шрифту"
 msgid ""
 "Name of the Font to use. On Windows enter the file name of the .ttf at /"
 "Windows/Fonts"
-msgstr ""
+msgstr "Назва шрифту. У Windows введіть назву файлу .ttf із /Windows/Fonts"
 
 #: DescendantsLines/DescendantsLines.py:1628
-#, fuzzy
-#| msgid "Database size"
 msgid "Font base size"
-msgstr "Розмір бази даних"
+msgstr "Базовий розмір шрифту"
 
 #: DescendantsLines/DescendantsLines.py:1634
 msgid "Box around Person's block"
@@ -5842,7 +5689,7 @@ msgstr "Дозволити використання регулярних вир�
 #: ExcludeSubtreeFilter/excludesubtree.gpr.py:24
 #: ExcludeSubtreeFilter/excludesubtree.py:106
 msgid "People reachable from <Person>, stopping at <Filter> matches"
-msgstr ""
+msgstr "Особи, досяжні від <особи>, із зупинкою на збігах <фільтра>"
 
 #: ExcludeSubtreeFilter/excludesubtree.gpr.py:26
 #: ExcludeSubtreeFilter/excludesubtree.py:109
@@ -5851,37 +5698,38 @@ msgid ""
 "and children of attached families, recursively) stopping at persons in "
 "<Filter>."
 msgstr ""
+"Вибирає осіб, до яких можна дійти від <особи> (через усіх батьків і дітей у "
+"пов'язаних сім'ях, рекурсивно), зупиняючись на особах із <фільтра>."
 
 #: ExcludeSubtreeFilter/excludesubtree.py:121
 #: FilterRules/isrelatedwithfiltermatch.py:80
 msgid "Retrieving all sub-filter matches"
-msgstr ""
+msgstr "Отримання всіх збігів вкладених фільтрів"
 
 #: ExpandedAncestorTree/ExpandedAncestorTree.gpr.py:28
 #: ExpandedAncestorTree/ExpandedAncestorTree.py:174
 #: ExpandedAncestorTree/ExpandedAncestorTree.py:973
 #: ExpandedAncestorTree/ExpandedAncestorTree.py:1053
-#, fuzzy
-#| msgid "Ancestor Generations"
 msgid "Ancestor Tree Expanded"
-msgstr "Покоління предків"
+msgstr "Розширене дерево предків"
 
 #: ExpandedAncestorTree/ExpandedAncestorTree.gpr.py:29
 msgid ""
 "Expanded Ancestor Graph showing direct ancestors, siblings, cousins and "
 "spouses."
 msgstr ""
+"Розширена діаграма предків, що показує прямих предків, братів і сестер, "
+"двоюрідних братів і сестер та подружжя."
 
 #: ExpandedAncestorTree/ExpandedAncestorTree.py:190
-#, fuzzy, python-format
-#| msgid "Ancestors places for %s"
+#, python-format
 msgid "Ancestor Tree Expanded for %s"
-msgstr "Місця предків для %s"
+msgstr "Розширене дерево предків для %s"
 
 #: ExpandedAncestorTree/ExpandedAncestorTree.py:544
 #: ExpandedAncestorTree/ExpandedAncestorTree.py:606
 msgid "Tree Truncated"
-msgstr ""
+msgstr "Дерево обрізано"
 
 #: ExpandedAncestorTree/ExpandedAncestorTree.py:545
 #: ExpandedAncestorTree/ExpandedAncestorTree.py:607
@@ -5892,43 +5740,38 @@ msgid ""
 "Please reduce the number of generations or disable some options to see all "
 "branches."
 msgstr ""
+"Створене дерево досягло безпечної межі у 400 осіб, тому його обрізано.\n"
+"\n"
+"Зменште кількість поколінь або вимкніть деякі параметри, щоб побачити всі "
+"гілки."
 
 #: ExpandedAncestorTree/ExpandedAncestorTree.py:1182
-#, fuzzy
-#| msgid "Shows the number of descendants of the current person"
 msgid "Include descendants of the center person"
-msgstr "Показує кількість нащадків поточної особи"
+msgstr "Включити нащадків центральної особи"
 
 #: ExpandedAncestorTree/ExpandedAncestorTree.py:1183
-#, fuzzy
-#| msgid "Shows the number of descendants of the current person"
 msgid ""
 "Whether to display the children and full descending lines of the center "
 "person"
-msgstr "Показує кількість нащадків поточної особи"
+msgstr "Чи показувати дітей і повні лінії нащадків центральної особи"
 
 #: ExpandedAncestorTree/ExpandedAncestorTree.py:1190
-#, fuzzy
-#| msgid "Include siblings of ancestors."
 msgid "Include siblings of ancestors"
-msgstr "Включити братів і сестер предків."
+msgstr "Включити братів і сестер предків"
 
 #: ExpandedAncestorTree/ExpandedAncestorTree.py:1191
-#, fuzzy
-#| msgid "Whether to display the theoretical number of ancestor by generation"
 msgid "Whether to display the siblings of direct ancestors"
-msgstr "Чи відображати теоретичну кількість предків за поколіннями"
+msgstr "Чи показувати братів і сестер прямих предків"
 
 #: ExpandedAncestorTree/ExpandedAncestorTree.py:1194
 msgid "Include cousins (collateral descendants)"
-msgstr ""
+msgstr "Включити двоюрідних братів і сестер (бічних нащадків)"
 
 #: ExpandedAncestorTree/ExpandedAncestorTree.py:1195
-#, fuzzy
-#| msgid "Whether to display the theoretical number of ancestor by generation"
 msgid ""
 "Whether to display the cousins and descendants of the ancestors' siblings"
-msgstr "Чи відображати теоретичну кількість предків за поколіннями"
+msgstr ""
+"Чи показувати двоюрідних братів і сестер та нащадків братів і сестер предків"
 
 #: ExpandedAncestorTree/ExpandedAncestorTree.py:1202
 #: FamilyTree/FamilyTree.py:1051
@@ -5937,32 +5780,24 @@ msgid "Descendant Generations"
 msgstr "Покоління нащадків"
 
 #: ExpandedAncestorTree/ExpandedAncestorTree.py:1203
-#, fuzzy
-#| msgid "The number of descendant generations to include in the tree"
 msgid "The number of descendant generations to include"
-msgstr "Кількість поколінь нащадків, що включатимуться в дерево"
+msgstr "Кількість поколінь нащадків, які слід включити"
 
 #: ExpandedAncestorTree/ExpandedAncestorTree.py:1242
-#, fuzzy
-#| msgid "Whether to include the index of Names at the end of the report."
 msgid "Whether to resize the page to fit the size of the tree."
-msgstr "Чи включати індекс імен у кінці звіту."
+msgstr "Чи змінювати розмір сторінки відповідно до розміру дерева."
 
 #: ExpandedAncestorTree/ExpandedAncestorTree.py:1262
-#, fuzzy
-#| msgid "Use a table format for the families index"
 msgid "Use random colors for family lines"
-msgstr "Використовувати табличний формат для індексу сімей"
+msgstr "Використовувати випадкові кольори для ліній сімей"
 
 #: ExpandedAncestorTree/ExpandedAncestorTree.py:1263
 msgid "Draw each family's connecting lines with a distinct color."
-msgstr ""
+msgstr "Малювати сполучні лінії кожної сім'ї окремим кольором."
 
 #: ExpandedAncestorTree/ExpandedAncestorTree.py:1372
-#, fuzzy
-#| msgid "The style used for names."
 msgid "The bold style used for the names."
-msgstr "Стиль, що використовується для імен."
+msgstr "Жирний стиль для імен."
 
 #: ExportPersonGexf/exportpersongexf.gpr.py:30
 msgid "Person GEXF"
@@ -6127,7 +5962,7 @@ msgstr "Знайти нові обличчя"
 #: FamilioPrepTool/FamilioPrepTool.gpr.py:22
 #: FamilioPrepTool/FamilioPrepTool.py:148
 msgid "Prepare for Familio export"
-msgstr ""
+msgstr "Підготувати до експорту у Familio"
 
 #: FamilioPrepTool/FamilioPrepTool.gpr.py:24
 msgid ""
@@ -6135,111 +5970,102 @@ msgid ""
 "and adds missing 'Marriage' events to families, so that GEDCOM export "
 "produces the tags Familio expects."
 msgstr ""
+"Додає особам відсутній атрибут _UID (не перезаписуючи наявних), а сім'ям — "
+"відсутні події «Marriage» (шлюб), щоб експорт у GEDCOM створював теги, яких "
+"очікує Familio."
 
 #: FamilioPrepTool/FamilioPrepTool.py:101
 #: FamilioPrepTool/FamilioPrepTool.py:151
-#, fuzzy
-#| msgid "Set Attribute"
 msgid "_UID attribute"
-msgstr "Встановити атрибут"
+msgstr "Атрибут _UID"
 
 #: FamilioPrepTool/FamilioPrepTool.py:103
 msgid "Add _UID attribute to persons who don't have one"
-msgstr ""
+msgstr "Додати атрибут _UID особам, які його не мають"
 
 #: FamilioPrepTool/FamilioPrepTool.py:104
 msgid "Existing _UID attributes are never modified or overwritten"
-msgstr ""
+msgstr "Наявні атрибути _UID ніколи не змінюються й не перезаписуються"
 
 #: FamilioPrepTool/FamilioPrepTool.py:107
-#, fuzzy
-#| msgid "Attribute updated"
 msgid "Attribute type"
-msgstr "Атрибут оновлено"
+msgstr "Тип атрибута"
 
 #: FamilioPrepTool/FamilioPrepTool.py:108
-#, fuzzy
-#| msgid "Attribute type to add or edit"
 msgid "Name of the attribute type to add"
-msgstr "Тип атрибута для додавання або редагування"
+msgstr "Назва типу атрибута, який буде додано"
 
 #: FamilioPrepTool/FamilioPrepTool.py:111
-#, fuzzy
-#| msgid "Value of real estate"
 msgid "Value template"
-msgstr "Вартість нерухомості"
+msgstr "Шаблон значення"
 
 #: FamilioPrepTool/FamilioPrepTool.py:113
 #, python-brace-format
 msgid ""
 "Supported macros: ${GUID} - a new random GUID, ${NAME} - the person's name"
 msgstr ""
+"Підтримувані макроси: ${GUID} — новий випадковий GUID, ${NAME} — ім'я особи"
 
 #: FamilioPrepTool/FamilioPrepTool.py:119
-#, fuzzy
-#| msgid "Marriage act:"
 msgid "Marriage events"
-msgstr "Акт шлюбу:"
+msgstr "Події шлюбу"
 
 #: FamilioPrepTool/FamilioPrepTool.py:121
-#, fuzzy
-#| msgid "Add missing partner using the Edit Family dialog."
 msgid "Add missing 'Marriage' events to families"
-msgstr "Додайте відсутнього партнера через діалогове вікно редагування сім'ї."
+msgstr "Додати сім'ям відсутні події «Marriage» (шлюб)"
 
 #: FamilioPrepTool/FamilioPrepTool.py:123
 msgid ""
 "Gramps only writes the required MARR tags on GEDCOM export if the family has "
 "an explicit 'Marriage' event"
 msgstr ""
+"Під час експорту в GEDCOM Gramps записує потрібні теги MARR, лише якщо сім'я "
+"має явну подію «Marriage» (шлюб)"
 
 #: FamilioPrepTool/FamilioPrepTool.py:128
 msgid "Fallback for unknown status (Unknown)"
-msgstr ""
+msgstr "Значення для невідомого стану (Unknown)"
 
 #: FamilioPrepTool/FamilioPrepTool.py:129
 msgid "marriage (legally married)"
-msgstr ""
+msgstr "marriage (офіційний шлюб)"
 
 #: FamilioPrepTool/FamilioPrepTool.py:130
 msgid "not married (unmarried)"
-msgstr ""
+msgstr "not married (не одружені)"
 
 #: FamilioPrepTool/FamilioPrepTool.py:131
 msgid "civil (civil union)"
-msgstr ""
+msgstr "civil (цивільний союз)"
 
 #: FamilioPrepTool/FamilioPrepTool.py:132
-#, fuzzy
-#| msgid "unknown version"
 msgid "unknown (unknown)"
-msgstr "невідома версія"
+msgstr "unknown (невідомо)"
 
 #: FamilioPrepTool/FamilioPrepTool.py:134
 msgid ""
 "This value is written to MARR.TYPE when the family's relationship status in "
 "Gramps is 'Unknown'"
 msgstr ""
+"Це значення записується в MARR.TYPE, якщо стан стосунків сім'ї в Gramps — «"
+"Unknown» (невідомо)"
 
 #: FamilioPrepTool/FamilioPrepTool.py:189
 msgid "Prepare Familio export"
-msgstr ""
+msgstr "Підготовка до експорту у Familio"
 
 #: FamilioPrepTool/FamilioPrepTool.py:194
 msgid "No attribute type set for _UID, skipping this step.\n"
-msgstr ""
+msgstr "Тип атрибута для _UID не задано, цей крок пропущено.\n"
 
 #: FamilioPrepTool/FamilioPrepTool.py:203
-#, fuzzy, python-format
-#| msgid "Setting attributes..."
+#, python-format
 msgid "Adding attribute '%s'...\n"
-msgstr "Встановлення атрибутів..."
+msgstr "Додавання атрибута '%s'...\n"
 
 #: FamilioPrepTool/FamilioPrepTool.py:204
-#, fuzzy
-#| msgid "Processing...\n"
 msgid "Processing people..."
-msgstr "Обробка...\n"
+msgstr "Обробка осіб..."
 
 #: FamilioPrepTool/FamilioPrepTool.py:235
 #, python-format
@@ -6247,23 +6073,21 @@ msgid ""
 "Added '%(attr_type)s' attributes: %(count)d\n"
 "\n"
 msgstr ""
+"Додано атрибутів '%(attr_type)s': %(count)d\n"
+"\n"
 
 #: FamilioPrepTool/FamilioPrepTool.py:251
-#, fuzzy
-#| msgid "Adding events '%s'..."
 msgid "Adding 'Marriage' events...\n"
-msgstr "Додавання подій '%s'..."
+msgstr "Додавання подій «Marriage» (шлюб)...\n"
 
 #: FamilioPrepTool/FamilioPrepTool.py:252
-#, fuzzy
-#| msgid "Parsing file..."
 msgid "Processing families..."
-msgstr "Обробка файлу..."
+msgstr "Обробка сімей..."
 
 #: FamilioPrepTool/FamilioPrepTool.py:289
 #, python-format
 msgid "Added new 'Marriage' events: %d\n"
-msgstr ""
+msgstr "Додано нових подій «Marriage» (шлюб): %d\n"
 
 #: FamilioPrepTool/FamilioPrepTool.py:302
 #, python-format
@@ -6271,6 +6095,8 @@ msgid ""
 "\n"
 "Done. _UID added: %(uid_count)d, marriage events added: %(marriage_count)d\n"
 msgstr ""
+"\n"
+"Готово. Додано _UID: %(uid_count)d, додано подій шлюбу: %(marriage_count)d\n"
 
 #: FamilyRelationshipTool/FamilyRelationshipTool.gpr.py:25
 #: FamilyRelationshipTool/FamilyRelationshipTool.py:88
@@ -6324,7 +6150,7 @@ msgstr ""
 #: FamilySheet/FamilySheet.py:232 FamilySheet/FamilySheet.py:275
 #, python-format
 msgid "→ %s"
-msgstr ""
+msgstr "→ %s"
 
 #: FamilySheet/FamilySheet.py:397
 #, python-format
@@ -6909,53 +6735,41 @@ msgstr ""
 "Збігаються з особами, які пов'язані з будь-ким, кого знайшов фільтр осіб"
 
 #: FilterRules/matcheventfilterrole.gpr.py:7
-#, fuzzy
-#| msgid "People with events with the <role>"
 msgid "People from event with role"
-msgstr "Люди з подіями з роллю <роль>"
+msgstr "Особи з події з роллю"
 
 #: FilterRules/matcheventfilterrole.gpr.py:8
-#, fuzzy
-#| msgid "Matches people with an event with a selected role"
 msgid "Matches people of event filter with role"
-msgstr "Збігаються з особами, які мають подію з вибраною роллю"
+msgstr "Вибирає осіб за фільтром подій і роллю"
 
 #: FilterRules/matcheventfilterrole.py:55
 #: FilterRules/matchpersonfilterrole.py:69
 msgid "Role:"
-msgstr ""
+msgstr "Роль:"
 
 #: FilterRules/matcheventfilterrole.py:56
-#, fuzzy
-#| msgid "People with events with the <role>"
 msgid "Persons with events matching the <event filter> with role"
-msgstr "Люди з подіями з роллю <роль>"
+msgstr "Особи з подіями, що відповідають <фільтру подій>, з роллю"
 
 #: FilterRules/matchparentoffilterfamily.gpr.py:7
-#, fuzzy
-#| msgid "Parent Family"
 msgid "Parents of family filter"
-msgstr "Батьківська сім'я"
+msgstr "Батьки за фільтром сімей"
 
 #: FilterRules/matchparentoffilterfamily.gpr.py:8
-#, fuzzy
-#| msgid "Matches people with an event with a selected role"
 msgid "Matches parent of family filter"
-msgstr "Збігаються з особами, які мають подію з вибраною роллю"
+msgstr "Вибирає батьків із сімей, що відповідають фільтру"
 
 #: FilterRules/matchparentoffilterfamily.py:60
 msgid "Parents of <filter> family match"
-msgstr ""
+msgstr "Батьки із сімей, що відповідають <фільтру>"
 
 #: FilterRules/matchpersonfilterrole.gpr.py:7
 msgid "Events from people with role"
-msgstr ""
+msgstr "Події осіб із роллю"
 
 #: FilterRules/matchpersonfilterrole.gpr.py:8
-#, fuzzy
-#| msgid "Matches people with an event with a selected role"
 msgid "Matches event of people filter with role"
-msgstr "Збігаються з особами, які мають подію з вибраною роллю"
+msgstr "Вибирає події за фільтром осіб і роллю"
 
 #: FilterRules/multipleparents.gpr.py:27 FilterRules/multipleparents.gpr.py:28
 msgid "Multiple Parents Filter"
@@ -7106,33 +6920,29 @@ msgid "Fix coords"
 msgstr "Виправити координати"
 
 #: Form/CensusCheckQuickview.gpr.py:9
-#, fuzzy
-#| msgid "Censuses"
 msgid "CensusCheck"
-msgstr "Переписи"
+msgstr "Перевірка переписів (CensusCheck)"
 
 #: Form/CensusCheckQuickview.gpr.py:10
 msgid ""
 "Check whether any Census events are missing for a person and some of their "
 "descendents"
-msgstr ""
+msgstr "Перевіряє, чи не бракує подій перепису в особи та деяких її нащадків"
 
 #: Form/CensusCheckQuickview.gpr.py:23
-#, fuzzy
-#| msgid "Censuses"
 msgid "CensusCheckUp"
-msgstr "Переписи"
+msgstr "Перевірка переписів угору (CensusCheckUp)"
 
 #: Form/CensusCheckQuickview.gpr.py:24
 msgid ""
 "Check whether any Census events are missing for a person and some of their "
 "ancestors"
-msgstr ""
+msgstr "Перевіряє, чи не бракує подій перепису в особи та деяких її предків"
 
 #: Form/CensusCheckQuickview.py:122 Form/CensusCheckUpQuickview.py:122
 #, python-format
 msgid "Census Check for %s"
-msgstr ""
+msgstr "Перевірка переписів для %s"
 
 #: Form/editform.py:192
 #, python-format
@@ -7155,7 +6965,7 @@ msgstr "Посилання:"
 
 #: Form/editform.py:393
 msgid "[Source recreated after deletion mid-form-edit]"
-msgstr ""
+msgstr "[Джерело створено заново, бо його видалили під час редагування форми]"
 
 #: Form/editform.py:446
 msgid "Headings"
@@ -7167,19 +6977,15 @@ msgstr "Форма"
 
 #: Form/form.py:173
 msgid "XML syntax error in Form definition file"
-msgstr ""
+msgstr "Синтаксична помилка XML у файлі визначення форми"
 
 #: Form/form.py:184
-#, fuzzy
-#| msgid "Failed to read proto file %s: %s"
 msgid "Failed to read Form definition file"
-msgstr "Не вдалося прочитати файл прототипу %s: %s"
+msgstr "Не вдалося прочитати файл визначення форми"
 
 #: Form/form.py:193
-#, fuzzy
-#| msgid "Invalid Destination Directory"
 msgid "Invalid Form definition file"
-msgstr "Некоректний каталог призначення"
+msgstr "Неправильний файл визначення форми"
 
 #: Form/form_ca.xml.h:1 Form/form_ca.xml.h:92 Form/form_ca.xml.h:210
 #: Form/form_ca.xml.h:288 Form/form_ca.xml.h:342 Form/form_ca.xml.h:390
@@ -10645,295 +10451,224 @@ msgstr "Діти, народжені живими в цьому шлюбі"
 
 #: Form/form_ie.xml.h:1
 msgid "Total Area in Statute Acres"
-msgstr ""
+msgstr "Загальна площа в акрах"
 
 #: Form/form_ie.xml.h:2
-#, fuzzy
-#| msgid "RELATIONSHIP to Head of Household"
 msgid "Signature of Head of Household"
-msgstr "СТОСУНОК до голови домогосподарства"
+msgstr "Підпис голови домогосподарства"
 
 #: Form/form_ie.xml.h:3
-#, fuzzy
-#| msgid "Nature of industry"
 msgid "Signature of Enumerator"
-msgstr "Характер галузі"
+msgstr "Підпис переписувача"
 
 #: Form/form_ie.xml.h:8
-#, fuzzy
-#| msgid "City or Borough"
 msgid "County or Co. Borough"
-msgstr "Місто або округ"
+msgstr "Графство або місто-графство"
 
 #: Form/form_ie.xml.h:9
-#, fuzzy
-#| msgid "District Electoral Division"
 msgid "District Electoral Division or Ward"
-msgstr "Район виборчого округу"
+msgstr "Окружна виборча дільниця або район (ward)"
 
 #: Form/form_ie.xml.h:11
-#, fuzzy
-#| msgid "Town or Village"
 msgid "Urban Dist. Town or Village"
-msgstr "Місто або село"
+msgstr "Міський округ, місто або село"
 
 #: Form/form_ie.xml.h:12
-#, fuzzy
-#| msgid "Road, Street, etc, and No. or Name of House"
 msgid "Street etc with No. of House"
-msgstr "Дорога, вулиця тощо та № або назва будинку"
+msgstr "Вулиця тощо та № будинку"
 
 #: Form/form_ie.xml.h:13
-#, fuzzy
-#| msgid "No. Of Schedule"
 msgid "No. of Schedule"
-msgstr "Номер розкладу"
+msgstr "№ бланка"
 
 #: Form/form_ie.xml.h:14
-#, fuzzy
-#| msgid "Name of Institution"
 msgid "Name of Public Institution"
-msgstr "Назва установи"
+msgstr "Назва громадської установи"
 
 #: Form/form_ie.xml.h:16 Form/form_ie.xml.h:113
-#, fuzzy
-#| msgid "Maiden Surname"
 msgid "Name and Surname"
-msgstr "Дівоче прізвище"
+msgstr "Ім'я та прізвище"
 
 #: Form/form_ie.xml.h:18
-#, fuzzy
-#| msgid "9. Relationship to head of family or household"
 msgid "Relationship to Head of Household"
-msgstr "9. Стосунок до голови сім'ї або домогосподарства"
+msgstr "Стосунок до голови домогосподарства"
 
 #: Form/form_ie.xml.h:19
-#, fuzzy
-#| msgid "Default Age"
 msgid "Year Age"
-msgstr "Вік за замовчуванням"
+msgstr "Вік у роках"
 
 #: Form/form_ie.xml.h:20 Form/form_us.xml.h:2561
 msgid "Age in years"
 msgstr "Вік у роках"
 
 #: Form/form_ie.xml.h:21
-#, fuzzy
-#| msgid "Monthly Rent"
 msgid "Month Age"
-msgstr "Щомісячна орендна плата"
+msgstr "Вік у місяцях"
 
 #: Form/form_ie.xml.h:22
-#, fuzzy
-#| msgid "Age Months"
 msgid "Age in months"
 msgstr "Вік у місяцях"
 
 #: Form/form_ie.xml.h:25
-#, fuzzy
-#| msgid "Married or widowed"
 msgid "Marriage or Orphanhood"
-msgstr "Одружений чи вдівець/вдова"
+msgstr "Шлюбний стан або сирітство"
 
 #: Form/form_ie.xml.h:28
 msgid ""
 "\"Irish only\", \"Irish and English\", \"English and Irish\", \"Read but "
 "cannot speak Irish\""
 msgstr ""
+"«Irish only» (лише ірландська), «Irish and English» (ірландська й англійська)"
+", «English and Irish» (англійська й ірландська), «Read but cannot speak Irish"
+"» (читає, але не говорить ірландською)"
 
 #: Form/form_ie.xml.h:33
-#, fuzzy
-#| msgid "Years of present marriage"
 msgid "Years married in present Marriage"
-msgstr "Кількість років у поточному шлюбі"
+msgstr "Кількість років у теперішньому шлюбі"
 
 #: Form/form_ie.xml.h:34
-#, fuzzy
-#| msgid "Date Married"
 msgid "Months Married"
-msgstr "Дата шлюбу"
+msgstr "Місяців у шлюбі"
 
 #: Form/form_ie.xml.h:35
-#, fuzzy
-#| msgid "Children born alive to present Marriage"
 msgid "Months married in present Marriage"
-msgstr "Діти, народжені живими в цьому шлюбі"
+msgstr "Кількість місяців у теперішньому шлюбі"
 
 #: Form/form_ie.xml.h:36
-#, fuzzy
-#| msgid "Parents enclose children"
 msgid "Present Marriage Children"
-msgstr "Батьки оточують дітей"
+msgstr "Діти в теперішньому шлюбі"
 
 #: Form/form_ie.xml.h:37
-#, fuzzy
-#| msgid "Children born alive to present Marriage"
 msgid "Children born alive to present marriage"
-msgstr "Діти, народжені живими в цьому шлюбі"
+msgstr "Діти, народжені живими в теперішньому шлюбі"
 
 #: Form/form_ie.xml.h:38
-#, fuzzy
-#| msgid "Total Children Born Alive."
 msgid "Total Children Under 16 Living"
-msgstr "Загальна кількість народжених живими дітей."
+msgstr "Усього живих дітей віком до 16 років"
 
 #: Form/form_ie.xml.h:39
 msgid "(1.) Entry no."
-msgstr ""
+msgstr "(1.) № запису"
 
 #: Form/form_ie.xml.h:40 Form/form_ie.xml.h:74 Form/form_ie.xml.h:102
-#, fuzzy
-#| msgid "Supervisor's District No."
 msgid "Superintendent Registrar's District"
-msgstr "Номер округу наглядача"
+msgstr "Округ старшого реєстратора"
 
 #: Form/form_ie.xml.h:41 Form/form_ie.xml.h:73 Form/form_ie.xml.h:103
-#, fuzzy
-#| msgid "Registration District"
 msgid "Registrar's District"
-msgstr "Реєстраційний округ"
+msgstr "Округ реєстратора"
 
 #: Form/form_ie.xml.h:43 Form/form_ie.xml.h:105
 msgid "Union"
-msgstr ""
+msgstr "Союз парафій (Union)"
 
 #: Form/form_ie.xml.h:45
-#, fuzzy
-#| msgid "Date of Registration"
 msgid "(10.) Signature of Registrar"
-msgstr "Дата реєстрації"
+msgstr "(10.) Підпис реєстратора"
 
 #: Form/form_ie.xml.h:46
 msgid "(11.) Baptismal Name if added after Registration of Birth, and Date"
-msgstr ""
+msgstr "(11.) Хресне ім'я, якщо його додано після реєстрації народження, і дата"
 
 #: Form/form_ie.xml.h:48
 msgid "(3.) Name (if any)"
-msgstr ""
+msgstr "(3.) Ім'я (якщо є)"
 
 #: Form/form_ie.xml.h:50 Form/form_ie.xml.h:52
-#, fuzzy
-#| msgid "3. Place of Birth"
 msgid "(2.) Date and Place of Birth"
-msgstr "3. Місце народження"
+msgstr "(2.) Дата й місце народження"
 
 #: Form/form_ie.xml.h:54
 msgid "(4.) M or F for male or female"
-msgstr ""
+msgstr "(4.) M або F: чоловіча чи жіноча стать"
 
 #: Form/form_ie.xml.h:56 Form/form_ie.xml.h:58
 msgid "(5.) Name and Surname and Dwelling-place of Father"
-msgstr ""
+msgstr "(5.) Ім'я, прізвище та місце проживання батька"
 
 #: Form/form_ie.xml.h:60
-#, fuzzy
-#| msgid "Rank, Profession of Occupation"
 msgid "(7.) Rank or Profession of Father"
-msgstr "Звання, професія або рід занять"
+msgstr "(7.) Звання або професія батька"
 
 #: Form/form_ie.xml.h:62 Form/form_ie.xml.h:64
 msgid "(6.) Name and Surname and Maiden Surname of Mother"
-msgstr ""
+msgstr "(6.) Ім'я, прізвище та дівоче прізвище матері"
 
 #: Form/form_ie.xml.h:66 Form/form_ie.xml.h:68
 msgid "(8.) Signature, Qualification, and Residence of Informant"
-msgstr ""
+msgstr "(8.) Підпис, статус і місце проживання особи, що повідомила"
 
 #: Form/form_ie.xml.h:69
-#, fuzzy
-#| msgid "Date Registered"
 msgid "When Registered"
-msgstr "Дата реєстрації"
+msgstr "Коли зареєстровано"
 
 #: Form/form_ie.xml.h:70
 msgid "(9.) Date when birth was registered"
-msgstr ""
+msgstr "(9.) Дата реєстрації народження"
 
 #: Form/form_ie.xml.h:71
-#, fuzzy
-#| msgid "Year only"
 msgid "Year"
-msgstr "Тільки рік"
+msgstr "Рік"
 
 #: Form/form_ie.xml.h:72
 msgid "Solemnized at the Catholic"
-msgstr ""
+msgstr "Взято в католицькому храмі"
 
 #: Form/form_ie.xml.h:76 Form/form_ie.xml.h:107
-#, fuzzy
-#| msgid "Certificate Number"
 msgid "Certificate number"
-msgstr "Номер сертифіката"
+msgstr "Номер свідоцтва"
 
 #: Form/form_ie.xml.h:77 Form/form_ie.xml.h:108
-#, fuzzy
-#| msgid "Show places"
 msgid "Page number"
-msgstr "Показати місця"
+msgstr "Номер сторінки"
 
 #: Form/form_ie.xml.h:78 Form/form_ie.xml.h:109
 msgid "(1.) Entry No."
-msgstr ""
+msgstr "(1.) № запису"
 
 #: Form/form_ie.xml.h:79
-#, fuzzy
-#| msgid "Date Married"
 msgid "(2.) When Married"
-msgstr "Дата шлюбу"
+msgstr "(2.) Дата шлюбу"
 
 #: Form/form_ie.xml.h:81
-#, fuzzy
-#| msgid "Maiden Surname"
 msgid "(3.) Name and Surname"
-msgstr "Дівоче прізвище"
+msgstr "(3.) Ім'я та прізвище"
 
 #: Form/form_ie.xml.h:83
 msgid "(4.) Full or Minor"
-msgstr ""
+msgstr "(4.) Повнолітній чи неповнолітній"
 
 #: Form/form_ie.xml.h:85
 msgid "(5.) Bachelor or Spinster"
-msgstr ""
+msgstr "(5.) Неодружений чи незаміжня"
 
 #: Form/form_ie.xml.h:87
 msgid "(6.) Rank or Profession"
-msgstr ""
+msgstr "(6.) Звання або професія"
 
 #: Form/form_ie.xml.h:89
-#, fuzzy
-#| msgid "Date of Marriage"
 msgid "Residence at the Time of Marriage"
-msgstr "Дата шлюбу"
+msgstr "Місце проживання на час шлюбу"
 
 #: Form/form_ie.xml.h:91 Form/form_ie.xml.h:95
-#, fuzzy
-#| msgid "Father's Name"
 msgid "(8.) Father's Name and Surname"
-msgstr "Ім'я батька"
+msgstr "(8.) Ім'я та прізвище батька"
 
 #: Form/form_ie.xml.h:93 Form/form_ie.xml.h:97
-#, fuzzy
-#| msgid "Rank, Profession of Occupation"
 msgid "(9.) Rank or Profession of Father"
-msgstr "Звання, професія або рід занять"
+msgstr "(9.) Звання або професія батька"
 
 #: Form/form_ie.xml.h:110
-#, fuzzy
-#| msgid "Date Registered"
 msgid "(10.) When Registered"
-msgstr "Дата реєстрації"
+msgstr "(10.) Коли зареєстровано"
 
 #: Form/form_ie.xml.h:111
-#, fuzzy
-#| msgid "Date of Registration"
 msgid "(11.) Signature of Registrar"
-msgstr "Дата реєстрації"
+msgstr "(11.) Підпис реєстратора"
 
 #: Form/form_ie.xml.h:115 Form/form_ie.xml.h:117
-#, fuzzy
-#| msgid "30. Age and Cause of Deaths"
 msgid "(2.) Date and Place of Death"
-msgstr "30. Вік і причина смерті"
+msgstr "(2.) Дата й місце смерті"
 
 #: Form/form_ie.xml.h:116 Form/form_us.xml.h:2432 Form/form_us.xml.h:2495
 msgid "Place of Death"
@@ -10941,49 +10676,39 @@ msgstr "Місце смерті"
 
 #: Form/form_ie.xml.h:119
 msgid "(4.) M or F for Male or Female"
-msgstr ""
+msgstr "(4.) M або F: чоловіча чи жіноча стать"
 
 #: Form/form_ie.xml.h:121
-#, fuzzy
-#| msgid "Widowed, divorced"
 msgid "(5.) Widowed or Married"
-msgstr "Вдівець/вдова, розлучений/розлучена"
+msgstr "(5.) Шлюбний стан: у шлюбі чи овдовів(-ла)"
 
 #: Form/form_ie.xml.h:123
-#, fuzzy
-#| msgid "Age last Birthday of"
 msgid "(6.) Age last Birthday"
-msgstr "Вік на останній день народження"
+msgstr "(6.) Вік на останній день народження"
 
 #: Form/form_ie.xml.h:125
-#, fuzzy
-#| msgid "Rank, Profession, or Occupation"
 msgid "(7.) Rank, Profession, or Occupation"
-msgstr "Звання, професія або зайнятість"
+msgstr "(7.) Звання, професія або рід занять"
 
 #: Form/form_ie.xml.h:127 Form/form_ie.xml.h:129
 msgid "(8.) Certified Cause of Death and Duration of Illness"
-msgstr ""
+msgstr "(8.) Засвідчена причина смерті та тривалість хвороби"
 
 #: Form/form_ie.xml.h:128
-#, fuzzy
-#| msgid "Direction of time"
 msgid "Duration of Illness"
-msgstr "Напрямок часу"
+msgstr "Тривалість хвороби"
 
 #: Form/form_ie.xml.h:132
-#, fuzzy
-#| msgid "Relation to Head"
 msgid "Relation to deceased"
-msgstr "Відношення до голови родини"
+msgstr "Стосунок до померлого"
 
 #: Form/form_ie.xml.h:133
 msgid "(9.) e.g. Son, Daughter"
-msgstr ""
+msgstr "(9.) напр. син, дочка"
 
 #: Form/form_ie.xml.h:135
 msgid "(9.) e.g. Present at death"
-msgstr ""
+msgstr "(9.) напр. присутній під час смерті"
 
 #: Form/form_pl.xml.h:5
 msgid "Event Place (Original)"
@@ -15894,10 +15619,8 @@ msgid "Order Number"
 msgstr "Номер замовлення"
 
 #: Form/form_us.xml.h:2551
-#, fuzzy
-#| msgid "Registration No."
 msgid "Registration Card"
-msgstr "Номер реєстрації"
+msgstr "Реєстраційна картка"
 
 #: Form/form_us.xml.h:2552
 msgid ""
@@ -15916,10 +15639,24 @@ msgid ""
 "        (Men who turned 18 since\n"
 "         previous registration)"
 msgstr ""
+"Вказано в лівому нижньому куті\n"
+"      D.S.S. Form 1\n"
+"        (чоловіки віком 21–31)\n"
+"      D.S.S. Form 1 (Rev. 6-9-41)\n"
+"        (чоловіки, яким виповнився 21 рік після 1-ї реєстрації)\n"
+"      D.S.S. Form 1 (Rev. 1/1/42)\n"
+"        (чоловіки, народжені від 17 лютого 1897 до 31 грудня 1921)\n"
+"      D.S.S. Form 1 (Rev. 4/1/42)\n"
+"        (чоловіки віком 45–64)\n"
+"      D.S.S. Form 1 (Rev. 6/1/42)\n"
+"        (чоловіки віком 18–20)\n"
+"      D.S.S. Form 1 (Rev. 11/16/42)\n"
+"        (чоловіки, яким виповнилося 18 після\n"
+"         попередньої реєстрації)"
 
 #: Form/form_us.xml.h:2554
 msgid "(1) First, Middle, Last"
-msgstr ""
+msgstr "(1) Ім'я, друге ім'я, прізвище"
 
 #: Form/form_us.xml.h:2555
 msgid "Place of Residence"
@@ -15930,6 +15667,8 @@ msgid ""
 "(2) Address or Place of Residence\n"
 " No. and street or R.F.D. No., Town, County, State"
 msgstr ""
+"(2) Адреса або місце проживання\n"
+" № і вулиця або № сільського поштового маршруту (R.F.D.), місто, округ, штат"
 
 #: Form/form_us.xml.h:2557
 msgid "Mailing Address"
@@ -15940,6 +15679,8 @@ msgid ""
 " Not used on D.S.S. Form 1\n"
 " (3) Used on all other forms"
 msgstr ""
+" Не використовується у D.S.S. Form 1\n"
+" (3) Використовується в усіх інших формах"
 
 #: Form/form_us.xml.h:2559
 msgid "Telephone"
@@ -15950,36 +15691,40 @@ msgid ""
 "(3) On D.S.S. Form 1\n"
 "(4) On all other forms"
 msgstr ""
+"(3) У D.S.S. Form 1\n"
+"(4) В усіх інших формах"
 
 #: Form/form_us.xml.h:2562
 msgid ""
 "(4) On D.S.S. Form 1\n"
 "(5) On all other forms"
 msgstr ""
+"(4) У D.S.S. Form 1\n"
+"(5) В усіх інших формах"
 
 #: Form/form_us.xml.h:2564
-#, fuzzy
-#| msgid "Age in years"
 msgid "(Below Age in Years)"
-msgstr "Вік у роках"
+msgstr "(Нижче — вік у роках)"
 
 #: Form/form_us.xml.h:2566
 msgid ""
 "(5) On D.S.S. Form 1\n"
 "(6) On all other forms"
 msgstr ""
+"(5) У D.S.S. Form 1\n"
+"(6) В усіх інших формах"
 
 #: Form/form_us.xml.h:2567
-#, fuzzy
-#| msgid "Citizenship"
 msgid "Country of Citizenship"
-msgstr "Громадянство"
+msgstr "Країна громадянства"
 
 #: Form/form_us.xml.h:2568
 msgid ""
 "(6) On D.S.S. Form 1\n"
 "Not used on other forms"
 msgstr ""
+"(6) У D.S.S. Form 1\n"
+"Не використовується в інших формах"
 
 #: Form/form_us.xml.h:2569
 msgid "Who will always know your address (Name & Address)"
@@ -15991,26 +15736,25 @@ msgid ""
 "(7) On all but D.S.S. Form 1 (Rev. 6-9-41)\n"
 "(8) On D.S.S. Form 1 (Rev. 6-9-41)"
 msgstr ""
+"(7 і 9) У D.S.S. Form 1\n"
+"(7) В усіх, крім D.S.S. Form 1 (Rev. 6-9-41)\n"
+"(8) У D.S.S. Form 1 (Rev. 6-9-41)"
 
 #: Form/form_us.xml.h:2571
-#, fuzzy
-#| msgid "Relationship Type"
 msgid "Relationship "
-msgstr "Тип відносин"
+msgstr "Стосунок "
 
 #: Form/form_us.xml.h:2572
 msgid "(8) Only on D.S.S. Form 1"
-msgstr ""
+msgstr "(8) Лише у D.S.S. Form 1"
 
 #: Form/form_us.xml.h:2573
-#, fuzzy
-#| msgid "Occupation:"
 msgid "Occupation "
-msgstr "Професія:"
+msgstr "Рід занять "
 
 #: Form/form_us.xml.h:2574
 msgid "(7) Only on D.S.S. Form 1 (Rev. 6-9-41)"
-msgstr ""
+msgstr "(7) Лише у D.S.S. Form 1 (Rev. 6-9-41)"
 
 #: Form/form_us.xml.h:2576
 msgid ""
@@ -16018,6 +15762,9 @@ msgid ""
 "(9) On D.S.S. Form 1 (Rev. 6-9-41)\n"
 "(8) on all others forms"
 msgstr ""
+"(10) У D.S.S. Form 1\n"
+"(9) У D.S.S. Form 1 (Rev. 6-9-41)\n"
+"(8) в усіх інших формах"
 
 #: Form/form_us.xml.h:2577
 msgid "Place of employment or business"
@@ -16029,6 +15776,9 @@ msgid ""
 "(10) On D.S.S. Form 1 (Rev. 6-9-41)\n"
 "(9) on all others forms"
 msgstr ""
+"(11) У D.S.S. Form 1\n"
+"(10) У D.S.S. Form 1 (Rev. 6-9-41)\n"
+"(9) в усіх інших формах"
 
 #: Form/form_us.xml.h:2580
 msgid ""
@@ -16038,6 +15788,11 @@ msgid ""
 "Indian\n"
 "Filipino"
 msgstr ""
+"White (білий)\n"
+"Negro (чорношкірий)\n"
+"Oriental (азієць)\n"
+"Indian (індіанець)\n"
+"Filipino (філіппінець)"
 
 #: Form/form_us.xml.h:2583 Form/form_us.xml.h:2604
 msgid "Complexion"
@@ -16054,6 +15809,14 @@ msgid ""
 "Dark brown\n"
 "Black"
 msgstr ""
+"Жовтувата\n"
+"Світла\n"
+"Рум'яна\n"
+"Темна\n"
+"З ластовинням\n"
+"Світло-коричнева\n"
+"Темно-коричнева\n"
+"Чорна"
 
 #: Form/form_us.xml.h:2585
 msgid "Eyes"
@@ -16067,6 +15830,11 @@ msgid ""
 "Brown\n"
 "Black"
 msgstr ""
+"Блакитні\n"
+"Сірі\n"
+"Горіхові\n"
+"Карі\n"
+"Чорні"
 
 #: Form/form_us.xml.h:2587
 msgid "Hair"
@@ -16081,6 +15849,12 @@ msgid ""
 "Gray\n"
 "Bald"
 msgstr ""
+"Біляве\n"
+"Руде\n"
+"Каштанове\n"
+"Чорне\n"
+"Сиве\n"
+"Лисий"
 
 #: Form/form_us.xml.h:2589
 msgid "Other characteristics"
@@ -16163,282 +15937,271 @@ msgid "Select Form"
 msgstr "Вибрати форму"
 
 #: GOQLFilter/goql.gpr.py:31
-#, fuzzy
-#| msgid "Relationship to Father"
 msgid "Person GOQL Filter"
-msgstr "Відношення до батька"
+msgstr "Фільтр осіб GOQL"
 
 #: GOQLFilter/goql.gpr.py:32
 msgid "Gramplet providing a gramps-object-query-language person filter"
-msgstr ""
+msgstr "Грамплет із фільтром осіб мовою gramps-object-query-language"
 
 #: GOQLFilter/goql.gpr.py:39 GOQLFilter/goql.gpr.py:58
 #: GOQLFilter/goql.gpr.py:77 GOQLFilter/goql.gpr.py:96
 #: GOQLFilter/goql.gpr.py:117 GOQLFilter/goql.gpr.py:136
 #: GOQLFilter/goql.gpr.py:155 GOQLFilter/goql.gpr.py:174
 #: GOQLFilter/goql.gpr.py:193
-#, fuzzy
-#| msgid "Filtering"
 msgid "GOQL Filter"
-msgstr "Фільтрація"
+msgstr "Фільтр GOQL"
 
 #: GOQLFilter/goql.gpr.py:50
-#, fuzzy
-#| msgid "Family Filter name:"
 msgid "Family GOQL Filter"
-msgstr "Назва сімейного фільтра:"
+msgstr "Фільтр сімей GOQL"
 
 #: GOQLFilter/goql.gpr.py:51
 msgid "Gramplet providing a gramps-object-query-language family filter"
-msgstr ""
+msgstr "Грамплет із фільтром сімей мовою gramps-object-query-language"
 
 #: GOQLFilter/goql.gpr.py:69
 msgid "Event GOQL Filter"
-msgstr ""
+msgstr "Фільтр подій GOQL"
 
 #: GOQLFilter/goql.gpr.py:70
 msgid "Gramplet providing a gramps-object-query-language event filter"
-msgstr ""
+msgstr "Грамплет із фільтром подій мовою gramps-object-query-language"
 
 #: GOQLFilter/goql.gpr.py:88
-#, fuzzy
-#| msgid "Place _filter:"
 msgid "Place GOQL Filter"
-msgstr "Фільтр місць:"
+msgstr "Фільтр місць GOQL"
 
 #: GOQLFilter/goql.gpr.py:89
 msgid "Gramplet providing a gramps-object-query-language place filter"
-msgstr ""
+msgstr "Грамплет із фільтром місць мовою gramps-object-query-language"
 
 #: GOQLFilter/goql.gpr.py:107
-#, fuzzy
-#| msgid "Repository title"
 msgid "Repository GOQL Filter"
-msgstr "Назва сховища"
+msgstr "Фільтр сховищ GOQL"
 
 #: GOQLFilter/goql.gpr.py:109
 msgid "Gramplet providing a gramps-object-query-language repository filter"
-msgstr ""
+msgstr "Грамплет із фільтром сховищ мовою gramps-object-query-language"
 
 #: GOQLFilter/goql.gpr.py:128
-#, fuzzy
-#| msgid "Source type"
 msgid "Source GOQL Filter"
-msgstr "Тип джерела"
+msgstr "Фільтр джерел GOQL"
 
 #: GOQLFilter/goql.gpr.py:129
 msgid "Gramplet providing a gramps-object-query-language source filter"
-msgstr ""
+msgstr "Грамплет із фільтром джерел мовою gramps-object-query-language"
 
 #: GOQLFilter/goql.gpr.py:147
-#, fuzzy
-#| msgid "Relationship to Father"
 msgid "Citation GOQL Filter"
-msgstr "Відношення до батька"
+msgstr "Фільтр цитат GOQL"
 
 #: GOQLFilter/goql.gpr.py:148
-#, fuzzy
-#| msgid "Gramplet showing relatives in a relation"
 msgid "Gramplet providing a gramps-object-query-language citation filter"
-msgstr "Грамплет, що показує родичів у зв’язку"
+msgstr "Грамплет із фільтром цитат мовою gramps-object-query-language"
 
 #: GOQLFilter/goql.gpr.py:166
-#, fuzzy
-#| msgid "Media Object Title"
 msgid "Media GOQL Filter"
-msgstr "Назва Медіа Об’єкту"
+msgstr "Фільтр медіа GOQL"
 
 #: GOQLFilter/goql.gpr.py:167
 msgid "Gramplet providing a gramps-object-query-language media filter"
-msgstr ""
+msgstr "Грамплет із фільтром медіа мовою gramps-object-query-language"
 
 #: GOQLFilter/goql.gpr.py:185
-#, fuzzy
-#| msgid "Note Link (internal)"
 msgid "Note GOQL Filter"
-msgstr "Посилання на примітку (внутрішнє)"
+msgstr "Фільтр приміток GOQL"
 
 #: GOQLFilter/goql.gpr.py:186
 msgid "Gramplet providing a gramps-object-query-language note filter"
-msgstr ""
+msgstr "Грамплет із фільтром приміток мовою gramps-object-query-language"
 
 #: GOQLFilter/goql.py:186
 msgid "A gramps-object-query-language where-expression, e.g.\n"
-msgstr ""
+msgstr "Умовний вираз (where) мовою gramps-object-query-language, напр.\n"
 
 #: GOQLFilter/goql.py:188
 msgid "Enter inserts a newline; Ctrl+Enter runs Find.\n"
-msgstr ""
+msgstr "Enter вставляє новий рядок; Ctrl+Enter виконує пошук.\n"
 
 #: GOQLFilter/goql.py:189
 msgid "Up/Down at the first/last line recalls previous expressions.\n"
 msgstr ""
+"Стрілки вгору й вниз у першому та останньому рядках викликають попередні "
+"вирази.\n"
 
 #: GOQLFilter/goql.py:190
 msgid "Tab always completes -- it never inserts a tab character."
-msgstr ""
+msgstr "Tab завжди доповнює введене — він ніколи не вставляє символ табуляції."
 
 #: GOQLFilter/goql.py:213
-#, fuzzy, python-format
-#| msgid "Use filter "
+#, python-format
 msgid "%s filter"
-msgstr "Використовувати фільтр "
+msgstr "Фільтр: %s"
 
 #: GOQLFilter/goql.py:233
 msgid "This resets the filter parameters to empty state."
-msgstr ""
+msgstr "Скидає параметри фільтра до порожнього стану."
 
 #: GOQLFilter/goql.py:239
 msgid "This opens a dialog to save the current expression as a named filter."
-msgstr ""
+msgstr "Відкриває вікно, щоб зберегти поточний вираз як іменований фільтр."
 
 #: GOQLFilter/goql.py:244
 msgid "Open this gramplet's help page in a browser."
-msgstr ""
+msgstr "Відкрити довідку цього грамплета в браузері."
 
 #: GOQLFilter/goql.py:402
 msgid "SQL"
-msgstr ""
+msgstr "SQL"
 
 #: GOQLFilter/goql.py:403
-#, fuzzy
-#| msgid "Python Shell"
 msgid "Python evaluation"
-msgstr "Оболонка Python"
+msgstr "Обчислення в Python"
 
 #: GOQLFilter/goql.py:523
-#, fuzzy, python-format
-#| msgid "Error: login failed"
+#, python-format
 msgid "Error applying filter: %s"
-msgstr "Помилка: невдалий вхід"
+msgstr "Помилка застосування фільтра: %s"
 
 #: GOQLFilter/goql.py:526
 #, python-format
 msgid "Showing %(shown)d of %(total)d (%(method)s)"
-msgstr ""
+msgstr "Показано %(shown)d із %(total)d (%(method)s)"
 
 #: GOQLFilter/goql.py:541
-#, fuzzy, python-format
-#| msgid "Error creating note"
+#, python-format
 msgid "Error resetting filter: %s"
-msgstr "Помилка створення нотатки"
+msgstr "Помилка скидання фільтра: %s"
 
 #: GOQLFilter/goql.py:548
-#, fuzzy
-#| msgid "Enter Python expressions"
 msgid "Enter an expression first"
-msgstr "Введіть вирази на Python"
+msgstr "Спершу введіть вираз"
 
 #: GOQLFilter/goql.py:560
 #, python-brace-format
 msgid "Created by the GOQL Filter gramplet on {today}"
-msgstr ""
+msgstr "Створено грамплетом «Фільтр GOQL» {today}"
 
 #: GOQLFilter/whereexprrule.gpr.py:30 GOQLFilter/whereexprrule.py:261
 msgid "People matching the <GOQL expression>"
-msgstr ""
+msgstr "Особи, що відповідають <виразу GOQL>"
 
 #: GOQLFilter/whereexprrule.gpr.py:32
 msgid ""
 "Matches people for which the given gramps-object-query-language where-"
 "expression evaluates to true"
 msgstr ""
+"Вибирає осіб, для яких заданий умовний вираз gramps-object-query-language є "
+"істинним"
 
 #: GOQLFilter/whereexprrule.gpr.py:50 GOQLFilter/whereexprrule.py:266
-#, fuzzy
-#| msgid "Families matching <event filter>"
 msgid "Families matching the <GOQL expression>"
-msgstr "Сім'ї, що відповідають <фільтру подій>"
+msgstr "Сім'ї, що відповідають <виразу GOQL>"
 
 #: GOQLFilter/whereexprrule.gpr.py:52
 msgid ""
 "Matches families for which the given gramps-object-query-language where-"
 "expression evaluates to true"
 msgstr ""
+"Вибирає сім'ї, для яких заданий умовний вираз gramps-object-query-language є "
+"істинним"
 
 #: GOQLFilter/whereexprrule.gpr.py:70 GOQLFilter/whereexprrule.py:271
 msgid "Events matching the <GOQL expression>"
-msgstr ""
+msgstr "Події, що відповідають <виразу GOQL>"
 
 #: GOQLFilter/whereexprrule.gpr.py:72
 msgid ""
 "Matches events for which the given gramps-object-query-language where-"
 "expression evaluates to true"
 msgstr ""
+"Вибирає події, для яких заданий умовний вираз gramps-object-query-language є "
+"істинним"
 
 #: GOQLFilter/whereexprrule.gpr.py:90 GOQLFilter/whereexprrule.py:276
 msgid "Places matching the <GOQL expression>"
-msgstr ""
+msgstr "Місця, що відповідають <виразу GOQL>"
 
 #: GOQLFilter/whereexprrule.gpr.py:92
 msgid ""
 "Matches places for which the given gramps-object-query-language where-"
 "expression evaluates to true"
 msgstr ""
+"Вибирає місця, для яких заданий умовний вираз gramps-object-query-language є "
+"істинним"
 
 #: GOQLFilter/whereexprrule.gpr.py:110 GOQLFilter/whereexprrule.py:281
 msgid "Repositories matching the <GOQL expression>"
-msgstr ""
+msgstr "Сховища, що відповідають <виразу GOQL>"
 
 #: GOQLFilter/whereexprrule.gpr.py:112
 msgid ""
 "Matches repositories for which the given gramps-object-query-language where-"
 "expression evaluates to true"
 msgstr ""
+"Вибирає сховища, для яких заданий умовний вираз gramps-object-query-language "
+"є істинним"
 
 #: GOQLFilter/whereexprrule.gpr.py:130 GOQLFilter/whereexprrule.py:286
-#, fuzzy
-#| msgid "Source matching parameters"
 msgid "Sources matching the <GOQL expression>"
-msgstr "Параметри зіставлення джерела"
+msgstr "Джерела, що відповідають <виразу GOQL>"
 
 #: GOQLFilter/whereexprrule.gpr.py:132
 msgid ""
 "Matches sources for which the given gramps-object-query-language where-"
 "expression evaluates to true"
 msgstr ""
+"Вибирає джерела, для яких заданий умовний вираз gramps-object-query-language "
+"є істинним"
 
 #: GOQLFilter/whereexprrule.gpr.py:150 GOQLFilter/whereexprrule.py:291
 msgid "Citations matching the <GOQL expression>"
-msgstr ""
+msgstr "Цитати, що відповідають <виразу GOQL>"
 
 #: GOQLFilter/whereexprrule.gpr.py:152
 msgid ""
 "Matches citations for which the given gramps-object-query-language where-"
 "expression evaluates to true"
 msgstr ""
+"Вибирає цитати, для яких заданий умовний вираз gramps-object-query-language "
+"є істинним"
 
 #: GOQLFilter/whereexprrule.gpr.py:170 GOQLFilter/whereexprrule.py:296
 msgid "Media matching the <GOQL expression>"
-msgstr ""
+msgstr "Медіа, що відповідають <виразу GOQL>"
 
 #: GOQLFilter/whereexprrule.gpr.py:172
 msgid ""
 "Matches media for which the given gramps-object-query-language where-"
 "expression evaluates to true"
 msgstr ""
+"Вибирає медіа, для яких заданий умовний вираз gramps-object-query-language є "
+"істинним"
 
 #: GOQLFilter/whereexprrule.gpr.py:190 GOQLFilter/whereexprrule.py:301
 msgid "Notes matching the <GOQL expression>"
-msgstr ""
+msgstr "Примітки, що відповідають <виразу GOQL>"
 
 #: GOQLFilter/whereexprrule.gpr.py:192
 msgid ""
 "Matches notes for which the given gramps-object-query-language where-"
 "expression evaluates to true"
 msgstr ""
+"Вибирає примітки, для яких заданий умовний вираз gramps-object-query-"
+"language є істинним"
 
 #: GOQLFilter/whereexprrule.py:212
-#, fuzzy
-#| msgid "Allow regular expressions."
 msgid "GOQL expression"
-msgstr "Дозволити використання регулярних виразів."
+msgstr "Вираз GOQL"
 
 #: GOQLFilter/whereexprrule.py:214
 msgid ""
 "Matches objects for which the given gramps-object-query-language where-"
 "expression evaluates to true"
 msgstr ""
+"Вибирає об'єкти, для яких заданий умовний вираз gramps-object-query-language "
+"є істинним"
 
 #: GedcomExtensions/GedcomExtensions.gpr.py:32
 msgid "Export GEDCOM Extensions (GED2)"
@@ -16544,7 +16307,7 @@ msgstr "Включити братів і сестер предків."
 
 #: GenealogyTree/gt_sandclock.py:273
 msgid "Compact tree layout"
-msgstr ""
+msgstr "Компактний вигляд дерева"
 
 #: GenealogyTree/gt_sandclock.py:275
 msgid ""
@@ -16552,6 +16315,9 @@ msgid ""
 "generations per page. Useful for large sandclock trees that otherwise clip "
 "off the rendered page."
 msgstr ""
+"Використовувати шаблон genealogytree 'database pole reduced', який вміщує "
+"більше поколінь на сторінці. Корисно для великих дерев типу «пісочний "
+"годинник», які інакше не вміщуються на сторінці."
 
 #: GenealogyTree/treeplugins.gpr.py:31
 msgid "Ancestor tree using LaTeX genealogytree"
@@ -16767,7 +16533,7 @@ msgstr "Помилка GetGOV: %s"
 
 #: GetGOV/getgov.py:421
 msgid "GOV link"
-msgstr ""
+msgstr "Посилання GOV"
 
 #: GetGOV/getgov.py:428
 #, python-format
@@ -16775,11 +16541,10 @@ msgid "GOV error on id %s with code: "
 msgstr "Помилка GOV для ID %s з кодом: "
 
 #: GetGOV/getgov.py:562
-#, fuzzy, python-format
-#| msgid "from %s to %s"
+#, python-format
 msgctxt "end"
 msgid "from %(begin)s to %(end)s"
-msgstr "з %s до %s"
+msgstr "з %(begin)s до %(end)s"
 
 #: GetGOV/getgov.py:564
 #, python-format
@@ -16840,14 +16605,12 @@ msgstr ""
 
 #: GrampsAssistant/grampsassistant.gpr.py:26
 #: GrampsAssistant/grampsassistant.py:1428
-#, fuzzy
-#| msgid "Gramps version"
 msgid "Gramps Assistant"
-msgstr "Версія Gramps"
+msgstr "Помічник Gramps"
 
 #: GrampsAssistant/grampsassistant.gpr.py:27
 msgid "AI assistant for querying your Gramps family tree"
-msgstr ""
+msgstr "ШІ-помічник для запитів до вашого сімейного дерева Gramps"
 
 #: GrampsAssistant/grampsassistant.py:61
 msgid ""
@@ -16857,35 +16620,36 @@ msgid ""
 "provided tools — never write code, simulate results, or make up data. If no "
 "tool exists for the requested information, say so plainly."
 msgstr ""
+"Ти корисний генеалогічний помічник із доступом до бази даних Gramps "
+"користувача. Відповідай на запитання про осіб, сім'ї, події та родинні "
+"зв'язки. Коли потрібна інформація з бази даних, викликай надані інструменти "
+"— ніколи не пиши код, не імітуй результати й не вигадуй дані. Якщо для "
+"потрібної інформації немає інструмента, прямо скажи про це."
 
 #: GrampsAssistant/grampsassistant.py:212
-#, fuzzy
-#| msgid "Extra style settings:"
 msgid "Gramps Assistant settings"
-msgstr "Додаткові налаштування стилю:"
+msgstr "Налаштування помічника Gramps"
 
 #: GrampsAssistant/grampsassistant.py:216
 msgid "Clear conversation and context"
-msgstr ""
+msgstr "Очистити розмову та контекст"
 
 #: GrampsAssistant/grampsassistant.py:220
-#, fuzzy
-#| msgid "Extra style settings:"
 msgid "Open the Gramps Assistant wiki page"
-msgstr "Додаткові налаштування стилю:"
+msgstr "Відкрити вікі-сторінку помічника Gramps"
 
 #: GrampsAssistant/grampsassistant.py:396
 #: GrampsAssistant/grampsassistant.py:760
-#, fuzzy
-#| msgid "Gramps version"
 msgid "Gramps Assistant:"
-msgstr "Версія Gramps"
+msgstr "Помічник Gramps:"
 
 #: GrampsAssistant/grampsassistant.py:398
 msgid ""
 "Ask me anything about the Gramps program or your specific Gramps family "
 "tree. Use the ⚙ button to configure the AI.\n"
 msgstr ""
+"Запитуйте мене про програму Gramps або про своє сімейне дерево Gramps. Щоб "
+"налаштувати ШІ, натисніть кнопку ⚙.\n"
 
 #: GrampsAssistant/grampsassistant.py:731
 msgid ""
@@ -16893,10 +16657,13 @@ msgid ""
 "No model configured. Please click the Settings button to choose a backend "
 "and model before chatting.\n"
 msgstr ""
+"\n"
+"Модель не налаштовано. Натисніть кнопку «Налаштування», щоб вибрати сервіс і "
+"модель, перш ніж починати розмову.\n"
 
 #: GrampsAssistant/grampsassistant.py:766
 msgid "Thinking..."
-msgstr ""
+msgstr "Думаю..."
 
 #: GrampsAssistant/grampsassistant.py:835
 #, python-brace-format
@@ -16905,119 +16672,120 @@ msgid ""
 "it before launching Gramps:\n"
 "  export {var}=your-key-here"
 msgstr ""
+"Помилка ключа API: змінну середовища {var} не задано або вона неправильна. "
+"Задайте її перед запуском Gramps:\n"
+"  export {var}=your-key-here"
 
 #: GrampsAssistant/grampsassistant.py:841
 msgid ""
 "API key error: this provider requires an API key. Open Settings and enter "
 "the environment variable name for your API key (e.g. OPENAI_API_KEY)."
 msgstr ""
+"Помилка ключа API: цей постачальник вимагає ключ API. Відкрийте налаштування "
+"та введіть назву змінної середовища з вашим ключем API (напр. OPENAI_API_KEY)"
+"."
 
 #: GrampsAssistant/grampsassistant.py:984
-#, fuzzy
-#| msgid "Done!\n"
 msgid "Done.\n"
-msgstr "Готово!\n"
+msgstr "Готово.\n"
 
 #: GrampsAssistant/grampsassistant.py:1214
 msgid "System Prompt:"
-msgstr ""
+msgstr "Системний запит:"
 
 #: GrampsAssistant/grampsassistant.py:1228
 msgid "Simplify tools (recommended for smaller/local models)"
-msgstr ""
+msgstr "Спростити інструменти (рекомендовано для менших або локальних моделей)"
 
 #: GrampsAssistant/grampsassistant.py:1232
 msgid ""
 "When enabled, only the tools relevant to your question are sent to the "
 "model. This improves performance with smaller local models."
 msgstr ""
+"Якщо ввімкнено, моделі надсилаються лише інструменти, що стосуються вашого "
+"запитання. Це покращує роботу менших локальних моделей."
 
 #: GrampsAssistant/grampsassistant.py:1241
-#, fuzzy
-#| msgid "Mistral Model"
 msgid "Use Local Model"
-msgstr "Модель Містраль"
+msgstr "Використовувати локальну модель"
 
 #: GrampsAssistant/grampsassistant.py:1260
 msgid ""
 "URL of a local OpenAI-compatible server. Ollama: http://localhost:11434  LM "
 "Studio: http://localhost:1234  llama.cpp: http://localhost:8080"
 msgstr ""
+"URL локального сервера, сумісного з OpenAI. Ollama: http://localhost:11434  "
+"LM Studio: http://localhost:1234  llama.cpp: http://localhost:8080"
 
 #: GrampsAssistant/grampsassistant.py:1268
 msgid "model name (leave blank for LM Studio / llama.cpp)"
-msgstr ""
+msgstr "назва моделі (для LM Studio / llama.cpp залиште порожньою)"
 
 #: GrampsAssistant/grampsassistant.py:1271
 msgid ""
 "Model to request from the local server. Required for Ollama (e.g. llama3.1). "
 "Leave blank for LM Studio or llama.cpp, which use whatever model is loaded."
 msgstr ""
+"Модель, яку слід запитувати в локального сервера. Обов'язкова для Ollama "
+"(напр. llama3.1). Залиште порожньою для LM Studio або llama.cpp: вони "
+"використовують завантажену модель."
 
 #: GrampsAssistant/grampsassistant.py:1278
 #: GrampsAssistant/grampsassistant.py:1322
-#, fuzzy
-#| msgid "Modern"
 msgid "Model:"
-msgstr "Сучасний"
+msgstr "Модель:"
 
 #: GrampsAssistant/grampsassistant.py:1284
-#, fuzzy
-#| msgid "Foundation date:"
 msgid "Use Foundational Model"
-msgstr "Дата заснування:"
+msgstr "Використовувати базову модель"
 
 #: GrampsAssistant/grampsassistant.py:1326
 msgid "e.g. OPENAI_API_KEY"
-msgstr ""
+msgstr "напр. OPENAI_API_KEY"
 
 #: GrampsAssistant/grampsassistant.py:1328
 msgid "Name of the environment variable holding your API key."
-msgstr ""
+msgstr "Назва змінної середовища, що містить ваш ключ API."
 
 #: GrampsAssistant/grampsassistant.py:1330
 msgid "API key env var:"
-msgstr ""
+msgstr "Змінна з ключем API:"
 
 #: GrampsAssistant/grampsassistant.py:1333
 msgid "Backend:"
-msgstr ""
+msgstr "Сервіс:"
 
 #: GrampsAssistant/grampsassistant.py:1345
-#, fuzzy
-#| msgid "Website URL"
 msgid "Base URL:"
-msgstr "URL веб-сайту"
+msgstr "Базовий URL:"
 
 #: GrampsAssistant/grampsassistant.py:1349
-#, fuzzy
-#| msgid "Spouse name:"
 msgid "Model name:"
-msgstr "Ім'я подружжя:"
+msgstr "Назва моделі:"
 
 #: GrampsChat/GrampsChat.gpr.py:4 GrampsChat/GrampsChat.gpr.py:9
 msgid "GrampsChat"
-msgstr ""
+msgstr "GrampsChat"
 
 #: GrampsChat/GrampsChat.gpr.py:5
 msgid "AI Chatbot Gramplet (requires connecting to an LLM service)"
-msgstr ""
+msgstr "Грамплет із ШІ-чатботом (потрібне підключення до сервісу LLM)"
 
 #: GrampsWebApiDb/grampswebapidb.gpr.py:24
-#, fuzzy
-#| msgid "Gramps Web Sync"
 msgid "GrampsWebApiDb"
-msgstr "Веб-синхронізація Gramps"
+msgstr "GrampsWebApiDb"
 
 #: GrampsWebApiDb/grampswebapidb.gpr.py:25
 msgid "Gramps _Web API Database"
-msgstr ""
+msgstr "База даних Gramps _Web API"
 
 #: GrampsWebApiDb/grampswebapidb.gpr.py:27
 msgid ""
 "Use a Gramps Web API server (e.g. gramps-connect or Gramps Web) as a live "
 "database, mirrored locally for speed."
 msgstr ""
+"Використовувати сервер Gramps Web API (напр. gramps-connect або Gramps Web) "
+"як живу базу даних із локальною копією для швидкості."
 
 #: GrampsWebApiDb/grampswebapidb.py:447
 msgid ""
@@ -17026,6 +16794,10 @@ msgid ""
 "account with sufficient permissions, or ask the server administrator to "
 "grant this one access."
 msgstr ""
+"Обліковий запис, що входить через GRAMPS_WEB_API_KEY, не має на сервері прав "
+"для цієї операції (HTTP 403 Forbidden). Згенеруйте ключ для облікового "
+"запису з достатніми правами або попросіть адміністратора сервера надати їх "
+"цьому запису."
 
 #: GrampsWebApiDb/grampswebapidb.py:656
 #, python-format
@@ -17037,6 +16809,12 @@ msgid ""
 "that -- reusing this one would mix its existing local data with the other "
 "account's."
 msgstr ""
+"Це сімейне дерево має назву «%(actual)s», але GRAMPS_WEB_API_KEY зараз "
+"відповідає «%(expected)s». Якщо дерево має відображати цей обліковий запис, "
+"перейменуйте його на «%(expected_typeable)s» (Сімейні дерева -> Керування "
+"сімейними деревами) або відкрийте чи створіть дерево з такою назвою: якщо "
+"використати це, його наявні локальні дані змішаються з даними іншого "
+"облікового запису."
 
 #: GrampsWebApiDb/grampswebapidb.py:703
 #, python-format
@@ -17047,6 +16825,11 @@ msgid ""
 "this Family Tree. Opening it as-is would leave the local mirror silently "
 "incomplete or unable to save changes back."
 msgstr ""
+"Обліковий запис, що входить через GRAMPS_WEB_API_KEY, не має на сервері "
+"прав, потрібних цьому додатку: %(missing)s. Надайте йому на сервері "
+"щонайменше роль «%(role)s» (або попросіть про це адміністратора), а потім "
+"відкрийте це сімейне дерево знову. Якщо відкрити його зараз, локальна копія "
+"непомітно залишиться неповною або не зможе зберігати зміни на сервері."
 
 #: GrampsWebApiDb/grampswebapidb.py:741
 #, python-format
@@ -17056,18 +16839,22 @@ msgid ""
 "history in a format it cannot read. Upgrade the Gramps installation behind "
 "the Gramps Web API server (or ask its administrator to)."
 msgstr ""
+"На цьому сервері працює Gramps %(actual)s, а цьому додатку потрібен сервер "
+"із Gramps %(required)s або новішим: старіші сервери записують історію "
+"транзакцій у форматі, якого він не може прочитати. Оновіть Gramps на сервері "
+"Gramps Web API (або попросіть про це його адміністратора)."
 
 #: GrampsWebApiDb/grampswebapidb.py:1008
 msgid "Retry local change after server conflict"
-msgstr ""
+msgstr "Повтор локальної зміни після конфлікту із сервером"
 
 #: GrampsWebApiDb/grampswebapidb.py:1228
 msgid "Clear local mirror before full resync"
-msgstr ""
+msgstr "Очищення локальної копії перед повною синхронізацією"
 
 #: GrampsWebApiDb/mintapikeytool.gpr.py:23 GrampsWebApiDb/mintapikeytool.py:129
 msgid "Generate Gramps Web API key"
-msgstr ""
+msgstr "Згенерувати ключ Gramps Web API"
 
 #: GrampsWebApiDb/mintapikeytool.gpr.py:25
 msgid ""
@@ -17075,49 +16862,44 @@ msgid ""
 "GRAMPS_WEB_API_KEY value for GrampsWebApiDb, and optionally create a "
 "matching, correctly-named GrampsWebApiDb Family Tree for it."
 msgstr ""
+"Перетворює URL сервера Gramps Web API, ім'я користувача та пароль на "
+"значення GRAMPS_WEB_API_KEY для GrampsWebApiDb і, за бажанням, створює для "
+"нього сімейне дерево GrampsWebApiDb з відповідною правильною назвою."
 
 #: GrampsWebApiDb/mintapikeytool.py:141
-#, fuzzy
-#| msgid "Server URL: "
 msgid "Server URL"
-msgstr "URL сервера: "
+msgstr "URL сервера"
 
 #: GrampsWebApiDb/mintapikeytool.py:141
 msgid "e.g. https://your-server/api"
-msgstr ""
+msgstr "напр. https://your-server/api"
 
 #: GrampsWebApiDb/mintapikeytool.py:143
-#, fuzzy
-#| msgid "Username:"
 msgid "Username"
-msgstr "Ім'я користувача:"
+msgstr "Ім'я користувача"
 
 #: GrampsWebApiDb/mintapikeytool.py:144
-#, fuzzy
-#| msgid "Password:"
 msgid "Password"
-msgstr "Пароль:"
+msgstr "Пароль"
 
 #: GrampsWebApiDb/mintapikeytool.py:153
-#, fuzzy
-#| msgid "Generate"
 msgid "Generate API Key"
-msgstr "Згенерувати"
+msgstr "Згенерувати ключ API"
 
 #: GrampsWebApiDb/mintapikeytool.py:162
 msgid ""
 "Enter your server URL, username, and password, then click Generate API Key."
 msgstr ""
+"Введіть URL сервера, ім'я користувача та пароль, а потім натисніть «"
+"Згенерувати ключ API»."
 
 #: GrampsWebApiDb/mintapikeytool.py:168
 msgid "GRAMPS_WEB_API_KEY"
-msgstr ""
+msgstr "GRAMPS_WEB_API_KEY"
 
 #: GrampsWebApiDb/mintapikeytool.py:182
-#, fuzzy
-#| msgid "Family Tree for %s"
 msgid "Create Synced Family Tree for this key"
-msgstr "Сімейне дерево для %s"
+msgstr "Створити синхронізоване сімейне дерево для цього ключа"
 
 #: GrampsWebApiDb/mintapikeytool.py:197
 #, python-format
@@ -17125,48 +16907,42 @@ msgid ""
 "Found an existing %s for this session. Click Create Synced Family Tree to "
 "use it directly, or fill in the form above to generate a different key."
 msgstr ""
+"Для цього сеансу вже є %s. Натисніть «Створити синхронізоване сімейне дерево"
+"», щоб використати наявний ключ, або заповніть форму вище, щоб згенерувати "
+"інший."
 
 #: GrampsWebApiDb/mintapikeytool.py:222
-#, fuzzy
-#| msgid "Access forbidden. Please check username and password."
 msgid "Please fill in the server URL, username, and password."
-msgstr "Доступ заборонено. Будь ласка, перевірте ім'я користувача та пароль."
+msgstr "Укажіть URL сервера, ім'я користувача та пароль."
 
 #: GrampsWebApiDb/mintapikeytool.py:229
-#, fuzzy
-#| msgid "Generation "
 msgid "Generating API key…"
-msgstr "Покоління "
+msgstr "Генерування ключа API…"
 
 #: GrampsWebApiDb/mintapikeytool.py:260
-#, fuzzy, python-format
-#| msgid "Authentication failed. Please check your username and password."
+#, python-format
 msgid "Login failed (HTTP %d): check your username and password."
-msgstr ""
-"Не вдалося виконати автентифікацію. Будь ласка, перевірте своє ім'я "
-"користувача та пароль."
+msgstr "Не вдалося увійти (HTTP %d): перевірте ім'я користувача та пароль."
 
 #: GrampsWebApiDb/mintapikeytool.py:263
 #, python-format
 msgid "Server returned an error (HTTP %d %s): check the Server URL."
-msgstr ""
+msgstr "Сервер повернув помилку (HTTP %d %s): перевірте URL сервера."
 
 #: GrampsWebApiDb/mintapikeytool.py:271
 #, python-format
 msgid "Could not reach the server: check the Server URL. (%s)"
-msgstr ""
+msgstr "Не вдалося зв'язатися із сервером: перевірте URL сервера. (%s)"
 
 #: GrampsWebApiDb/mintapikeytool.py:274
-#, fuzzy, python-format
-#| msgid "Unexpected error: %s"
+#, python-format
 msgid "Unexpected response from the server: %s"
-msgstr "Неочікувана помилка: %s"
+msgstr "Неочікувана відповідь сервера: %s"
 
 #: GrampsWebApiDb/mintapikeytool.py:277 GrampsWebApiDb/mintapikeytool.py:369
-#, fuzzy, python-format
-#| msgid "Error:"
+#, python-format
 msgid "Error: %s"
-msgstr "Помилка:"
+msgstr "Помилка: %s"
 
 #: GrampsWebApiDb/mintapikeytool.py:286
 #, python-format
@@ -17174,10 +16950,13 @@ msgid ""
 "Success. %s is now set for this Gramps session -- no restart needed. Copy "
 "the key below to also set it in your shell environment for next time."
 msgstr ""
+"Успішно. %s задано для цього сеансу Gramps — перезапуск не потрібен. "
+"Скопіюйте ключ нижче, щоб задати його й у середовищі вашої оболонки на "
+"майбутнє."
 
 #: GrampsWebApiDb/mintapikeytool.py:307
 msgid "Looking up account identity…"
-msgstr ""
+msgstr "Отримання відомостей про обліковий запис…"
 
 #: GrampsWebApiDb/mintapikeytool.py:339
 #, python-format
@@ -17185,12 +16964,13 @@ msgid ""
 "A Family Tree named \"%s\" already exists. Open it from Family Trees -> "
 "Manage Family Trees instead of creating another one."
 msgstr ""
+"Сімейне дерево з назвою «%s» уже існує. Відкрийте його через Сімейні "
+"дерева -> Керування сімейними деревами, а не створюйте ще одне."
 
 #: GrampsWebApiDb/mintapikeytool.py:352
-#, fuzzy, python-format
-#| msgid "Error creating note"
+#, python-format
 msgid "Error creating Family Tree: %s"
-msgstr "Помилка створення нотатки"
+msgstr "Помилка створення сімейного дерева: %s"
 
 #: GrampsWebApiDb/mintapikeytool.py:358
 #, python-format
@@ -17198,6 +16978,8 @@ msgid ""
 "Created Family Tree \"%s\". Open it from Family Trees -> Manage Family Trees "
 "to start syncing."
 msgstr ""
+"Створено сімейне дерево «%s». Щоб почати синхронізацію, відкрийте його через "
+"Сімейні дерева -> Керування сімейними деревами."
 
 #: GrampsWebSync/grampswebsync.gpr.py:29 GrampsWebSync/grampswebsync.py:230
 #: GrampsWebSync/grampswebsync.py:295
@@ -17210,17 +16992,15 @@ msgstr "Синхронізує локальну базу даних з Gramps We
 
 #: GrampsWebSync/grampswebsync.py:275
 msgid "_Try again"
-msgstr ""
+msgstr "_Спробувати ще раз"
 
 #: GrampsWebSync/grampswebsync.py:276
-#, fuzzy
-#| msgid "Connecting..."
 msgid "C_onnect"
-msgstr "Підключення..."
+msgstr "Підкл_ючитися"
 
 #: GrampsWebSync/grampswebsync.py:371
 msgid "Forget this server?"
-msgstr ""
+msgstr "Забути цей сервер?"
 
 #: GrampsWebSync/grampswebsync.py:373
 msgid ""
@@ -17228,26 +17008,29 @@ msgid ""
 "along with the record of when this family tree last synchronized with it. "
 "The next synchronization will compare the two trees from scratch."
 msgstr ""
+"Адресу, ім'я користувача та пароль для цього сервера буде вилучено разом із "
+"записом про останню синхронізацію цього сімейного дерева з ним. Під час "
+"наступної синхронізації обидва дерева порівнюватимуться з нуля."
 
 #: GrampsWebSync/grampswebsync.py:378
 msgid "Forget"
-msgstr ""
+msgstr "Забути"
 
 #: GrampsWebSync/grampswebsync.py:508
 msgid ""
 "These credentials were last used with a different family tree. Check the "
 "server before continuing."
 msgstr ""
+"Ці облікові дані востаннє використовувалися з іншим сімейним деревом. "
+"Перевірте сервер, перш ніж продовжити."
 
 #: GrampsWebSync/grampswebsync.py:585
 msgid "Change server…"
-msgstr ""
+msgstr "Змінити сервер…"
 
 #: GrampsWebSync/grampswebsync.py:620
-#, fuzzy
-#| msgid "Server URL: "
 msgid "Server URL:"
-msgstr "URL сервера: "
+msgstr "URL сервера:"
 
 #: GrampsWebSync/grampswebsync.py:622 PhpGedView/phpgedview.glade:170
 msgid "Username:"
@@ -17259,21 +17042,19 @@ msgstr "Пароль:"
 
 #: GrampsWebSync/grampswebsync.py:627
 msgid "Remember password"
-msgstr ""
+msgstr "Запам'ятати пароль"
 
 #: GrampsWebSync/grampswebsync.py:639
 msgid "Forget this server"
-msgstr ""
+msgstr "Забути цей сервер"
 
 #: GrampsWebSync/grampswebsync.py:670
-#, fuzzy
-#| msgid "About this utility."
 msgid "About this tool"
-msgstr "Про цю утиліту."
+msgstr "Про цей інструмент"
 
 #: GrampsWebSync/grampswebsync.py:674
 msgid "Open the online manual"
-msgstr ""
+msgstr "Відкрити онлайн-посібник"
 
 #: GrampsWebSync/grampswebsync.py:687
 msgid ""
@@ -17309,49 +17090,38 @@ msgid "Error:"
 msgstr "Помилка:"
 
 #: GrampsWebSync/grampswebsync.py:785 GrampsWebSync/grampswebsync.py:1065
-#, fuzzy
-#| msgid "Learning"
 msgid "Warning:"
-msgstr "Навчання"
+msgstr "Попередження:"
 
 #: GrampsWebSync/grampswebsync.py:947
 msgid "Sync mode:"
-msgstr ""
+msgstr "Режим синхронізації:"
 
 #: GrampsWebSync/grampswebsync.py:1129
-#, fuzzy
-#| msgid "Migration completed!"
 msgid "Synchronization complete"
-msgstr "Міграцію завершено!"
+msgstr "Синхронізацію завершено"
 
 #: GrampsWebSync/grampswebsync.py:1136
-#, fuzzy
-#| msgid "Generation "
 msgid "Synchronization failed"
-msgstr "Покоління "
+msgstr "Не вдалося синхронізувати"
 
 #: GrampsWebSync/presentation.py:128
 #, python-format
 msgid "Gramps Web Sync %(addon)s, Web API %(api)s"
-msgstr ""
+msgstr "Веб-синхронізація Gramps %(addon)s, Web API %(api)s"
 
 #: GrampsWebSync/presentation.py:132
-#, fuzzy, python-format
-#| msgid "Gramps Web Sync"
+#, python-format
 msgid "Gramps Web Sync %s"
-msgstr "Веб-синхронізація Gramps"
+msgstr "Веб-синхронізація Gramps %s"
 
 #: GrampsWebSync/presentation.py:164
-#, fuzzy
-#| msgid ""
-#| "You have specified a URL with http scheme. If you continue, your password "
-#| "will be sent in clear text over the network. Use only for local testing!"
 msgid ""
 "This URL uses http, so your password will be sent in clear text. Use only "
 "for local testing."
 msgstr ""
-"Ви вказали URL зі схемою http. Якщо ви продовжите, ваш пароль буде надіслано "
-"незашифрованим через мережу. Використовуйте тільки для локального тестування!"
+"Ця адреса використовує http, тому ваш пароль буде надіслано відкритим "
+"текстом. Використовуйте лише для локального тестування."
 
 #: GrampsWebSync/presentation.py:182
 #, python-format
@@ -17359,12 +17129,16 @@ msgid ""
 "The system keyring could not be used. Snap confinement blocks access until "
 "you run: %s"
 msgstr ""
+"Не вдалося скористатися системним сховищем ключів. Ізоляція Snap блокує "
+"доступ, доки ви не виконаєте: %s"
 
 #: GrampsWebSync/presentation.py:186
 msgid ""
 "The system keyring could not be used. You will need to enter your password "
 "each time."
 msgstr ""
+"Не вдалося скористатися системним сховищем ключів. Пароль доведеться вводити "
+"щоразу."
 
 #: GrampsWebSync/presentation.py:203
 msgid "Authentication failed. Please check your username and password."
@@ -17421,6 +17195,8 @@ msgid ""
 "The family tree was modified while the changes were being reviewed. Nothing "
 "has been applied. Please compare again."
 msgstr ""
+"Сімейне дерево змінилося, поки ви переглядали зміни. Нічого не застосовано. "
+"Порівняйте ще раз."
 
 #: GrampsWebSync/presentation.py:235
 #, python-format
@@ -17428,6 +17204,8 @@ msgid ""
 "This server runs Gramps Web API %(found)s, but synchronization needs "
 "%(needed)s or newer. Please update the server."
 msgstr ""
+"На цьому сервері працює Gramps Web API %(found)s, але для синхронізації "
+"потрібна версія %(needed)s або новіша. Оновіть сервер."
 
 #: GrampsWebSync/presentation.py:239
 #, python-format
@@ -17435,6 +17213,8 @@ msgid ""
 "This server did not report a Gramps Web API version, so it is too old to "
 "synchronize with. Version %s or newer is needed."
 msgstr ""
+"Цей сервер не повідомив версію Gramps Web API, тому він застарий для "
+"синхронізації. Потрібна версія %s або новіша."
 
 #: GrampsWebSync/presentation.py:244
 #, python-format
@@ -17443,6 +17223,9 @@ msgid ""
 "Gramps Web API %(major)s, so synchronizing with this server needs a newer "
 "version of Gramps."
 msgstr ""
+"На цьому сервері працює Gramps Web API %(found)s. Ця версія Gramps працює з "
+"Gramps Web API %(major)s, тому для синхронізації з цим сервером потрібна "
+"новіша версія Gramps."
 
 #: GrampsWebSync/presentation.py:250
 msgid ""
@@ -17450,11 +17233,14 @@ msgid ""
 "Synchronization needs one: without it, applying changes times out before the "
 "server has finished. Please enable it on the server."
 msgstr ""
+"На цьому сервері не налаштовано чергу фонових завдань. Вона потрібна для "
+"синхронізації: без неї час очікування вичерпується, перш ніж сервер застосує "
+"зміни. Увімкніть її на сервері."
 
 #: GrampsWebSync/presentation.py:256
 #, python-format
 msgid "The server could not apply the changes: %s"
-msgstr ""
+msgstr "Сервер не зміг застосувати зміни: %s"
 
 #: GrampsWebSync/presentation.py:258
 #, python-format
@@ -17468,366 +17254,321 @@ msgstr "Неочікувана помилка: %s"
 
 #: GrampsWebSync/presentation.py:267
 msgid "Signing in…"
-msgstr ""
+msgstr "Вхід…"
 
 #: GrampsWebSync/presentation.py:268
-#, fuzzy
-#| msgid "Downloading %s media file"
-#| msgid_plural "Downloading %s media files"
 msgid "Downloading the remote family tree…"
-msgstr "Завантаження %s медіафайл"
+msgstr "Завантаження віддаленого сімейного дерева…"
 
 #: GrampsWebSync/presentation.py:269
 msgid "Comparing the two family trees…"
-msgstr ""
+msgstr "Порівняння двох сімейних дерев…"
 
 #: GrampsWebSync/presentation.py:270
 msgid "Checking which media files are missing…"
-msgstr ""
+msgstr "Перевірка, яких медіафайлів бракує…"
 
 #: GrampsWebSync/presentation.py:271
 msgid "Applied the changes to this computer."
-msgstr ""
+msgstr "Зміни застосовано на цьому комп'ютері."
 
 #: GrampsWebSync/presentation.py:272
-#, fuzzy
-#| msgid "Unable to synchronize changes to server."
 msgid "Sending the changes to the server…"
-msgstr "Не вдалося синхронізувати зміни із сервером."
+msgstr "Надсилання змін на сервер…"
 
 #: GrampsWebSync/presentation.py:284
-#, fuzzy
-#| msgid "Downloading %s media file"
-#| msgid_plural "Downloading %s media files"
 msgid "Downloading media files…"
-msgstr "Завантаження %s медіафайл"
+msgstr "Завантаження медіафайлів…"
 
 #: GrampsWebSync/presentation.py:285
-#, fuzzy
-#| msgid "Uploading %s media file"
-#| msgid_plural "Uploading %s media files"
 msgid "Uploading media files…"
-msgstr "Відвантаження %s медіафайлу"
+msgstr "Відвантаження медіафайлів…"
 
 #: GrampsWebSync/presentation.py:293
-#, fuzzy
-#| msgid "Connecting..."
 msgid "Connect"
-msgstr "Підключення..."
+msgstr "Підключитися"
 
 #: GrampsWebSync/presentation.py:295
-#, fuzzy
-#| msgid "No changes"
 msgid "Apply changes"
-msgstr "Без змін"
+msgstr "Застосувати зміни"
 
 #: GrampsWebSync/presentation.py:296
-#, fuzzy
-#| msgid "Uploading %s media file"
-#| msgid_plural "Uploading %s media files"
 msgid "Transfer media files"
-msgstr "Відвантаження %s медіафайлу"
+msgstr "Передати медіафайли"
 
 #: GrampsWebSync/presentation.py:304
-#, fuzzy
-#| msgid "Bidirectional Synchronization"
 msgid "Bidirectional synchronization"
 msgstr "Двостороння синхронізація"
 
 #: GrampsWebSync/presentation.py:305
 msgid "Reset the server to match this computer"
-msgstr ""
+msgstr "Зробити сервер таким, як цей комп'ютер"
 
 #: GrampsWebSync/presentation.py:306
 msgid "Reset this computer to match the server"
-msgstr ""
+msgstr "Зробити цей комп'ютер таким, як сервер"
 
 #: GrampsWebSync/presentation.py:319
 msgid ""
 "Changes from both sides are combined. Objects edited in both places are "
 "merged."
 msgstr ""
+"Зміни з обох боків поєднуються. Об'єкти, змінені в обох місцях, об'єднуються."
 
 #: GrampsWebSync/presentation.py:323
 msgid ""
 "The server is made to match this computer. Anything changed only on the "
 "server is discarded."
 msgstr ""
+"Сервер приводиться у відповідність до цього комп'ютера. Усе, що змінено лише "
+"на сервері, відкидається."
 
 #: GrampsWebSync/presentation.py:327
 msgid ""
 "This computer is made to match the server. Anything changed only here is "
 "discarded."
 msgstr ""
+"Цей комп'ютер приводиться у відповідність до сервера. Усе, що змінено лише "
+"тут, відкидається."
 
 #: GrampsWebSync/presentation.py:574
 #, python-format
 msgid "Will change on this computer (%s object)"
 msgid_plural "Will change on this computer (%s objects)"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "Зміниться на цьому комп'ютері (%s об'єкт)"
+msgstr[1] "Зміняться на цьому комп'ютері (%s об'єкти)"
+msgstr[2] "Зміняться на цьому комп'ютері (%s об'єктів)"
 
 #: GrampsWebSync/presentation.py:582
 #, python-format
 msgid "Will change on the server (%s object)"
 msgid_plural "Will change on the server (%s objects)"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "Зміниться на сервері (%s об'єкт)"
+msgstr[1] "Зміняться на сервері (%s об'єкти)"
+msgstr[2] "Зміняться на сервері (%s об'єктів)"
 
 #: GrampsWebSync/presentation.py:593
-#, fuzzy, python-format
-#| msgid "Add Test Note"
+#, python-format
 msgid "Add %s object"
 msgid_plural "Add %s objects"
-msgstr[0] "Додати тестову примітку"
-msgstr[1] "Додати тестову примітку"
-msgstr[2] "Додати тестову примітку"
+msgstr[0] "Додати %s об'єкт"
+msgstr[1] "Додати %s об'єкти"
+msgstr[2] "Додати %s об'єктів"
 
 #: GrampsWebSync/presentation.py:594
-#, fuzzy, python-format
-#| msgid "Upgrading %s objects..."
+#, python-format
 msgid "Update %s object"
 msgid_plural "Update %s objects"
-msgstr[0] "Оновлення %s об'єктів..."
-msgstr[1] "Оновлення %s об'єктів..."
-msgstr[2] "Оновлення %s об'єктів..."
+msgstr[0] "Оновити %s об'єкт"
+msgstr[1] "Оновити %s об'єкти"
+msgstr[2] "Оновити %s об'єктів"
 
 #: GrampsWebSync/presentation.py:595
-#, fuzzy, python-format
-#| msgid "Migrating %s objects..."
+#, python-format
 msgid "Merge %s object"
 msgid_plural "Merge %s objects"
-msgstr[0] "Міграція %s об'єктів..."
-msgstr[1] "Міграція %s об'єктів..."
-msgstr[2] "Міграція %s об'єктів..."
+msgstr[0] "Об'єднати %s об'єкт"
+msgstr[1] "Об'єднати %s об'єкти"
+msgstr[2] "Об'єднати %s об'єктів"
 
 #: GrampsWebSync/presentation.py:596
 #, python-format
 msgid "Delete %s object"
 msgid_plural "Delete %s objects"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "Видалити %s об'єкт"
+msgstr[1] "Видалити %s об'єкти"
+msgstr[2] "Видалити %s об'єктів"
 
 #: GrampsWebSync/presentation.py:615
 #, python-format
 msgid "%s object will be deleted on this computer."
 msgid_plural "%s objects will be deleted on this computer."
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "На цьому комп'ютері буде видалено %s об'єкт."
+msgstr[1] "На цьому комп'ютері буде видалено %s об'єкти."
+msgstr[2] "На цьому комп'ютері буде видалено %s об'єктів."
 
 #: GrampsWebSync/presentation.py:624
 #, python-format
 msgid "%s object will be deleted on the server."
 msgid_plural "%s objects will be deleted on the server."
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "На сервері буде видалено %s об'єкт."
+msgstr[1] "На сервері буде видалено %s об'єкти."
+msgstr[2] "На сервері буде видалено %s об'єктів."
 
 #: GrampsWebSync/presentation.py:636
 #, python-format
 msgid "%(down)s to download, %(up)s to upload"
-msgstr ""
+msgstr "завантажити: %(down)s, відвантажити: %(up)s"
 
 #: GrampsWebSync/presentation.py:642
 #, python-format
 msgid "Also transfer %(total)s media file (%(counts)s)"
 msgid_plural "Also transfer %(total)s media files (%(counts)s)"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "Також передати %(total)s медіафайл (%(counts)s)"
+msgstr[1] "Також передати %(total)s медіафайли (%(counts)s)"
+msgstr[2] "Також передати %(total)s медіафайлів (%(counts)s)"
 
 #: GrampsWebSync/presentation.py:658
 #, python-format
 msgid "%s media file is missing on both sides and cannot be transferred."
 msgid_plural ""
 "%s media files are missing on both sides and cannot be transferred."
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%s медіафайл відсутній з обох боків, тому його неможливо передати."
+msgstr[1] "%s медіафайли відсутні з обох боків, тому їх неможливо передати."
+msgstr[2] "%s медіафайлів немає з обох боків, тому їх неможливо передати."
 
 #: GrampsWebSync/presentation.py:681
 #, python-format
 msgid "Applied %s change."
 msgid_plural "Applied %s changes."
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "Застосовано %s зміну."
+msgstr[1] "Застосовано %s зміни."
+msgstr[2] "Застосовано %s змін."
 
 #: GrampsWebSync/presentation.py:684
-#, fuzzy
-#| msgid "Both trees are the same."
 msgid "Both trees are already in sync."
-msgstr "Обидва дерева однакові."
+msgstr "Обидва дерева вже синхронізовано."
 
 #: GrampsWebSync/presentation.py:689
 msgid "Media files are in sync."
 msgstr "Медіафайли синхронізовані."
 
 #: GrampsWebSync/presentation.py:708
-#, fuzzy, python-format
-#| msgid "Successfully downloaded %s media file."
-#| msgid_plural "Successfully downloaded %s media files."
+#, python-format
 msgid "Successfully downloaded %s media file."
 msgid_plural "Successfully downloaded %s media files."
 msgstr[0] "Успішно завантажено %s медіафайл."
-msgstr[1] "Успішно завантажено %s медіафайл."
-msgstr[2] "Успішно завантажено %s медіафайл."
+msgstr[1] "Успішно завантажено %s медіафайли."
+msgstr[2] "Успішно завантажено %s медіафайлів."
 
 #: GrampsWebSync/presentation.py:717
-#, fuzzy, python-format
-#| msgid "Encountered %s error during download."
-#| msgid_plural "Encountered %s errors during download."
+#, python-format
 msgid "Encountered %s error during download."
 msgid_plural "Encountered %s errors during download."
-msgstr[0] "Виявлено %s помилка під час завантаження."
-msgstr[1] "Виявлено %s помилка під час завантаження."
-msgstr[2] "Виявлено %s помилка під час завантаження."
+msgstr[0] "Під час завантаження сталася %s помилка."
+msgstr[1] "Під час завантаження сталися %s помилки."
+msgstr[2] "Під час завантаження сталося %s помилок."
 
 #: GrampsWebSync/presentation.py:727
-#, fuzzy, python-format
-#| msgid "Successfully uploaded %s media file."
-#| msgid_plural "Successfully uploaded %s media files."
+#, python-format
 msgid "Successfully uploaded %s media file."
 msgid_plural "Successfully uploaded %s media files."
-msgstr[0] "Успішно завантажено %s медіафайл."
-msgstr[1] "Успішно завантажено %s медіафайл."
-msgstr[2] "Успішно завантажено %s медіафайл."
+msgstr[0] "Успішно відвантажено %s медіафайл."
+msgstr[1] "Успішно відвантажено %s медіафайли."
+msgstr[2] "Успішно відвантажено %s медіафайлів."
 
 #: GrampsWebSync/presentation.py:736
-#, fuzzy, python-format
-#| msgid "Encountered %s error during upload."
-#| msgid_plural "Encountered %s errors during upload."
+#, python-format
 msgid "Encountered %s error during upload."
 msgid_plural "Encountered %s errors during upload."
-msgstr[0] "Виявлено %s помилка під час завантаження."
-msgstr[1] "Виявлено %s помилка під час завантаження."
-msgstr[2] "Виявлено %s помилка під час завантаження."
+msgstr[0] "Під час відвантаження сталася %s помилка."
+msgstr[1] "Під час відвантаження сталися %s помилки."
+msgstr[2] "Під час відвантаження сталося %s помилок."
 
 #: GrampsWebSync/presentation.py:768
 msgid "No server configured"
-msgstr ""
+msgstr "Сервер не налаштовано"
 
 #: GrampsWebSync/presentation.py:769
 #, python-format
 msgid "%(user)s on %(server)s"
-msgstr ""
+msgstr "%(user)s на %(server)s"
 
 #: GrampsWebSync/presentation.py:774
 #, python-format
 msgid "%(where)s — %(synced)s"
-msgstr ""
+msgstr "%(where)s — %(synced)s"
 
 #: GrampsWebSync/presentation.py:788
 msgid "Never synced"
-msgstr ""
+msgstr "Ще не синхронізовано"
 
 #: GrampsWebSync/presentation.py:792
 msgid "Last synced just now"
-msgstr ""
+msgstr "Щойно синхронізовано"
 
 #: GrampsWebSync/presentation.py:795
 #, python-format
 msgid "Last synced %s minute ago"
 msgid_plural "Last synced %s minutes ago"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "Синхронізовано %s хвилину тому"
+msgstr[1] "Синхронізовано %s хвилини тому"
+msgstr[2] "Синхронізовано %s хвилин тому"
 
 #: GrampsWebSync/presentation.py:801
 #, python-format
 msgid "Last synced %s hour ago"
 msgid_plural "Last synced %s hours ago"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "Синхронізовано %s годину тому"
+msgstr[1] "Синхронізовано %s години тому"
+msgstr[2] "Синхронізовано %s годин тому"
 
 #: GrampsWebSync/presentation.py:806
 #, python-format
 msgid "Last synced %s day ago"
 msgid_plural "Last synced %s days ago"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "Синхронізовано %s день тому"
+msgstr[1] "Синхронізовано %s дні тому"
+msgstr[2] "Синхронізовано %s днів тому"
 
 #: GrampsWebSync/presentation.py:807
 #, python-format
 msgid "Last synced on %s"
-msgstr ""
+msgstr "Остання синхронізація: %s"
 
 #: GrampyScript/GrampyScript.gpr.py:23 GrampyScript/GrampyScript.gpr.py:32
 msgid "Gram.py Script"
-msgstr ""
+msgstr "Скрипт Gram.py"
 
 #: GrampyScript/GrampyScript.gpr.py:24
 msgid "Run a special Gramps Python script"
-msgstr ""
+msgstr "Запуск спеціального скрипта Gramps мовою Python"
 
 #: GrampyScript/GrampyScript.py:88
-#, fuzzy
-#| msgid "Loaded from file: %s"
 msgid "Load query from a .script file"
-msgstr "Завантажено з файлу: %s"
+msgstr "Завантажити запит із файлу .script"
 
 #: GrampyScript/GrampyScript.py:149
-#, fuzzy
-#| msgid "Save tree as file"
 msgid "Save query to a .script file"
-msgstr "Зберегти дерево як файл"
+msgstr "Зберегти запит у файл .script"
 
 #: GrampyScript/GrampyScript.py:169
-#, fuzzy
-#| msgid "Downloading %s media file"
-#| msgid_plural "Downloading %s media files"
 msgid "Download results as a CSV file"
-msgstr "Завантаження %s медіафайл"
+msgstr "Завантажити результати як файл CSV"
 
 #: GrampyScript/GrampyScript.py:336
-#, fuzzy
-#| msgid "OpenAI"
 msgid "Open..."
-msgstr "OpenAI"
+msgstr "Відкрити..."
 
 #: GrampyScript/GrampyScript.py:338
-#, fuzzy
-#| msgid "Save images in ..."
 msgid "Save as..."
-msgstr "Зберегти зображення в ..."
+msgstr "Зберегти як..."
 
 #: GrampyScript/GrampyScript.py:356
 msgid "Save as CSV"
-msgstr ""
+msgstr "Зберегти як CSV"
 
 #: GrampyScript/GrampyScript.py:357
-#, fuzzy
-#| msgid "Copy link to clipboard"
 msgid "Copy to clipboard"
-msgstr "Скопіювати посилання у буфер обміну"
+msgstr "Копіювати до буфера обміну"
 
 #: GrampyScript/GrampyScript.py:424
 msgid "Execute <Alt+Enter>"
-msgstr ""
+msgstr "Виконати <Alt+Enter>"
 
 #: GrampyScript/GrampyScript.py:426
 msgid "Execute the script"
-msgstr ""
+msgstr "Виконати скрипт"
 
 #: GrampyScript/GrampyScript.py:456
-#, fuzzy
-#| msgid "Quilt Chart"
 msgid "Chart"
-msgstr "Діаграма Quilt"
+msgstr "Діаграма"
 
 #: GrampyScript/GrampyScript.py:480 GrampyScript/GrampyScript.py:551
 msgid "Ready... (Tab for completions)"
-msgstr ""
+msgstr "Готово... (Tab — доповнення)"
 
 #: GrampyScript/GrampyScript.py:505
-#, fuzzy
-#| msgid "No title"
 msgid "Untitled"
 msgstr "Без назви"
 
@@ -17835,35 +17576,35 @@ msgstr "Без назви"
 msgid ""
 "If you continue without saving, the changes you have made to this script "
 "will be lost."
-msgstr ""
+msgstr "Якщо продовжити без збереження, зміни в цьому скрипті буде втрачено."
 
 #: GrampyScript/GrampyScript.py:1332
 msgid "Gram.py Script Edited Data"
-msgstr ""
+msgstr "Дані, змінені скриптом Gram.py"
 
 #: GrampyScript/script_descriptions.py:44
-#, fuzzy
-#| msgid "All Names of All People"
 msgid "List All People"
-msgstr "Всі імена всіх людей"
+msgstr "Перелік усіх осіб"
 
 #: GrampyScript/script_descriptions.py:46
 msgid ""
 "Iterate over every person in the database and show their Gramps ID, given "
 "name, surname, and gender in the results table."
 msgstr ""
+"Перебирає всіх осіб у базі даних і показує в таблиці результатів їхні "
+"ідентифікатори Gramps, імена, прізвища та стать."
 
 #: GrampyScript/script_descriptions.py:51
-#, fuzzy
-#| msgid "Family Surname"
 msgid "Filter By Surname"
-msgstr "Прізвище родини"
+msgstr "Фільтр за прізвищем"
 
 #: GrampyScript/script_descriptions.py:53
 msgid ""
 "List only the people whose surname matches a given value — a starting point "
 "for narrowing any report down by a condition."
 msgstr ""
+"Показує лише осіб із заданим прізвищем — основа для звуження будь-якого "
+"звіту за умовою."
 
 #: GrampyScript/script_descriptions.py:58 Overview/Overview.gpr.py:45
 msgid "Family Overview"
@@ -17874,20 +17615,24 @@ msgid ""
 "List every family together with the father, the mother, and how many "
 "children they have — a quick way to spot families that look incomplete."
 msgstr ""
+"Показує кожну сім'ю з батьком, матір'ю та кількістю дітей — швидкий спосіб "
+"помітити сім'ї, що виглядають неповними."
 
 #: GrampyScript/script_descriptions.py:66
 msgid "Gender Breakdown (Pie Chart)"
-msgstr ""
+msgstr "Розподіл за статтю (кругова діаграма)"
 
 #: GrampyScript/script_descriptions.py:68
 msgid ""
 "Count how many people are male, female, or of unknown gender, then draw a "
 "pie chart of the totals. Check the Chart tab after running."
 msgstr ""
+"Підраховує, скільки осіб чоловічої, жіночої та невідомої статі, і малює "
+"кругову діаграму підсумків. Після запуску дивіться вкладку «Діаграма»."
 
 #: GrampyScript/script_descriptions.py:74
 msgid "Age At Death Histogram"
-msgstr ""
+msgstr "Гістограма віку смерті"
 
 #: GrampyScript/script_descriptions.py:76
 msgid ""
@@ -17895,10 +17640,13 @@ msgid ""
 "in whole years and draw a histogram of the distribution. Check the Chart tab "
 "after running."
 msgstr ""
+"Для всіх, у кого записано і народження, і смерть, обчислює вік у повних "
+"роках і малює гістограму розподілу. Після запуску дивіться вкладку «Діаграма"
+"»."
 
 #: GrampyScript/script_descriptions.py:82
 msgid "Mark Unsourced People As Private"
-msgstr ""
+msgstr "Позначити осіб без джерел як приватних"
 
 #: GrampyScript/script_descriptions.py:84
 msgid ""
@@ -17906,10 +17654,13 @@ msgid ""
 "them as private, wrapped in begin_changes()/end_changes() so the edits "
 "happen inside a single, undoable transaction."
 msgstr ""
+"Приклад масового редагування: знаходить кожну особу без цитат і позначає її "
+"як приватну; дії взято між begin_changes() та end_changes(), щоб усі зміни "
+"відбулися в одній транзакції, яку можна скасувати."
 
 #: GrampyScript/script_descriptions.py:91
 msgid "CSV-Ready People Report"
-msgstr ""
+msgstr "Звіт про осіб, готовий для CSV"
 
 #: GrampyScript/script_descriptions.py:93
 msgid ""
@@ -17917,42 +17668,50 @@ msgid ""
 "person. Once it runs, use Data > Save as CSV or Copy to clipboard to export "
 "the Table tab's contents."
 msgstr ""
+"Створює простий табличний звіт про кожну особу: ідентифікатор, ім'я, стать, "
+"рік народження. Після виконання скористайтеся командою Дані > Зберегти як "
+"CSV або «Копіювати до буфера обміну», щоб експортувати вміст вкладки «Таблиця"
+"»."
 
 #: GrampyScript/script_descriptions.py:99
-#, fuzzy
-#| msgid "Active Person : "
 msgid "Active Person Summary"
-msgstr "Активна особа: "
+msgstr "Відомості про активну особу"
 
 #: GrampyScript/script_descriptions.py:101
 msgid ""
 "Show a compact family summary for the currently active person: their record, "
 "parents, spouse, and children."
 msgstr ""
+"Показує стислі відомості про сім'ю активної особи: її запис, батьків, "
+"чоловіка або дружину та дітей."
 
 #: GrampyScript/script_descriptions.py:106
 msgid "Report On Selected People"
-msgstr ""
+msgstr "Звіт про вибраних осіб"
 
 #: GrampyScript/script_descriptions.py:108
 msgid ""
 "List just the people currently selected (highlighted) in the People view. "
 "Select some rows in the People view before running this script."
 msgstr ""
+"Показує лише осіб, вибраних (виділених) у поданні «Особи». Перш ніж "
+"запускати скрипт, виділіть у цьому поданні кілька рядків."
 
 #: GrampyScript/script_descriptions.py:114
 msgid "Find People Missing A Birth Date"
-msgstr ""
+msgstr "Пошук осіб без дати народження"
 
 #: GrampyScript/script_descriptions.py:116
 msgid ""
 "Data-quality check: list every person who has no recorded birth event, so "
 "you can prioritize research on those records."
 msgstr ""
+"Перевірка якості даних: показує кожну особу без записаної події народження, "
+"щоб ви могли визначити, які записи досліджувати насамперед."
 
 #: GrampyScript/script_descriptions.py:121
 msgid "Births Per Decade (Import Example)"
-msgstr ""
+msgstr "Народження за десятиліттями (приклад імпорту)"
 
 #: GrampyScript/script_descriptions.py:123
 msgid ""
@@ -17960,12 +17719,14 @@ msgid ""
 "script_helpers.py in this same folder — a template for sharing helper code "
 "between your own scripts with a plain 'import' statement."
 msgstr ""
+"Підраховує народження за десятиліттями за допомогою функції decade(), "
+"імпортованої зі script_helpers.py у цій самій теці, — шаблон для спільного "
+"використання допоміжного коду у власних скриптах через звичайний оператор "
+"'import'."
 
 #: GrampyScript/script_descriptions.py:130
-#, fuzzy
-#| msgid "Family Filter name:"
 msgid "Custom Filter Example"
-msgstr "Назва сімейного фільтра:"
+msgstr "Приклад власного фільтра"
 
 #: GrampyScript/script_descriptions.py:132
 msgid ""
@@ -17974,10 +17735,14 @@ msgid ""
 "you've already created; if the name doesn't match one, a warning shows up in "
 "the Output tab instead."
 msgstr ""
+"Запускає за назвою один із ваших власних фільтрів (із грамплета або "
+"редактора фільтрів) за допомогою custom_filter(). Замініть 'example filter' "
+"назвою вже створеного вами фільтра; якщо такого фільтра немає, на вкладці «"
+"Вивід» з'явиться попередження."
 
 #: GrampyScript/script_descriptions.py:140
 msgid "Delete Unused Repositories (Delete Example)"
-msgstr ""
+msgstr "Видалення невикористаних сховищ (приклад видалення)"
 
 #: GrampyScript/script_descriptions.py:142
 msgid ""
@@ -17986,6 +17751,10 @@ msgid ""
 "unlikely to actually delete anything — it's meant to show the pattern, "
 "wrapped in begin_changes()/end_changes() as a single undoable transaction."
 msgstr ""
+"Показує роботу delete(): вилучає кожне сховище, на яке в дереві ніщо не "
+"посилається. У більшості дерев невикористаних сховищ немає, тому навряд чи "
+"щось справді буде видалено — це приклад підходу: дії взято між begin_changes"
+"() та end_changes() як одну транзакцію, яку можна скасувати."
 
 #: GraphView/avatars.py:60
 msgid "Dark (default)"
@@ -18005,15 +17774,15 @@ msgstr "Сучасний"
 
 #: GraphView/avatars.py:65
 msgid "Generic (dark)"
-msgstr ""
+msgstr "Загальний (темний)"
 
 #: GraphView/avatars.py:66
 msgid "Generic (gray)"
-msgstr ""
+msgstr "Загальний (сірий)"
 
 #: GraphView/avatars.py:67
 msgid "Generic (light)"
-msgstr ""
+msgstr "Загальний (світлий)"
 
 #: GraphView/graphview.gpr.py:4 GraphView/graphview.gpr.py:14
 #: GraphView/graphview.py:182
@@ -18459,80 +18228,76 @@ msgstr "Партнери"
 
 #: HasTagSubstr/hastagsubstr.gpr.py:25 HasTagSubstr/hastagsubstr.py:93
 msgid "People with a tag containing <substring>"
-msgstr ""
+msgstr "Особи з міткою, що містить <підрядок>"
 
 #: HasTagSubstr/hastagsubstr.gpr.py:26 HasTagSubstr/hastagsubstr.py:94
 msgid "Matches people with a tag whose name contains the given substring"
-msgstr ""
+msgstr "Вибирає осіб із міткою, назва якої містить заданий підрядок"
 
 #: HasTagSubstr/hastagsubstr.gpr.py:40 HasTagSubstr/hastagsubstr.py:102
 msgid "Families with a tag containing <substring>"
-msgstr ""
+msgstr "Сім'ї з міткою, що містить <підрядок>"
 
 #: HasTagSubstr/hastagsubstr.gpr.py:42 HasTagSubstr/hastagsubstr.py:104
-#, fuzzy
-#| msgid "Matches families that are matched by an event filter"
 msgid "Matches families with a tag whose name contains the given substring"
-msgstr "Збігаються з сім'ями, які відповідають фільтру подій"
+msgstr "Вибирає сім'ї з міткою, назва якої містить заданий підрядок"
 
 #: HasTagSubstr/hastagsubstr.gpr.py:57 HasTagSubstr/hastagsubstr.py:113
 msgid "Events with a tag containing <substring>"
-msgstr ""
+msgstr "Події з міткою, що містить <підрядок>"
 
 #: HasTagSubstr/hastagsubstr.gpr.py:59 HasTagSubstr/hastagsubstr.py:115
 msgid "Matches events with a tag whose name contains the given substring"
-msgstr ""
+msgstr "Вибирає події з міткою, назва якої містить заданий підрядок"
 
 #: HasTagSubstr/hastagsubstr.gpr.py:74 HasTagSubstr/hastagsubstr.py:124
 msgid "Places with a tag containing <substring>"
-msgstr ""
+msgstr "Місця з міткою, що містить <підрядок>"
 
 #: HasTagSubstr/hastagsubstr.gpr.py:76 HasTagSubstr/hastagsubstr.py:126
 msgid "Matches places with a tag whose name contains the given substring"
-msgstr ""
+msgstr "Вибирає місця з міткою, назва якої містить заданий підрядок"
 
 #: HasTagSubstr/hastagsubstr.gpr.py:91 HasTagSubstr/hastagsubstr.py:135
 msgid "Sources with a tag containing <substring>"
-msgstr ""
+msgstr "Джерела з міткою, що містить <підрядок>"
 
 #: HasTagSubstr/hastagsubstr.gpr.py:93 HasTagSubstr/hastagsubstr.py:137
-#, fuzzy
-#| msgid "Matches Sources with values containing the chosen parameters"
 msgid "Matches sources with a tag whose name contains the given substring"
-msgstr "Збігаються з джерелами, що містять вибрані параметри"
+msgstr "Вибирає джерела з міткою, назва якої містить заданий підрядок"
 
 #: HasTagSubstr/hastagsubstr.gpr.py:108 HasTagSubstr/hastagsubstr.py:146
 msgid "Citations with a tag containing <substring>"
-msgstr ""
+msgstr "Цитати з міткою, що містить <підрядок>"
 
 #: HasTagSubstr/hastagsubstr.gpr.py:110 HasTagSubstr/hastagsubstr.py:148
 msgid "Matches citations with a tag whose name contains the given substring"
-msgstr ""
+msgstr "Вибирає цитати з міткою, назва якої містить заданий підрядок"
 
 #: HasTagSubstr/hastagsubstr.gpr.py:125 HasTagSubstr/hastagsubstr.py:157
 msgid "Repositories with a tag containing <substring>"
-msgstr ""
+msgstr "Сховища з міткою, що містить <підрядок>"
 
 #: HasTagSubstr/hastagsubstr.gpr.py:127 HasTagSubstr/hastagsubstr.py:159
 msgid "Matches repositories with a tag whose name contains the given substring"
-msgstr ""
+msgstr "Вибирає сховища з міткою, назва якої містить заданий підрядок"
 
 #: HasTagSubstr/hastagsubstr.gpr.py:142 HasTagSubstr/hastagsubstr.py:168
 msgid "Media objects with a tag containing <substring>"
-msgstr ""
+msgstr "Медіаоб'єкти з міткою, що містить <підрядок>"
 
 #: HasTagSubstr/hastagsubstr.gpr.py:144 HasTagSubstr/hastagsubstr.py:170
 msgid ""
 "Matches media objects with a tag whose name contains the given substring"
-msgstr ""
+msgstr "Вибирає медіаоб'єкти з міткою, назва якої містить заданий підрядок"
 
 #: HasTagSubstr/hastagsubstr.gpr.py:159 HasTagSubstr/hastagsubstr.py:179
 msgid "Notes with a tag containing <substring>"
-msgstr ""
+msgstr "Примітки з міткою, що містить <підрядок>"
 
 #: HasTagSubstr/hastagsubstr.gpr.py:161 HasTagSubstr/hastagsubstr.py:181
 msgid "Matches notes with a tag whose name contains the given substring"
-msgstr ""
+msgstr "Вибирає примітки з міткою, назва якої містить заданий підрядок"
 
 #: HeadlineNewsGramplet/HeadlineNewsGramplet.gpr.py:4
 #: HeadlineNewsGramplet/HeadlineNewsGramplet.gpr.py:11
@@ -18704,7 +18469,7 @@ msgstr "Колір фону елементів поза межами трива�
 
 #: HistContext/HistContext.py:150
 msgid "Show person events in sorted order"
-msgstr ""
+msgstr "Показувати впорядковані події особи"
 
 #: HistContext/HistContext.py:155
 msgid "Select from files"
@@ -18719,18 +18484,16 @@ msgid " in line: "
 msgstr " у рядку: "
 
 #: HistContext/HistContext.py:407
-#, fuzzy, python-format
-#| msgid "Added %s: %s "
+#, python-format
 msgid "%s: %s"
-msgstr "Додано %s: %s "
+msgstr "%s: %s"
 
 #: HistContext/HistContext.py:445
-#, fuzzy
-#| msgid ""
-#| ": line does not contain four sections separated by semicolons in : \""
 msgid ""
 ": line does not contain four or five sections separated by semicolons in : \""
-msgstr ": рядок не містить чотирьох секцій, розділених крапкою з комою у : \""
+msgstr ""
+": рядок не містить чотирьох або п'яти частин, розділених крапкою з комою, у: "
+"\""
 
 #: HistContext/HistContext.py:548
 msgid "Cannot open URL: "
@@ -20157,29 +19920,28 @@ msgid "Who (re)searches who?"
 msgstr "Хто (до)досліджує кого?"
 
 #: NameSuite/name_processor.gpr.py:26
-#, fuzzy
-#| msgid "Patronymic names:"
 msgid "Audit Given and Patronymic Names"
-msgstr "Патронімічні імена:"
+msgstr "Перевірка імен і по батькові"
 
 #: NameSuite/name_processor.gpr.py:29
 msgid ""
 "Tools to rename given name, audit and infer patronymic (East Slavic) names."
 msgstr ""
+"Інструменти для перейменування імен, перевірки та визначення по батькові "
+"(східнослов'янські імена)."
 
 #: NameSuite/name_processor.gpr.py:45 NameSuite/name_processor.gpr.py:57
-#, fuzzy
-#| msgid "Patronymic names:"
 msgid "Patronymic Suggestion"
-msgstr "Патронімічні імена:"
+msgstr "Підказка по батькові"
 
 #: NameSuite/name_processor.gpr.py:47
 msgid "Suggests (East Slavic) patronymic names in real-time as you navigate."
 msgstr ""
+"Підказує по батькові (східнослов'янські імена) під час переходу між особами."
 
 #: NameSuite/name_processor/views/base_tab.py:164
 msgid "Use"
-msgstr ""
+msgstr "Застосувати"
 
 #: NameSuite/name_processor/views/gramplet.py:45
 #, python-brace-format
@@ -20188,238 +19950,185 @@ msgid ""
 "Suggested: {0}\n"
 "Based on father: {1}"
 msgstr ""
+"Не вказано по батькові.\n"
+"Пропозиція: {0}\n"
+"За ім'ям батька: {1}"
 
 #: NameSuite/name_processor/views/gramplet.py:47
 msgid "Navigate to an individual to check patronymic status."
-msgstr ""
+msgstr "Перейдіть до особи, щоб перевірити, чи вказано по батькові."
 
 #: NameSuite/name_processor/views/gramplet.py:48
-#, fuzzy
-#| msgid "No Active Person set."
 msgid "No active person selected."
-msgstr "Не вибрано активну Особу."
+msgstr "Активну особу не вибрано."
 
 #: NameSuite/name_processor/views/gramplet.py:50
 msgid ""
 "Patronymic inference can't be inferred for non-binary or unknown genders."
-msgstr ""
+msgstr "Неможливо визначити по батькові для небінарної або невідомої статі."
 
 #: NameSuite/name_processor/views/gramplet.py:53
 msgid "Individual already has a recorded patronymic."
-msgstr ""
+msgstr "Для цієї особи вже записано по батькові."
 
 #: NameSuite/name_processor/views/gramplet.py:56
 msgid "No attached father found in database family records."
-msgstr ""
+msgstr "У сімейних записах бази даних не знайдено батька."
 
 #: NameSuite/name_processor/views/gramplet.py:59
 msgid "Father lacks a recorded first name."
-msgstr ""
+msgstr "Для батька не записано імені."
 
 #: NameSuite/name_processor/views/gramplet.py:62
 msgid "Could not generate valid morphology patterns."
-msgstr ""
+msgstr "Не вдалося утворити правильну форму."
 
 #: NameSuite/name_processor/views/gramplet.py:64
 msgid "Patronymic applied successfully!"
-msgstr ""
+msgstr "По батькові успішно додано!"
 
 #: NameSuite/name_processor/views/gramplet.py:90
-#, fuzzy
-#| msgid "🔍 AI Suggestions"
 msgid "Apply Suggestion"
-msgstr "🔍 екомендації AI"
+msgstr "Застосувати пропозицію"
 
 #: NameSuite/name_processor/views/tool.py:105
 msgid "Infer East Slavic Patronymics"
-msgstr ""
+msgstr "Визначення по батькові (східнослов'янські імена)"
 
 #: NameSuite/name_processor/views/tool.py:125
-#, fuzzy
-#| msgid "Checking Given Names"
 msgid "Rename Given Names"
-msgstr "Перевірка власних імен"
+msgstr "Перейменування імен"
 
 #: NameSuite/name_processor/views/tool.py:128
-#, fuzzy
-#| msgid "Patronymic names:"
 msgid "Audit Patronymics"
-msgstr "Патронімічні імена:"
+msgstr "Перевірка по батькові"
 
 #: NameSuite/name_processor/views/tool_audit_tab.py:80
 msgid "Auditing Settings"
-msgstr ""
+msgstr "Параметри перевірки"
 
 #: NameSuite/name_processor/views/tool_audit_tab.py:88
-#, fuzzy
-#| msgid "Place of Record"
 msgid "All Records"
-msgstr "Місце запису"
+msgstr "Усі записи"
 
 #: NameSuite/name_processor/views/tool_audit_tab.py:89
-#, fuzzy
-#| msgid "Male line"
 msgid "Males Only"
-msgstr "Чоловіча лінія"
+msgstr "Лише чоловіки"
 
 #: NameSuite/name_processor/views/tool_audit_tab.py:90
-#, fuzzy
-#| msgid "Female line"
 msgid "Females Only"
-msgstr "Жіноча лінія"
+msgstr "Лише жінки"
 
 #: NameSuite/name_processor/views/tool_audit_tab.py:94
-#, fuzzy
-#| msgid "Configure"
 msgid "Configure Rules..."
-msgstr "Налаштувати"
+msgstr "Налаштувати правила..."
 
 #: NameSuite/name_processor/views/tool_audit_tab.py:99
 msgid "Match Pre-Revolutionary Orthography"
-msgstr ""
+msgstr "Враховувати дореволюційний правопис"
 
 #: NameSuite/name_processor/views/tool_audit_tab.py:107
-#, fuzzy
-#| msgid "Edit tags"
 msgid "Audit Database"
-msgstr "Редагувати теги"
+msgstr "Перевірити базу даних"
 
 #: NameSuite/name_processor/views/tool_audit_tab.py:129
-#, fuzzy
-#| msgid "Select the graph direction."
 msgid "Select All Safe Corrections"
-msgstr "Виберіть напрямок графа."
+msgstr "Вибрати всі безпечні виправлення"
 
 #: NameSuite/name_processor/views/tool_audit_tab.py:134
 #: NameSuite/name_processor/views/tool_rename_tab.py:128
-#, fuzzy
-#| msgid "Apply to selected places"
 msgid "Apply Selected Corrections"
-msgstr "Застосувати до вибраних місць"
+msgstr "Застосувати вибрані виправлення"
 
 #: NameSuite/name_processor/views/tool_audit_tab.py:174
-#, fuzzy
-#| msgid "Configure"
 msgid "Configure Rules"
-msgstr "Налаштувати"
+msgstr "Налаштування правил"
 
 #: NameSuite/name_processor/views/tool_audit_tab.py:198
 #: NameSuite/name_processor/views/tool_rename_tab.py:168
-#, fuzzy
-#| msgid "India"
 msgid "Individual"
-msgstr "Індія"
+msgstr "Особа"
 
 #: NameSuite/name_processor/views/tool_audit_tab.py:202
 #: NameSuite/name_processor/views/tool_rename_tab.py:170
-#, fuzzy
-#| msgid "Current sort"
 msgid "Current"
-msgstr "Поточне сортування"
+msgstr "Поточне"
 
 #: NameSuite/name_processor/views/tool_audit_tab.py:205
-#, fuzzy
-#| msgid "Section"
 msgid "Correction"
-msgstr "Секція"
+msgstr "Виправлення"
 
 #: NameSuite/name_processor/views/tool_audit_tab.py:212
-#, fuzzy
-#| msgid "Configure"
 msgid "Conf"
-msgstr "Налаштувати"
+msgstr "Певн."
 
 #: NameSuite/name_processor/views/tool_audit_tab.py:213
-#, fuzzy
-#| msgid "Event Year"
 msgid "Ref Year"
-msgstr "Рік події"
+msgstr "Рік"
 
 #: NameSuite/name_processor/views/tool_audit_tab.py:216
-#, fuzzy
-#| msgid "Relation"
 msgid "Explanation"
-msgstr "Зв’язок"
+msgstr "Пояснення"
 
 #: NameSuite/name_processor/views/tool_audit_tab.py:255
-#, fuzzy
-#| msgid "Completed?"
 msgid "Audit Complete!"
-msgstr "Закінчив?"
+msgstr "Перевірку завершено!"
 
 #: NameSuite/name_processor/views/tool_audit_tab.py:260
-#, fuzzy
-#| msgid "Result"
 msgid "No Results"
-msgstr "Результат"
+msgstr "Немає результатів"
 
 #: NameSuite/name_processor/views/tool_audit_tab.py:260
-#, fuzzy
-#| msgid "No persons found..."
 msgid "No issues found."
-msgstr "Осіб не знайдено..."
+msgstr "Проблем не знайдено."
 
 #: NameSuite/name_processor/views/tool_rename_tab.py:75
-#, fuzzy
-#| msgid "Search result places"
 msgid "Search and Replace Options"
-msgstr "Результати пошуку місць"
+msgstr "Параметри пошуку й заміни"
 
 #: NameSuite/name_processor/views/tool_rename_tab.py:82
-#, fuzzy
-#| msgid "Spouse name:"
 msgid "Source Name:"
-msgstr "Ім'я подружжя:"
+msgstr "Початкове ім'я:"
 
 #: NameSuite/name_processor/views/tool_rename_tab.py:84
 msgid "e.g. Иоанн"
-msgstr ""
+msgstr "напр. Иоанн"
 
 #: NameSuite/name_processor/views/tool_rename_tab.py:87
-#, fuzzy
-#| msgid "Street Name"
 msgid "Target Name:"
-msgstr "Назва вулиці"
+msgstr "Нове ім'я:"
 
 #: NameSuite/name_processor/views/tool_rename_tab.py:89
 msgid "e.g. Иван"
-msgstr ""
+msgstr "напр. Иван"
 
 #: NameSuite/name_processor/views/tool_rename_tab.py:92
 msgid "Match Mode:"
-msgstr ""
+msgstr "Режим збігу:"
 
 #: NameSuite/name_processor/views/tool_rename_tab.py:94
 msgid "Exact Match"
-msgstr ""
+msgstr "Точний збіг"
 
 #: NameSuite/name_processor/views/tool_rename_tab.py:95
-#, fuzzy
-#| msgid "SubDistrict"
 msgid "Substring"
-msgstr "Підрайон"
+msgstr "Підрядок"
 
 #: NameSuite/name_processor/views/tool_rename_tab.py:96
-#, fuzzy
-#| msgid "Allow regular expressions."
 msgid "Regular Expression"
-msgstr "Дозволити використання регулярних виразів."
+msgstr "Регулярний вираз"
 
 #: NameSuite/name_processor/views/tool_rename_tab.py:100
-#, fuzzy
-#| msgid "Index of Names"
 msgid "Scan for Names"
-msgstr "Індекс імен"
+msgstr "Шукати імена"
 
 #: NameSuite/name_processor/views/tool_rename_tab.py:105
 msgid "Preserve original name as alternative"
-msgstr ""
+msgstr "Зберегти початкове ім'я як альтернативне"
 
 #: NameSuite/name_processor/views/tool_rename_tab.py:172
-#, fuzzy
-#| msgid "Proposed sort"
 msgid "Proposed"
-msgstr "Запропоноване сортування"
+msgstr "Запропоноване"
 
 #: NetworkChart/NetworkChart.gpr.py:24
 msgid "Network Chart"
@@ -21167,146 +20876,126 @@ msgstr "Грамплет, що показує огляд подій для ро�
 
 #: PDFForms/PDFForms.gpr.py:24 PDFForms/generatepdfform.py:57
 #: PDFForms/generatepdfform.py:63
-#, fuzzy
-#| msgid "Generate Test Notes"
 msgid "Generate PDF Forms"
-msgstr "Створити тестові примітки"
+msgstr "Створення PDF-форм"
 
 #: PDFForms/PDFForms.gpr.py:26
 msgid ""
 "Generate blank fillable PDF forms: census/event forms or Ahnentafel pedigree "
 "charts."
 msgstr ""
+"Створює порожні PDF-форми для заповнення: форми переписів і подій або "
+"родовідні діаграми Ahnentafel."
 
 #: PDFForms/PDFForms.gpr.py:47
 msgid "Import Fillable PDF Forms"
-msgstr ""
+msgstr "Імпорт заповнюваних PDF-форм"
 
 #: PDFForms/PDFForms.gpr.py:49
 msgid ""
 "Import genealogy data from a PDF form. Send the PDF template to others to "
 "fill out and return."
 msgstr ""
+"Імпорт генеалогічних даних із PDF-форми. Надішліть PDF-шаблон іншим, щоб "
+"вони заповнили й повернули його."
 
 #: PDFForms/generatepdfform.py:77
 msgid "Census / Event Form"
-msgstr ""
+msgstr "Форма перепису або події"
 
 #: PDFForms/generatepdfform.py:79
-#, fuzzy
-#| msgid "Pedigree Chart"
 msgid "Ahnentafel Pedigree Chart"
-msgstr "Родовідна діаграма"
+msgstr "Родовідна діаграма Ahnentafel"
 
 #: PDFForms/generatepdfform.py:99
-#, fuzzy
-#| msgid "Output format"
 msgid "Output file:"
-msgstr "Формат виводу"
+msgstr "Вихідний файл:"
 
 #: PDFForms/generatepdfform.py:107
-#, fuzzy
-#| msgid "Browser"
 msgid "Browse…"
-msgstr "Браузер"
+msgstr "Огляд…"
 
 #: PDFForms/generatepdfform.py:116
 msgid "Open PDF after generating"
-msgstr ""
+msgstr "Відкрити PDF після створення"
 
 #: PDFForms/generatepdfform.py:157
-#, fuzzy
-#| msgid "Form"
 msgid "Form:"
-msgstr "Форма"
+msgstr "Форма:"
 
 #: PDFForms/generatepdfform.py:174
 msgid "Rows:"
-msgstr ""
+msgstr "Рядків:"
 
 #: PDFForms/generatepdfform.py:186
 msgid "(Rows only affect multi-row sections such as census household lists.)"
 msgstr ""
+"(Кількість рядків стосується лише багаторядкових розділів, як-от списків "
+"домогосподарств у переписах.)"
 
 #: PDFForms/generatepdfform.py:213
 msgid "Includes subject plus up to 5 ancestor generations (2–32 people)."
-msgstr ""
+msgstr "Містить особу та до 5 поколінь предків (2–32 особи)."
 
 #: PDFForms/generatepdfform.py:252
 msgid "Save PDF as…"
-msgstr ""
+msgstr "Зберегти PDF як…"
 
 #: PDFForms/generatepdfform.py:263
-#, fuzzy
-#| msgid "PNG files"
 msgid "PDF files"
-msgstr "Файли PNG"
+msgstr "Файли PDF"
 
 #: PDFForms/generatepdfform.py:283
 msgid "No output file"
-msgstr ""
+msgstr "Немає вихідного файлу"
 
 #: PDFForms/generatepdfform.py:283
-#, fuzzy
-#| msgid "Please set an active person."
 msgid "Please specify an output file path."
-msgstr "Будь ласка, виберіть активну особу."
+msgstr "Укажіть шлях до вихідного файлу."
 
 #: PDFForms/generatepdfform.py:293
-#, fuzzy
-#| msgid "Nothing is selected"
 msgid "No form selected"
-msgstr "Нічого не вибрано"
+msgstr "Форму не вибрано"
 
 #: PDFForms/generatepdfform.py:293
-#, fuzzy
-#| msgid "Please, select a folder"
 msgid "Please select a census form."
-msgstr "Будь ласка, виберіть папку"
+msgstr "Виберіть форму перепису."
 
 #: PDFForms/generatepdfform.py:299
-#, fuzzy
-#| msgid "not found."
 msgid "Form not found"
-msgstr "не знайдено."
+msgstr "Форму не знайдено"
 
 #: PDFForms/generatepdfform.py:306
-#, fuzzy
-#| msgid "Generation "
 msgid "Generation failed"
-msgstr "Покоління "
+msgstr "Не вдалося створити"
 
 #: PDFForms/generatepdfform.py:317
-#, fuzzy
-#| msgid "Generate"
 msgid "PDF generated"
-msgstr "Згенерувати"
+msgstr "PDF створено"
 
 #: PDFForms/importformpdf.py:180
 msgid "Form addon required"
-msgstr ""
+msgstr "Потрібен додаток Form"
 
 #: PDFForms/importformpdf.py:181
 msgid ""
 "The Form addon must be installed to import Form PDF files.\n"
 "Please install the Form addon and restart Gramps."
 msgstr ""
+"Щоб імпортувати PDF-файли форм, має бути встановлений додаток Form.\n"
+"Встановіть його та перезапустіть Gramps."
 
 #: PDFForms/importformpdf.py:189
-#, fuzzy
-#| msgid "No. on Form B"
 msgid "Not a Form PDF"
-msgstr "Номер у Формі B"
+msgstr "Це не PDF-форма"
 
 #: PDFForms/importformpdf.py:190
 msgid "The _form_id field is missing or empty."
-msgstr ""
+msgstr "Поле _form_id відсутнє або порожнє."
 
 #: PDFForms/importformpdf.py:197
-#, fuzzy
-#| msgid "Unknown avatar:"
 msgid "Unknown form ID"
-msgstr "Аватар невідомого:"
+msgstr "Невідомий ідентифікатор форми"
 
 #: PDFForms/importformpdf.py:198
 #, python-format
@@ -21314,39 +21003,34 @@ msgid ""
 "Form ID '%(id)s' is not recognised by the Form addon.\n"
 "Known IDs: %(known)s"
 msgstr ""
+"Додаток Form не розпізнає ідентифікатор форми '%(id)s'.\n"
+"Відомі ідентифікатори: %(known)s"
 
 #: PDFForms/importformpdf.py:221
 #, python-format
 msgid "Import Form PDF: %s"
-msgstr ""
+msgstr "Імпорт PDF-форми: %s"
 
 #: PDFForms/importpdf.py:187
-#, fuzzy
-#| msgid ""
-#| "psycopg3 is required for PostgreSQL Enhanced support. Install with: pip "
-#| "install 'psycopg[binary]'"
 msgid ""
 "The pypdf package is required to import PDF pedigree forms.\n"
 "Install it with:  pip install pypdf"
 msgstr ""
-"Для підтримки PostgreSQL Enhanced потрібен psycopg3. Встановіть за "
-"допомогою: pip install 'psycopg[binary]'"
+"Для імпорту родовідних PDF-форм потрібен пакунок pypdf.\n"
+"Встановіть його командою:  pip install pypdf"
 
 #: PDFForms/importpdf.py:195
-#, fuzzy, python-format
-#| msgid "Failed to copy web files : %s"
+#, python-format
 msgid "Could not open PDF file: %s"
-msgstr "Не вдалося скопіювати веб-файли: %s"
+msgstr "Не вдалося відкрити PDF-файл: %s"
 
 #: PDFForms/importpdf.py:399
-#, fuzzy
-#| msgid "Add descendant reference in child list"
 msgid "Add media reference: PDF import"
-msgstr "Додати посилання на нащадка у списку дітей"
+msgstr "Додавання посилання на медіа: імпорт PDF"
 
 #: PDFForms/importpdf.py:448
 msgid "PDF import: no data found"
-msgstr ""
+msgstr "Імпорт PDF: даних не знайдено"
 
 #: PDFForms/importpdf.py:449
 msgid ""
@@ -21354,28 +21038,29 @@ msgid ""
 "\n"
 "Fill in the form fields and try again."
 msgstr ""
+"У родовідній формі не знайдено жодного імені.\n"
+"\n"
+"Заповніть поля форми та спробуйте ще раз."
 
 #: PDFForms/importpdf.py:471
 msgid "Bad references in PDF import"
-msgstr ""
+msgstr "Неправильні посилання в імпорті PDF"
 
 #: PDFForms/importpdf.py:492
 msgid "PDF import error"
-msgstr ""
+msgstr "Помилка імпорту PDF"
 
 #: PDFForms/importpdf.py:503
-#, fuzzy
-#| msgid "No data available."
 msgid "Form importer unavailable"
-msgstr "Дані недоступні."
+msgstr "Модуль імпорту форм недоступний"
 
 #: PDFForms/importpdf.py:504
 msgid "importformpdf.py is missing from the PDFForms addon directory."
-msgstr ""
+msgstr "У каталозі додатка PDFForms бракує importformpdf.py."
 
 #: PDFForms/importpdf.py:510
 msgid "PDF import: unrecognized format"
-msgstr ""
+msgstr "Імпорт PDF: нерозпізнаний формат"
 
 #: PDFForms/importpdf.py:511
 #, python-format
@@ -21384,6 +21069,9 @@ msgid ""
 "\n"
 "Only PDFs generated by Gramps (pedigree or form templates) can be imported."
 msgstr ""
+"У '%s' не знайдено ідентифікатора форми Gramps.\n"
+"\n"
+"Імпортувати можна лише PDF, створені в Gramps (шаблони родоводів або форм)."
 
 #: Participants/Participants.gpr.py:32
 msgid "Gramplet showing the participants in an event"
@@ -21420,14 +21108,12 @@ msgid "Show the title of mother or father beside each ancestor's box."
 msgstr "Показувати підпис мати або батько поруч із кожним полем предка."
 
 #: PedigreeChart/PedigreeChart.py:718
-#, fuzzy
-#| msgid "Show places"
 msgid "Show page numbers"
-msgstr "Показати місця"
+msgstr "Показувати номери сторінок"
 
 #: PedigreeChart/PedigreeChart.py:719
 msgid "Add a footer on every page with the page number and date printed."
-msgstr ""
+msgstr "Додати внизу кожної сторінки її номер і дату друку."
 
 #: PedigreeChart/PedigreeChart.py:740
 msgid "The basic style used for the title display."
@@ -21435,13 +21121,11 @@ msgstr "Основний стиль, що використовується дл�
 
 #: PedigreeChart/PedigreeChart.py:749
 msgid "Style used for names (only for PDF document and PostScript)."
-msgstr ""
+msgstr "Стиль імен (лише для документів PDF і PostScript)."
 
 #: PedigreeChart/PedigreeChart.py:758
-#, fuzzy
-#| msgid "Style used for labels and captions"
 msgid "Style used for labels and captions."
-msgstr "Стиль, що використовується для етикеток та підписів"
+msgstr "Стиль підписів і заголовків."
 
 #: PersonEverything/PersonEverything.gpr.py:32
 msgid "PersonEverything Report"
@@ -21516,7 +21200,7 @@ msgstr "Посиланий регіон"
 
 #: PersonEverything/PersonEverything.py:506
 msgid "Mime type"
-msgstr "Тип MIME"
+msgstr "Тип Mime"
 
 #: PersonEverything/PersonEverything.py:517
 msgid ""
@@ -21582,65 +21266,49 @@ msgid "No source information found"
 msgstr "Інформація про джерело не знайдена"
 
 #: PersonRelationshipFilter/PersonRelationshipFilter.gpr.py:25
-#, fuzzy
-#| msgid "Relationship to Father"
 msgid "Person Relationship Filter"
-msgstr "Відношення до батька"
+msgstr "Фільтр осіб за спорідненістю"
 
 #: PersonRelationshipFilter/PersonRelationshipFilter.gpr.py:26
-#, fuzzy
-#| msgid "Gramplet showing relatives in a relation"
 msgid "Gramplet providing a person filter on relationships"
-msgstr "Грамплет, що показує родичів у зв’язку"
+msgstr "Грамплет із фільтром осіб за родинними зв'язками"
 
 #: PersonRelationshipFilter/PersonRelationshipFilter.gpr.py:33
-#, fuzzy
-#| msgid "Relationship to Father"
 msgid "Relationship Filter"
-msgstr "Відношення до батька"
+msgstr "Фільтр спорідненості"
 
 #: PersonRelationshipFilter/PersonRelationshipFilter.py:82
-#, fuzzy
-#| msgid "Children Dead"
 msgid "Children of name match"
-msgstr "Діти, що померли"
+msgstr "Діти осіб із певним ім'ям"
 
 #: PersonRelationshipFilter/PersonRelationshipFilter.py:84
 msgid "Matches children of anybody with a given name"
-msgstr ""
+msgstr "Вибирає дітей усіх осіб із заданим ім'ям"
 
 #: PersonRelationshipFilter/PersonRelationshipFilter.py:251
-#, fuzzy
-#| msgid "sibling"
 msgid "Sibling 1"
-msgstr "брат/сестра"
+msgstr "Брат або сестра 1"
 
 #: PersonRelationshipFilter/PersonRelationshipFilter.py:252
-#, fuzzy
-#| msgid "sibling"
 msgid "Sibling 2"
-msgstr "брат/сестра"
+msgstr "Брат або сестра 2"
 
 #: PersonRelationshipFilter/PersonRelationshipFilter.py:253
-#, fuzzy
-#| msgid "Children Dead"
 msgid "Child 1"
-msgstr "Діти, що померли"
+msgstr "Дитина 1"
 
 #: PersonRelationshipFilter/PersonRelationshipFilter.py:254
-#, fuzzy
-#| msgid "Children Dead"
 msgid "Child 2"
-msgstr "Діти, що померли"
+msgstr "Дитина 2"
 
 #: PersonRelationshipFilter/PersonRelationshipFilter.py:282
 msgid "Probably Alive"
-msgstr ""
+msgstr "Імовірно, живі"
 
 #: PersonRelationshipFilter/PersonRelationshipFilter.py:284
 #, python-format
 msgid "example: '%(msg1)s' or '%(msg2)s'"
-msgstr ""
+msgstr "приклад: '%(msg1)s' або '%(msg2)s'"
 
 #: PhotoTaggingGramplet/PhotoTaggingGramplet.gpr.py:29
 #: PhotoTaggingGramplet/PhotoTaggingGramplet.gpr.py:38
@@ -23290,6 +22958,8 @@ msgid ""
 "\tRequires  BerkeleyDB or Python-bsddb3 Python adapter and the Berkeley "
 "database"
 msgstr ""
+")\n"
+"\tПотрібен адаптер Python BerkeleyDB або Python-bsddb3 та база даних Berkeley"
 
 #: PrerequisitesCheckerGramplet/PrerequisitesCheckerGramplet.py:837
 msgid " • SQLite Database library (sqlite3: "
@@ -23373,6 +23043,7 @@ msgstr ""
 #: PrerequisitesCheckerGramplet/PrerequisitesCheckerGramplet.py:1326
 msgid "exiv2 executable not installed, can't retrieve libexiv2 version."
 msgstr ""
+"виконуваний файл exiv2 не встановлено, неможливо визначити версію libexiv2."
 
 #: PrerequisitesCheckerGramplet/PrerequisitesCheckerGramplet.py:1327
 #, python-format
@@ -24003,7 +23674,7 @@ msgstr "Стиль, що використовується для кожного 
 
 #: RepositoriesReport/RepositoriesReportAlt.py:197
 msgid "Internet:"
-msgstr ""
+msgstr "Інтернет:"
 
 #: RepositoriesReport/RepositoriesReportAlt.py:277
 msgid "Publication information:"
@@ -24027,7 +23698,7 @@ msgstr "Включити URL-адреси сховищ"
 
 #: RepositoriesReport/RepositoriesReportAlt.py:437
 msgid "Whether to include urls on repository."
-msgstr "Чи включати URL-адреси у сховище."
+msgstr "Чи включати URL-адреси сховищ."
 
 #: RepositoriesReport/RepositoriesReportAlt.py:440
 msgid "Include repository's address"
@@ -25076,40 +24747,28 @@ msgid "The style used for event and person details."
 msgstr "Стиль, що використовується для деталей подій та осіб."
 
 #: Sqlite/ExportSql.py:1720
-#, fuzzy
-#| msgid "January"
 msgid "January 1"
-msgstr "Січень"
+msgstr "1 січня"
 
 #: Sqlite/ExportSql.py:1721
-#, fuzzy
-#| msgid "March"
 msgid "March 1"
-msgstr "Березень"
+msgstr "1 березня"
 
 #: Sqlite/ExportSql.py:1722
-#, fuzzy
-#| msgid "March"
 msgid "March 25"
-msgstr "Березень"
+msgstr "25 березня"
 
 #: Sqlite/ExportSql.py:1723
-#, fuzzy
-#| msgid "September"
 msgid "September 1"
-msgstr "Вересень"
+msgstr "1 вересня"
 
 #: Sqlite/ExportSql.py:1749
-#, fuzzy
-#| msgid "Widowed"
 msgid "Flowed"
-msgstr "Вдівець/Вдова"
+msgstr "З перенесенням рядків"
 
 #: Sqlite/ExportSql.py:1750
-#, fuzzy
-#| msgid "PS format"
 msgid "Preformatted"
-msgstr "Формат PS"
+msgstr "Попередньо відформатований"
 
 #: Sqlite/ExportSql.py:1953
 #, python-format
@@ -25141,10 +24800,8 @@ msgstr "Експорт SQLite"
 
 #: StoryExport/StoryExport.gpr.py:24 StoryExport/StoryExport.py:170
 #: StoryExport/StoryExport.py:281
-#, fuzzy
-#| msgid "Generate"
 msgid "Generate Story"
-msgstr "Згенерувати"
+msgstr "Створити історію"
 
 #: StoryExport/StoryExport.gpr.py:26
 msgid ""
@@ -25152,20 +24809,20 @@ msgid ""
 "their events with dates, places and photos, for the Gramps Connect Story "
 "Viewer"
 msgstr ""
+"Створює історію особи або сім'ї (.story.zip): слайд-шоу подій із датами, "
+"місцями та світлинами для Gramps Connect Story Viewer"
 
 #: StoryExport/StoryExport.py:82
 msgid "Select the person whose story to generate, then try again."
-msgstr ""
+msgstr "Виберіть особу, історію якої слід створити, і спробуйте ще раз."
 
 #: StoryExport/StoryExport.py:98 StoryExport/StoryExport.py:114
-#, fuzzy
-#| msgid "Could not create the directory: %(path)s"
 msgid "Couldn't generate the story"
-msgstr "Не вдалося створити каталог: %(path)s"
+msgstr "Не вдалося створити історію"
 
 #: StoryExport/StoryExport.py:117
 msgid "Story saved"
-msgstr ""
+msgstr "Історію збережено"
 
 #: StoryExport/StoryExport.py:120
 #, python-format
@@ -25175,58 +24832,59 @@ msgid ""
 "Open it in the Gramps Connect Story Viewer: https://dsblank.github.io/gramps-"
 "connect-stories/"
 msgstr ""
+"Збережено слайдів: %(count)d, у файлі %(path)s.\n"
+"\n"
+"Відкрийте його у Gramps Connect Story Viewer: https://dsblank.github.io/"
+"gramps-connect-stories/"
 
 #: StoryExport/StoryExport.py:126
-#, fuzzy
-#| msgid "Media Browser"
 msgid "_Open in Browser"
-msgstr "Медіа-браузер"
+msgstr "_Відкрити у браузері"
 
 #: StoryExport/StoryExport.py:159
 msgid "Story"
-msgstr ""
+msgstr "Історія"
 
 #: StoryExport/StoryExport.py:180
-#, fuzzy
-#| msgid "Generate Test Notes"
 msgid "Generate the story of:"
-msgstr "Створити тестові примітки"
+msgstr "Створити історію для:"
 
 #: StoryExport/StoryExport.py:185
-#, fuzzy, python-format
-#| msgid "Family:"
+#, python-format
 msgid "Family: %s"
-msgstr "Сім'я:"
+msgstr "Сім'я: %s"
 
 #: StoryExport/StoryExport.py:195
-#, fuzzy
-#| msgid "Include siblings"
 msgid "Include families"
-msgstr "Включити братів і сестер"
+msgstr "Включити сім'ї"
 
 #: StoryExport/StoryExport.py:198
 msgid ""
 "Also draw on this person's own families: a spouse's and children's births "
 "and deaths, and their parents' and siblings'."
 msgstr ""
+"Використати також сім'ї цієї особи: народження та смерті чоловіка або "
+"дружини й дітей, а також батьків, братів і сестер."
 
 #: StoryExport/StoryExport.py:223
 msgid "Include each person's own birth and death in this family's story:"
-msgstr ""
+msgstr "Включити до історії цієї сім'ї народження та смерть кожної особи:"
 
 #: StoryExport/StoryExport.py:248
 msgid "Include living people (and photos they appear in)"
-msgstr ""
+msgstr "Включити живих осіб (і світлини, на яких вони є)"
 
 #: StoryExport/StoryExport.py:292
 msgid "Stories (*.story.zip)"
-msgstr ""
+msgstr "Історії (*.story.zip)"
 
 #: StoryExport/storyexport_builder.py:427
 msgid ""
 "This family is marked private. To generate its story, check \"Include data "
 "marked private\"."
 msgstr ""
+"Цю сім'ю позначено як приватну. Щоб створити її історію, увімкніть «Додати "
+"записи, помічені як приватні»."
 
 #: StoryExport/storyexport_builder.py:438
 #, python-format
@@ -25234,6 +24892,8 @@ msgid ""
 "%s is marked private. To generate their story, check \"Include data marked "
 "private\"."
 msgstr ""
+"%s: особу позначено як приватну. Щоб створити її історію, увімкніть «Додати "
+"записи, помічені як приватні»."
 
 #: StoryExport/storyexport_builder.py:446
 #, python-format
@@ -25241,293 +24901,283 @@ msgid ""
 "%s is probably living. To generate their story, check \"Include living "
 "people\"."
 msgstr ""
+"%s: особа, ймовірно, жива. Щоб створити її історію, увімкніть «Включити "
+"живих осіб»."
 
 #: StoryExport/storyexport_builder.py:460
 #, python-format
 msgid "%(who)s was born"
-msgstr ""
+msgstr "Народження: %(who)s"
 
 #: StoryExport/storyexport_builder.py:461
 #, python-format
 msgid "%(who)s was stillborn"
-msgstr ""
+msgstr "Мертвонародження: %(who)s"
 
 #: StoryExport/storyexport_builder.py:462
 #, python-format
 msgid "%(who)s was baptized"
-msgstr ""
+msgstr "Хрещення: %(who)s"
 
 #: StoryExport/storyexport_builder.py:463
 #: StoryExport/storyexport_builder.py:464
 #, python-format
 msgid "%(who)s was christened"
-msgstr ""
+msgstr "Охрещення: %(who)s"
 
 #: StoryExport/storyexport_builder.py:465
 #, python-format
 msgid "%(who)s was blessed"
-msgstr ""
+msgstr "Благословення: %(who)s"
 
 #: StoryExport/storyexport_builder.py:466
 #, python-format
 msgid "%(who)s was confirmed"
-msgstr ""
+msgstr "Конфірмація: %(who)s"
 
 #: StoryExport/storyexport_builder.py:467
 #, python-format
 msgid "%(who)s took First Communion"
-msgstr ""
+msgstr "Перше причастя: %(who)s"
 
 #: StoryExport/storyexport_builder.py:468
 #, python-format
 msgid "%(who)s celebrated their Bar Mitzvah"
-msgstr ""
+msgstr "Бар-міцва: %(who)s"
 
 #: StoryExport/storyexport_builder.py:469
 #, python-format
 msgid "%(who)s celebrated their Bas Mitzvah"
-msgstr ""
+msgstr "Бат-міцва: %(who)s"
 
 #: StoryExport/storyexport_builder.py:470
 #, python-format
 msgid "%(who)s was adopted"
-msgstr ""
+msgstr "Усиновлення: %(who)s"
 
 #: StoryExport/storyexport_builder.py:471
 #, python-format
 msgid "%(who)s graduated"
-msgstr ""
+msgstr "Закінчення навчання: %(who)s"
 
 #: StoryExport/storyexport_builder.py:472
 #, python-format
 msgid "%(who)s was awarded a degree"
-msgstr ""
+msgstr "Здобуття ступеня: %(who)s"
 
 #: StoryExport/storyexport_builder.py:473
 #, python-format
 msgid "%(who)s emigrated"
-msgstr ""
+msgstr "Еміграція: %(who)s"
 
 #: StoryExport/storyexport_builder.py:474
 #, python-format
 msgid "%(who)s immigrated"
-msgstr ""
+msgstr "Імміграція: %(who)s"
 
 #: StoryExport/storyexport_builder.py:475
-#, fuzzy, python-format
-#| msgid "Is he naturalized?"
+#, python-format
 msgid "%(who)s was naturalized"
-msgstr "Чи натуралізований він?"
+msgstr "Натуралізація: %(who)s"
 
 #: StoryExport/storyexport_builder.py:476
 #, python-format
 msgid "%(who)s was ordained"
-msgstr ""
+msgstr "Висвячення: %(who)s"
 
 #: StoryExport/storyexport_builder.py:477
 #, python-format
 msgid "%(who)s was elected"
-msgstr ""
+msgstr "Обрання: %(who)s"
 
 #: StoryExport/storyexport_builder.py:478
 #, python-format
 msgid "%(who)s retired"
-msgstr ""
+msgstr "Вихід на пенсію: %(who)s"
 
 #: StoryExport/storyexport_builder.py:479
 #, python-format
 msgid "%(who)s died"
-msgstr ""
+msgstr "Смерть: %(who)s"
 
 #: StoryExport/storyexport_builder.py:480
 #, python-format
 msgid "%(who)s was buried"
-msgstr ""
+msgstr "Поховання: %(who)s"
 
 #: StoryExport/storyexport_builder.py:481
 #, python-format
 msgid "%(who)s was cremated"
-msgstr ""
+msgstr "Кремація: %(who)s"
 
 #: StoryExport/storyexport_builder.py:482
 #, python-format
 msgid "%(who)s had their estate probated"
-msgstr ""
+msgstr "Затвердження заповіту: %(who)s"
 
 #: StoryExport/storyexport_builder.py:487
 #: StoryExport/storyexport_builder.py:488
-#, fuzzy, python-format
-#| msgid "Year married"
+#, python-format
 msgid "%(who)s were married"
-msgstr "Рік одруження"
+msgstr "Шлюб: %(who)s"
 
 #: StoryExport/storyexport_builder.py:489
 #, python-format
 msgid "%(who)s had their banns read"
-msgstr ""
+msgstr "Оголошення про шлюб: %(who)s"
 
 #: StoryExport/storyexport_builder.py:490
 #, python-format
 msgid "%(who)s signed a marriage contract"
-msgstr ""
+msgstr "Шлюбний контракт: %(who)s"
 
 #: StoryExport/storyexport_builder.py:491
 #, python-format
 msgid "%(who)s took out a marriage license"
-msgstr ""
+msgstr "Дозвіл на шлюб: %(who)s"
 
 #: StoryExport/storyexport_builder.py:492
 #, python-format
 msgid "%(who)s agreed a marriage settlement"
-msgstr ""
+msgstr "Шлюбна угода: %(who)s"
 
 #: StoryExport/storyexport_builder.py:493
 #, python-format
 msgid "%(who)s were engaged"
-msgstr ""
+msgstr "Заручини: %(who)s"
 
 #: StoryExport/storyexport_builder.py:494
-#, fuzzy, python-format
-#| msgid "Widowed, divorced"
+#, python-format
 msgid "%(who)s were divorced"
-msgstr "Вдівець/вдова, розлучений/розлучена"
+msgstr "Розлучення: %(who)s"
 
 #: StoryExport/storyexport_builder.py:495
-#, fuzzy, python-format
-#| msgid "Used for source"
+#, python-format
 msgid "%(who)s filed for divorce"
-msgstr "Використовується для джерела"
+msgstr "Подання на розлучення: %(who)s"
 
 #: StoryExport/storyexport_builder.py:496
 #, python-format
 msgid "%(who)s had their marriage annulled"
-msgstr ""
+msgstr "Анулювання шлюбу: %(who)s"
 
 #: StoryExport/storyexport_builder.py:497
 #, python-format
 msgid "%(who)s were recorded in the census"
-msgstr ""
+msgstr "Перепис: %(who)s"
 
 #: StoryExport/storyexport_builder.py:498
 #, python-format
 msgid "%(who)s lived"
-msgstr ""
+msgstr "Проживання: %(who)s"
 
 #: StoryExport/storyexport_builder.py:530
-#, fuzzy, python-format
-#| msgid "%(ancestor1)s and %(ancestor2)s"
+#, python-format
 msgid "%(names)s and %(last)s"
-msgstr "%(ancestor1)s та %(ancestor2)s"
+msgstr "%(names)s та %(last)s"
 
 #: StoryExport/storyexport_builder.py:568
-#, fuzzy, python-format
-#| msgid "%(type)s: %(value)s"
+#, python-format
 msgid "%(type)s (%(role)s)"
-msgstr "%(type)s: %(value)s"
+msgstr "%(type)s (%(role)s)"
 
 #: StoryExport/storyexport_builder.py:570
 #: StoryExport/storyexport_builder.py:589
-#, fuzzy, python-format
-#| msgid "%(type)s: %(value)s"
+#, python-format
 msgid "%(type)s of %(who)s"
-msgstr "%(type)s: %(value)s"
+msgstr "%(type)s: %(who)s"
 
 #: StoryExport/storyexport_builder.py:581
 #, python-format
 msgid "%(who)s took part in this %(type)s as %(role)s"
-msgstr ""
+msgstr "%(type)s: %(who)s (роль: %(role)s)"
 
 #: StoryExport/storyexport_builder.py:595
-#, fuzzy, python-format
-#| msgid "%(event_type)s: %(date)s"
+#, python-format
 msgid "%(moment)s on %(date)s"
-msgstr "%(event_type)s: %(date)s"
+msgstr "%(moment)s, %(date)s"
 
 #: StoryExport/storyexport_builder.py:597
-#, fuzzy, python-format
-#| msgid "%(event_type)s: %(date)s"
+#, python-format
 msgid "%(moment)s in %(date)s"
-msgstr "%(event_type)s: %(date)s"
+msgstr "%(moment)s, %(date)s"
 
 #: StoryExport/storyexport_builder.py:599
-#, fuzzy, python-format
-#| msgid "%(event_type)s: %(date)s"
+#, python-format
 msgid "%(moment)s %(date)s"
-msgstr "%(event_type)s: %(date)s"
+msgstr "%(moment)s, %(date)s"
 
 #: StoryExport/storyexport_builder.py:602
-#, fuzzy, python-format
-#| msgid "%(date)s, %(place)s"
+#, python-format
 msgid "%(moment)s in %(place)s"
-msgstr "%(date)s, %(place)s"
+msgstr "%(moment)s, %(place)s"
 
 #: StoryExport/storyexport_builder.py:750
 #, python-format
 msgid "%d moment"
 msgid_plural "%d moments"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%d подія"
+msgstr[1] "%d події"
+msgstr[2] "%d подій"
 
 #: StoryExport/storyexport_builder.py:790
 msgid "This person isn't included with the chosen privacy settings."
-msgstr ""
+msgstr "Цю особу не включено через вибрані налаштування приватності."
 
 #: StoryExport/storyexport_builder.py:810
 #, python-format
 msgid "%s has no events to build a story from."
-msgstr ""
+msgstr "%s: немає подій, з яких можна скласти історію."
 
 #: StoryExport/storyexport_builder.py:813
 #: StoryExport/storyexport_builder.py:862
 #, python-format
 msgid "The Story of %s"
-msgstr ""
+msgstr "Історія: %s"
 
 #: StoryExport/storyexport_builder.py:817
 #, python-format
 msgid "%(moments)s from %(name)s's recorded life."
-msgstr ""
+msgstr "%(name)s: %(moments)s із записів про життя."
 
 #: StoryExport/storyexport_builder.py:840
 msgid "This family isn't included with the chosen privacy settings."
-msgstr ""
+msgstr "Цю сім'ю не включено через вибрані налаштування приватності."
 
 #: StoryExport/storyexport_builder.py:844
-#, fuzzy
-#| msgid "Used for family"
 msgid "this family"
-msgstr "Використовується для сім'ї"
+msgstr "ця сім'я"
 
 #: StoryExport/storyexport_builder.py:854
 msgid ""
 "This family has no events to build a story from: not on the family itself, "
 "and no births or deaths recorded for its members."
 msgstr ""
+"Ця сім'я не має подій, з яких можна скласти історію: ні в самої сім'ї, ні "
+"записаних народжень чи смертей її членів."
 
 #: StoryExport/storyexport_builder.py:865
 #, python-format
 msgid "%(moments)s from the life of %(couple)s and %(children)s."
-msgstr ""
+msgstr "%(couple)s, %(children)s: %(moments)s із життя."
 
 #: StoryExport/storyexport_builder.py:869
 #, python-format
 msgid "their child"
 msgid_plural "their %(count)d children"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%(count)d дитина"
+msgstr[1] "%(count)d дитини"
+msgstr[2] "%(count)d дітей"
 
 #: StoryExport/storyexport_builder.py:874
 #, python-format
 msgid "%(moments)s from the life of %(couple)s."
-msgstr ""
+msgstr "%(couple)s: %(moments)s із життя."
 
 #: StoryExport/storyexport_builder.py:888
-#, fuzzy, python-format
-#| msgid "Family shape"
+#, python-format
 msgid "Family %s"
-msgstr "Форма сім’ї"
+msgstr "Сім'я %s"
 
 #: SurnameMappingGramplet/SurnameMappingGramplet.gpr.py:3
 #: SurnameMappingGramplet/SurnameMappingGramplet.gpr.py:11
@@ -25642,13 +25292,7 @@ msgstr ""
 "%(gramps_wiki_import_pjc_direct_url)s"
 
 #: TMGimporter/importtmg.py:105
-#, fuzzy, python-format
-#| msgid ""
-#| "Directly importing from TMG files is not supportedby the TMG Importer "
-#| "Addon.You need to use an backup copy of TMG project(*.sqz)Ensure that "
-#| "your TMG project was created by:TMG version 5.x or greater.Your "
-#| "file:*.TMG - Version Control File for TMG 2.0 to TMG 4.0dPlease refer to:"
-#| "%(gramps_wiki_import_pjc_direct_url)s"
+#, python-format
 msgid ""
 "Directly importing from TMG files is not supported\n"
 "by the TMG Importer Addon.\n"
@@ -25664,20 +25308,22 @@ msgid ""
 "Please refer to:\n"
 "%(gramps_wiki_import_pjc_direct_url)s"
 msgstr ""
-"Прямий імпорт із файлів TMG не підтримується додатком TMG Importer. Вам "
-"потрібно використати резервну копію проекту TMG (*.sqz). Переконайтеся, що "
-"ваш проект TMG був створений у версії 5.x або новішій. Ваш файл: *.TMG – "
-"Файл контролю версії для TMG 2.0 – TMG 4.0d. Дивіться детальніше: "
+"Прямий імпорт із файлів TMG не підтримується\n"
+"додатком TMG Importer.\n"
+"\n"
+"Потрібно використати резервну копію проєкту TMG (*.sqz)\n"
+"\n"
+"Переконайтеся, що ваш проєкт TMG створено у:\n"
+"TMG версії 5.x або новішої.\n"
+"\n"
+"Ваш файл:\n"
+"*.TMG - файл контролю версій для TMG 2.0 – TMG 4.0d\n"
+"\n"
+"Докладніше:\n"
 "%(gramps_wiki_import_pjc_direct_url)s"
 
 #: TMGimporter/importtmg.py:126
-#, fuzzy, python-format
-#| msgid ""
-#| "Directly importing from TMG files is not supportedby the TMG Importer "
-#| "Addon.You need to use an backup copy of TMG project(*.sqz)Ensure that "
-#| "your TMG project was created by:TMG version 5.x or greater.Your "
-#| "file:*.VER - Version Control File for TMG 1.2 and earlierPlease refer to:"
-#| "%(gramps_wiki_import_pjc_direct_url)s"
+#, python-format
 msgid ""
 "Directly importing from TMG files is not supported\n"
 "by the TMG Importer Addon.\n"
@@ -25693,10 +25339,18 @@ msgid ""
 "Please refer to:\n"
 "%(gramps_wiki_import_pjc_direct_url)s"
 msgstr ""
-"Прямий імпорт із файлів TMG не підтримується додатком TMG Importer. Вам "
-"потрібно використати резервну копію проекту TMG (*.sqz). Переконайтеся, що "
-"ваш проект TMG був створений у версії 5.x або новішій. Ваш файл: *.VER – "
-"Файл контролю версії для TMG 1.2 або ранішої версії. Дивіться детальніше: "
+"Прямий імпорт із файлів TMG не підтримується\n"
+"додатком TMG Importer.\n"
+"\n"
+"Потрібно використати резервну копію проєкту TMG (*.sqz)\n"
+"\n"
+"Переконайтеся, що ваш проєкт TMG створено у:\n"
+"TMG версії 5.x або новішої.\n"
+"\n"
+"Ваш файл:\n"
+"*.VER - файл контролю версій для TMG 1.2 і раніших\n"
+"\n"
+"Докладніше:\n"
 "%(gramps_wiki_import_pjc_direct_url)s"
 
 #: TMGimporter/libtmg.glade:15
@@ -25727,10 +25381,8 @@ msgstr "_Імпортувати набір даних TMG"
 
 #: TMGimporter/libtmg.py:2319 TMGimporter/libtmg.py:2352
 #: TMGimporter/libtmg.py:2434 TMGimporter/libtmg.py:2469
-#, fuzzy
-#| msgid "Export failed"
 msgid "TMG import failed"
-msgstr "Помилка експорту"
+msgstr "Не вдалося імпортувати з TMG"
 
 #: TMGimporter/libtmg.py:2320
 msgid ""
@@ -25738,6 +25390,10 @@ msgid ""
 "\n"
 "Please create a new empty Family Tree before importing a TMG backup file."
 msgstr ""
+"Поточне сімейне дерево не порожнє.\n"
+"\n"
+"Створіть нове порожнє сімейне дерево, перш ніж імпортувати файл резервної "
+"копії TMG."
 
 #: TMGimporter/libtmg.py:2353
 msgid ""
@@ -25747,12 +25403,15 @@ msgid ""
 "Please ensure you are using a backup created by TMG 9.02 or later "
 "(PjcVersion >= 11.0)."
 msgstr ""
+"Не вдалося прочитати файл резервної копії TMG: відомості про версію PJC "
+"відсутні або нечитабельні.\n"
+"\n"
+"Переконайтеся, що резервну копію створено в TMG 9.02 або новішій "
+"(PjcVersion >= 11.0)."
 
 #: TMGimporter/libtmg.py:2365
-#, fuzzy
-#| msgid "TMG Unsupported"
 msgid "TMG version not supported"
-msgstr "TMG не підтримується"
+msgstr "Версія TMG не підтримується"
 
 #: TMGimporter/libtmg.py:2366
 #, python-format
@@ -25766,6 +25425,14 @@ msgid ""
 "See: https://gramps-project.org/wiki/index.php/"
 "Addon:TMGimporter#Before_Import_From_TMG_Backup_file"
 msgstr ""
+"Цю резервну копію створено у старішій версії TMG (PjcVersion %(ver)s, що "
+"відповідає TMG 9.01 або ранішій).\n"
+"\n"
+"Оновіть свій проєкт TMG до версії 9.05, створіть нову резервну копію та "
+"імпортуйте ще раз.\n"
+"\n"
+"Див.: https://gramps-project.org/wiki/index.php/"
+"Addon:TMGimporter#Before_Import_From_TMG_Backup_file"
 
 #: TMGimporter/libtmg.py:2435
 msgid ""
@@ -25773,6 +25440,9 @@ msgid ""
 "\n"
 "The backup may be corrupt or empty."
 msgstr ""
+"У цьому файлі резервної копії TMG не знайдено наборів даних.\n"
+"\n"
+"Можливо, копія пошкоджена або порожня."
 
 #: TMGimporter/libtmg.py:2470
 #, python-format
@@ -25784,6 +25454,12 @@ msgid ""
 "\n"
 "Ensure the file was created by TMG version 5.x or later."
 msgstr ""
+"%(filename)s не схожий на правильний файл резервної копії TMG.\n"
+"\n"
+"Це має бути архів резервної копії TMG (*.SQZ), що містить файл конфігурації "
+"проєкту (.PJC).\n"
+"\n"
+"Переконайтеся, що файл створено в TMG версії 5.x або новішої."
 
 #: Themes/themes.gpr.py:29
 msgid "Theme preferences"
@@ -26825,34 +26501,32 @@ msgstr ""
 "'Перейменувати'."
 
 #: TypstDoc/TypstDoc.gpr.py:29
-#, fuzzy
-#| msgid "Export sources"
 msgid "Typst source"
-msgstr "Експортувати джерела"
+msgstr "Вихідний код Typst"
 
 #: TypstDoc/TypstDoc.gpr.py:31
 msgid ""
 "Generates documents as Typst source (.typ), with images in a folder next to "
 "it. Compile them with Typst to get a PDF."
 msgstr ""
+"Створює документи як вихідний код Typst (.typ) із зображеннями в теці поруч. "
+"Скомпілюйте їх за допомогою Typst, щоб отримати PDF."
 
 #: TypstDoc/TypstDoc.gpr.py:52
 msgid "PDF document (Typst)"
-msgstr ""
+msgstr "Документ PDF (Typst)"
 
 #: TypstDoc/TypstDoc.gpr.py:53
 msgid "Generates documents in PDF format (.pdf), typeset by Typst."
-msgstr ""
+msgstr "Створює документи у форматі PDF (.pdf), зверстані за допомогою Typst."
 
 #: TypstDoc/TypstDoc.py:848 TypstDoc/TypstDoc.py:860
 msgid "Could not compile the Typst document"
-msgstr ""
+msgstr "Не вдалося скомпілювати документ Typst"
 
 #: TypstDoc/TypstDoc.py:849
-#, fuzzy
-#| msgid "The place was not found."
 msgid "The typst program was not found."
-msgstr "Місце не знайдено."
+msgstr "Програму typst не знайдено."
 
 #: UAWebConnectPack/UAWebPack.gpr.py:11
 msgid "UA Web Connect Pack"
@@ -27022,30 +26696,24 @@ msgid "Edit Note with the Link"
 msgstr "Редагувати нотатку за допомогою посилання"
 
 #: WebSearch/WebSearch.py:1658
-#, fuzzy
-#| msgid "Edit selection"
 msgid "Edit Internet link"
-msgstr "Редагувати вибір"
+msgstr "Редагувати інтернет-посилання"
 
 #: WebSearch/WebSearch.py:1661
 msgid "🔍 AI Suggestions"
 msgstr "🔍 екомендації AI"
 
 #: WebSearch/WebSearch.py:1915
-#, fuzzy
-#| msgid "Attribute no longer exists. The extra icon is removed"
 msgid "Attribute no longer matches this WebSearch row"
-msgstr "Атрибут більше не існує. Додатковий значок видалено"
+msgstr "Атрибут більше не відповідає цьому рядку WebSearch"
 
 #: WebSearch/WebSearch.py:1942
 msgid "Attribute no longer exists. The extra icon is removed"
 msgstr "Атрибут більше не існує. Додатковий значок видалено"
 
 #: WebSearch/WebSearch.py:1983
-#, fuzzy
-#| msgid "Note no longer exists. The extra icon is removed"
 msgid "Note no longer exists"
-msgstr "Нотатки більше не існує. Додатковий значок видалено"
+msgstr "Примітки більше не існує"
 
 #: WebSearch/WebSearch.py:2005
 msgid "Note no longer exists. The extra icon is removed"
@@ -27053,7 +26721,7 @@ msgstr "Нотатки більше не існує. Додатковий зна
 
 #: WebSearch/WebSearch.py:2057
 msgid "Internet link no longer matches this WebSearch row"
-msgstr ""
+msgstr "Інтернет-посилання більше не відповідає цьому рядку WebSearch"
 
 #: WebSearch/WebSearch.py:2148
 #, python-brace-format
@@ -27433,7 +27101,7 @@ msgstr ""
 
 #: WebSearch/info_panel.py:241
 msgid "Gramps Forum (Discourse)"
-msgstr ""
+msgstr "Форум Gramps (Discourse)"
 
 #: WebSearch/info_panel.py:245
 msgid "✅ Bug reports and feature requests are completely **free of charge**."
@@ -27441,14 +27109,12 @@ msgstr ""
 "✅ Звіти про помилки та запити на нові функції абсолютно **безкоштовні**."
 
 #: WebSearch/info_panel.py:249
-#, fuzzy
-#| msgid "Issues"
 msgid "GitHub Issues"
-msgstr "Проблеми"
+msgstr "Проблеми на GitHub"
 
 #: WebSearch/info_panel.py:252
 msgid "Gramps Bug Tracker"
-msgstr ""
+msgstr "Система відстеження вад Gramps"
 
 #: WebSearch/info_panel.py:255
 #, python-format
@@ -27626,85 +27292,69 @@ msgstr "Значки дисплея"
 
 #: WordClouds/WordClouds.gpr.py:24 WordClouds/WordClouds.gpr.py:32
 msgid "Given Name Word Cloud"
-msgstr ""
+msgstr "Хмара імен"
 
 #: WordClouds/WordClouds.gpr.py:25
-#, fuzzy
-#| msgid "Gramplet showing relatives in a relation"
 msgid "Gramplet showing all given names as a word cloud"
-msgstr "Грамплет, що показує родичів у зв’язку"
+msgstr "Грамплет, що показує всі імена у вигляді хмари слів"
 
 #: WordClouds/WordClouds.gpr.py:40 WordClouds/WordClouds.gpr.py:48
 msgid "Surname Word Cloud"
-msgstr ""
+msgstr "Хмара прізвищ"
 
 #: WordClouds/WordClouds.gpr.py:41
-#, fuzzy
-#| msgid "Gramplet showing relatives in a relation"
 msgid "Gramplet showing all surnames as a word cloud"
-msgstr "Грамплет, що показує родичів у зв’язку"
+msgstr "Грамплет, що показує всі прізвища у вигляді хмари слів"
 
 #: WordClouds/WordClouds.gpr.py:56 WordClouds/WordClouds.gpr.py:64
-#, fuzzy
-#| msgid "Place history loaded"
 msgid "Place Word Cloud"
-msgstr "Історія місць завантажена"
+msgstr "Хмара місць"
 
 #: WordClouds/WordClouds.gpr.py:57
-#, fuzzy
-#| msgid "Gramplet showing relatives in a relation"
 msgid "Gramplet showing all places as a word cloud"
-msgstr "Грамплет, що показує родичів у зв’язку"
+msgstr "Грамплет, що показує всі місця у вигляді хмари слів"
 
 #: WordClouds/cloudgramplet.py:147 WordClouds/cloudgramplet.py:225
-#, fuzzy, python-format
-#| msgid "Number of pages"
+#, python-format
 msgid "Number of %s"
-msgstr "Кількість сторінок"
+msgstr "Кількість: %s"
 
 #: WordClouds/cloudgramplet.py:149 WordClouds/cloudgramplet.py:227
-#, fuzzy
-#| msgid "Colored Male"
 msgid "Color (low)"
-msgstr "Темношкірий чоловік"
+msgstr "Колір (мало)"
 
 #: WordClouds/cloudgramplet.py:150 WordClouds/cloudgramplet.py:228
 msgid "Color (high)"
-msgstr ""
+msgstr "Колір (багато)"
 
 #: WordClouds/cloudgramplet.py:151 WordClouds/cloudgramplet.py:229
-#, fuzzy
-#| msgid "Hair color"
 msgid "Hover color"
-msgstr "Колір волосся"
+msgstr "Колір під курсором"
 
 #: WordClouds/cloudgramplet.py:152 WordClouds/cloudgramplet.py:230
 msgid "Layout quality"
-msgstr ""
+msgstr "Якість розміщення"
 
 #: WordClouds/cloudgramplet.py:154 WordClouds/cloudgramplet.py:232
 msgid "Filter missing/unknown words"
-msgstr ""
+msgstr "Відсіювати відсутні та невідомі слова"
 
 #: WordClouds/cloudgramplet.py:207
-#, fuzzy, python-format
-#| msgid "[Missing]"
+#, python-format
 msgid "[Missing %s]"
-msgstr "[Відсутнє]"
+msgstr "[Відсутнє: %s]"
 
 #: WordClouds/givennamewordcloudgramplet.py:50
 msgid "Click given name to view people with that given name"
-msgstr ""
+msgstr "Клацніть ім'я, щоб переглянути осіб із цим ім'ям"
 
 #: WordClouds/placewordcloudgramplet.py:53
-#, fuzzy
-#| msgid "Include Image source references"
 msgid "Click place name to view references"
-msgstr "Включити посилання на джерела зображень"
+msgstr "Клацніть назву місця, щоб переглянути посилання на нього"
 
 #: WordClouds/surnamewordcloudgramplet.py:49
 msgid "Click surname to view people with that surname"
-msgstr ""
+msgstr "Клацніть прізвище, щоб переглянути осіб із цим прізвищем"
 
 #: libaccess/libaccess.gpr.py:34
 msgid "Provides a library for generic access to the database and gen.lib."
@@ -27739,22 +27389,20 @@ msgid ""
 "Select a Gramps XML file and\n"
 " click on the Run button."
 msgstr ""
+"Виберіть файл Gramps XML і\n"
+" натисніть кнопку «Виконати»."
 
 #: lxml/etreeGramplet.py:155 lxml/lxmlGramplet.py:205
 msgid "No file loaded..."
 msgstr "Немає завантажених файлів..."
 
 #: lxml/etreeGramplet.py:203 lxml/etreeGramplet.py:209
-#, fuzzy
-#| msgid "Number of editions back"
 msgid "Number of additions and modifications back"
-msgstr "Кількість попередніх редакцій"
+msgstr "Кількість попередніх додавань і змін"
 
 #: lxml/etreeGramplet.py:205 lxml/etreeGramplet.py:210
-#, fuzzy
-#| msgid "No source information found"
 msgid "Print more informations on console"
-msgstr "Інформація про джерело не знайдена"
+msgstr "Виводити більше відомостей у консоль"
 
 #: lxml/etreeGramplet.py:254
 #, python-format
@@ -27771,10 +27419,8 @@ msgid "Cannot copy \"%s\""
 msgstr "Не вдається скопіювати \"%s\""
 
 #: lxml/etreeGramplet.py:265 lxml/lxmlGramplet.py:356
-#, fuzzy
-#| msgid "Is it a compressed .gramps?"
 msgid "Is it a .gramps?"
-msgstr "Це стиснутий файл .gramps?"
+msgstr "Це файл .gramps?"
 
 #: lxml/etreeGramplet.py:282
 msgid "Sorry, no support for your OS yet!"
@@ -27790,10 +27436,9 @@ msgid "Parsing issue"
 msgstr "Проблема розбору"
 
 #: lxml/etreeGramplet.py:498
-#, fuzzy, python-format
-#| msgid "XML: Last %s editions since %s, were at/on :\n"
+#, python-format
 msgid "XML: Last %s additions and modifications since %s, were on :\n"
-msgstr "XML: Остання %s зміна з %s, була :\n"
+msgstr "XML: останні додавання та зміни (%s) від %s були:\n"
 
 #: lxml/etreeGramplet.py:554
 #, python-format
@@ -27807,148 +27452,112 @@ msgstr ""
 "\n"
 
 #: lxml/etreeGramplet.py:557
-#, fuzzy, python-format
-#| msgid ""
-#| "Number of tags : \n"
-#| "\t\t\t%s\t|\t(%s)*\n"
+#, python-format
 msgid ""
 "Number of tags : \n"
 "\t\t\t%06s\t|\t(%06s)*\n"
 msgstr ""
-"Кількість тегів :\n"
-"\t\t\t%s\t|\t(%s)*\n"
+"Кількість міток : \n"
+"\t\t\t%06s\t|\t(%06s)*\n"
 
 #: lxml/etreeGramplet.py:559
-#, fuzzy, python-format
-#| msgid ""
-#| "Number of tags : \n"
-#| "\t\t\t%s\n"
+#, python-format
 msgid ""
 "Number of tags : \n"
 "\t\t\t%06s\n"
 msgstr ""
-"Кількість тегів : :\n"
-"\t\t\t%s\n"
+"Кількість міток : \n"
+"\t\t\t%06s\n"
 
 #: lxml/etreeGramplet.py:561
-#, fuzzy, python-format
-#| msgid ""
-#| "Number of  events : \n"
-#| "\t\t\t%s\t|\t(%s)*\n"
+#, python-format
 msgid ""
 "Number of  events : \n"
 "\t\t\t%06s\t|\t(%06s)*\n"
 msgstr ""
-"Кількість подій :: \n"
-"\t\t\t%s\t|\t(%s)*\n"
+"Кількість подій : \n"
+"\t\t\t%06s\t|\t(%06s)*\n"
 
 #: lxml/etreeGramplet.py:564
-#, fuzzy, python-format
-#| msgid ""
-#| "Number of persons : \n"
-#| "\t\t\t%s\t|\t(%s) and (%s)* surnames\n"
+#, python-format
 msgid ""
 "Number of persons : \n"
 "\t\t\t%06s\t|\t(%06s) and (%06s)* surnames\n"
 msgstr ""
-"Кількість осіб:\n"
-"\t\t\t%s\t|\t(%s) і (%s)* прізвищ\n"
+"Кількість осіб : \n"
+"\t\t\t%06s\t|\t(%06s) і (%06s)* прізвищ\n"
 
 #: lxml/etreeGramplet.py:566
-#, fuzzy, python-format
-#| msgid ""
-#| "Number of persons : \n"
-#| "\t\t\t%s\t|\t(%s)*\n"
+#, python-format
 msgid ""
 "Number of persons : \n"
 "\t\t\t%06s\t|\t(%06s)*\n"
 msgstr ""
-"Кількість осіб:\n"
-"\t\t\t%s\t|\t(%s)*\n"
+"Кількість осіб : \n"
+"\t\t\t%06s\t|\t(%06s)*\n"
 
 #: lxml/etreeGramplet.py:567
-#, fuzzy, python-format
-#| msgid ""
-#| "Number of families : \n"
-#| "\t\t\t%s\t|\t(%s)*\n"
+#, python-format
 msgid ""
 "Number of families : \n"
 "\t\t\t%06s\t|\t(%06s)*\n"
 msgstr ""
-"Кількість сімей :\n"
-"\t\t\t%s\t|\t(%s)*\n"
+"Кількість сімей : \n"
+"\t\t\t%06s\t|\t(%06s)*\n"
 
 #: lxml/etreeGramplet.py:568
-#, fuzzy, python-format
-#| msgid ""
-#| "Number of sources : \n"
-#| "\t\t\t%s\t|\t(%s)*\n"
+#, python-format
 msgid ""
 "Number of sources : \n"
 "\t\t\t%06s\t|\t(%06s)*\n"
 msgstr ""
-"Кількість джерел :\n"
-"\t\t\t%s\t|\t(%s)*\n"
+"Кількість джерел : \n"
+"\t\t\t%06s\t|\t(%06s)*\n"
 
 #: lxml/etreeGramplet.py:570
-#, fuzzy, python-format
-#| msgid ""
-#| "Number of citations : \n"
-#| "\t\t\t%s\t|\t(%s)*\n"
+#, python-format
 msgid ""
 "Number of citations : \n"
 "\t\t\t%06s\t|\t(%06s)*\n"
 msgstr ""
-"Кількість цитат :\n"
-"\t\t\t%s\t|\t(%s)*\n"
+"Кількість цитат : \n"
+"\t\t\t%06s\t|\t(%06s)*\n"
 
 #: lxml/etreeGramplet.py:573
-#, fuzzy, python-format
-#| msgid ""
-#| "Number of places : \n"
-#| "\t\t\t%s\t|\t(%s)*\n"
+#, python-format
 msgid ""
 "Number of places : \n"
 "\t\t\t%06s\t|\t(%06s)*\n"
 msgstr ""
-"Кількість місць :\n"
-"\t\t\t%s\t|\t(%s)*\n"
+"Кількість місць : \n"
+"\t\t\t%06s\t|\t(%06s)*\n"
 
 #: lxml/etreeGramplet.py:574
-#, fuzzy, python-format
-#| msgid ""
-#| "Number of media objects : \n"
-#| "\t\t\t%s\t|\t(%s)*\n"
+#, python-format
 msgid ""
 "Number of media objects : \n"
 "\t\t\t%06s\t|\t(%06s)*\n"
 msgstr ""
-"Кількість медіаоб'єктів :\n"
-"\t\t\t%s\t|\t(%s)*\n"
+"Кількість медіаоб'єктів : \n"
+"\t\t\t%06s\t|\t(%06s)*\n"
 
 #: lxml/etreeGramplet.py:575
-#, fuzzy, python-format
-#| msgid ""
-#| "Number of repositories : \n"
-#| "\t\t\t%s\t|\t(%s)*\n"
+#, python-format
 msgid ""
 "Number of repositories : \n"
 "\t\t\t%06s\t|\t(%06s)*\n"
 msgstr ""
-"Кількість сховищ :\n"
-"\t\t\t%s\t|\t(%s)*\n"
+"Кількість сховищ : \n"
+"\t\t\t%06s\t|\t(%06s)*\n"
 
 #: lxml/etreeGramplet.py:576
-#, fuzzy, python-format
-#| msgid ""
-#| "Number of notes : \n"
-#| "\t\t\t%s\t|\t(%s)*\n"
+#, python-format
 msgid ""
 "Number of notes : \n"
 "\t\t\t%06s\t|\t(%06s)*\n"
 msgstr ""
-"Кількість нотаток :\n"
-"\t\t\t%s\t|\t(%s)*\n"
+"Кількість приміток : \n"
+"\t\t\t%06s\t|\t(%06s)*\n"
 
 #: lxml/etreeGramplet.py:581
 #, python-format
@@ -27993,20 +27602,16 @@ msgid "Please, try to install \"python3 lxml\" package."
 msgstr "Будь ласка, спробуйте встановити пакет \"python3 lxml\"."
 
 #: lxml/lxmlGramplet.py:263 lxml/lxmlGramplet.py:281 lxml/lxmlGramplet.py:757
-#, fuzzy
-#| msgid "Filter options"
 msgid "xmllint options"
-msgstr "Параметри фільтрування"
+msgstr "Параметри xmllint"
 
 #: lxml/lxmlGramplet.py:272 lxml/lxmlGramplet.py:290
-#, fuzzy
-#| msgid "Legacy place"
 msgid "debug places"
-msgstr "Застаріле місце"
+msgstr "налагодження місць"
 
 #: lxml/lxmlGramplet.py:273 lxml/lxmlGramplet.py:291
 msgid "debug xml"
-msgstr ""
+msgstr "налагодження xml"
 
 #: lxml/lxmlGramplet.py:390
 msgid "XSD validation (lxml)"
@@ -28024,11 +27629,11 @@ msgstr "xmllint: пропуск валідації RelaxNG для \"%(file)s\""
 
 #: lxml/lxmlGramplet.py:431
 msgid "Custom \"test.xml\" file"
-msgstr ""
+msgstr "Власний файл \"test.xml\""
 
 #: lxml/lxmlGramplet.py:431
 msgid "Please try to fix \"test.xml\""
-msgstr ""
+msgstr "Спробуйте виправити \"test.xml\""
 
 #: lxml/lxmlGramplet.py:440
 #, python-format
@@ -28055,34 +27660,28 @@ msgstr "Обробка файлу..."
 #: lxml/lxmlGramplet.py:577
 #, python-format
 msgid " - (%(lang)s)"
-msgstr ""
+msgstr " - (%(lang)s)"
 
 #: lxml/lxmlGramplet.py:580
 #, python-format
 msgid " - (? or %(lang)s)"
-msgstr ""
+msgstr " - (? або %(lang)s)"
 
 #: lxml/lxmlGramplet.py:617
 msgid "Missing header"
 msgstr "Відсутній заголовок"
 
 #: lxml/lxmlGramplet.py:617 lxml/lxmlGramplet.py:727
-#, fuzzy
-#| msgid ""
-#| "Not a valid .gramps.\n"
-#| "Cannot run the gramplet...\n"
-#| "Please, try to use a .gramps\n"
-#| "generated by Gramps 4.x."
 msgid ""
 "Not a valid .gramps.\n"
 "Cannot run the gramplet...\n"
 "Please, try to use a .gramps\n"
 "generated by Gramps 6.x."
 msgstr ""
-"Некоректний файл .gramps.\n"
-"Неможливо запустити gramplet...\n"
-"Будь ласка, спробуйте використати файл .gramps,\n"
-"створений у Gramps 4.x."
+"Неправильний файл .gramps.\n"
+"Неможливо запустити грамплет...\n"
+"Спробуйте використати файл .gramps,\n"
+"створений у Gramps 6.x."
 
 #: lxml/lxmlGramplet.py:630 lxml/lxmlGramplet.py:635 lxml/lxmlGramplet.py:640
 #: lxml/lxmlGramplet.py:645
@@ -28106,60 +27705,54 @@ msgid "Period: "
 msgstr "Період: "
 
 #: lxml/lxmlGramplet.py:667 lxml/lxmlGramplet.py:671
-#, fuzzy, python-brace-format
-#| msgid "Ref: {number}. {name}"
+#, python-brace-format
 msgid "\t{number} surname"
 msgid_plural "\t{number} surnames; no frequency yet"
-msgstr[0] "№ {number}. {name}"
-msgstr[1] "№ {number}. {name}"
-msgstr[2] "№ {number}. {name}"
+msgstr[0] "\t{number} прізвище"
+msgstr[1] "\t{number} прізвища; частоти ще немає"
+msgstr[2] "\t{number} прізвищ; частоти ще немає"
 
 #: lxml/lxmlGramplet.py:667
-#, fuzzy, python-brace-format
-#| msgid " entries for surname(s); no frequency yet"
+#, python-brace-format
 msgid "\t{number} surname; no frequency yet"
-msgstr " записи для прізвищ(а); частота поки що відсутня"
+msgstr "\t{number} прізвище; частоти ще немає"
 
 #: lxml/lxmlGramplet.py:668 lxml/lxmlGramplet.py:675
-#, fuzzy, python-brace-format
-#| msgid "Ref: {number}. {name}"
+#, python-brace-format
 msgid "\t{number} place"
 msgid_plural "\t{number} places"
-msgstr[0] "№ {number}. {name}"
-msgstr[1] "№ {number}. {name}"
-msgstr[2] "№ {number}. {name}"
+msgstr[0] "\t{number} місце"
+msgstr[1] "\t{number} місця"
+msgstr[2] "\t{number} місць"
 
 #: lxml/lxmlGramplet.py:669 lxml/lxmlGramplet.py:679
-#, fuzzy, python-brace-format
-#| msgid "Ref: {number}. {name}"
+#, python-brace-format
 msgid "\t{number} note"
 msgid_plural "\t{number} notes"
-msgstr[0] "№ {number}. {name}"
-msgstr[1] "№ {number}. {name}"
-msgstr[2] "№ {number}. {name}"
+msgstr[0] "\t{number} примітка"
+msgstr[1] "\t{number} примітки"
+msgstr[2] "\t{number} приміток"
 
 #: lxml/lxmlGramplet.py:683
-#, fuzzy, python-brace-format
-#| msgid "New source"
+#, python-brace-format
 msgid "\t{number} source"
 msgid_plural "\t{number} sources"
-msgstr[0] "Нове джерело"
-msgstr[1] "Нове джерело"
-msgstr[2] "Нове джерело"
+msgstr[0] "\t{number} джерело"
+msgstr[1] "\t{number} джерела"
+msgstr[2] "\t{number} джерел"
 
 #: lxml/lxmlGramplet.py:702 lxml/lxmlGramplet.py:927
 msgid "Gallery.html"
 msgstr "Gallery.html"
 
 #: lxml/lxmlGramplet.py:703
-#, fuzzy, python-format
-#| msgid "2. Has generated a media index on \"%(file)s\".\n"
+#, python-format
 msgid "1. Has generated a media index on \"%(file)s\".\n"
-msgstr "2. Згенеровано медіа-індекс для \"%(file)s\".\n"
+msgstr "1. Створено індекс медіа у «%(file)s».\n"
 
 #: lxml/lxmlGramplet.py:727
 msgid "XML SyntaxError"
-msgstr ""
+msgstr "Синтаксична помилка XML"
 
 #: lxml/lxmlGramplet.py:731
 msgid "Matches XSD schema."
@@ -28202,25 +27795,20 @@ msgid "Portugal"
 msgstr "Португалія"
 
 #: lxml/lxmlGramplet.py:904
-#, fuzzy, python-format
-#| msgid "1. Has generated \"%s\".\n"
+#, python-format
 msgid "2. Has generated \"%s\".\n"
-msgstr "1. Згенеровано \"%s\".\n"
+msgstr "2. Створено «%s».\n"
 
 #: lxml/lxmlGramplet.py:906
-#, fuzzy, python-format
-#| msgid ""
-#| "Try to open\n"
-#| " \"%s\"\n"
-#| " into your prefered web navigator ..."
+#, python-format
 msgid ""
 "Try to open\n"
 " \"%s\"\n"
 " into your preferred web navigator ..."
 msgstr ""
 "Спробуйте відкрити\n"
-" \"%s\"\n"
-" у вашому улюбленому веб-навігаторі..."
+" «%s»\n"
+" у вашому веббраузері..."
 
 #, fuzzy
 #~| msgid "Command Line Merge"
